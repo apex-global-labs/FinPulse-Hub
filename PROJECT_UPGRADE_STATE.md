@@ -186,3 +186,14 @@ Corrected evidence note committed on PR #73:
 ### Release guardrail
 
 Keep PRs #73, #76, #77 and #78 open and Draft. Do not mark ready, merge, approve/publish translations, activate locales, or deploy. Any later batch must begin with fresh head/CI checks and a source-to-runtime audit.
+
+
+### Localization L3 authorization and source audit — 2026-11-28 18:11 UTC
+
+- User explicitly authorized proceeding with L3 (#71–80) source extraction, integrity gate, 60 locale drafts, regression/accessibility checks, and tracker update. Draft-only: no merge/deployment.
+- PR #73 head revalidated before audit: `5ec9b584e86a5f53677cfb07fb9a99a367e75361`; it was open, Draft, mergeable at that check.
+- Existing source records and parity test coverage for #71–77 were found; avoid re-extraction. The existing test `tests/advanced-math-batch-71-77-source-parity.test.cjs` checks source/runtime input, formula, steps, result and accessibility-control parity and numeric integrity cases.
+- #78–80 (`matrix-inverse`, `complex-number`, `sequence-calculator`) have runtime/core definitions but only metadata in their source records. L3 integrity gate is therefore blocked pending complete extraction and parity tests for these three.
+- Audit note added on PR #73 branch: `docs/LOCALIZATION_L3_71_80_SOURCE_EXTRACTION_AUDIT_2026-11-28.md`, commit `0c00b3ddcd6314f23ddd4dd745694f820521ce83`. No runtime/calculation files or translation records changed.
+- No workflow runs were returned for this documentation commit at audit time; previous CI results are not asserted for the new head.
+- Resume: extract #78–80 and add tests; complete ten-tool integrity gate, then create six-locale Draft records and regression tests. Do not merge or deploy.
