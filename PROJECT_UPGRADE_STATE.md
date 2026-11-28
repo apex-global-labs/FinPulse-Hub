@@ -197,3 +197,17 @@ Keep PRs #73, #76, #77 and #78 open and Draft. Do not mark ready, merge, approve
 - Audit note added on PR #73 branch: `docs/LOCALIZATION_L3_71_80_SOURCE_EXTRACTION_AUDIT_2026-11-28.md`, commit `0c00b3ddcd6314f23ddd4dd745694f820521ce83`. No runtime/calculation files or translation records changed.
 - No workflow runs were returned for this documentation commit at audit time; previous CI results are not asserted for the new head.
 - Resume: extract #78–80 and add tests; complete ten-tool integrity gate, then create six-locale Draft records and regression tests. Do not merge or deploy.
+
+
+### Localization L3 execution update — 2026-11-28 18:19 UTC
+
+- User confirmed the exact resume sequence: complete #78–80 source records; add/run parity tests; run full #71–80 Source Integrity Gate; only then create 60 locale Drafts; complete seven-locale browser/accessibility/RTL-LTR/regression checks; update this tracker.
+- PR #73 remains open Draft. Latest code head when recorded: `44c3f51fb31453468af12f369973cf9aab4dd0b0`.
+- Completed source records for #78 `matrix-inverse`, #79 `complex-number`, #80 `sequence-calculator` in `translations/tool-content.json`; #71–77 existing source records were retained.
+- Added #78–80 parity/numeric tests to `tests/advanced-math-batch-71-77-source-parity.test.cjs` and included that test file in `npm test` in `package.json`.
+- First CI attempt on `4725349...` failed: 463 passed / 3 failed. All failures were exact formula/guide-step string parity mismatches. Corrected against runtime and committed as `d9f3224...` and `44c3f51...`.
+- Finance CI on corrected head `44c3f51...` was still pending at this update. Therefore the ten-tool Source Integrity Gate is **not yet passed**.
+- All 60 target locale records for #71–80 remain `not-started`; no translation Drafts were authored before the source gate.
+- Audit note updated on PR #73: `docs/LOCALIZATION_L3_71_80_SOURCE_EXTRACTION_AUDIT_2026-11-28.md`, commit `c44a059123cdee19f8b74bd73905b3de4e2656f3`.
+- Next: inspect corrected-head Finance CI exact pass/fail counts; fix any remaining failures; execute full integrity gates; then create 60 locale Drafts and run browser, RTL/LTR, accessibility and regression checks.
+- Draft-only policy remains in force. No merge, approval, activation or deployment.
