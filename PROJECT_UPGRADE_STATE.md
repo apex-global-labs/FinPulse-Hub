@@ -211,3 +211,13 @@ Keep PRs #73, #76, #77 and #78 open and Draft. Do not mark ready, merge, approve
 - Audit note updated on PR #73: `docs/LOCALIZATION_L3_71_80_SOURCE_EXTRACTION_AUDIT_2026-11-28.md`, commit `c44a059123cdee19f8b74bd73905b3de4e2656f3`.
 - Next: inspect corrected-head Finance CI exact pass/fail counts; fix any remaining failures; execute full integrity gates; then create 60 locale Drafts and run browser, RTL/LTR, accessibility and regression checks.
 - Draft-only policy remains in force. No merge, approval, activation or deployment.
+
+
+### L3 source-catalogue integrity snapshot — 2026-11-28 18:20 UTC
+
+Independent parse of the current PR #73 catalogue at corrected source head `44c3f51fb31453468af12f369973cf9aab4dd0b0`:
+- 10/10 L3 tools have all ten required English source groups.
+- 0 missing required source groups; 0 duplicate stable keys among checked input, metric, breakdown, error, FAQ and guide key collections.
+- 60/60 target locale slots exist and remain `not-started`; no premature locale drafts were generated.
+- PR #73 Finance CI run `46175236103`: `npm run check`, `npm test`, and Frankfurter reference-rate step completed successfully; browser suite was still running at snapshot time. Exact npm test totals and final workflow conclusion remain pending log/run completion.
+- The corrected source parity tests now pass as part of `npm test`; do not mark the overall Source Integrity Gate complete until final Finance CI and the separate schema/formula/token/numeric checks are confirmed.
