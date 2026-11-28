@@ -62,3 +62,59 @@ test("2x2 determinant: finite entries and finite determinant",()=>{
 test("source-only commit leaves calculation runtime and tool registry unchanged",()=>{
  assert.deepEqual(ids.sort(),["linear-equation","quadratic-equation","simultaneous-equations","polynomial-calculator","logarithm","matrix-operations","matrix-determinant"].sort());
 });
+
+const l3Ids=["matrix-inverse","complex-number","sequence-calculator"];
+for(const id of l3Ids){
+ test(id+": complete English source matches runtime inputs, result and guide",()=>{
+  const sourceTool=contentRegistry.tools.find(x=>x.id===id),runtimeTool=registry.find(x=>x.id===id);
+  assert.ok(sourceTool&&runtimeTool,"source and runtime record must exist");
+  const source=sourceTool.source;
+  for(const group of ["description","inputs","results","explanations","faqs","seo","errors","accessibility","guide","numericConstraints"]) assert.ok(source[group], "missing source group: "+group);
+  assert.deepEqual(source.inputs.map(x=>[x.key,x.label]),runtimeTool.f.map(x=>[x[0],x[1]]),"stable input keys and labels");
+  assert.equal(source.explanations.formula,runtimeTool.formula,"formula parity");
+  assert.deepEqual(source.guide.steps.map(x=>x.body),runtimeTool.steps,"calculation steps");
+  assert.equal(source.guide.sections[0].body,runtimeTool.formula,"guide formula");
+  const defaults=Object.fromEntries(runtimeTool.f.map(x=>[x[0],x[2]]));
+  const result=runtimeTool.run(defaults);
+  assert.equal(source.results.summary,result.label,"default result summary");
+  assert.deepEqual(source.results.metrics.map(x=>x.label),result.metrics.map(x=>x[0]),"default result metric labels");
+  assert.deepEqual(source.results.breakdown.map(x=>x.label),result.metrics.map(x=>x[0]),"breakdown parity");
+  assert.deepEqual(source.accessibility.controlLabels.map(x=>[x.key,x.label]),runtimeTool.f.map(x=>[x[0],x[1]]),"accessible controls");
+  assert.equal(source.locales,undefined,"source record is kept separate from locale records");
+  for(const locale of ["hi","ar","ur","zh-CN","ja","ru"]) assert.equal(sourceTool.locales[locale].status,"not-started");
+ });
+}
+test("matrix inverse: determinant must be non-zero and inverse entries finite",()=>{
+ assert.deepEqual(M.inverse(4,7,2,6),[[0.6,-0.7],[-0.2,0.4]]);
+ assert.throws(()=>M.inverse(1,2,2,4),/singular/i);
+ assert.throws(()=>M.inverse(Infinity,1,2,3),/finite/i);
+ assert.throws(()=>M.inverse(1e308,0,0,-1e308),/finite|range/i);
+});
+test("complex arithmetic: supported operation, finite components, non-zero divisor",()=>{
+ assert.deepEqual(M.complex(3,2,1,-4,"add"),{real:4,imag:-2});
+ assert.deepEqual(M.complex(3,2,1,-4,"subtract"),{real:2,imag:6});
+ assert.deepEqual(M.complex(3,2,1,-4,"multiply"),{real:11,imag:-10});
+ assert.ok(Number.isFinite(M.complex(3,2,1,-4,"divide").real));
+ assert.throws(()=>M.complex(1,2,0,0,"divide"),/zero/i);
+ assert.throws(()=>M.complex(Infinity,2,1,1,"add"),/finite/i);
+ assert.throws(()=>M.complex(1,2,1,1,"unknown"),/operation/i);
+});
+test("sequence nth term: arithmetic/geometric modes and 1..100000 safe integer domain",()=>{
+ assert.deepEqual(M.sequence(3,2,10,"arithmetic"),{term:21,previous:19});
+ assert.deepEqual(M.sequence(3,2,10,"geometric"),{term:1536,previous:768});
+ assert.equal(M.sequence(3,2,1,"arithmetic").previous,null);
+ assert.equal(M.sequence(3,2,100000,"arithmetic").term,200001);
+ assert.throws(()=>M.sequence(3,2,0,"arithmetic"),/1–100000/);
+ assert.throws(()=>M.sequence(3,2,100001,"arithmetic"),/1–100000/);
+ assert.throws(()=>M.sequence(3,2,1.5,"arithmetic"),/whole number/i);
+ assert.throws(()=>M.sequence(3,2,100000,"geometric"),/numeric range/i);
+ assert.throws(()=>M.sequence(Infinity,2,10,"arithmetic"),/finite/i);
+});
+test("L3 source catalogue: all ten tools have complete source groups and six locale slots",()=>{
+ const ids=["linear-equation","quadratic-equation","simultaneous-equations","polynomial-calculator","logarithm","matrix-operations","matrix-determinant","matrix-inverse","complex-number","sequence-calculator"];
+ for(const id of ids){
+  const t=contentRegistry.tools.find(x=>x.id===id);assert.ok(t,"missing "+id);
+  for(const group of ["description","inputs","results","explanations","faqs","seo","errors","accessibility","guide","numericConstraints"]) assert.ok(t.source[group],id+" missing "+group);
+  assert.deepEqual(Object.keys(t.locales).sort(),["ar","hi","ja","ru","ur","zh-CN"].sort(),id+" locale slots");
+ }
+});
