@@ -2,25 +2,38 @@
 
 **Repository:** apex-global-labs/FinPulse-Hub  
 **PR:** #73 (open, Draft; no merge/deployment)  
-**Head verified before audit:** 5ec9b584e86a5f53677cfb07fb9a99a367e75361  
+**Current source/test head:** 44c3f51fb31453468af12f369973cf9aab4dd0b0  
 **Scope:** tools #71–80, six target locales
 
 ## Findings
 
-- Existing source extraction for #71–77 is present in `translations/tool-content.json`; the existing `tests/advanced-math-batch-71-77-source-parity.test.cjs` explicitly checks runtime input key/label parity, formula parity, calculation-step parity, default-result summary/metric parity and control-label count, plus numeric-domain/overflow checks for the seven tools.
-- Existing #71–77 locale records are still `not-started` for all six target locales. This audit does not duplicate or rewrite those source records.
-- #78 `matrix-inverse`, #79 `complex-number`, and #80 `sequence-calculator` are present in the catalogue/runtime registry, but their source records in `translations/tool-content.json` currently contain only title, category, subcategory and file metadata. Full source extraction is missing.
-- Runtime/core source files inspected: `advanced-math-tools.js` and `advanced-math-core.js`. Numeric-domain checks include finite input/output checks, singular determinant rejection for inverse, zero-complex-divisor rejection, and sequence term index range 1–100000. This is not yet a complete source parity test for #78–80.
-- Existing source records and locale statuses are unchanged by this audit.
+- #71–77 source records already existed and were retained; no duplicate extraction was performed.
+- Full English source records are now present for #78 `matrix-inverse`, #79 `complex-number`, and #80 `sequence-calculator` in `translations/tool-content.json`.
+- Added #78–80 source/runtime parity, default-result, guide, stable input key, accessibility control, enum/domain and numeric-boundary tests to `tests/advanced-math-batch-71-77-source-parity.test.cjs`.
+- Added that test file to the Finance CI `npm test` command in `package.json`; previously it was not included in the standard test script.
+- Runtime calculation files were not changed. Source formula and guide-step strings were corrected to match the authoritative runtime strings after CI exposed three initial parity failures.
 
-## Gate status
+## Commits
 
-**BLOCKED pending full source extraction and parity coverage for #78–80.** Do not author six-locale drafts for #78–80 until complete source records and independent parity tests are established. Draft translation work for the full L3 range remains pending; #71–77 already have source records and should not be re-extracted.
+- Source extraction: `b2a8ea947b5ada363e842a60e12b3bec29ad6c3e`
+- Initial parity tests: `12b1a5013d43f50b9582c12df0de553bc545dc8f`
+- Finance CI test inclusion: `4725349a966be6d352b41a843f540573305cc6fa`
+- Runtime formula parity correction: `d9f3224befaf57cebf764af33b56471c0e01b2a5`
+- Runtime guide-step parity correction: `44c3f51fb31453468af12f369973cf9aab4dd0b0`
+
+## CI evidence and gate
+
+- Finance CI run `46175077234` on `4725349...`: failed at `npm test`; **463 passed / 3 failed**. All three failures were exact formula/guide text mismatches for #78–80. Those source strings were corrected in later commits.
+- Finance CI run for `44c3f51...`: pending verification at the time of this note. Do not infer a pass from the earlier failed run or from syntax check alone.
+- The #78–80 source fields exist, but **the ten-tool Source Integrity Gate remains pending until Finance CI passes on the corrected head and the exact test output is inspected**.
+- All six locale slots for each of #71–80 remain `not-started`; no L3 locale Draft has been created.
 
 ## Next actions
 
-1. Extract source fields for #78–80 from runtime, calculation core, schema and tests.
-2. Add source-parity/numeric integrity tests for #78–80; verify all ten tool records against runtime evidence.
-3. Only after the source integrity gate, prepare the six-locale draft records (60 total) without modifying formulas, numeric constraints, stable keys or runtime calculation logic.
-4. Run schema, stable-key, placeholder/formula, browser, RTL/LTR, accessibility and regression gates; document exact run IDs and counts.
-5. Keep PR #73 Draft. No merge or deployment.
+1. Verify Finance CI on corrected head `44c3f51...`; inspect exact pass/fail totals and fix any remaining parity failures.
+2. Run source schema, stable-key, formula, placeholder and numeric integrity checks across all ten tools.
+3. Only after all integrity checks pass, prepare 60 target-locale Draft records (10 tools × 6 locales).
+4. Run seven-locale browser, RTL/LTR, accessibility and regression checks; record exact run IDs and counts.
+5. Update `PROJECT_UPGRADE_STATE.md` and keep PR #73 and tracker PR #78 Draft.
+
+**Release policy:** Draft only. No merge, approval/publishing, activation or deployment.
