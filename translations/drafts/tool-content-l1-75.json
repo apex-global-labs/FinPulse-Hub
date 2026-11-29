@@ -1,0 +1,1571 @@
+{
+  "schemaVersion": 1,
+  "kind": "tool-content-locale-drafts",
+  "batch": "L1-75",
+  "sourceCommit": "e8dcb2e97d7ceda4869c9c7d1eb9ad84622df64e",
+  "supportedLocales": [
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "records": [
+    {
+      "toolId": "logarithm",
+      "locale": "hi",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "लघुगणक कैलकुलेटर",
+          "description": "एक धनात्मक मान का वास्तविक लघुगणक निकालें, जिसका आधार धनात्मक हो और 1 के बराबर न हो।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "value",
+            "label": "धनात्मक मान",
+            "helpText": "धनात्मक मान दर्ज करें।",
+            "placeholder": "धनात्मक मान",
+            "validationMessage": "मान सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "base",
+            "label": "लघुगणक का आधार",
+            "helpText": "लघुगणक का आधार दर्ज करें।",
+            "placeholder": "लघुगणक का आधार",
+            "validationMessage": "आधार सीमित और मान्य संख्या होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "फिर से गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "लघुगणक",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "मान"
+            },
+            {
+              "key": "metric-2",
+              "label": "आधार"
+            },
+            {
+              "key": "metric-3",
+              "label": "प्राकृतिक लघुगणक"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "मान"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "आधार"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "प्राकृतिक लघुगणक"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "लघुगणक",
+          "formulaDescription": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+          "steps": [
+            "मान और आधार दोनों धनात्मक होने चाहिए।",
+            "आधार 1 को अस्वीकार करें, क्योंकि इससे हर शून्य हो जाता है।",
+            "प्राकृतिक लघुगणक का उपयोग करके आधार-परिवर्तन पहचान लागू करें।",
+            "वास्तविक लघुगणक का परिणाम लौटाएँ।"
+          ],
+          "assumptions": [
+            "x शून्य से बड़ा हो; b शून्य से बड़ा हो और 1 के बराबर न हो; लघुगणक का परिणाम सीमित होना चाहिए।",
+            "जब तक कोई अधिक विशिष्ट क्षेत्र-सीमा न दी गई हो, इनपुट सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "आपके दर्ज किए गए मानों से गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "x शून्य से बड़ा हो; b शून्य से बड़ा हो और 1 के बराबर न हो; लघुगणक का परिणाम सीमित होना चाहिए।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "मान और आधार सीमित संख्याएँ होने चाहिए।",
+            "recoveryHint": "सीमित वास्तविक संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "non-positive-value",
+            "message": "मान शून्य से बड़ा होना चाहिए।",
+            "recoveryHint": "शून्य से बड़ा मान दर्ज करें।"
+          },
+          {
+            "key": "non-positive-base",
+            "message": "आधार शून्य से बड़ा होना चाहिए।",
+            "recoveryHint": "1 से अलग कोई धनात्मक आधार दर्ज करें।"
+          },
+          {
+            "key": "base-one",
+            "message": "आधार 1 नहीं हो सकता।",
+            "recoveryHint": "1 से अलग कोई धनात्मक आधार चुनें।"
+          },
+          {
+            "key": "range",
+            "message": "लघुगणक का परिणाम संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे मान चुनें जिनसे सीमित परिणाम प्राप्त हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-logarithm-1",
+            "question": "कौन-से आधार मान्य हैं?",
+            "answer": "1 को छोड़कर कोई भी धनात्मक वास्तविक आधार मान्य है।"
+          },
+          {
+            "key": "faq-logarithm-2",
+            "question": "क्या मान शून्य या ऋणात्मक हो सकता है?",
+            "answer": "नहीं। वास्तविक लघुगणक के लिए मान का सख्ती से धनात्मक होना आवश्यक है।"
+          }
+        ],
+        "guide": {
+          "title": "लघुगणक कैलकुलेटर मार्गदर्शिका",
+          "introduction": "ऐसे धनात्मक आधार से धनात्मक मान का वास्तविक लघुगणक निकालें जो 1 न हो।",
+          "steps": [
+            {
+              "key": "logarithm-guide-step-1",
+              "title": "चरण 1",
+              "body": "मान और आधार दोनों धनात्मक होने चाहिए।"
+            },
+            {
+              "key": "logarithm-guide-step-2",
+              "title": "चरण 2",
+              "body": "आधार 1 को अस्वीकार करें, क्योंकि इससे हर शून्य हो जाता है।"
+            },
+            {
+              "key": "logarithm-guide-step-3",
+              "title": "चरण 3",
+              "body": "प्राकृतिक लघुगणक का उपयोग करके आधार-परिवर्तन पहचान लागू करें।"
+            },
+            {
+              "key": "logarithm-guide-step-4",
+              "title": "चरण 4",
+              "body": "वास्तविक लघुगणक का परिणाम लौटाएँ।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "logarithm-guide-section-1",
+              "heading": "गणना विधि",
+              "body": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1"
+            },
+            {
+              "key": "logarithm-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "x शून्य से बड़ा हो; b शून्य से बड़ा हो और 1 के बराबर न हो; लघुगणक का परिणाम सीमित होना चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "लघुगणक कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "ऐसे धनात्मक आधार से धनात्मक मान का वास्तविक लघुगणक निकालें जो 1 न हो।",
+          "h1": "लघुगणक कैलकुलेटर",
+          "introduction": "एक धनात्मक मान का वास्तविक लघुगणक निकालें, जिसका आधार धनात्मक हो और 1 के बराबर न हो।",
+          "faq": [
+            {
+              "key": "faq-logarithm-1",
+              "question": "कौन-से आधार मान्य हैं?",
+              "answer": "1 को छोड़कर कोई भी धनात्मक वास्तविक आधार मान्य है।"
+            },
+            {
+              "key": "faq-logarithm-2",
+              "question": "क्या मान शून्य या ऋणात्मक हो सकता है?",
+              "answer": "नहीं। वास्तविक लघुगणक के लिए मान का सख्ती से धनात्मक होना आवश्यक है।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "लघुगणक कैलकुलेटर",
+          "formLabel": "लघुगणक कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "लघुगणक कैलकुलेटर की गणना का परिणाम",
+          "chartLabel": "लघुगणक कैलकुलेटर के परिणाम का दृश्य",
+          "controlLabels": [
+            {
+              "key": "value",
+              "label": "धनात्मक मान"
+            },
+            {
+              "key": "base",
+              "label": "लघुगणक का आधार"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+        "numericConstraints": {
+          "value": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "base": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0,
+            "not": 1
+          },
+          "rule": "x>0; b>0; b!=1; logarithm result must be finite."
+        },
+        "inputKeys": [
+          "value",
+          "base"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-logarithm-1",
+          "faq-logarithm-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "non-positive-value",
+          "non-positive-base",
+          "base-one",
+          "range"
+        ],
+        "guideStepKeys": [
+          "logarithm-guide-step-1",
+          "logarithm-guide-step-2",
+          "logarithm-guide-step-3",
+          "logarithm-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "logarithm-guide-section-1",
+          "logarithm-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "logarithm",
+      "locale": "ar",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة اللوغاريتم",
+          "description": "احسب اللوغاريتم الحقيقي لقيمة موجبة باستخدام أساس موجب لا يساوي واحدًا.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الرياضيات المتقدمة ونظرية الأعداد"
+        },
+        "inputs": [
+          {
+            "key": "value",
+            "label": "القيمة الموجبة",
+            "helpText": "أدخل قيمة موجبة.",
+            "placeholder": "القيمة الموجبة",
+            "validationMessage": "يجب أن تكون القيمة عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "base",
+            "label": "أساس اللوغاريتم",
+            "helpText": "أدخل أساس اللوغاريتم.",
+            "placeholder": "أساس اللوغاريتم",
+            "validationMessage": "يجب أن يكون الأساس عددًا محدودًا وصالحًا."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "اللوغاريتم",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "القيمة"
+            },
+            {
+              "key": "metric-2",
+              "label": "الأساس"
+            },
+            {
+              "key": "metric-3",
+              "label": "اللوغاريتم الطبيعي"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "القيمة"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الأساس"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "اللوغاريتم الطبيعي"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "اللوغاريتم",
+          "formulaDescription": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+          "steps": [
+            "اشترط أن تكون القيمة والأساس موجبين.",
+            "ارفض الأساس 1 لأن مقام اللوغاريتم يصبح صفرًا.",
+            "طبّق هوية تغيير الأساس باستخدام اللوغاريتمات الطبيعية.",
+            "أعد قيمة اللوغاريتم الحقيقي."
+          ],
+          "assumptions": [
+            "يجب أن تكون x أكبر من صفر، وأن يكون b أكبر من صفر ولا يساوي 1، وأن تكون نتيجة اللوغاريتم محدودة.",
+            "تُعد المدخلات أعدادًا حقيقية محدودة ما لم يُذكر قيد مجال أكثر تحديدًا."
+          ],
+          "notes": [
+            "تُجرى الحسابات محليًا في متصفحك باستخدام القيم التي تدخلها."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض معلوماتية ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن تكون x أكبر من صفر، وأن يكون b أكبر من صفر ولا يساوي 1، وأن تكون نتيجة اللوغاريتم محدودة."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون القيمة والأساس عددين محدودين.",
+            "recoveryHint": "أدخل أعدادًا حقيقية محدودة."
+          },
+          {
+            "key": "non-positive-value",
+            "message": "يجب أن تكون القيمة أكبر من صفر.",
+            "recoveryHint": "أدخل قيمة أكبر من صفر."
+          },
+          {
+            "key": "non-positive-base",
+            "message": "يجب أن يكون الأساس أكبر من صفر.",
+            "recoveryHint": "أدخل أساسًا موجبًا لا يساوي واحدًا."
+          },
+          {
+            "key": "base-one",
+            "message": "لا يمكن أن يكون الأساس 1.",
+            "recoveryHint": "اختر أساسًا موجبًا غير 1."
+          },
+          {
+            "key": "range",
+            "message": "نتيجة اللوغاريتم خارج النطاق العددي.",
+            "recoveryHint": "اختر مدخلات صالحة تنتج نتيجة محدودة."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-logarithm-1",
+            "question": "ما الأسس الصالحة؟",
+            "answer": "أي أساس حقيقي موجب باستثناء 1."
+          },
+          {
+            "key": "faq-logarithm-2",
+            "question": "هل يمكن أن تكون القيمة صفرًا أو سالبة؟",
+            "answer": "لا. يتطلب اللوغاريتم الحقيقي قيمة موجبة تمامًا."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة اللوغاريتم",
+          "introduction": "احسب اللوغاريتم الحقيقي لقيمة موجبة باستخدام أساس موجب لا يساوي واحدًا.",
+          "steps": [
+            {
+              "key": "logarithm-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "اشترط أن تكون القيمة والأساس موجبين."
+            },
+            {
+              "key": "logarithm-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "ارفض الأساس 1 لأن مقام اللوغاريتم يصبح صفرًا."
+            },
+            {
+              "key": "logarithm-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "طبّق هوية تغيير الأساس باستخدام اللوغاريتمات الطبيعية."
+            },
+            {
+              "key": "logarithm-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "أعد قيمة اللوغاريتم الحقيقي."
+            }
+          ],
+          "sections": [
+            {
+              "key": "logarithm-guide-section-1",
+              "heading": "طريقة الحساب",
+              "body": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1"
+            },
+            {
+              "key": "logarithm-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن تكون x أكبر من صفر، وأن يكون b أكبر من صفر ولا يساوي 1، وأن تكون نتيجة اللوغاريتم محدودة."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة اللوغاريتم | FinPulse Hub",
+          "metaDescription": "احسب اللوغاريتم الحقيقي لقيمة موجبة باستخدام أساس موجب لا يساوي واحدًا.",
+          "h1": "حاسبة اللوغاريتم",
+          "introduction": "احسب اللوغاريتم الحقيقي لقيمة موجبة باستخدام أساس موجب لا يساوي واحدًا.",
+          "faq": [
+            {
+              "key": "faq-logarithm-1",
+              "question": "ما الأسس الصالحة؟",
+              "answer": "أي أساس حقيقي موجب باستثناء 1."
+            },
+            {
+              "key": "faq-logarithm-2",
+              "question": "هل يمكن أن تكون القيمة صفرًا أو سالبة؟",
+              "answer": "لا. يتطلب اللوغاريتم الحقيقي قيمة موجبة تمامًا."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة اللوغاريتم",
+          "formLabel": "نموذج حاسبة اللوغاريتم",
+          "resultAnnouncement": "نتيجة حساب حاسبة اللوغاريتم",
+          "chartLabel": "تصور نتائج حاسبة اللوغاريتم",
+          "controlLabels": [
+            {
+              "key": "value",
+              "label": "القيمة الموجبة"
+            },
+            {
+              "key": "base",
+              "label": "أساس اللوغاريتم"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+        "numericConstraints": {
+          "value": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "base": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0,
+            "not": 1
+          },
+          "rule": "x>0; b>0; b!=1; logarithm result must be finite."
+        },
+        "inputKeys": [
+          "value",
+          "base"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-logarithm-1",
+          "faq-logarithm-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "non-positive-value",
+          "non-positive-base",
+          "base-one",
+          "range"
+        ],
+        "guideStepKeys": [
+          "logarithm-guide-step-1",
+          "logarithm-guide-step-2",
+          "logarithm-guide-step-3",
+          "logarithm-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "logarithm-guide-section-1",
+          "logarithm-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "logarithm",
+      "locale": "ur",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "لوگارتھم کیلکولیٹر",
+          "description": "ایسی مثبت قدر کا حقیقی لوگارتھم معلوم کریں جس کی بنیاد مثبت ہو اور ایک کے برابر نہ ہو۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "اعلیٰ ریاضی اور نظریۂ اعداد"
+        },
+        "inputs": [
+          {
+            "key": "value",
+            "label": "مثبت قدر",
+            "helpText": "مثبت قدر درج کریں۔",
+            "placeholder": "مثبت قدر",
+            "validationMessage": "قدر محدود اور درست عدد ہونی چاہیے۔"
+          },
+          {
+            "key": "base",
+            "label": "لوگارتھم کی بنیاد",
+            "helpText": "لوگارتھم کی بنیاد درج کریں۔",
+            "placeholder": "لوگارتھم کی بنیاد",
+            "validationMessage": "بنیاد محدود اور درست عدد ہونی چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "لوگارتھم",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "قدر"
+            },
+            {
+              "key": "metric-2",
+              "label": "بنیاد"
+            },
+            {
+              "key": "metric-3",
+              "label": "قدرتی لوگارتھم"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "قدر"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "بنیاد"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "قدرتی لوگارتھم"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "لوگارتھم",
+          "formulaDescription": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+          "steps": [
+            "قدر اور بنیاد دونوں مثبت ہونی چاہییں۔",
+            "بنیاد 1 مسترد کریں کیونکہ لوگارتھم کا مخرج صفر ہو جاتا ہے۔",
+            "قدرتی لوگارتھم استعمال کرتے ہوئے بنیاد کی تبدیلی کا اصول لاگو کریں۔",
+            "حقیقی لوگارتھم کا نتیجہ واپس دیں۔"
+          ],
+          "assumptions": [
+            "x صفر سے بڑا ہو، b صفر سے بڑا اور 1 کے برابر نہ ہو، اور لوگارتھم کا نتیجہ محدود ہو۔",
+            "جب تک کوئی زیادہ مخصوص دائرہ مقرر نہ ہو، ان پٹ محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "آپ کی درج کردہ قدروں سے حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر صرف معلومات کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "x صفر سے بڑا ہو، b صفر سے بڑا اور 1 کے برابر نہ ہو، اور لوگارتھم کا نتیجہ محدود ہو۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "قدر اور بنیاد محدود اعداد ہونے چاہییں۔",
+            "recoveryHint": "محدود حقیقی اعداد درج کریں۔"
+          },
+          {
+            "key": "non-positive-value",
+            "message": "قدر صفر سے بڑی ہونی چاہیے۔",
+            "recoveryHint": "صفر سے بڑی قدر درج کریں۔"
+          },
+          {
+            "key": "non-positive-base",
+            "message": "بنیاد صفر سے بڑی ہونی چاہیے۔",
+            "recoveryHint": "ایک کے علاوہ مثبت بنیاد درج کریں۔"
+          },
+          {
+            "key": "base-one",
+            "message": "بنیاد 1 نہیں ہو سکتی۔",
+            "recoveryHint": "ایک کے علاوہ مثبت بنیاد منتخب کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "لوگارتھم کا نتیجہ عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی درست قدریں منتخب کریں جن سے محدود نتیجہ حاصل ہو۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-logarithm-1",
+            "question": "کون سی بنیادیں درست ہیں؟",
+            "answer": "1 کے علاوہ کوئی بھی مثبت حقیقی بنیاد درست ہے۔"
+          },
+          {
+            "key": "faq-logarithm-2",
+            "question": "کیا قدر صفر یا منفی ہو سکتی ہے؟",
+            "answer": "نہیں۔ حقیقی لوگارتھم کے لیے قدر کا مکمل طور پر مثبت ہونا ضروری ہے۔"
+          }
+        ],
+        "guide": {
+          "title": "لوگارتھم کیلکولیٹر رہنما",
+          "introduction": "ایسی مثبت قدر کا حقیقی لوگارتھم معلوم کریں جس کی بنیاد مثبت ہو اور ایک کے برابر نہ ہو۔",
+          "steps": [
+            {
+              "key": "logarithm-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "قدر اور بنیاد دونوں مثبت ہونی چاہییں۔"
+            },
+            {
+              "key": "logarithm-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "بنیاد 1 مسترد کریں کیونکہ لوگارتھم کا مخرج صفر ہو جاتا ہے۔"
+            },
+            {
+              "key": "logarithm-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "قدرتی لوگارتھم استعمال کرتے ہوئے بنیاد کی تبدیلی کا اصول لاگو کریں۔"
+            },
+            {
+              "key": "logarithm-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "حقیقی لوگارتھم کا نتیجہ واپس دیں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "logarithm-guide-section-1",
+              "heading": "حساب کا طریقہ",
+              "body": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1"
+            },
+            {
+              "key": "logarithm-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "x صفر سے بڑا ہو، b صفر سے بڑا اور 1 کے برابر نہ ہو، اور لوگارتھم کا نتیجہ محدود ہو۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "لوگارتھم کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "ایسی مثبت قدر کا حقیقی لوگارتھم معلوم کریں جس کی بنیاد مثبت ہو اور ایک کے برابر نہ ہو۔",
+          "h1": "لوگارتھم کیلکولیٹر",
+          "introduction": "ایسی مثبت قدر کا حقیقی لوگارتھم معلوم کریں جس کی بنیاد مثبت ہو اور ایک کے برابر نہ ہو۔",
+          "faq": [
+            {
+              "key": "faq-logarithm-1",
+              "question": "کون سی بنیادیں درست ہیں؟",
+              "answer": "1 کے علاوہ کوئی بھی مثبت حقیقی بنیاد درست ہے۔"
+            },
+            {
+              "key": "faq-logarithm-2",
+              "question": "کیا قدر صفر یا منفی ہو سکتی ہے؟",
+              "answer": "نہیں۔ حقیقی لوگارتھم کے لیے قدر کا مکمل طور پر مثبت ہونا ضروری ہے۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "لوگارتھم کیلکولیٹر",
+          "formLabel": "لوگارتھم کیلکولیٹر فارم",
+          "resultAnnouncement": "لوگارتھم کیلکولیٹر کے حساب کا نتیجہ",
+          "chartLabel": "لوگارتھم کیلکولیٹر کے نتائج کا منظر",
+          "controlLabels": [
+            {
+              "key": "value",
+              "label": "مثبت قدر"
+            },
+            {
+              "key": "base",
+              "label": "لوگارتھم کی بنیاد"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+        "numericConstraints": {
+          "value": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "base": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0,
+            "not": 1
+          },
+          "rule": "x>0; b>0; b!=1; logarithm result must be finite."
+        },
+        "inputKeys": [
+          "value",
+          "base"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-logarithm-1",
+          "faq-logarithm-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "non-positive-value",
+          "non-positive-base",
+          "base-one",
+          "range"
+        ],
+        "guideStepKeys": [
+          "logarithm-guide-step-1",
+          "logarithm-guide-step-2",
+          "logarithm-guide-step-3",
+          "logarithm-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "logarithm-guide-section-1",
+          "logarithm-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "logarithm",
+      "locale": "zh-CN",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "对数计算器",
+          "description": "使用大于零且不等于 1 的底数，计算正数的实数对数。",
+          "category": "数学与统计",
+          "subcategory": "高等数学与数论"
+        },
+        "inputs": [
+          {
+            "key": "value",
+            "label": "正数",
+            "helpText": "输入一个正数。",
+            "placeholder": "正数",
+            "validationMessage": "该数值必须是有限且有效的数字。"
+          },
+          {
+            "key": "base",
+            "label": "对数底数",
+            "helpText": "输入对数底数。",
+            "placeholder": "对数底数",
+            "validationMessage": "底数必须是有限且有效的数字。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "对数",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "数值"
+            },
+            {
+              "key": "metric-2",
+              "label": "底数"
+            },
+            {
+              "key": "metric-3",
+              "label": "自然对数"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "数值"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "底数"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "自然对数"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "对数",
+          "formulaDescription": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+          "steps": [
+            "要求数值和底数都大于零。",
+            "拒绝底数 1，因为此时对数分母为零。",
+            "使用自然对数应用换底公式。",
+            "返回实数对数结果。"
+          ],
+          "assumptions": [
+            "x 必须大于 0；b 必须大于 0 且不等于 1；对数结果必须为有限值。",
+            "除非另有更具体的定义域限制，输入均为有限实数。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成，使用你输入的数值。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "x 必须大于 0；b 必须大于 0 且不等于 1；对数结果必须为有限值。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "数值和底数都必须是有限数字。",
+            "recoveryHint": "请输入有限实数。"
+          },
+          {
+            "key": "non-positive-value",
+            "message": "数值必须大于零。",
+            "recoveryHint": "请输入大于零的数值。"
+          },
+          {
+            "key": "non-positive-base",
+            "message": "底数必须大于零。",
+            "recoveryHint": "请输入大于零且不等于 1 的底数。"
+          },
+          {
+            "key": "base-one",
+            "message": "底数不能为 1。",
+            "recoveryHint": "请选择一个不等于 1 的正底数。"
+          },
+          {
+            "key": "range",
+            "message": "对数结果超出数值范围。",
+            "recoveryHint": "请选择能够产生有限结果的有效输入。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-logarithm-1",
+            "question": "哪些底数有效？",
+            "answer": "除 1 以外的任意正实数底数都有效。"
+          },
+          {
+            "key": "faq-logarithm-2",
+            "question": "数值可以为零或负数吗？",
+            "answer": "不可以。实数对数要求输入值严格大于零。"
+          }
+        ],
+        "guide": {
+          "title": "对数计算器指南",
+          "introduction": "使用大于零且不等于 1 的底数，计算正数的实数对数。",
+          "steps": [
+            {
+              "key": "logarithm-guide-step-1",
+              "title": "步骤 1",
+              "body": "要求数值和底数都大于零。"
+            },
+            {
+              "key": "logarithm-guide-step-2",
+              "title": "步骤 2",
+              "body": "拒绝底数 1，因为此时对数分母为零。"
+            },
+            {
+              "key": "logarithm-guide-step-3",
+              "title": "步骤 3",
+              "body": "使用自然对数应用换底公式。"
+            },
+            {
+              "key": "logarithm-guide-step-4",
+              "title": "步骤 4",
+              "body": "返回实数对数结果。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "logarithm-guide-section-1",
+              "heading": "计算方法",
+              "body": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1"
+            },
+            {
+              "key": "logarithm-guide-section-2",
+              "heading": "约束与限制",
+              "body": "x 必须大于 0；b 必须大于 0 且不等于 1；对数结果必须为有限值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "对数计算器 | FinPulse Hub",
+          "metaDescription": "使用大于零且不等于 1 的底数，计算正数的实数对数。",
+          "h1": "对数计算器",
+          "introduction": "使用大于零且不等于 1 的底数，计算正数的实数对数。",
+          "faq": [
+            {
+              "key": "faq-logarithm-1",
+              "question": "哪些底数有效？",
+              "answer": "除 1 以外的任意正实数底数都有效。"
+            },
+            {
+              "key": "faq-logarithm-2",
+              "question": "数值可以为零或负数吗？",
+              "answer": "不可以。实数对数要求输入值严格大于零。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "对数计算器",
+          "formLabel": "对数计算器表单",
+          "resultAnnouncement": "对数计算器的计算结果",
+          "chartLabel": "对数计算器结果可视化",
+          "controlLabels": [
+            {
+              "key": "value",
+              "label": "正数"
+            },
+            {
+              "key": "base",
+              "label": "对数底数"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+        "numericConstraints": {
+          "value": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "base": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0,
+            "not": 1
+          },
+          "rule": "x>0; b>0; b!=1; logarithm result must be finite."
+        },
+        "inputKeys": [
+          "value",
+          "base"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-logarithm-1",
+          "faq-logarithm-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "non-positive-value",
+          "non-positive-base",
+          "base-one",
+          "range"
+        ],
+        "guideStepKeys": [
+          "logarithm-guide-step-1",
+          "logarithm-guide-step-2",
+          "logarithm-guide-step-3",
+          "logarithm-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "logarithm-guide-section-1",
+          "logarithm-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "logarithm",
+      "locale": "ja",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "対数計算機",
+          "description": "1以外の正の底を使って、正の値の実数対数を計算します。",
+          "category": "数学・統計",
+          "subcategory": "高度な数学・数論"
+        },
+        "inputs": [
+          {
+            "key": "value",
+            "label": "正の値",
+            "helpText": "正の値を入力してください。",
+            "placeholder": "正の値",
+            "validationMessage": "値は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "base",
+            "label": "対数の底",
+            "helpText": "対数の底を入力してください。",
+            "placeholder": "対数の底",
+            "validationMessage": "底は有限の有効な数値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "対数",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "値"
+            },
+            {
+              "key": "metric-2",
+              "label": "底"
+            },
+            {
+              "key": "metric-3",
+              "label": "自然対数"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "値"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "底"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "自然対数"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "対数",
+          "formulaDescription": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+          "steps": [
+            "値と底の両方が正であることを確認します。",
+            "対数の分母がゼロになるため、底が1の場合は拒否します。",
+            "自然対数を使った底の変換公式を適用します。",
+            "実数の対数結果を返します。"
+          ],
+          "assumptions": [
+            "x は 0 より大きく、b は 0 より大きく 1 ではなく、対数の結果は有限値である必要があります。",
+            "より具体的な定義域の制限が指定されていない限り、入力は有限の実数です。"
+          ],
+          "notes": [
+            "入力した値を使用して、計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "x は 0 より大きく、b は 0 より大きく 1 ではなく、対数の結果は有限値である必要があります。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "値と底は有限値である必要があります。",
+            "recoveryHint": "有限の実数を入力してください。"
+          },
+          {
+            "key": "non-positive-value",
+            "message": "値は0より大きい必要があります。",
+            "recoveryHint": "0より大きい値を入力してください。"
+          },
+          {
+            "key": "non-positive-base",
+            "message": "底は0より大きい必要があります。",
+            "recoveryHint": "1以外の正の底を入力してください。"
+          },
+          {
+            "key": "base-one",
+            "message": "底を1にすることはできません。",
+            "recoveryHint": "1以外の正の底を選択してください。"
+          },
+          {
+            "key": "range",
+            "message": "対数の結果が数値範囲を超えています。",
+            "recoveryHint": "有限の結果になる有効な値を選択してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-logarithm-1",
+            "question": "有効な底は何ですか？",
+            "answer": "1を除く任意の正の実数が有効な底です。"
+          },
+          {
+            "key": "faq-logarithm-2",
+            "question": "値に0や負の数を指定できますか？",
+            "answer": "いいえ。実数の対数には厳密に正の値が必要です。"
+          }
+        ],
+        "guide": {
+          "title": "対数計算機ガイド",
+          "introduction": "1以外の正の底を使って、正の値の実数対数を計算します。",
+          "steps": [
+            {
+              "key": "logarithm-guide-step-1",
+              "title": "ステップ 1",
+              "body": "値と底の両方が正であることを確認します。"
+            },
+            {
+              "key": "logarithm-guide-step-2",
+              "title": "ステップ 2",
+              "body": "対数の分母がゼロになるため、底が1の場合は拒否します。"
+            },
+            {
+              "key": "logarithm-guide-step-3",
+              "title": "ステップ 3",
+              "body": "自然対数を使った底の変換公式を適用します。"
+            },
+            {
+              "key": "logarithm-guide-step-4",
+              "title": "ステップ 4",
+              "body": "実数の対数結果を返します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "logarithm-guide-section-1",
+              "heading": "計算方法",
+              "body": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1"
+            },
+            {
+              "key": "logarithm-guide-section-2",
+              "heading": "制約と制限",
+              "body": "x は 0 より大きく、b は 0 より大きく 1 ではなく、対数の結果は有限値である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "対数計算機 | FinPulse Hub",
+          "metaDescription": "1以外の正の底を使って、正の値の実数対数を計算します。",
+          "h1": "対数計算機",
+          "introduction": "1以外の正の底を使って、正の値の実数対数を計算します。",
+          "faq": [
+            {
+              "key": "faq-logarithm-1",
+              "question": "有効な底は何ですか？",
+              "answer": "1を除く任意の正の実数が有効な底です。"
+            },
+            {
+              "key": "faq-logarithm-2",
+              "question": "値に0や負の数を指定できますか？",
+              "answer": "いいえ。実数の対数には厳密に正の値が必要です。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "対数計算機",
+          "formLabel": "対数計算機フォーム",
+          "resultAnnouncement": "対数計算機の計算結果",
+          "chartLabel": "対数計算機の結果の可視化",
+          "controlLabels": [
+            {
+              "key": "value",
+              "label": "正の値"
+            },
+            {
+              "key": "base",
+              "label": "対数の底"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+        "numericConstraints": {
+          "value": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "base": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0,
+            "not": 1
+          },
+          "rule": "x>0; b>0; b!=1; logarithm result must be finite."
+        },
+        "inputKeys": [
+          "value",
+          "base"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-logarithm-1",
+          "faq-logarithm-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "non-positive-value",
+          "non-positive-base",
+          "base-one",
+          "range"
+        ],
+        "guideStepKeys": [
+          "logarithm-guide-step-1",
+          "logarithm-guide-step-2",
+          "logarithm-guide-step-3",
+          "logarithm-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "logarithm-guide-section-1",
+          "logarithm-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "logarithm",
+      "locale": "ru",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор логарифмов",
+          "description": "Вычислите действительный логарифм положительного числа по положительному основанию, не равному единице.",
+          "category": "Математика и статистика",
+          "subcategory": "Высшая математика и теория чисел"
+        },
+        "inputs": [
+          {
+            "key": "value",
+            "label": "Положительное значение",
+            "helpText": "Введите положительное значение.",
+            "placeholder": "Положительное значение",
+            "validationMessage": "Значение должно быть конечным допустимым числом."
+          },
+          {
+            "key": "base",
+            "label": "Основание логарифма",
+            "helpText": "Введите основание логарифма.",
+            "placeholder": "Основание логарифма",
+            "validationMessage": "Основание должно быть конечным допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Логарифм",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Значение"
+            },
+            {
+              "key": "metric-2",
+              "label": "Основание"
+            },
+            {
+              "key": "metric-3",
+              "label": "Натуральный логарифм"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Значение"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Основание"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Натуральный логарифм"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Логарифм",
+          "formulaDescription": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+          "steps": [
+            "Требуется положительное значение и положительное основание.",
+            "Отклоните основание 1, поскольку знаменатель логарифма равен нулю.",
+            "Примените формулу перехода к новому основанию через натуральные логарифмы.",
+            "Верните значение действительного логарифма."
+          ],
+          "assumptions": [
+            "x > 0; b > 0; b ≠ 1; результат логарифма должен быть конечным.",
+            "Если не задано более конкретное ограничение области определения, входные данные являются конечными действительными числами."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере на основе введённых вами значений."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен только для информации и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "x > 0; b > 0; b ≠ 1; результат логарифма должен быть конечным."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Значение и основание должны быть конечными числами.",
+            "recoveryHint": "Введите конечные действительные числа."
+          },
+          {
+            "key": "non-positive-value",
+            "message": "Значение должно быть больше нуля.",
+            "recoveryHint": "Введите значение больше нуля."
+          },
+          {
+            "key": "non-positive-base",
+            "message": "Основание должно быть больше нуля.",
+            "recoveryHint": "Введите положительное основание, не равное единице."
+          },
+          {
+            "key": "base-one",
+            "message": "Основание не может равняться 1.",
+            "recoveryHint": "Выберите положительное основание, отличное от 1."
+          },
+          {
+            "key": "range",
+            "message": "Результат логарифма выходит за числовой диапазон.",
+            "recoveryHint": "Выберите допустимые входные значения, дающие конечный результат."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-logarithm-1",
+            "question": "Какие основания допустимы?",
+            "answer": "Любое положительное действительное основание, кроме 1."
+          },
+          {
+            "key": "faq-logarithm-2",
+            "question": "Может ли значение быть нулевым или отрицательным?",
+            "answer": "Нет. Для действительного логарифма требуется строго положительное значение."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору логарифмов",
+          "introduction": "Вычислите действительный логарифм положительного числа по положительному основанию, не равному единице.",
+          "steps": [
+            {
+              "key": "logarithm-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Требуется положительное значение и положительное основание."
+            },
+            {
+              "key": "logarithm-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Отклоните основание 1, поскольку знаменатель логарифма равен нулю."
+            },
+            {
+              "key": "logarithm-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Примените формулу перехода к новому основанию через натуральные логарифмы."
+            },
+            {
+              "key": "logarithm-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Верните значение действительного логарифма."
+            }
+          ],
+          "sections": [
+            {
+              "key": "logarithm-guide-section-1",
+              "heading": "Метод вычисления",
+              "body": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1"
+            },
+            {
+              "key": "logarithm-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "x > 0; b > 0; b ≠ 1; результат логарифма должен быть конечным."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор логарифмов | FinPulse Hub",
+          "metaDescription": "Вычислите действительный логарифм положительного числа по положительному основанию, не равному единице.",
+          "h1": "Калькулятор логарифмов",
+          "introduction": "Вычислите действительный логарифм положительного числа по положительному основанию, не равному единице.",
+          "faq": [
+            {
+              "key": "faq-logarithm-1",
+              "question": "Какие основания допустимы?",
+              "answer": "Любое положительное действительное основание, кроме 1."
+            },
+            {
+              "key": "faq-logarithm-2",
+              "question": "Может ли значение быть нулевым или отрицательным?",
+              "answer": "Нет. Для действительного логарифма требуется строго положительное значение."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор логарифмов",
+          "formLabel": "Форма калькулятора логарифмов",
+          "resultAnnouncement": "Результат вычисления калькулятора логарифмов",
+          "chartLabel": "Визуализация результатов калькулятора логарифмов",
+          "controlLabels": [
+            {
+              "key": "value",
+              "label": "Положительное значение"
+            },
+            {
+              "key": "base",
+              "label": "Основание логарифма"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "log_b(x) = ln(x) / ln(b), where x > 0, b > 0 and b ≠ 1",
+        "numericConstraints": {
+          "value": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "base": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0,
+            "not": 1
+          },
+          "rule": "x>0; b>0; b!=1; logarithm result must be finite."
+        },
+        "inputKeys": [
+          "value",
+          "base"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-logarithm-1",
+          "faq-logarithm-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "non-positive-value",
+          "non-positive-base",
+          "base-one",
+          "range"
+        ],
+        "guideStepKeys": [
+          "logarithm-guide-step-1",
+          "logarithm-guide-step-2",
+          "logarithm-guide-step-3",
+          "logarithm-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "logarithm-guide-section-1",
+          "logarithm-guide-section-2"
+        ]
+      }
+    }
+  ],
+  "notice": "AI-generated full-field translation drafts. All records remain draft pending native-speaker and subject-domain review. Formula text, calculation logic, stable keys and numeric constraints are preserved exactly; these records are not activated."
+}
