@@ -91,8 +91,8 @@ function list(){let q=$("#search").value.toLowerCase(),arr=D.filter(x=>(category
 function fieldMarkup(f){
  const id="f-"+f[0],type=f[3]||"number";
  if(type==="select"||type==="currency"){
-  const options=type==="currency"?Smart.getCurrencies().map(x=>x.code):f[4],selected=type==="currency"&&f[0]==="currency"?activeCurrency:f[2];
-  return '<div class="field"><label for="'+id+'">'+escapeHtml(f[1])+'</label><select id="'+id+'" name="'+f[0]+'">'+options.map(o=>{const code=type==="currency"?o:o;const label=type==="currency"?Smart.currencyLabel(code):({of:"What is X% of Y?",change:"Percentage change",reverse:"Find the original value",add:"Add tax",remove:"Remove tax",included:"Tax included"}[o]||o);return '<option value="'+code+'" '+(String(code)===String(selected)?"selected":"")+'>'+label+'</option>'}).join("")+'</select></div>';
+  const options=type==="currency"?Smart.getCurrencies().map(x=>x.code):f[4],selected=type==="currency"&&f[0]==="currency"?activeCurrency:f[2],translatedOptions=activeRenderedTool?._translation?.inputs?.find(item=>item.key===f[0])?.options||[];
+  return '<div class="field"><label for="'+id+'">'+escapeHtml(f[1])+'</label><select id="'+id+'" name="'+f[0]+'">'+options.map(o=>{const code=type==="currency"?o:o;const label=type==="currency"?Smart.currencyLabel(code):(translatedOptions.find(item=>item.key===String(code))?.label||({of:"What is X% of Y?",change:"Percentage change",reverse:"Find the original value",add:"Add tax",remove:"Remove tax",included:"Tax included"}[o]||o));return '<option value="'+escapeHtml(code)+'" '+(String(code)===String(selected)?"selected":"")+'>'+escapeHtml(label)+'</option>'}).join("")+'</select></div>';
  }
  if(type==="date"||type==="time"||type==="datetime")return '<div class="field"><label for="'+id+'">'+escapeHtml(f[1])+'</label><input id="'+id+'" name="'+f[0]+'" type="'+(type==="datetime"?"datetime-local":type)+'" value="'+f[2]+'" required></div>';
  if(type==="textlong")return '<div class="field full"><label for="'+id+'">'+escapeHtml(f[1])+'</label><textarea id="'+id+'" name="'+f[0]+'" rows="5" maxlength="100000" placeholder="Paste text or source code here">'+f[2]+'</textarea></div>';
