@@ -13,12 +13,12 @@
   ],
   "completion": {
     "expectedRecords": 60,
-    "completedRecords": 36,
-    "remainingRecords": 24,
-    "scope": "partial draft; continue #84-90 before acceptance",
+    "completedRecords": 42,
+    "remainingRecords": 18,
+    "scope": "partial draft; continue #88-90 before acceptance",
     "totalRecords": 60,
-    "percentage": 60,
-    "completedTools": 6,
+    "percentage": 70,
+    "completedTools": 7,
     "totalTools": 10
   },
   "records": [
@@ -10038,6 +10038,1866 @@
         "guideSectionKeys": [
           "z-score-guide-section-1",
           "z-score-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "probability",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "प्रायिकता कैलकुलेटर",
+          "description": "स्वतंत्र घटनाओं के लिए AND, OR या किसी भी घटना के न होने की प्रायिकता निकालें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "सांख्यिकी और प्रायिकता"
+        },
+        "inputs": [
+          {
+            "key": "mode",
+            "label": "प्रायिकता मोड",
+            "helpText": "प्रायिकता मोड चुनें।",
+            "placeholder": "प्रायिकता मोड",
+            "validationMessage": "मान्य प्रायिकता मोड चुनें।",
+            "options": [
+              {
+                "key": "and",
+                "label": "AND"
+              },
+              {
+                "key": "or",
+                "label": "OR"
+              },
+              {
+                "key": "neither",
+                "label": "कोई नहीं"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "A की प्रायिकता (0–1)",
+            "helpText": "A की प्रायिकता दर्ज करें (0–1)।",
+            "placeholder": "A की प्रायिकता (0–1)",
+            "validationMessage": "A की प्रायिकता सीमित और मान्य होनी चाहिए।"
+          },
+          {
+            "key": "b",
+            "label": "B की प्रायिकता (0–1)",
+            "helpText": "B की प्रायिकता दर्ज करें (0–1)।",
+            "placeholder": "B की प्रायिकता (0–1)",
+            "validationMessage": "B की प्रायिकता सीमित और मान्य होनी चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "प्राप्त प्रायिकता",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "घटना A"
+            },
+            {
+              "key": "metric-2",
+              "label": "घटना B"
+            },
+            {
+              "key": "metric-3",
+              "label": "मान्यता"
+            },
+            {
+              "key": "metric-4",
+              "label": "मोड"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "घटना A"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "घटना B"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "मान्यता"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "मोड"
+            }
+          ],
+          "chart": {
+            "title": "घटनाओं की प्रायिकताएँ",
+            "series": [
+              {
+                "key": "series",
+                "label": "गणना किए गए मान"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+          "steps": [
+            "दोनों प्रायिकताओं का मान 0 और 1 के बीच (दोनों सहित) होना चाहिए।",
+            "मॉडल की स्वतंत्रता संबंधी मान्यता की पुष्टि करें।",
+            "चुना गया AND, OR या neither सूत्र लागू करें।",
+            "परिणाम को प्रायिकता के रूप में दें; प्रदर्शन के लिए प्रतिशत में बदलें।"
+          ],
+          "assumptions": [
+            "घटनाएँ A और B स्वतंत्र हैं; सूत्रों के लिए यह मान्यता आवश्यक है।",
+            "प्रत्येक इनपुट 0 से 1 की समावेशी सीमा में प्रायिकता है।"
+          ],
+          "notes": [
+            "परिणाम आपके ब्राउज़र में स्थानीय रूप से गणना किया जाता है।",
+            "आउटपुट प्रायिकता और प्रतिशत दोनों रूपों में दिखाया जाता है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "दोनों घटनाओं की प्रायिकता 0 और 1 के बीच होनी चाहिए।",
+            "कैलकुलेटर स्वतंत्रता मानता है; यह निर्भर घटनाओं का मॉडल नहीं बनाता।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "प्रायिकताएँ सीमित संख्याएँ होनी चाहिए।",
+            "recoveryHint": "सीमित प्रायिकता मान दर्ज करें।"
+          },
+          {
+            "key": "range",
+            "message": "प्रायिकताएँ 0 और 1 के बीच होनी चाहिए।",
+            "recoveryHint": "0 से 1 तक के मान दर्ज करें।"
+          },
+          {
+            "key": "mode",
+            "message": "प्रायिकता मोड चुनें।",
+            "recoveryHint": "AND, OR या neither चुनें।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-probability-1",
+            "question": "AND का क्या अर्थ है?",
+            "answer": "दोनों घटनाएँ घटित होती हैं: स्वतंत्र घटनाओं के लिए P(A) × P(B)।"
+          },
+          {
+            "key": "faq-probability-2",
+            "question": "OR का क्या अर्थ है?",
+            "answer": "कम-से-कम एक घटना घटित होती है: स्वतंत्र घटनाओं के लिए P(A) + P(B) − P(A)P(B)।"
+          },
+          {
+            "key": "faq-probability-3",
+            "question": "Neither का क्या अर्थ है?",
+            "answer": "कोई भी घटना घटित नहीं होती: स्वतंत्र घटनाओं के लिए (1 − P(A)) × (1 − P(B))।"
+          }
+        ],
+        "guide": {
+          "title": "प्रायिकता कैलकुलेटर मार्गदर्शिका",
+          "introduction": "स्वतंत्र घटनाओं के लिए AND, OR या किसी भी घटना के न होने की प्रायिकता निकालें।",
+          "steps": [
+            {
+              "key": "probability-guide-step-1",
+              "title": "चरण 1",
+              "body": "दोनों प्रायिकताओं का मान 0 और 1 के बीच (दोनों सहित) होना चाहिए।"
+            },
+            {
+              "key": "probability-guide-step-2",
+              "title": "चरण 2",
+              "body": "मॉडल की स्वतंत्रता संबंधी मान्यता की पुष्टि करें।"
+            },
+            {
+              "key": "probability-guide-step-3",
+              "title": "चरण 3",
+              "body": "चुना गया AND, OR या neither सूत्र लागू करें।"
+            },
+            {
+              "key": "probability-guide-step-4",
+              "title": "चरण 4",
+              "body": "परिणाम को प्रायिकता के रूप में दें; प्रदर्शन के लिए प्रतिशत में बदलें।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "probability-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)"
+            },
+            {
+              "key": "probability-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "दोनों प्रायिकताएँ [0,1] में सीमित हों और मोड and, or या neither हो; स्वतंत्रता मानी जाती है।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "प्रायिकता कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "स्वतंत्र घटनाओं के लिए AND, OR या किसी भी घटना के न होने की प्रायिकता निकालें।",
+          "h1": "प्रायिकता कैलकुलेटर",
+          "introduction": "स्वतंत्र घटनाओं के लिए AND, OR या किसी भी घटना के न होने की प्रायिकता निकालें।",
+          "faq": [
+            {
+              "key": "faq-probability-1",
+              "question": "AND का क्या अर्थ है?",
+              "answer": "दोनों घटनाएँ घटित होती हैं: स्वतंत्र घटनाओं के लिए P(A) × P(B)।"
+            },
+            {
+              "key": "faq-probability-2",
+              "question": "OR का क्या अर्थ है?",
+              "answer": "कम-से-कम एक घटना घटित होती है: स्वतंत्र घटनाओं के लिए P(A) + P(B) − P(A)P(B)।"
+            },
+            {
+              "key": "faq-probability-3",
+              "question": "Neither का क्या अर्थ है?",
+              "answer": "कोई भी घटना घटित नहीं होती: स्वतंत्र घटनाओं के लिए (1 − P(A)) × (1 − P(B))।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "प्रायिकता कैलकुलेटर",
+          "formLabel": "प्रायिकता कैलकुलेटर का गणना फ़ॉर्म",
+          "resultAnnouncement": "प्रायिकता कैलकुलेटर का परिणाम",
+          "chartLabel": "प्रायिकता परिणाम का दृश्यांकन",
+          "controlLabels": [
+            {
+              "key": "mode",
+              "label": "प्रायिकता मोड"
+            },
+            {
+              "key": "a",
+              "label": "A की प्रायिकता (0–1)"
+            },
+            {
+              "key": "b",
+              "label": "B की प्रायिकता (0–1)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+        "numericConstraints": {
+          "mode": {
+            "type": "enum",
+            "values": [
+              "and",
+              "or",
+              "neither"
+            ]
+          },
+          "a": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "b": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "rule": "Both probabilities must be finite values in [0,1] and mode must be and, or or neither; independence is assumed."
+        },
+        "stableInputKeys": [
+          "mode",
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range",
+          "mode"
+        ],
+        "faqKeys": [
+          "faq-probability-1",
+          "faq-probability-2",
+          "faq-probability-3"
+        ],
+        "guideStepKeys": [
+          "probability-guide-step-1",
+          "probability-guide-step-2",
+          "probability-guide-step-3",
+          "probability-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "probability-guide-section-1",
+          "probability-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "probability",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة الاحتمالات",
+          "description": "احسب احتمال AND أو OR أو عدم وقوع أي حدث للأحداث المستقلة.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الإحصاء والاحتمالات"
+        },
+        "inputs": [
+          {
+            "key": "mode",
+            "label": "وضع الاحتمال",
+            "helpText": "اختر وضع الاحتمال.",
+            "placeholder": "وضع الاحتمال",
+            "validationMessage": "اختر وضع احتمال صالحًا.",
+            "options": [
+              {
+                "key": "and",
+                "label": "AND"
+              },
+              {
+                "key": "or",
+                "label": "OR"
+              },
+              {
+                "key": "neither",
+                "label": "لا أحد"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "احتمال A (0–1)",
+            "helpText": "أدخل احتمال A (0–1).",
+            "placeholder": "احتمال A (0–1)",
+            "validationMessage": "يجب أن يكون احتمال A عددًا منتهيًا وصالحًا."
+          },
+          {
+            "key": "b",
+            "label": "احتمال B (0–1)",
+            "helpText": "أدخل احتمال B (0–1).",
+            "placeholder": "احتمال B (0–1)",
+            "validationMessage": "يجب أن يكون احتمال B عددًا منتهيًا وصالحًا."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "الاحتمال الناتج",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "الحدث A"
+            },
+            {
+              "key": "metric-2",
+              "label": "الحدث B"
+            },
+            {
+              "key": "metric-3",
+              "label": "الافتراض"
+            },
+            {
+              "key": "metric-4",
+              "label": "الوضع"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "الحدث A"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الحدث B"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "الافتراض"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "الوضع"
+            }
+          ],
+          "chart": {
+            "title": "احتمالات الأحداث",
+            "series": [
+              {
+                "key": "series",
+                "label": "القيم المحسوبة"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "صيغة الحساب",
+          "formulaDescription": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+          "steps": [
+            "يجب أن يكون الاحتمالان بين 0 و1 شاملًا.",
+            "تحقق من افتراض الاستقلال في النموذج.",
+            "طبّق صيغة AND أو OR أو neither المحددة.",
+            "اعرض الناتج كاحتمال؛ وحوّله إلى نسبة مئوية للعرض."
+          ],
+          "assumptions": [
+            "الحدثان A وB مستقلان؛ وهذا الافتراض مطلوب للصيغ.",
+            "كل إدخال احتمال ضمن المجال الشامل من 0 إلى 1."
+          ],
+          "notes": [
+            "يُحسب الناتج محليًا في متصفحك.",
+            "يُعرض الناتج كاحتمال ونسبة مئوية."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة للمعلومات فقط ولا تُعد بديلًا عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن يكون احتمال كل حدث بين 0 و1 شاملًا.",
+            "تفترض الحاسبة الاستقلال ولا تحاكي الأحداث التابعة."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون الاحتمالات أعدادًا منتهية.",
+            "recoveryHint": "أدخل قيم احتمالات منتهية."
+          },
+          {
+            "key": "range",
+            "message": "يجب أن تكون الاحتمالات بين 0 و1.",
+            "recoveryHint": "أدخل قيمًا من 0 إلى 1."
+          },
+          {
+            "key": "mode",
+            "message": "اختر وضع الاحتمال.",
+            "recoveryHint": "اختر AND أو OR أو neither."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-probability-1",
+            "question": "ماذا تعني AND؟",
+            "answer": "وقوع الحدثين معًا: P(A) × P(B) للأحداث المستقلة."
+          },
+          {
+            "key": "faq-probability-2",
+            "question": "ماذا تعني OR؟",
+            "answer": "وقوع حدث واحد على الأقل: P(A) + P(B) − P(A)P(B) للأحداث المستقلة."
+          },
+          {
+            "key": "faq-probability-3",
+            "question": "ماذا تعني neither؟",
+            "answer": "عدم وقوع أي من الحدثين: (1 − P(A)) × (1 − P(B)) للأحداث المستقلة."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة الاحتمالات",
+          "introduction": "احسب احتمال AND أو OR أو عدم وقوع أي حدث للأحداث المستقلة.",
+          "steps": [
+            {
+              "key": "probability-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "يجب أن يكون الاحتمالان بين 0 و1 شاملًا."
+            },
+            {
+              "key": "probability-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "تحقق من افتراض الاستقلال في النموذج."
+            },
+            {
+              "key": "probability-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "طبّق صيغة AND أو OR أو neither المحددة."
+            },
+            {
+              "key": "probability-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "اعرض الناتج كاحتمال؛ وحوّله إلى نسبة مئوية للعرض."
+            }
+          ],
+          "sections": [
+            {
+              "key": "probability-guide-section-1",
+              "heading": "صيغة الحساب",
+              "body": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)"
+            },
+            {
+              "key": "probability-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن تكون الاحتمالات ضمن [0,1] وأن يكون الوضع and أو or أو neither؛ ويُفترض الاستقلال."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة الاحتمالات | FinPulse Hub",
+          "metaDescription": "احسب احتمال AND أو OR أو عدم وقوع أي حدث للأحداث المستقلة.",
+          "h1": "حاسبة الاحتمالات",
+          "introduction": "احسب احتمال AND أو OR أو عدم وقوع أي حدث للأحداث المستقلة.",
+          "faq": [
+            {
+              "key": "faq-probability-1",
+              "question": "ماذا تعني AND؟",
+              "answer": "وقوع الحدثين معًا: P(A) × P(B) للأحداث المستقلة."
+            },
+            {
+              "key": "faq-probability-2",
+              "question": "ماذا تعني OR؟",
+              "answer": "وقوع حدث واحد على الأقل: P(A) + P(B) − P(A)P(B) للأحداث المستقلة."
+            },
+            {
+              "key": "faq-probability-3",
+              "question": "ماذا تعني neither؟",
+              "answer": "عدم وقوع أي من الحدثين: (1 − P(A)) × (1 − P(B)) للأحداث المستقلة."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة الاحتمالات",
+          "formLabel": "نموذج حاسبة الاحتمالات",
+          "resultAnnouncement": "نتيجة حاسبة الاحتمالات",
+          "chartLabel": "تصور نتيجة الاحتمال",
+          "controlLabels": [
+            {
+              "key": "mode",
+              "label": "وضع الاحتمال"
+            },
+            {
+              "key": "a",
+              "label": "احتمال A (0–1)"
+            },
+            {
+              "key": "b",
+              "label": "احتمال B (0–1)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+        "numericConstraints": {
+          "mode": {
+            "type": "enum",
+            "values": [
+              "and",
+              "or",
+              "neither"
+            ]
+          },
+          "a": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "b": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "rule": "Both probabilities must be finite values in [0,1] and mode must be and, or or neither; independence is assumed."
+        },
+        "stableInputKeys": [
+          "mode",
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range",
+          "mode"
+        ],
+        "faqKeys": [
+          "faq-probability-1",
+          "faq-probability-2",
+          "faq-probability-3"
+        ],
+        "guideStepKeys": [
+          "probability-guide-step-1",
+          "probability-guide-step-2",
+          "probability-guide-step-3",
+          "probability-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "probability-guide-section-1",
+          "probability-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "probability",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "احتمال کیلکولیٹر",
+          "description": "آزاد واقعات کے لیے AND، OR یا کسی بھی واقعے کے نہ ہونے کا احتمال معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "شماریات اور احتمال"
+        },
+        "inputs": [
+          {
+            "key": "mode",
+            "label": "احتمال کا طریقہ",
+            "helpText": "احتمال کا طریقہ منتخب کریں۔",
+            "placeholder": "احتمال کا طریقہ",
+            "validationMessage": "درست احتمال کا طریقہ منتخب کریں۔",
+            "options": [
+              {
+                "key": "and",
+                "label": "AND"
+              },
+              {
+                "key": "or",
+                "label": "OR"
+              },
+              {
+                "key": "neither",
+                "label": "کوئی نہیں"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "A کا احتمال (0–1)",
+            "helpText": "A کا احتمال درج کریں (0–1)۔",
+            "placeholder": "A کا احتمال (0–1)",
+            "validationMessage": "A کا احتمال محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "b",
+            "label": "B کا احتمال (0–1)",
+            "helpText": "B کا احتمال درج کریں (0–1)۔",
+            "placeholder": "B کا احتمال (0–1)",
+            "validationMessage": "B کا احتمال محدود اور درست ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ",
+          "copy": "کاپی",
+          "download": "ڈاؤن لوڈ",
+          "print": "پرنٹ"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "حاصل شدہ احتمال",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "واقعہ A"
+            },
+            {
+              "key": "metric-2",
+              "label": "واقعہ B"
+            },
+            {
+              "key": "metric-3",
+              "label": "مفروضہ"
+            },
+            {
+              "key": "metric-4",
+              "label": "طریقہ"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "واقعہ A"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "واقعہ B"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "مفروضہ"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "طریقہ"
+            }
+          ],
+          "chart": {
+            "title": "واقعات کے احتمالات",
+            "series": [
+              {
+                "key": "series",
+                "label": "حساب شدہ اقدار"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "حساب کا فارمولا",
+          "formulaDescription": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+          "steps": [
+            "دونوں احتمالات 0 اور 1 کے درمیان (دونوں سمیت) ہونے چاہئیں۔",
+            "ماڈل کے آزادی کے مفروضے کی تصدیق کریں۔",
+            "منتخب کردہ AND، OR یا neither فارمولا لاگو کریں۔",
+            "نتیجہ احتمال کے طور پر دیں؛ دکھانے کے لیے اسے فیصد میں تبدیل کریں۔"
+          ],
+          "assumptions": [
+            "واقعات A اور B آزاد ہیں؛ فارمولوں کے لیے یہ مفروضہ ضروری ہے۔",
+            "ہر اِن پٹ 0 سے 1 کی حد میں احتمال ہے۔"
+          ],
+          "notes": [
+            "نتیجہ آپ کے براؤزر میں مقامی طور پر شمار ہوتا ہے۔",
+            "نتیجہ احتمال اور فیصد دونوں صورتوں میں دکھایا جاتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر صرف معلومات کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "دونوں واقعات کے احتمالات 0 اور 1 کے درمیان ہونے چاہئیں۔",
+            "کیلکولیٹر آزادی فرض کرتا ہے؛ یہ منحصر واقعات کا ماڈل نہیں بناتا۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "احتمالات محدود اعداد ہونے چاہئیں۔",
+            "recoveryHint": "محدود احتمال کی قدریں درج کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "احتمالات 0 اور 1 کے درمیان ہونے چاہئیں۔",
+            "recoveryHint": "0 سے 1 تک کی قدریں درج کریں۔"
+          },
+          {
+            "key": "mode",
+            "message": "احتمال کا طریقہ منتخب کریں۔",
+            "recoveryHint": "AND، OR یا neither منتخب کریں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-probability-1",
+            "question": "AND کا کیا مطلب ہے؟",
+            "answer": "دونوں واقعات پیش آتے ہیں: آزاد واقعات کے لیے P(A) × P(B)۔"
+          },
+          {
+            "key": "faq-probability-2",
+            "question": "OR کا کیا مطلب ہے؟",
+            "answer": "کم از کم ایک واقعہ پیش آتا ہے: آزاد واقعات کے لیے P(A) + P(B) − P(A)P(B)۔"
+          },
+          {
+            "key": "faq-probability-3",
+            "question": "Neither کا کیا مطلب ہے؟",
+            "answer": "دونوں میں سے کوئی واقعہ پیش نہیں آتا: آزاد واقعات کے لیے (1 − P(A)) × (1 − P(B))۔"
+          }
+        ],
+        "guide": {
+          "title": "احتمال کیلکولیٹر رہنما",
+          "introduction": "آزاد واقعات کے لیے AND، OR یا کسی بھی واقعے کے نہ ہونے کا احتمال معلوم کریں۔",
+          "steps": [
+            {
+              "key": "probability-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "دونوں احتمالات 0 اور 1 کے درمیان (دونوں سمیت) ہونے چاہئیں۔"
+            },
+            {
+              "key": "probability-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "ماڈل کے آزادی کے مفروضے کی تصدیق کریں۔"
+            },
+            {
+              "key": "probability-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "منتخب کردہ AND، OR یا neither فارمولا لاگو کریں۔"
+            },
+            {
+              "key": "probability-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "نتیجہ احتمال کے طور پر دیں؛ دکھانے کے لیے اسے فیصد میں تبدیل کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "probability-guide-section-1",
+              "heading": "حساب کا فارمولا",
+              "body": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)"
+            },
+            {
+              "key": "probability-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "دونوں احتمالات [0,1] میں محدود ہوں اور طریقہ and، or یا neither ہو؛ آزادی فرض کی گئی ہے۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "احتمال کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "آزاد واقعات کے لیے AND، OR یا کسی بھی واقعے کے نہ ہونے کا احتمال معلوم کریں۔",
+          "h1": "احتمال کیلکولیٹر",
+          "introduction": "آزاد واقعات کے لیے AND، OR یا کسی بھی واقعے کے نہ ہونے کا احتمال معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-probability-1",
+              "question": "AND کا کیا مطلب ہے؟",
+              "answer": "دونوں واقعات پیش آتے ہیں: آزاد واقعات کے لیے P(A) × P(B)۔"
+            },
+            {
+              "key": "faq-probability-2",
+              "question": "OR کا کیا مطلب ہے؟",
+              "answer": "کم از کم ایک واقعہ پیش آتا ہے: آزاد واقعات کے لیے P(A) + P(B) − P(A)P(B)۔"
+            },
+            {
+              "key": "faq-probability-3",
+              "question": "Neither کا کیا مطلب ہے؟",
+              "answer": "دونوں میں سے کوئی واقعہ پیش نہیں آتا: آزاد واقعات کے لیے (1 − P(A)) × (1 − P(B))۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "احتمال کیلکولیٹر",
+          "formLabel": "احتمال کیلکولیٹر کا فارم",
+          "resultAnnouncement": "احتمال کیلکولیٹر کا نتیجہ",
+          "chartLabel": "احتمال کے نتیجے کی تصویر",
+          "controlLabels": [
+            {
+              "key": "mode",
+              "label": "احتمال کا طریقہ"
+            },
+            {
+              "key": "a",
+              "label": "A کا احتمال (0–1)"
+            },
+            {
+              "key": "b",
+              "label": "B کا احتمال (0–1)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+        "numericConstraints": {
+          "mode": {
+            "type": "enum",
+            "values": [
+              "and",
+              "or",
+              "neither"
+            ]
+          },
+          "a": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "b": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "rule": "Both probabilities must be finite values in [0,1] and mode must be and, or or neither; independence is assumed."
+        },
+        "stableInputKeys": [
+          "mode",
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range",
+          "mode"
+        ],
+        "faqKeys": [
+          "faq-probability-1",
+          "faq-probability-2",
+          "faq-probability-3"
+        ],
+        "guideStepKeys": [
+          "probability-guide-step-1",
+          "probability-guide-step-2",
+          "probability-guide-step-3",
+          "probability-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "probability-guide-section-1",
+          "probability-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "probability",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "概率计算器",
+          "description": "计算独立事件发生 AND、OR 或两者均不发生的概率。",
+          "category": "数学与统计",
+          "subcategory": "统计与概率"
+        },
+        "inputs": [
+          {
+            "key": "mode",
+            "label": "概率模式",
+            "helpText": "选择概率模式。",
+            "placeholder": "概率模式",
+            "validationMessage": "请选择有效的概率模式。",
+            "options": [
+              {
+                "key": "and",
+                "label": "AND"
+              },
+              {
+                "key": "or",
+                "label": "OR"
+              },
+              {
+                "key": "neither",
+                "label": "两者均不发生"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "事件 A 的概率 (0–1)",
+            "helpText": "输入事件 A 的概率 (0–1)。",
+            "placeholder": "事件 A 的概率 (0–1)",
+            "validationMessage": "事件 A 的概率必须是有限且有效的数值。"
+          },
+          {
+            "key": "b",
+            "label": "事件 B 的概率 (0–1)",
+            "helpText": "输入事件 B 的概率 (0–1)。",
+            "placeholder": "事件 B 的概率 (0–1)",
+            "validationMessage": "事件 B 的概率必须是有限且有效的数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "计算所得概率",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "事件 A"
+            },
+            {
+              "key": "metric-2",
+              "label": "事件 B"
+            },
+            {
+              "key": "metric-3",
+              "label": "假设"
+            },
+            {
+              "key": "metric-4",
+              "label": "模式"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "事件 A"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "事件 B"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "假设"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "模式"
+            }
+          ],
+          "chart": {
+            "title": "事件概率",
+            "series": [
+              {
+                "key": "series",
+                "label": "计算值"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "计算公式",
+          "formulaDescription": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+          "steps": [
+            "两个概率都必须在 0 到 1 之间（含端点）。",
+            "确认模型采用的独立性假设。",
+            "应用所选的 AND、OR 或 neither 公式。",
+            "以概率形式返回结果；显示时转换为百分比。"
+          ],
+          "assumptions": [
+            "事件 A 和 B 相互独立；这些公式要求满足此假设。",
+            "每个输入都是 0 到 1（含端点）范围内的概率。"
+          ],
+          "notes": [
+            "结果在浏览器本地计算。",
+            "输出同时显示为概率和百分比。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "两个事件的概率都必须在 0 到 1 之间（含端点）。",
+            "计算器假设事件独立，不适用于相关事件模型。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "概率必须是有限数值。",
+            "recoveryHint": "请输入有限的概率值。"
+          },
+          {
+            "key": "range",
+            "message": "概率必须介于 0 和 1 之间。",
+            "recoveryHint": "请输入 0 到 1 之间的值。"
+          },
+          {
+            "key": "mode",
+            "message": "请选择概率模式。",
+            "recoveryHint": "请选择 AND、OR 或 neither。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-probability-1",
+            "question": "AND 表示什么？",
+            "answer": "两个事件同时发生：独立事件的概率为 P(A) × P(B)。"
+          },
+          {
+            "key": "faq-probability-2",
+            "question": "OR 表示什么？",
+            "answer": "至少一个事件发生：独立事件的概率为 P(A) + P(B) − P(A)P(B)。"
+          },
+          {
+            "key": "faq-probability-3",
+            "question": "Neither 表示什么？",
+            "answer": "两个事件都不发生：独立事件的概率为 (1 − P(A)) × (1 − P(B))。"
+          }
+        ],
+        "guide": {
+          "title": "概率计算器使用指南",
+          "introduction": "计算独立事件发生 AND、OR 或两者均不发生的概率。",
+          "steps": [
+            {
+              "key": "probability-guide-step-1",
+              "title": "步骤 1",
+              "body": "两个概率都必须在 0 到 1 之间（含端点）。"
+            },
+            {
+              "key": "probability-guide-step-2",
+              "title": "步骤 2",
+              "body": "确认模型采用的独立性假设。"
+            },
+            {
+              "key": "probability-guide-step-3",
+              "title": "步骤 3",
+              "body": "应用所选的 AND、OR 或 neither 公式。"
+            },
+            {
+              "key": "probability-guide-step-4",
+              "title": "步骤 4",
+              "body": "以概率形式返回结果；显示时转换为百分比。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "probability-guide-section-1",
+              "heading": "计算公式",
+              "body": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)"
+            },
+            {
+              "key": "probability-guide-section-2",
+              "heading": "约束与限制",
+              "body": "两个概率必须是 [0,1] 范围内的有限值，模式必须为 and、or 或 neither；假设事件独立。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "概率计算器 | FinPulse Hub",
+          "metaDescription": "计算独立事件发生 AND、OR 或两者均不发生的概率。",
+          "h1": "概率计算器",
+          "introduction": "计算独立事件发生 AND、OR 或两者均不发生的概率。",
+          "faq": [
+            {
+              "key": "faq-probability-1",
+              "question": "AND 表示什么？",
+              "answer": "两个事件同时发生：独立事件的概率为 P(A) × P(B)。"
+            },
+            {
+              "key": "faq-probability-2",
+              "question": "OR 表示什么？",
+              "answer": "至少一个事件发生：独立事件的概率为 P(A) + P(B) − P(A)P(B)。"
+            },
+            {
+              "key": "faq-probability-3",
+              "question": "Neither 表示什么？",
+              "answer": "两个事件都不发生：独立事件的概率为 (1 − P(A)) × (1 − P(B))。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "概率计算器",
+          "formLabel": "概率计算器表单",
+          "resultAnnouncement": "概率计算器的计算结果",
+          "chartLabel": "概率结果可视化",
+          "controlLabels": [
+            {
+              "key": "mode",
+              "label": "概率模式"
+            },
+            {
+              "key": "a",
+              "label": "事件 A 的概率 (0–1)"
+            },
+            {
+              "key": "b",
+              "label": "事件 B 的概率 (0–1)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+        "numericConstraints": {
+          "mode": {
+            "type": "enum",
+            "values": [
+              "and",
+              "or",
+              "neither"
+            ]
+          },
+          "a": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "b": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "rule": "Both probabilities must be finite values in [0,1] and mode must be and, or or neither; independence is assumed."
+        },
+        "stableInputKeys": [
+          "mode",
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range",
+          "mode"
+        ],
+        "faqKeys": [
+          "faq-probability-1",
+          "faq-probability-2",
+          "faq-probability-3"
+        ],
+        "guideStepKeys": [
+          "probability-guide-step-1",
+          "probability-guide-step-2",
+          "probability-guide-step-3",
+          "probability-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "probability-guide-section-1",
+          "probability-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "probability",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "確率計算機",
+          "description": "独立した事象について、AND、OR、またはいずれも起こらない確率を計算します。",
+          "category": "数学・統計",
+          "subcategory": "統計と確率"
+        },
+        "inputs": [
+          {
+            "key": "mode",
+            "label": "確率モード",
+            "helpText": "確率モードを選択してください。",
+            "placeholder": "確率モード",
+            "validationMessage": "有効な確率モードを選択してください。",
+            "options": [
+              {
+                "key": "and",
+                "label": "AND"
+              },
+              {
+                "key": "or",
+                "label": "OR"
+              },
+              {
+                "key": "neither",
+                "label": "どちらも発生しない"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "事象 A の確率 (0–1)",
+            "helpText": "事象 A の確率を入力してください (0–1)。",
+            "placeholder": "事象 A の確率 (0–1)",
+            "validationMessage": "事象 A の確率は有限の有効な値である必要があります。"
+          },
+          {
+            "key": "b",
+            "label": "事象 B の確率 (0–1)",
+            "helpText": "事象 B の確率を入力してください (0–1)。",
+            "placeholder": "事象 B の確率 (0–1)",
+            "validationMessage": "事象 B の確率は有限の有効な値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "計算された確率",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "事象 A"
+            },
+            {
+              "key": "metric-2",
+              "label": "事象 B"
+            },
+            {
+              "key": "metric-3",
+              "label": "仮定"
+            },
+            {
+              "key": "metric-4",
+              "label": "モード"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "事象 A"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "事象 B"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "仮定"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "モード"
+            }
+          ],
+          "chart": {
+            "title": "事象の確率",
+            "series": [
+              {
+                "key": "series",
+                "label": "計算値"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "計算式",
+          "formulaDescription": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+          "steps": [
+            "両方の確率は 0 以上 1 以下である必要があります。",
+            "モデルの独立性の仮定を確認します。",
+            "選択した AND、OR、または neither の式を適用します。",
+            "結果を確率として返し、表示用にパーセントへ変換します。"
+          ],
+          "assumptions": [
+            "事象 A と B は独立しています。この仮定は各式に必要です。",
+            "各入力は 0 以上 1 以下の確率です。"
+          ],
+          "notes": [
+            "結果はブラウザー内でローカルに計算されます。",
+            "出力は確率とパーセントで表示されます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供のみを目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "両方の事象の確率は 0 以上 1 以下である必要があります。",
+            "この計算機は独立性を仮定し、従属事象は扱いません。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "確率は有限の数値である必要があります。",
+            "recoveryHint": "有限の確率値を入力してください。"
+          },
+          {
+            "key": "range",
+            "message": "確率は 0 以上 1 以下である必要があります。",
+            "recoveryHint": "0 から 1 までの値を入力してください。"
+          },
+          {
+            "key": "mode",
+            "message": "確率モードを選択してください。",
+            "recoveryHint": "AND、OR、または neither を選択してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-probability-1",
+            "question": "AND とは何ですか？",
+            "answer": "両方の事象が発生することです。独立事象では P(A) × P(B) です。"
+          },
+          {
+            "key": "faq-probability-2",
+            "question": "OR とは何ですか？",
+            "answer": "少なくとも一方の事象が発生することです。独立事象では P(A) + P(B) − P(A)P(B) です。"
+          },
+          {
+            "key": "faq-probability-3",
+            "question": "Neither とは何ですか？",
+            "answer": "どちらの事象も発生しないことです。独立事象では (1 − P(A)) × (1 − P(B)) です。"
+          }
+        ],
+        "guide": {
+          "title": "確率計算機ガイド",
+          "introduction": "独立した事象について、AND、OR、またはいずれも起こらない確率を計算します。",
+          "steps": [
+            {
+              "key": "probability-guide-step-1",
+              "title": "手順 1",
+              "body": "両方の確率は 0 以上 1 以下である必要があります。"
+            },
+            {
+              "key": "probability-guide-step-2",
+              "title": "手順 2",
+              "body": "モデルの独立性の仮定を確認します。"
+            },
+            {
+              "key": "probability-guide-step-3",
+              "title": "手順 3",
+              "body": "選択した AND、OR、または neither の式を適用します。"
+            },
+            {
+              "key": "probability-guide-step-4",
+              "title": "手順 4",
+              "body": "結果を確率として返し、表示用にパーセントへ変換します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "probability-guide-section-1",
+              "heading": "計算式",
+              "body": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)"
+            },
+            {
+              "key": "probability-guide-section-2",
+              "heading": "制約と制限",
+              "body": "両方の確率は [0,1] の有限値で、モードは and、or、neither のいずれかです。事象の独立性を仮定します。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "確率計算機 | FinPulse Hub",
+          "metaDescription": "独立した事象について、AND、OR、またはいずれも起こらない確率を計算します。",
+          "h1": "確率計算機",
+          "introduction": "独立した事象について、AND、OR、またはいずれも起こらない確率を計算します。",
+          "faq": [
+            {
+              "key": "faq-probability-1",
+              "question": "AND とは何ですか？",
+              "answer": "両方の事象が発生することです。独立事象では P(A) × P(B) です。"
+            },
+            {
+              "key": "faq-probability-2",
+              "question": "OR とは何ですか？",
+              "answer": "少なくとも一方の事象が発生することです。独立事象では P(A) + P(B) − P(A)P(B) です。"
+            },
+            {
+              "key": "faq-probability-3",
+              "question": "Neither とは何ですか？",
+              "answer": "どちらの事象も発生しないことです。独立事象では (1 − P(A)) × (1 − P(B)) です。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "確率計算機",
+          "formLabel": "確率計算機フォーム",
+          "resultAnnouncement": "確率計算機の計算結果",
+          "chartLabel": "確率結果の可視化",
+          "controlLabels": [
+            {
+              "key": "mode",
+              "label": "確率モード"
+            },
+            {
+              "key": "a",
+              "label": "事象 A の確率 (0–1)"
+            },
+            {
+              "key": "b",
+              "label": "事象 B の確率 (0–1)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+        "numericConstraints": {
+          "mode": {
+            "type": "enum",
+            "values": [
+              "and",
+              "or",
+              "neither"
+            ]
+          },
+          "a": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "b": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "rule": "Both probabilities must be finite values in [0,1] and mode must be and, or or neither; independence is assumed."
+        },
+        "stableInputKeys": [
+          "mode",
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range",
+          "mode"
+        ],
+        "faqKeys": [
+          "faq-probability-1",
+          "faq-probability-2",
+          "faq-probability-3"
+        ],
+        "guideStepKeys": [
+          "probability-guide-step-1",
+          "probability-guide-step-2",
+          "probability-guide-step-3",
+          "probability-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "probability-guide-section-1",
+          "probability-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "probability",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор вероятности",
+          "description": "Рассчитайте вероятность AND, OR или ненаступления обоих событий для независимых событий.",
+          "category": "Математика и статистика",
+          "subcategory": "Статистика и теория вероятностей"
+        },
+        "inputs": [
+          {
+            "key": "mode",
+            "label": "Режим вероятности",
+            "helpText": "Выберите режим вероятности.",
+            "placeholder": "Режим вероятности",
+            "validationMessage": "Выберите допустимый режим вероятности.",
+            "options": [
+              {
+                "key": "and",
+                "label": "AND"
+              },
+              {
+                "key": "or",
+                "label": "OR"
+              },
+              {
+                "key": "neither",
+                "label": "Ни одно"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "Вероятность A (0–1)",
+            "helpText": "Введите вероятность A (0–1).",
+            "placeholder": "Вероятность A (0–1)",
+            "validationMessage": "Вероятность A должна быть конечным допустимым числом."
+          },
+          {
+            "key": "b",
+            "label": "Вероятность B (0–1)",
+            "helpText": "Введите вероятность B (0–1).",
+            "placeholder": "Вероятность B (0–1)",
+            "validationMessage": "Вероятность B должна быть конечным допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Рассчитать",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Полученная вероятность",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Событие A"
+            },
+            {
+              "key": "metric-2",
+              "label": "Событие B"
+            },
+            {
+              "key": "metric-3",
+              "label": "Предположение"
+            },
+            {
+              "key": "metric-4",
+              "label": "Режим"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Событие A"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Событие B"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Предположение"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Режим"
+            }
+          ],
+          "chart": {
+            "title": "Вероятности событий",
+            "series": [
+              {
+                "key": "series",
+                "label": "Вычисленные значения"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула расчёта",
+          "formulaDescription": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+          "steps": [
+            "Обе вероятности должны находиться в диапазоне от 0 до 1 включительно.",
+            "Проверьте предположение о независимости событий.",
+            "Примените выбранную формулу AND, OR или neither.",
+            "Верните результат как вероятность; для отображения преобразуйте его в проценты."
+          ],
+          "assumptions": [
+            "События A и B независимы; это предположение необходимо для формул.",
+            "Каждый ввод представляет вероятность в диапазоне от 0 до 1 включительно."
+          ],
+          "notes": [
+            "Результат вычисляется локально в браузере.",
+            "Результат отображается как вероятность и процент."
+          ],
+          "disclaimers": [
+            "Калькулятор предназначен только для информации и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Вероятности обоих событий должны находиться в диапазоне от 0 до 1 включительно.",
+            "Калькулятор предполагает независимость и не моделирует зависимые события."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Вероятности должны быть конечными числами.",
+            "recoveryHint": "Введите конечные значения вероятностей."
+          },
+          {
+            "key": "range",
+            "message": "Вероятности должны находиться между 0 и 1.",
+            "recoveryHint": "Введите значения от 0 до 1."
+          },
+          {
+            "key": "mode",
+            "message": "Выберите режим вероятности.",
+            "recoveryHint": "Выберите AND, OR или neither."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-probability-1",
+            "question": "Что означает AND?",
+            "answer": "Оба события происходят: P(A) × P(B) для независимых событий."
+          },
+          {
+            "key": "faq-probability-2",
+            "question": "Что означает OR?",
+            "answer": "Происходит хотя бы одно событие: P(A) + P(B) − P(A)P(B) для независимых событий."
+          },
+          {
+            "key": "faq-probability-3",
+            "question": "Что означает neither?",
+            "answer": "Не происходит ни одно из событий: (1 − P(A)) × (1 − P(B)) для независимых событий."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору вероятности",
+          "introduction": "Рассчитайте вероятность AND, OR или ненаступления обоих событий для независимых событий.",
+          "steps": [
+            {
+              "key": "probability-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Обе вероятности должны находиться в диапазоне от 0 до 1 включительно."
+            },
+            {
+              "key": "probability-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Проверьте предположение о независимости событий."
+            },
+            {
+              "key": "probability-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Примените выбранную формулу AND, OR или neither."
+            },
+            {
+              "key": "probability-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Верните результат как вероятность; для отображения преобразуйте его в проценты."
+            }
+          ],
+          "sections": [
+            {
+              "key": "probability-guide-section-1",
+              "heading": "Формула расчёта",
+              "body": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)"
+            },
+            {
+              "key": "probability-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "Обе вероятности должны быть конечными значениями в [0,1], режим — and, or или neither; предполагается независимость."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор вероятности | FinPulse Hub",
+          "metaDescription": "Рассчитайте вероятность AND, OR или ненаступления обоих событий для независимых событий.",
+          "h1": "Калькулятор вероятности",
+          "introduction": "Рассчитайте вероятность AND, OR или ненаступления обоих событий для независимых событий.",
+          "faq": [
+            {
+              "key": "faq-probability-1",
+              "question": "Что означает AND?",
+              "answer": "Оба события происходят: P(A) × P(B) для независимых событий."
+            },
+            {
+              "key": "faq-probability-2",
+              "question": "Что означает OR?",
+              "answer": "Происходит хотя бы одно событие: P(A) + P(B) − P(A)P(B) для независимых событий."
+            },
+            {
+              "key": "faq-probability-3",
+              "question": "Что означает neither?",
+              "answer": "Не происходит ни одно из событий: (1 − P(A)) × (1 − P(B)) для независимых событий."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор вероятности",
+          "formLabel": "Форма калькулятора вероятности",
+          "resultAnnouncement": "Результат калькулятора вероятности",
+          "chartLabel": "Визуализация результата вероятности",
+          "controlLabels": [
+            {
+              "key": "mode",
+              "label": "Режим вероятности"
+            },
+            {
+              "key": "a",
+              "label": "Вероятность A (0–1)"
+            },
+            {
+              "key": "b",
+              "label": "Вероятность B (0–1)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
+        "numericConstraints": {
+          "mode": {
+            "type": "enum",
+            "values": [
+              "and",
+              "or",
+              "neither"
+            ]
+          },
+          "a": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "b": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "rule": "Both probabilities must be finite values in [0,1] and mode must be and, or or neither; independence is assumed."
+        },
+        "stableInputKeys": [
+          "mode",
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range",
+          "mode"
+        ],
+        "faqKeys": [
+          "faq-probability-1",
+          "faq-probability-2",
+          "faq-probability-3"
+        ],
+        "guideStepKeys": [
+          "probability-guide-step-1",
+          "probability-guide-step-2",
+          "probability-guide-step-3",
+          "probability-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "probability-guide-section-1",
+          "probability-guide-section-2"
         ]
       },
       "translationCoverage": "full-field-draft-native-review-required"
