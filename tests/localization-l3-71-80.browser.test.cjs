@@ -225,6 +225,10 @@ test("Localization L3 #71-80: seven-locale desktop/mobile rendering, RTL/LTR, ac
                 const found = actualLabels.find(([forId]) => forId === "f-" + input.key);
                 assert.equal(normalize(found?.[1]), normalize(input.label), id + " / " + locale + " input label " + input.key);
               }
+              for (const input of fields.inputs.filter(item => Array.isArray(item.options) && item.options.length)) {
+                const actualOptions = await page.locator("#f-" + input.key + " option").evaluateAll(nodes => nodes.map(node => [node.value, node.textContent.trim()]));
+                assert.deepEqual(actualOptions.map(([value, label]) => [value, normalize(label)]), input.options.map(option => [option.key, normalize(option.label)]), id + " / " + locale + " translated option labels " + input.key);
+              }
               assert.equal(await page.locator("html").getAttribute("dir"), RTL.has(locale) ? "rtl" : "ltr", id + " / " + locale + " document direction");
               assert.equal(await page.locator("#form").evaluate(node => getComputedStyle(node).direction), RTL.has(locale) ? "rtl" : "ltr", id + " / " + locale + " form direction");
               const actualMetrics = await page.locator("#metrics .metric span").allInnerTexts();
