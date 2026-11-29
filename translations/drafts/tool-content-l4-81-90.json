@@ -13,9 +13,9 @@
   ],
   "completion": {
     "expectedRecords": 60,
-    "completedRecords": 12,
-    "remainingRecords": 48,
-    "scope": "partial draft; continue #83-90 before acceptance"
+    "completedRecords": 18,
+    "remainingRecords": 42,
+    "scope": "partial draft; continue #84-90 before acceptance"
   },
   "records": [
     {
@@ -3278,6 +3278,1452 @@
         "guideSectionKeys": [
           "permutation-guide-section-1",
           "permutation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "combination",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "संयोजन कैलकुलेटर",
+          "description": "n वस्तुओं में से r वस्तुओं के अव्यवस्थित चयन की गणना करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "कुल वस्तुएँ (n)",
+            "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
+            "placeholder": "कुल वस्तुएँ (n)",
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+          },
+          {
+            "key": "r",
+            "label": "चुनी गई वस्तुएँ (r)",
+            "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
+            "placeholder": "चुनी गई वस्तुएँ (r)",
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "संयोजन",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "C(n,r) = n!/[r!(n−r)!]",
+          "steps": [
+            "0 ≤ r ≤ n ≤ 170 की शर्त पूरी करने वाली सुरक्षित पूर्ण संख्याएँ आवश्यक हैं।",
+            "गणना कम करने के लिए सममिति C(n,r) = C(n,n−r) का उपयोग करें।",
+            "क्रमिक गुणकों को गुणा करते हुए प्रत्येक चरण पर भाग दें।",
+            "सटीक पूर्णांक परिणाम को गोल करके चयन की संख्या लौटाएँ।"
+          ],
+          "assumptions": [
+            "वस्तुएँ अलग-अलग हैं और उनका क्रम महत्वपूर्ण नहीं है।",
+            "परिणाम JavaScript Number के रूप में दर्शाया जाता है; बड़ी संख्याएँ सटीक पूर्णांक न भी हों।"
+          ],
+          "notes": [
+            "गणना आपके ब्राउज़र में स्थानीय रूप से की जाती है।",
+            "बड़े फैक्टोरियल परिणाम JavaScript Number परिशुद्धता में दर्शाए जाते हैं; बहुत बड़े पूर्णांक गोल हो सकते हैं।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "n और r दोनों सुरक्षित पूर्णांक होने चाहिए।",
+            "0 ≤ r ≤ n ≤ 170 आवश्यक है।",
+            "JavaScript Number प्रारूप बहुत बड़े मानों पर प्रत्येक पूर्णांक को सटीक रूप से सुरक्षित नहीं रखता।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "पूर्ण संख्या दर्ज करें।",
+            "recoveryHint": "n और r के लिए पूर्ण संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "range",
+            "message": "0 ≤ r ≤ n ≤ 170 आवश्यक है।",
+            "recoveryHint": "जाँचें कि r, n से अधिक न हो और n, 170 से अधिक न हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-combination-1",
+            "question": "क्या संयोजन में क्रम महत्वपूर्ण है?",
+            "answer": "नहीं। चुनी गई वस्तुओं का क्रम चाहे जो हो, प्रत्येक चयन केवल एक बार गिना जाता है।"
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "इनपुट की सीमाएँ क्या हैं?",
+            "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+          }
+        ],
+        "guide": {
+          "title": "संयोजन कैलकुलेटर मार्गदर्शिका",
+          "introduction": "n वस्तुओं में से r वस्तुओं के अव्यवस्थित चयन की गणना करें।",
+          "steps": [
+            {
+              "key": "combination-guide-step-1",
+              "title": "चरण 1",
+              "body": "0 ≤ r ≤ n ≤ 170 की शर्त पूरी करने वाली सुरक्षित पूर्ण संख्याएँ आवश्यक हैं।"
+            },
+            {
+              "key": "combination-guide-step-2",
+              "title": "चरण 2",
+              "body": "गणना कम करने के लिए सममिति C(n,r) = C(n,n−r) का उपयोग करें।"
+            },
+            {
+              "key": "combination-guide-step-3",
+              "title": "चरण 3",
+              "body": "क्रमिक गुणकों को गुणा करते हुए प्रत्येक चरण पर भाग दें।"
+            },
+            {
+              "key": "combination-guide-step-4",
+              "title": "चरण 4",
+              "body": "सटीक पूर्णांक परिणाम को गोल करके चयन की संख्या लौटाएँ।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "C(n,r) = n!/[r!(n−r)!]"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "n और r सुरक्षित पूर्णांक होने चाहिए तथा 0 ≤ r ≤ n ≤ 170 होना चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "संयोजन कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "n वस्तुओं में से r वस्तुओं के अव्यवस्थित चयन की गणना करें।",
+          "h1": "संयोजन कैलकुलेटर",
+          "introduction": "n वस्तुओं में से r वस्तुओं के अव्यवस्थित चयन की गणना करें।",
+          "faq": [
+            {
+              "key": "faq-combination-1",
+              "question": "क्या संयोजन में क्रम महत्वपूर्ण है?",
+              "answer": "नहीं। चुनी गई वस्तुओं का क्रम चाहे जो हो, प्रत्येक चयन केवल एक बार गिना जाता है।"
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "इनपुट की सीमाएँ क्या हैं?",
+              "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "संयोजन कैलकुलेटर",
+          "formLabel": "संयोजन कैलकुलेटर का गणना फ़ॉर्म",
+          "resultAnnouncement": "संयोजन कैलकुलेटर का परिणाम",
+          "chartLabel": "परिणाम का दृश्यांकन",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "कुल वस्तुएँ (n)"
+            },
+            {
+              "key": "r",
+              "label": "चुनी गई वस्तुएँ (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "C(n,r) = n!/[r!(n−r)!]",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-combination-1",
+          "faq-combination-2"
+        ],
+        "guideStepKeys": [
+          "combination-guide-step-1",
+          "combination-guide-step-2",
+          "combination-guide-step-3",
+          "combination-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "combination-guide-section-1",
+          "combination-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "combination",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة التوافيق",
+          "description": "احسب الاختيارات غير المرتبة لعدد r من العناصر من أصل n.",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "कुल वस्तुएँ (n)",
+            "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
+            "placeholder": "कुल वस्तुएँ (n)",
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+          },
+          {
+            "key": "r",
+            "label": "चुनी गई वस्तुएँ (r)",
+            "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
+            "placeholder": "चुनी गई वस्तुएँ (r)",
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "التوافيق",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "C(n,r) = n!/[r!(n−r)!]",
+          "steps": [
+            "يجب استخدام أعداد صحيحة آمنة تحقق 0 ≤ r ≤ n ≤ 170.",
+            "استخدم خاصية التناظر C(n,r) = C(n,n−r) لتقليل العمليات.",
+            "اضرب العوامل المتتالية مع القسمة في كل خطوة.",
+            "قرّب الناتج الصحيح وأعد عدد الاختيارات."
+          ],
+          "assumptions": [
+            "العناصر متميزة ولا يهم ترتيبها.",
+            "تُمثّل النتيجة باستخدام JavaScript Number؛ وقد لا تكون الأعداد الكبيرة أعدادًا صحيحة دقيقة."
+          ],
+          "notes": [
+            "يتم الحساب محليًا في متصفحك.",
+            "تُمثّل قيم المضروب الكبيرة بدقة JavaScript Number؛ وقد تُقرّب الأعداد الصحيحة الكبيرة جدًا."
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "يجب أن يكون كل من n وr عددًا صحيحًا آمنًا.",
+            "يجب أن يتحقق الشرط 0 ≤ r ≤ n ≤ 170.",
+            "لا يحافظ تمثيل JavaScript Number على دقة كل عدد صحيح عند القيم الكبيرة جدًا."
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "पूर्ण संख्या दर्ज करें।",
+            "recoveryHint": "n और r के लिए पूर्ण संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "range",
+            "message": "0 ≤ r ≤ n ≤ 170 आवश्यक है।",
+            "recoveryHint": "जाँचें कि r, n से अधिक न हो और n, 170 से अधिक न हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-combination-1",
+            "question": "هل الترتيب مهم في التوافيق؟",
+            "answer": "لا. يُحسب كل اختيار مرة واحدة بغض النظر عن ترتيب اختيار عناصره."
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "इनपुट की सीमाएँ क्या हैं?",
+            "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة التوافيق",
+          "introduction": "احسب الاختيارات غير المرتبة لعدد r من العناصر من أصل n.",
+          "steps": [
+            {
+              "key": "combination-guide-step-1",
+              "title": "चरण 1",
+              "body": "يجب استخدام أعداد صحيحة آمنة تحقق 0 ≤ r ≤ n ≤ 170."
+            },
+            {
+              "key": "combination-guide-step-2",
+              "title": "चरण 2",
+              "body": "استخدم خاصية التناظر C(n,r) = C(n,n−r) لتقليل العمليات."
+            },
+            {
+              "key": "combination-guide-step-3",
+              "title": "चरण 3",
+              "body": "اضرب العوامل المتتالية مع القسمة في كل خطوة."
+            },
+            {
+              "key": "combination-guide-step-4",
+              "title": "चरण 4",
+              "body": "قرّب الناتج الصحيح وأعد عدد الاختيارات."
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "C(n,r) = n!/[r!(n−r)!]"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "يجب أن يكون n وr عددين صحيحين آمنين يحققان 0 ≤ r ≤ n ≤ 170."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة التوافيق | FinPulse Hub",
+          "metaDescription": "احسب الاختيارات غير المرتبة لعدد r من العناصر من أصل n.",
+          "h1": "حاسبة التوافيق",
+          "introduction": "احسب الاختيارات غير المرتبة لعدد r من العناصر من أصل n.",
+          "faq": [
+            {
+              "key": "faq-combination-1",
+              "question": "هل الترتيب مهم في التوافيق؟",
+              "answer": "لا. يُحسب كل اختيار مرة واحدة بغض النظر عن ترتيب اختيار عناصره."
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "इनपुट की सीमाएँ क्या हैं?",
+              "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة التوافيق",
+          "formLabel": "نموذج حاسبة التوافيق",
+          "resultAnnouncement": "نتيجة حاسبة التوافيق",
+          "chartLabel": "تصوير النتيجة",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "कुल वस्तुएँ (n)"
+            },
+            {
+              "key": "r",
+              "label": "चुनी गई वस्तुएँ (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "C(n,r) = n!/[r!(n−r)!]",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-combination-1",
+          "faq-combination-2"
+        ],
+        "guideStepKeys": [
+          "combination-guide-step-1",
+          "combination-guide-step-2",
+          "combination-guide-step-3",
+          "combination-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "combination-guide-section-1",
+          "combination-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "combination",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "انتخابی مجموعوں کا کیلکولیٹر",
+          "description": "n اشیا میں سے r اشیا کے غیر مرتب انتخاب شمار کریں۔",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "कुल वस्तुएँ (n)",
+            "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
+            "placeholder": "कुल वस्तुएँ (n)",
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+          },
+          {
+            "key": "r",
+            "label": "चुनी गई वस्तुएँ (r)",
+            "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
+            "placeholder": "चुनी गई वस्तुएँ (r)",
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "انتخابی مجموعے",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "C(n,r) = n!/[r!(n−r)!]",
+          "steps": [
+            "0 ≤ r ≤ n ≤ 170 کی شرط کے ساتھ محفوظ مکمل اعداد درکار ہیں۔",
+            "حساب کم کرنے کے لیے ہم آہنگی C(n,r) = C(n,n−r) استعمال کریں۔",
+            "مسلسل عوامل کو ضرب دیں اور ہر مرحلے پر تقسیم کریں۔",
+            "درست مکمل عددی نتیجے کو گول کریں اور انتخاب کی تعداد واپس کریں۔"
+          ],
+          "assumptions": [
+            "اشیا الگ الگ ہیں اور ان کی ترتیب اہم نہیں۔",
+            "نتیجہ JavaScript Number کے طور پر دکھایا جاتا ہے؛ بڑی تعدادیں درست مکمل اعداد نہ بھی ہوں۔"
+          ],
+          "notes": [
+            "حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔",
+            "بڑے فیکٹوریل نتائج JavaScript Number کی درستگی میں دکھائے جاتے ہیں؛ بہت بڑے مکمل اعداد گول ہو سکتے ہیں۔"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "n اور r دونوں محفوظ مکمل اعداد ہونے چاہئیں۔",
+            "0 ≤ r ≤ n ≤ 170 کی شرط ضروری ہے۔",
+            "JavaScript Number کی نمائندگی بہت بڑی قدروں پر ہر مکمل عدد کو درست محفوظ نہیں رکھتی۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "पूर्ण संख्या दर्ज करें।",
+            "recoveryHint": "n और r के लिए पूर्ण संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "range",
+            "message": "0 ≤ r ≤ n ≤ 170 आवश्यक है।",
+            "recoveryHint": "जाँचें कि r, n से अधिक न हो और n, 170 से अधिक न हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-combination-1",
+            "question": "کیا انتخابی مجموعوں میں ترتیب اہم ہے؟",
+            "answer": "نہیں۔ منتخب اشیا کی ترتیب سے قطع نظر ہر انتخاب صرف ایک بار شمار ہوتا ہے۔"
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "इनपुट की सीमाएँ क्या हैं?",
+            "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+          }
+        ],
+        "guide": {
+          "title": "انتخابی مجموعوں کے کیلکولیٹر کی رہنمائی",
+          "introduction": "n اشیا میں سے r اشیا کے غیر مرتب انتخاب شمار کریں۔",
+          "steps": [
+            {
+              "key": "combination-guide-step-1",
+              "title": "चरण 1",
+              "body": "0 ≤ r ≤ n ≤ 170 کی شرط کے ساتھ محفوظ مکمل اعداد درکار ہیں۔"
+            },
+            {
+              "key": "combination-guide-step-2",
+              "title": "चरण 2",
+              "body": "حساب کم کرنے کے لیے ہم آہنگی C(n,r) = C(n,n−r) استعمال کریں۔"
+            },
+            {
+              "key": "combination-guide-step-3",
+              "title": "चरण 3",
+              "body": "مسلسل عوامل کو ضرب دیں اور ہر مرحلے پر تقسیم کریں۔"
+            },
+            {
+              "key": "combination-guide-step-4",
+              "title": "चरण 4",
+              "body": "درست مکمل عددی نتیجے کو گول کریں اور انتخاب کی تعداد واپس کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "C(n,r) = n!/[r!(n−r)!]"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "n اور r محفوظ مکمل اعداد ہونے چاہئیں اور 0 ≤ r ≤ n ≤ 170 کی شرط پوری کریں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "انتخابی مجموعوں کا کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "n اشیا میں سے r اشیا کے غیر مرتب انتخاب شمار کریں۔",
+          "h1": "انتخابی مجموعوں کا کیلکولیٹر",
+          "introduction": "n اشیا میں سے r اشیا کے غیر مرتب انتخاب شمار کریں۔",
+          "faq": [
+            {
+              "key": "faq-combination-1",
+              "question": "کیا انتخابی مجموعوں میں ترتیب اہم ہے؟",
+              "answer": "نہیں۔ منتخب اشیا کی ترتیب سے قطع نظر ہر انتخاب صرف ایک بار شمار ہوتا ہے۔"
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "इनपुट की सीमाएँ क्या हैं?",
+              "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "انتخابی مجموعوں کا کیلکولیٹر",
+          "formLabel": "انتخابی مجموعوں کے کیلکولیٹر کا فارم",
+          "resultAnnouncement": "انتخابی مجموعوں کے کیلکولیٹر کا نتیجہ",
+          "chartLabel": "نتیجے کی بصری نمائش",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "कुल वस्तुएँ (n)"
+            },
+            {
+              "key": "r",
+              "label": "चुनी गई वस्तुएँ (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "C(n,r) = n!/[r!(n−r)!]",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-combination-1",
+          "faq-combination-2"
+        ],
+        "guideStepKeys": [
+          "combination-guide-step-1",
+          "combination-guide-step-2",
+          "combination-guide-step-3",
+          "combination-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "combination-guide-section-1",
+          "combination-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "combination",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "组合计算器",
+          "description": "计算从 n 个对象中选取 r 个对象的无序组合数。",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "कुल वस्तुएँ (n)",
+            "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
+            "placeholder": "कुल वस्तुएँ (n)",
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+          },
+          {
+            "key": "r",
+            "label": "चुनी गई वस्तुएँ (r)",
+            "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
+            "placeholder": "चुनी गई वस्तुएँ (r)",
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "组合数",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "C(n,r) = n!/[r!(n−r)!]",
+          "steps": [
+            "必须使用满足 0 ≤ r ≤ n ≤ 170 的安全整数。",
+            "利用对称性 C(n,r) = C(n,n−r) 减少计算量。",
+            "依次将各因子相乘，并在每一步进行除法。",
+            "对精确整数结果进行舍入，并返回组合数量。"
+          ],
+          "assumptions": [
+            "对象彼此不同，且选择顺序不重要。",
+            "结果以 JavaScript Number 表示；较大的计数可能不是精确整数。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成。",
+            "较大的阶乘结果使用 JavaScript Number 精度表示；非常大的整数可能会被舍入。"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "n 和 r 都必须是安全整数。",
+            "必须满足 0 ≤ r ≤ n ≤ 170。",
+            "对于非常大的数值，JavaScript Number 表示无法保证每个整数都精确。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "पूर्ण संख्या दर्ज करें।",
+            "recoveryHint": "n और r के लिए पूर्ण संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "range",
+            "message": "0 ≤ r ≤ n ≤ 170 आवश्यक है।",
+            "recoveryHint": "जाँचें कि r, n से अधिक न हो और n, 170 से अधिक न हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-combination-1",
+            "question": "组合中顺序重要吗？",
+            "answer": "不重要。无论选择对象的顺序如何，每种选择只计数一次。"
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "इनपुट की सीमाएँ क्या हैं?",
+            "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+          }
+        ],
+        "guide": {
+          "title": "组合计算器指南",
+          "introduction": "计算从 n 个对象中选取 r 个对象的无序组合数。",
+          "steps": [
+            {
+              "key": "combination-guide-step-1",
+              "title": "चरण 1",
+              "body": "必须使用满足 0 ≤ r ≤ n ≤ 170 的安全整数。"
+            },
+            {
+              "key": "combination-guide-step-2",
+              "title": "चरण 2",
+              "body": "利用对称性 C(n,r) = C(n,n−r) 减少计算量。"
+            },
+            {
+              "key": "combination-guide-step-3",
+              "title": "चरण 3",
+              "body": "依次将各因子相乘，并在每一步进行除法。"
+            },
+            {
+              "key": "combination-guide-step-4",
+              "title": "चरण 4",
+              "body": "对精确整数结果进行舍入，并返回组合数量。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "C(n,r) = n!/[r!(n−r)!]"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "n 和 r 必须是满足 0 ≤ r ≤ n ≤ 170 的安全整数。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "组合计算器 | FinPulse Hub",
+          "metaDescription": "计算从 n 个对象中选取 r 个对象的无序组合数。",
+          "h1": "组合计算器",
+          "introduction": "计算从 n 个对象中选取 r 个对象的无序组合数。",
+          "faq": [
+            {
+              "key": "faq-combination-1",
+              "question": "组合中顺序重要吗？",
+              "answer": "不重要。无论选择对象的顺序如何，每种选择只计数一次。"
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "इनपुट की सीमाएँ क्या हैं?",
+              "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "组合计算器",
+          "formLabel": "组合计算器表单",
+          "resultAnnouncement": "组合计算结果",
+          "chartLabel": "结果可视化",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "कुल वस्तुएँ (n)"
+            },
+            {
+              "key": "r",
+              "label": "चुनी गई वस्तुएँ (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "C(n,r) = n!/[r!(n−r)!]",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-combination-1",
+          "faq-combination-2"
+        ],
+        "guideStepKeys": [
+          "combination-guide-step-1",
+          "combination-guide-step-2",
+          "combination-guide-step-3",
+          "combination-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "combination-guide-section-1",
+          "combination-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "combination",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "組合せ計算機",
+          "description": "n 個の対象から r 個を選ぶ順序を区別しない組合せ数を計算します。",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "कुल वस्तुएँ (n)",
+            "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
+            "placeholder": "कुल वस्तुएँ (n)",
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+          },
+          {
+            "key": "r",
+            "label": "चुनी गई वस्तुएँ (r)",
+            "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
+            "placeholder": "चुनी गई वस्तुएँ (r)",
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "組合せ数",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "C(n,r) = n!/[r!(n−r)!]",
+          "steps": [
+            "0 ≤ r ≤ n ≤ 170 を満たす安全な整数を入力してください。",
+            "対称性 C(n,r) = C(n,n−r) を使って計算量を減らします。",
+            "各段階で割り算を行いながら、連続する因子を掛け合わせます。",
+            "正確な整数結果を丸め、選択数を返します。"
+          ],
+          "assumptions": [
+            "対象はそれぞれ異なり、選ぶ順番は区別しません。",
+            "結果は JavaScript Number で表されるため、大きな値は正確な整数でない場合があります。"
+          ],
+          "notes": [
+            "計算はブラウザー内でローカルに実行されます。",
+            "大きな階乗の値は JavaScript Number の精度で表されるため、非常に大きな整数は丸められる場合があります。"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "n と r はどちらも安全な整数である必要があります。",
+            "0 ≤ r ≤ n ≤ 170 を満たしてください。",
+            "JavaScript Number の表現では、非常に大きな値のすべての整数を正確に保持できません。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "पूर्ण संख्या दर्ज करें।",
+            "recoveryHint": "n और r के लिए पूर्ण संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "range",
+            "message": "0 ≤ r ≤ n ≤ 170 आवश्यक है।",
+            "recoveryHint": "जाँचें कि r, n से अधिक न हो और n, 170 से अधिक न हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-combination-1",
+            "question": "組合せでは順番が重要ですか？",
+            "answer": "いいえ。選択する順番に関係なく、それぞれの組合せは 1 回だけ数えます。"
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "इनपुट की सीमाएँ क्या हैं?",
+            "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+          }
+        ],
+        "guide": {
+          "title": "組合せ計算機ガイド",
+          "introduction": "n 個の対象から r 個を選ぶ順序を区別しない組合せ数を計算します。",
+          "steps": [
+            {
+              "key": "combination-guide-step-1",
+              "title": "चरण 1",
+              "body": "0 ≤ r ≤ n ≤ 170 を満たす安全な整数を入力してください。"
+            },
+            {
+              "key": "combination-guide-step-2",
+              "title": "चरण 2",
+              "body": "対称性 C(n,r) = C(n,n−r) を使って計算量を減らします。"
+            },
+            {
+              "key": "combination-guide-step-3",
+              "title": "चरण 3",
+              "body": "各段階で割り算を行いながら、連続する因子を掛け合わせます。"
+            },
+            {
+              "key": "combination-guide-step-4",
+              "title": "चरण 4",
+              "body": "正確な整数結果を丸め、選択数を返します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "C(n,r) = n!/[r!(n−r)!]"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "n と r は 0 ≤ r ≤ n ≤ 170 を満たす安全な整数である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "組合せ計算機 | FinPulse Hub",
+          "metaDescription": "n 個の対象から r 個を選ぶ順序を区別しない組合せ数を計算します。",
+          "h1": "組合せ計算機",
+          "introduction": "n 個の対象から r 個を選ぶ順序を区別しない組合せ数を計算します。",
+          "faq": [
+            {
+              "key": "faq-combination-1",
+              "question": "組合せでは順番が重要ですか？",
+              "answer": "いいえ。選択する順番に関係なく、それぞれの組合せは 1 回だけ数えます。"
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "इनपुट की सीमाएँ क्या हैं?",
+              "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "組合せ計算機",
+          "formLabel": "組合せ計算機の入力フォーム",
+          "resultAnnouncement": "組合せ計算の結果",
+          "chartLabel": "結果の可視化",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "कुल वस्तुएँ (n)"
+            },
+            {
+              "key": "r",
+              "label": "चुनी गई वस्तुएँ (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "C(n,r) = n!/[r!(n−r)!]",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-combination-1",
+          "faq-combination-2"
+        ],
+        "guideStepKeys": [
+          "combination-guide-step-1",
+          "combination-guide-step-2",
+          "combination-guide-step-3",
+          "combination-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "combination-guide-section-1",
+          "combination-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "combination",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор сочетаний",
+          "description": "Рассчитайте количество неупорядоченных выборок r объектов из n.",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "कुल वस्तुएँ (n)",
+            "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
+            "placeholder": "कुल वस्तुएँ (n)",
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+          },
+          {
+            "key": "r",
+            "label": "चुनी गई वस्तुएँ (r)",
+            "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
+            "placeholder": "चुनी गई वस्तुएँ (r)",
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "СОЧЕТАНИЯ",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "C(n,r) = n!/[r!(n−r)!]",
+          "steps": [
+            "Требуются безопасные целые числа, удовлетворяющие условию 0 ≤ r ≤ n ≤ 170.",
+            "Используйте симметрию C(n,r) = C(n,n−r), чтобы сократить вычисления.",
+            "Перемножайте последовательные множители, выполняя деление на каждом шаге.",
+            "Округлите точный целочисленный результат и верните количество выборок."
+          ],
+          "assumptions": [
+            "Объекты различны, и порядок выбора не имеет значения.",
+            "Результат представлен типом JavaScript Number; большие значения могут быть неточными целыми числами."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере.",
+            "Большие значения факториалов представляются с точностью JavaScript Number; очень большие целые числа могут округляться."
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "И n, и r должны быть безопасными целыми числами.",
+            "Необходимо условие 0 ≤ r ≤ n ≤ 170.",
+            "Представление JavaScript Number не сохраняет точно каждое целое число при очень больших значениях."
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "पूर्ण संख्या दर्ज करें।",
+            "recoveryHint": "n और r के लिए पूर्ण संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "range",
+            "message": "0 ≤ r ≤ n ≤ 170 आवश्यक है।",
+            "recoveryHint": "जाँचें कि r, n से अधिक न हो और n, 170 से अधिक न हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-combination-1",
+            "question": "Имеет ли значение порядок в сочетаниях?",
+            "answer": "Нет. Каждый набор считается один раз независимо от порядка выбора объектов."
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "इनपुट की सीमाएँ क्या हैं?",
+            "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору сочетаний",
+          "introduction": "Рассчитайте количество неупорядоченных выборок r объектов из n.",
+          "steps": [
+            {
+              "key": "combination-guide-step-1",
+              "title": "चरण 1",
+              "body": "Требуются безопасные целые числа, удовлетворяющие условию 0 ≤ r ≤ n ≤ 170."
+            },
+            {
+              "key": "combination-guide-step-2",
+              "title": "चरण 2",
+              "body": "Используйте симметрию C(n,r) = C(n,n−r), чтобы сократить вычисления."
+            },
+            {
+              "key": "combination-guide-step-3",
+              "title": "चरण 3",
+              "body": "Перемножайте последовательные множители, выполняя деление на каждом шаге."
+            },
+            {
+              "key": "combination-guide-step-4",
+              "title": "चरण 4",
+              "body": "Округлите точный целочисленный результат и верните количество выборок."
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "C(n,r) = n!/[r!(n−r)!]"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "n и r должны быть безопасными целыми числами, удовлетворяющими условию 0 ≤ r ≤ n ≤ 170."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор сочетаний | FinPulse Hub",
+          "metaDescription": "Рассчитайте количество неупорядоченных выборок r объектов из n.",
+          "h1": "Калькулятор сочетаний",
+          "introduction": "Рассчитайте количество неупорядоченных выборок r объектов из n.",
+          "faq": [
+            {
+              "key": "faq-combination-1",
+              "question": "Имеет ли значение порядок в сочетаниях?",
+              "answer": "Нет. Каждый набор считается один раз независимо от порядка выбора объектов."
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "इनपुट की सीमाएँ क्या हैं?",
+              "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор сочетаний",
+          "formLabel": "Форма калькулятора сочетаний",
+          "resultAnnouncement": "Результат расчёта сочетаний",
+          "chartLabel": "Визуализация результата",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "कुल वस्तुएँ (n)"
+            },
+            {
+              "key": "r",
+              "label": "चुनी गई वस्तुएँ (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "C(n,r) = n!/[r!(n−r)!]",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-combination-1",
+          "faq-combination-2"
+        ],
+        "guideStepKeys": [
+          "combination-guide-step-1",
+          "combination-guide-step-2",
+          "combination-guide-step-3",
+          "combination-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "combination-guide-section-1",
+          "combination-guide-section-2"
         ]
       },
       "translationCoverage": "full-field-draft-native-review-required"
