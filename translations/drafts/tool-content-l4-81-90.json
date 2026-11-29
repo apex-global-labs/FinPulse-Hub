@@ -4876,7 +4876,7 @@
         },
         "explanations": {
           "formulaTitle": "गणना का सूत्र",
-          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "formulaDescription": "माध्य = Σx/n; माध्यिका = क्रमबद्ध मानों का मध्य मान (या दो मध्य मानों का औसत); बहुलक = सबसे अधिक बार आने वाला मान।",
           "steps": [
             "जाँचें कि दर्ज किए गए सभी प्रेक्षण सीमित संख्याएँ हैं।",
             "माध्यिका और न्यूनतम/अधिकतम के लिए डेटा की एक प्रति क्रमबद्ध करें।",
@@ -4956,7 +4956,7 @@
             {
               "key": "mean-median-mode-guide-section-1",
               "heading": "गणना का सूत्र",
-              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+              "body": "माध्य = Σx/n; माध्यिका = क्रमबद्ध मानों का मध्य मान (या दो मध्य मानों का औसत); बहुलक = सबसे अधिक बार आने वाला मान।"
             },
             {
               "key": "mean-median-mode-guide-section-2",
@@ -5166,7 +5166,7 @@
         },
         "explanations": {
           "formulaTitle": "صيغة الحساب",
-          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "formulaDescription": "المتوسط الحسابي = Σx/n؛ الوسيط = القيمة الوسطى بعد ترتيب القيم (أو متوسط القيمتين الوسطيتين)؛ المنوال = القيمة الأكثر تكرارًا.",
           "steps": [
             "تحقق من أن جميع القيم المُدخلة أعداد محدودة.",
             "رتّب نسخة من البيانات لحساب الوسيط والحد الأدنى/الأقصى.",
@@ -5246,7 +5246,7 @@
             {
               "key": "mean-median-mode-guide-section-1",
               "heading": "صيغة الحساب",
-              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+              "body": "المتوسط الحسابي = Σx/n؛ الوسيط = القيمة الوسطى بعد ترتيب القيم (أو متوسط القيمتين الوسطيتين)؛ المنوال = القيمة الأكثر تكرارًا."
             },
             {
               "key": "mean-median-mode-guide-section-2",
@@ -5456,7 +5456,7 @@
         },
         "explanations": {
           "formulaTitle": "حساب کا فارمولا",
-          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "formulaDescription": "اوسط = Σx/n؛ میڈین = ترتیب دی گئی قدروں کی درمیانی قدر (یا دو درمیانی قدروں کا اوسط)؛ موڈ = سب سے زیادہ بار آنے والی قدر۔",
           "steps": [
             "تصدیق کریں کہ درج کردہ تمام مشاہدات محدود اعداد ہیں۔",
             "میڈین اور کم سے کم/زیادہ سے زیادہ کے لیے ڈیٹا کی ایک نقل ترتیب دیں۔",
@@ -5536,7 +5536,7 @@
             {
               "key": "mean-median-mode-guide-section-1",
               "heading": "حساب کا فارمولا",
-              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+              "body": "اوسط = Σx/n؛ میڈین = ترتیب دی گئی قدروں کی درمیانی قدر (یا دو درمیانی قدروں کا اوسط)؛ موڈ = سب سے زیادہ بار آنے والی قدر۔"
             },
             {
               "key": "mean-median-mode-guide-section-2",
@@ -5746,7 +5746,7 @@
         },
         "explanations": {
           "formulaTitle": "计算公式",
-          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "formulaDescription": "均值 = Σx/n；中位数 = 排序后居中的值（或两个中间值的平均数）；众数 = 出现次数最多的值。",
           "steps": [
             "检查所有输入观测值是否均为有限数值。",
             "复制一份数据并排序，用于计算中位数和最小值/最大值。",
@@ -5826,7 +5826,7 @@
             {
               "key": "mean-median-mode-guide-section-1",
               "heading": "计算公式",
-              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+              "body": "均值 = Σx/n；中位数 = 排序后居中的值（或两个中间值的平均数）；众数 = 出现次数最多的值。"
             },
             {
               "key": "mean-median-mode-guide-section-2",
@@ -6036,7 +6036,7 @@
         },
         "explanations": {
           "formulaTitle": "計算式",
-          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "formulaDescription": "平均値 = Σx/n；中央値 = 並べ替えた値の中央の値（または中央2値の平均）；最頻値 = 最も多く出現する値。",
           "steps": [
             "入力したすべての観測値が有限であることを確認します。",
             "中央値と最小値・最大値を求めるため、データのコピーを並べ替えます。",
@@ -6116,7 +6116,7 @@
             {
               "key": "mean-median-mode-guide-section-1",
               "heading": "計算式",
-              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+              "body": "平均値 = Σx/n；中央値 = 並べ替えた値の中央の値（または中央2値の平均）；最頻値 = 最も多く出現する値。"
             },
             {
               "key": "mean-median-mode-guide-section-2",
@@ -6326,7 +6326,7 @@
         },
         "explanations": {
           "formulaTitle": "Формула расчёта",
-          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "formulaDescription": "Среднее = Σx/n; медиана = центральное значение в упорядоченном наборе (или среднее двух центральных значений); мода = наиболее часто встречающееся значение.",
           "steps": [
             "Убедитесь, что все введённые наблюдения являются конечными числами.",
             "Отсортируйте копию данных для вычисления медианы и минимума/максимума.",
@@ -6406,7 +6406,7 @@
             {
               "key": "mean-median-mode-guide-section-1",
               "heading": "Формула расчёта",
-              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+              "body": "Среднее = Σx/n; медиана = центральное значение в упорядоченном наборе (или среднее двух центральных значений); мода = наиболее часто встречающееся значение."
             },
             {
               "key": "mean-median-mode-guide-section-2",
