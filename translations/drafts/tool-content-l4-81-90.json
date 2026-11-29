@@ -49,7 +49,8 @@
                 "key": "geometric",
                 "label": "गुणोत्तर"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -70,7 +71,8 @@
             "label": "पदों की संख्या",
             "helpText": "पदों की संख्या दर्ज करें।",
             "placeholder": "पदों की संख्या",
-            "validationMessage": "पदों की संख्या सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "पदों की संख्या सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -125,7 +127,7 @@
         },
         "explanations": {
           "formulaTitle": "गणना का सूत्र",
-          "formulaDescription": "अंकगणितीय: Sₙ = n[2a₁+(n−1)d]/2; गुणोत्तर: Sₙ = a₁(1−rⁿ)/(1−r)",
+          "formulaDescription": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
           "steps": [
             "अंकगणितीय या गुणोत्तर श्रेणी का प्रकार चुनें।",
             "जाँचें कि प्रथम पद और अंतर/अनुपात सीमित संख्याएँ हैं।",
@@ -352,7 +354,8 @@
                 "key": "geometric",
                 "label": "هندسية"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -373,7 +376,8 @@
             "label": "عدد الحدود",
             "helpText": "أدخل عدد الحدود.",
             "placeholder": "عدد الحدود",
-            "validationMessage": "يجب أن يكون عدد الحدود عددًا محدودًا وصالحًا."
+            "validationMessage": "يجب أن يكون عدد الحدود عددًا محدودًا وصالحًا.",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -428,7 +432,7 @@
         },
         "explanations": {
           "formulaTitle": "صيغة الحساب",
-          "formulaDescription": "حسابية: Sₙ = n[2a₁+(n−1)d]/2؛ هندسية: Sₙ = a₁(1−rⁿ)/(1−r)",
+          "formulaDescription": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
           "steps": [
             "اختر وضع المتسلسلة الحسابية أو الهندسية.",
             "تحقق من أن الحد الأول والفرق أو النسبة أعداد محدودة.",
@@ -655,7 +659,8 @@
                 "key": "geometric",
                 "label": "ہندسی"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -676,7 +681,8 @@
             "label": "ارکان کی تعداد",
             "helpText": "ارکان کی تعداد درج کریں۔",
             "placeholder": "ارکان کی تعداد",
-            "validationMessage": "ارکان کی تعداد محدود اور درست ہونی چاہیے۔"
+            "validationMessage": "ارکان کی تعداد محدود اور درست ہونی چاہیے۔",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -731,7 +737,7 @@
         },
         "explanations": {
           "formulaTitle": "حساب کا فارمولا",
-          "formulaDescription": "حسابی: Sₙ = n[2a₁+(n−1)d]/2؛ ہندسی: Sₙ = a₁(1−rⁿ)/(1−r)",
+          "formulaDescription": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
           "steps": [
             "حسابی یا ہندسی سلسلے کا طریقہ منتخب کریں۔",
             "یقینی بنائیں کہ پہلا رکن اور فرق/نسبت محدود اعداد ہیں۔",
@@ -958,7 +964,8 @@
                 "key": "geometric",
                 "label": "等比数列"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -979,7 +986,8 @@
             "label": "项数",
             "helpText": "请输入项数。",
             "placeholder": "项数",
-            "validationMessage": "项数必须是有限且有效的数值。"
+            "validationMessage": "项数必须是有限且有效的数值。",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -1034,7 +1042,7 @@
         },
         "explanations": {
           "formulaTitle": "计算公式",
-          "formulaDescription": "等差：Sₙ = n[2a₁+(n−1)d]/2；等比：Sₙ = a₁(1−rⁿ)/(1−r)",
+          "formulaDescription": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
           "steps": [
             "选择等差数列或等比数列模式。",
             "检查首项和公差/公比是否为有限数值。",
@@ -1261,7 +1269,8 @@
                 "key": "geometric",
                 "label": "等比数列"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -1282,7 +1291,8 @@
             "label": "項数",
             "helpText": "項数を入力してください。",
             "placeholder": "項数",
-            "validationMessage": "項数は有限の有効な数値である必要があります。"
+            "validationMessage": "項数は有限の有効な数値である必要があります。",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -1337,7 +1347,7 @@
         },
         "explanations": {
           "formulaTitle": "計算式",
-          "formulaDescription": "等差：Sₙ = n[2a₁+(n−1)d]/2；等比：Sₙ = a₁(1−rⁿ)/(1−r)",
+          "formulaDescription": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
           "steps": [
             "等差数列または等比数列のモードを選択してください。",
             "初項と公差/公比が有限値であることを確認してください。",
@@ -1564,7 +1574,8 @@
                 "key": "geometric",
                 "label": "Геометрическая"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -1585,7 +1596,8 @@
             "label": "Количество членов",
             "helpText": "Введите количество членов.",
             "placeholder": "Количество членов",
-            "validationMessage": "Количество членов должно быть конечным допустимым числом."
+            "validationMessage": "Количество членов должно быть конечным допустимым числом.",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -1640,7 +1652,7 @@
         },
         "explanations": {
           "formulaTitle": "Формула вычисления",
-          "formulaDescription": "Арифметическая: Sₙ = n[2a₁+(n−1)d]/2; геометрическая: Sₙ = a₁(1−rⁿ)/(1−r)",
+          "formulaDescription": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
           "steps": [
             "Выберите режим арифметической или геометрической прогрессии.",
             "Убедитесь, что первый член и разность/знаменатель являются конечными числами.",
@@ -1857,14 +1869,16 @@
             "label": "कुल वस्तुएँ (n)",
             "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
             "placeholder": "कुल वस्तुएँ (n)",
-            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "चुनी गई वस्तुएँ (r)",
             "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
             "placeholder": "चुनी गई वस्तुएँ (r)",
-            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -2098,14 +2112,16 @@
             "label": "إجمالي العناصر (n)",
             "helpText": "أدخل إجمالي عدد العناصر (n).",
             "placeholder": "إجمالي العناصر (n)",
-            "validationMessage": "يجب أن يكون إجمالي عدد العناصر (n) عددًا محدودًا وصالحًا."
+            "validationMessage": "يجب أن يكون إجمالي عدد العناصر (n) عددًا محدودًا وصالحًا.",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "العناصر المختارة (r)",
             "helpText": "أدخل عدد العناصر المختارة (r).",
             "placeholder": "العناصر المختارة (r)",
-            "validationMessage": "يجب أن يكون عدد العناصر المختارة (r) عددًا محدودًا وصالحًا."
+            "validationMessage": "يجب أن يكون عدد العناصر المختارة (r) عددًا محدودًا وصالحًا.",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -2339,14 +2355,16 @@
             "label": "کل اشیا (n)",
             "helpText": "کل اشیا کی تعداد (n) درج کریں۔",
             "placeholder": "کل اشیا (n)",
-            "validationMessage": "کل اشیا کی تعداد (n) محدود اور درست ہونی چاہیے۔"
+            "validationMessage": "کل اشیا کی تعداد (n) محدود اور درست ہونی چاہیے۔",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "منتخب اشیا (r)",
             "helpText": "منتخب اشیا کی تعداد (r) درج کریں۔",
             "placeholder": "منتخب اشیا (r)",
-            "validationMessage": "منتخب اشیا کی تعداد (r) محدود اور درست ہونی چاہیے۔"
+            "validationMessage": "منتخب اشیا کی تعداد (r) محدود اور درست ہونی چاہیے۔",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -2580,14 +2598,16 @@
             "label": "对象总数 (n)",
             "helpText": "请输入对象总数 (n)。",
             "placeholder": "对象总数 (n)",
-            "validationMessage": "对象总数 (n) 必须是有限且有效的数值。"
+            "validationMessage": "对象总数 (n) 必须是有限且有效的数值。",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "选取对象数 (r)",
             "helpText": "请输入选取对象数 (r)。",
             "placeholder": "选取对象数 (r)",
-            "validationMessage": "选取对象数 (r) 必须是有限且有效的数值。"
+            "validationMessage": "选取对象数 (r) 必须是有限且有效的数值。",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -2821,14 +2841,16 @@
             "label": "対象の合計数 (n)",
             "helpText": "対象の合計数 (n) を入力してください。",
             "placeholder": "対象の合計数 (n)",
-            "validationMessage": "対象の合計数 (n) は有限の有効な数値である必要があります。"
+            "validationMessage": "対象の合計数 (n) は有限の有効な数値である必要があります。",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "選択する対象数 (r)",
             "helpText": "選択する対象数 (r) を入力してください。",
             "placeholder": "選択する対象数 (r)",
-            "validationMessage": "選択する対象数 (r) は有限の有効な数値である必要があります。"
+            "validationMessage": "選択する対象数 (r) は有限の有効な数値である必要があります。",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -3062,14 +3084,16 @@
             "label": "Общее количество объектов (n)",
             "helpText": "Введите общее количество объектов (n).",
             "placeholder": "Общее количество объектов (n)",
-            "validationMessage": "Общее количество объектов (n) должно быть конечным допустимым числом."
+            "validationMessage": "Общее количество объектов (n) должно быть конечным допустимым числом.",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "Выбранное количество объектов (r)",
             "helpText": "Введите количество выбранных объектов (r).",
             "placeholder": "Выбранное количество объектов (r)",
-            "validationMessage": "Количество выбранных объектов (r) должно быть конечным допустимым числом."
+            "validationMessage": "Количество выбранных объектов (r) должно быть конечным допустимым числом.",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -3303,14 +3327,16 @@
             "label": "कुल वस्तुएँ (n)",
             "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
             "placeholder": "कुल वस्तुएँ (n)",
-            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "चुनी गई वस्तुएँ (r)",
             "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
             "placeholder": "चुनी गई वस्तुएँ (r)",
-            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -3544,14 +3570,16 @@
             "label": "कुल वस्तुएँ (n)",
             "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
             "placeholder": "कुल वस्तुएँ (n)",
-            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "चुनी गई वस्तुएँ (r)",
             "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
             "placeholder": "चुनी गई वस्तुएँ (r)",
-            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -3785,14 +3813,16 @@
             "label": "कुल वस्तुएँ (n)",
             "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
             "placeholder": "कुल वस्तुएँ (n)",
-            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "चुनी गई वस्तुएँ (r)",
             "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
             "placeholder": "चुनी गई वस्तुएँ (r)",
-            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -4026,14 +4056,16 @@
             "label": "कुल वस्तुएँ (n)",
             "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
             "placeholder": "कुल वस्तुएँ (n)",
-            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "चुनी गई वस्तुएँ (r)",
             "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
             "placeholder": "चुनी गई वस्तुएँ (r)",
-            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -4267,14 +4299,16 @@
             "label": "कुल वस्तुएँ (n)",
             "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
             "placeholder": "कुल वस्तुएँ (n)",
-            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "चुनी गई वस्तुएँ (r)",
             "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
             "placeholder": "चुनी गई वस्तुएँ (r)",
-            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -4508,14 +4542,16 @@
             "label": "कुल वस्तुएँ (n)",
             "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
             "placeholder": "कुल वस्तुएँ (n)",
-            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           },
           {
             "key": "r",
             "label": "चुनी गई वस्तुएँ (r)",
             "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
             "placeholder": "चुनी गई वस्तुएँ (r)",
-            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।",
+            "type": "integer"
           }
         ],
         "actions": {
@@ -6499,7 +6535,8 @@
                 "key": "sample",
                 "label": "नमूना"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "x1",
@@ -6818,7 +6855,8 @@
                 "key": "sample",
                 "label": "العينة"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "x1",
@@ -7137,7 +7175,8 @@
                 "key": "sample",
                 "label": "نمونہ"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "x1",
@@ -7456,7 +7495,8 @@
                 "key": "sample",
                 "label": "样本"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "x1",
@@ -7775,7 +7815,8 @@
                 "key": "sample",
                 "label": "標本"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "x1",
@@ -8094,7 +8135,8 @@
                 "key": "sample",
                 "label": "Выборка"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "x1",
@@ -8467,16 +8509,7 @@
               "key": "breakdown-4",
               "label": "स्थिति"
             }
-          ],
-          "chart": {
-            "title": "Z-स्कोर की स्थिति",
-            "series": [
-              {
-                "key": "series",
-                "label": "मानक स्कोर"
-              }
-            ]
-          }
+          ]
         },
         "explanations": {
           "formulaTitle": "गणना का सूत्र",
@@ -8743,16 +8776,7 @@
               "key": "breakdown-4",
               "label": "الموضع"
             }
-          ],
-          "chart": {
-            "title": "موضع الدرجة المعيارية",
-            "series": [
-              {
-                "key": "series",
-                "label": "الدرجة المعيارية"
-              }
-            ]
-          }
+          ]
         },
         "explanations": {
           "formulaTitle": "صيغة الحساب",
@@ -9019,16 +9043,7 @@
               "key": "breakdown-4",
               "label": "مقام"
             }
-          ],
-          "chart": {
-            "title": "زیڈ اسکور کی پوزیشن",
-            "series": [
-              {
-                "key": "series",
-                "label": "معیاری اسکور"
-              }
-            ]
-          }
+          ]
         },
         "explanations": {
           "formulaTitle": "حساب کا فارمولا",
@@ -9295,16 +9310,7 @@
               "key": "breakdown-4",
               "label": "位置"
             }
-          ],
-          "chart": {
-            "title": "Z 分数位置",
-            "series": [
-              {
-                "key": "series",
-                "label": "标准分数"
-              }
-            ]
-          }
+          ]
         },
         "explanations": {
           "formulaTitle": "计算公式",
@@ -9571,16 +9577,7 @@
               "key": "breakdown-4",
               "label": "位置"
             }
-          ],
-          "chart": {
-            "title": "Zスコアの位置",
-            "series": [
-              {
-                "key": "series",
-                "label": "標準スコア"
-              }
-            ]
-          }
+          ]
         },
         "explanations": {
           "formulaTitle": "計算式",
@@ -9847,16 +9844,7 @@
               "key": "breakdown-4",
               "label": "Положение"
             }
-          ],
-          "chart": {
-            "title": "Положение Z-оценки",
-            "series": [
-              {
-                "key": "series",
-                "label": "Стандартная оценка"
-              }
-            ]
-          }
+          ]
         },
         "explanations": {
           "formulaTitle": "Формула расчёта",
@@ -10073,7 +10061,8 @@
                 "key": "neither",
                 "label": "कोई नहीं"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -10383,7 +10372,8 @@
                 "key": "neither",
                 "label": "لا أحد"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -10693,7 +10683,8 @@
                 "key": "neither",
                 "label": "کوئی نہیں"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -11003,7 +10994,8 @@
                 "key": "neither",
                 "label": "两者均不发生"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -11313,7 +11305,8 @@
                 "key": "neither",
                 "label": "どちらも発生しない"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
@@ -11623,7 +11616,8 @@
                 "key": "neither",
                 "label": "Ни одно"
               }
-            ]
+            ],
+            "type": "select"
           },
           {
             "key": "a",
