@@ -1,0 +1,1840 @@
+{
+  "schemaVersion": 1,
+  "kind": "non-runtime-localization-drafts",
+  "batch": "L4-81-90",
+  "sourceCommit": "bd8cdbf48874676400bf5060f23d242875e0d4b0",
+  "supportedLocales": [
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "completion": {
+    "expectedRecords": 60,
+    "completedRecords": 6,
+    "remainingRecords": 54,
+    "scope": "partial draft; continue #82-90 before acceptance"
+  },
+  "records": [
+    {
+      "toolId": "series-sum",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "श्रेणी योग कैलकुलेटर",
+          "description": "अंकगणितीय या गुणोत्तर श्रेणी के पहले n पदों का योग निकालें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "श्रेणी का प्रकार",
+            "helpText": "श्रेणी का प्रकार चुनें।",
+            "placeholder": "श्रेणी का प्रकार",
+            "validationMessage": "श्रेणी का मान्य प्रकार चुनें।",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "अंकगणितीय"
+              },
+              {
+                "key": "geometric",
+                "label": "गुणोत्तर"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "प्रथम पद",
+            "helpText": "प्रथम पद दर्ज करें।",
+            "placeholder": "प्रथम पद",
+            "validationMessage": "प्रथम पद सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "r",
+            "label": "सामान्य अंतर / अनुपात",
+            "helpText": "सामान्य अंतर / अनुपात दर्ज करें।",
+            "placeholder": "सामान्य अंतर / अनुपात",
+            "validationMessage": "सामान्य अंतर / अनुपात सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "n",
+            "label": "पदों की संख्या",
+            "helpText": "पदों की संख्या दर्ज करें।",
+            "placeholder": "पदों की संख्या",
+            "validationMessage": "पदों की संख्या सीमित और मान्य होनी चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "श्रेणी का योग",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "अंतिम पद"
+            },
+            {
+              "key": "metric-2",
+              "label": "पदों की संख्या"
+            },
+            {
+              "key": "metric-3",
+              "label": "श्रेणी का प्रकार"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "अंतिम पद"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "पदों की संख्या"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "श्रेणी का प्रकार"
+            }
+          ],
+          "chart": {
+            "title": "संचयी श्रेणी योग",
+            "series": [
+              {
+                "key": "series",
+                "label": "गणना किए गए मान"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "अंकगणितीय: Sₙ = n[2a₁+(n−1)d]/2; गुणोत्तर: Sₙ = a₁(1−rⁿ)/(1−r)",
+          "steps": [
+            "अंकगणितीय या गुणोत्तर श्रेणी का प्रकार चुनें।",
+            "जाँचें कि प्रथम पद और अंतर/अनुपात सीमित संख्याएँ हैं।",
+            "पदों की संख्या 1 से 100,000 तक की पूर्ण संख्या होनी चाहिए।",
+            "सीमित योग का सूत्र लागू करें; r = 1 होने पर Sₙ = n·a₁ का उपयोग करें और योग तथा अंतिम पद की वैधता जाँचें।"
+          ],
+          "assumptions": [
+            "श्रेणी सीमित है और या तो उसका अंतर स्थिर है या अनुपात स्थिर है।",
+            "प्रथम पद और सामान्य अंतर या अनुपात सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "चार्ट पूर्वावलोकन पहले 30 संचयी योगों तक सीमित है।",
+            "गणना आपके ब्राउज़र में स्थानीय रूप से की जाती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "पदों की संख्या 1 से 100000 तक पूर्णांक होनी चाहिए।",
+            "योग और अंतिम पद सीमित संख्याएँ होने चाहिए।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "सभी संख्यात्मक इनपुट सीमित होने चाहिए।",
+            "recoveryHint": "a, r और n के लिए सीमित संख्यात्मक मान दर्ज करें।"
+          },
+          {
+            "key": "integer",
+            "message": "पूर्ण संख्या दर्ज करें।",
+            "recoveryHint": "पदों की संख्या पूर्ण संख्या में दर्ज करें।"
+          },
+          {
+            "key": "range",
+            "message": "पदों की संख्या 1–100000 के बीच होनी चाहिए।",
+            "recoveryHint": "1 से 100000 तक का मान दर्ज करें।"
+          },
+          {
+            "key": "overflow",
+            "message": "श्रेणी का परिणाम संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे इनपुट चुनें जिनसे योग और अंतिम पद सीमित रहें।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-series-sum-1",
+            "question": "अंकगणितीय श्रेणी का सूत्र क्या है?",
+            "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2."
+          },
+          {
+            "key": "faq-series-sum-2",
+            "question": "जब गुणोत्तर अनुपात 1 होता है, तब क्या होता है?",
+            "answer": "हर पद प्रथम पद के बराबर होता है, इसलिए योग प्रथम पद का n गुना होता है।"
+          }
+        ],
+        "guide": {
+          "title": "श्रेणी योग कैलकुलेटर मार्गदर्शिका",
+          "introduction": "अंकगणितीय या गुणोत्तर श्रेणी के पहले n पदों का योग निकालें।",
+          "steps": [
+            {
+              "key": "series-sum-guide-step-1",
+              "title": "चरण 1",
+              "body": "अंकगणितीय या गुणोत्तर श्रेणी का प्रकार चुनें।"
+            },
+            {
+              "key": "series-sum-guide-step-2",
+              "title": "चरण 2",
+              "body": "जाँचें कि प्रथम पद और अंतर/अनुपात सीमित संख्याएँ हैं।"
+            },
+            {
+              "key": "series-sum-guide-step-3",
+              "title": "चरण 3",
+              "body": "पदों की संख्या 1 से 100,000 तक की पूर्ण संख्या होनी चाहिए।"
+            },
+            {
+              "key": "series-sum-guide-step-4",
+              "title": "चरण 4",
+              "body": "सीमित योग का सूत्र लागू करें; r = 1 होने पर Sₙ = n·a₁ का उपयोग करें और योग तथा अंतिम पद की वैधता जाँचें।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "series-sum-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "अंकगणितीय: Sₙ = n[2a₁+(n−1)d]/2; गुणोत्तर: Sₙ = a₁(1−rⁿ)/(1−r)"
+            },
+            {
+              "key": "series-sum-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "प्रकार अंकगणितीय या गुणोत्तर होना चाहिए; a और r सीमित हों; n, 1 से 100000 तक सुरक्षित पूर्णांक हो; योग और अंतिम पद सीमित हों।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "श्रेणी योग कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "अंकगणितीय या गुणोत्तर श्रेणी के पहले n पदों का योग निकालें।",
+          "h1": "श्रेणी योग कैलकुलेटर",
+          "introduction": "अंकगणितीय या गुणोत्तर श्रेणी के पहले n पदों का योग निकालें।",
+          "faq": [
+            {
+              "key": "faq-series-sum-1",
+              "question": "अंकगणितीय श्रेणी का सूत्र क्या है?",
+              "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2."
+            },
+            {
+              "key": "faq-series-sum-2",
+              "question": "जब गुणोत्तर अनुपात 1 होता है, तब क्या होता है?",
+              "answer": "हर पद प्रथम पद के बराबर होता है, इसलिए योग प्रथम पद का n गुना होता है।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "श्रेणी योग कैलकुलेटर",
+          "formLabel": "श्रेणी योग कैलकुलेटर का गणना फ़ॉर्म",
+          "resultAnnouncement": "श्रेणी योग कैलकुलेटर का परिणाम",
+          "chartLabel": "श्रेणी योग परिणाम का दृश्यांकन",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "श्रेणी का प्रकार"
+            },
+            {
+              "key": "a",
+              "label": "प्रथम पद"
+            },
+            {
+              "key": "r",
+              "label": "सामान्य अंतर / अनुपात"
+            },
+            {
+              "key": "n",
+              "label": "पदों की संख्या"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; sum and last term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-series-sum-1",
+          "faq-series-sum-2"
+        ],
+        "guideStepKeys": [
+          "series-sum-guide-step-1",
+          "series-sum-guide-step-2",
+          "series-sum-guide-step-3",
+          "series-sum-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "series-sum-guide-section-1",
+          "series-sum-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "series-sum",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة مجموع المتسلسلات",
+          "description": "احسب مجموع أول n حدًا من متسلسلة حسابية أو هندسية.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الرياضيات المتقدمة ونظرية الأعداد"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "نوع المتسلسلة",
+            "helpText": "اختر نوع المتسلسلة.",
+            "placeholder": "نوع المتسلسلة",
+            "validationMessage": "اختر نوعًا صالحًا للمتسلسلة.",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "حسابية"
+              },
+              {
+                "key": "geometric",
+                "label": "هندسية"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "الحد الأول",
+            "helpText": "أدخل الحد الأول.",
+            "placeholder": "الحد الأول",
+            "validationMessage": "يجب أن يكون الحد الأول عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "r",
+            "label": "الفرق المشترك / النسبة",
+            "helpText": "أدخل الفرق المشترك أو النسبة.",
+            "placeholder": "الفرق المشترك / النسبة",
+            "validationMessage": "يجب أن يكون الفرق المشترك أو النسبة عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "n",
+            "label": "عدد الحدود",
+            "helpText": "أدخل عدد الحدود.",
+            "placeholder": "عدد الحدود",
+            "validationMessage": "يجب أن يكون عدد الحدود عددًا محدودًا وصالحًا."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "مجموع المتسلسلة",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "الحد الأخير"
+            },
+            {
+              "key": "metric-2",
+              "label": "عدد الحدود"
+            },
+            {
+              "key": "metric-3",
+              "label": "نوع المتسلسلة"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "الحد الأخير"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "عدد الحدود"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "نوع المتسلسلة"
+            }
+          ],
+          "chart": {
+            "title": "المجموع التراكمي للمتسلسلة",
+            "series": [
+              {
+                "key": "series",
+                "label": "القيم المحسوبة"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "صيغة الحساب",
+          "formulaDescription": "حسابية: Sₙ = n[2a₁+(n−1)d]/2؛ هندسية: Sₙ = a₁(1−rⁿ)/(1−r)",
+          "steps": [
+            "اختر وضع المتسلسلة الحسابية أو الهندسية.",
+            "تحقق من أن الحد الأول والفرق أو النسبة أعداد محدودة.",
+            "يجب أن يكون عدد الحدود عددًا صحيحًا من 1 إلى 100,000.",
+            "طبّق صيغة المجموع المحدود، واستخدم Sₙ = n·a₁ عندما r = 1، ثم تحقق من المجموع والحد الأخير."
+          ],
+          "assumptions": [
+            "المتسلسلة منتهية، وهي إما حسابية ذات فرق ثابت أو هندسية ذات نسبة ثابتة.",
+            "الحد الأول والفرق المشترك أو النسبة أعداد حقيقية محدودة."
+          ],
+          "notes": [
+            "تقتصر معاينة الرسم البياني على أول 30 مجموعًا تراكميًا.",
+            "يتم الحساب محليًا في متصفحك."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض المعلومات ولا تغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن يكون عدد الحدود عددًا صحيحًا من 1 إلى 100000.",
+            "يجب أن يظل المجموع والحد الأخير عددين محدودين."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون جميع المدخلات الرقمية محدودة.",
+            "recoveryHint": "أدخل قيمًا محدودة للمتغيرات a وr وn."
+          },
+          {
+            "key": "integer",
+            "message": "أدخل عددًا صحيحًا.",
+            "recoveryHint": "أدخل عدد الحدود كعدد صحيح."
+          },
+          {
+            "key": "range",
+            "message": "يجب أن يكون عدد الحدود بين 1 و100000.",
+            "recoveryHint": "أدخل قيمة من 1 إلى 100000."
+          },
+          {
+            "key": "overflow",
+            "message": "تتجاوز نتيجة المتسلسلة النطاق الرقمي.",
+            "recoveryHint": "اختر مدخلات تنتج مجموعًا وحدًا أخيرًا محدودين."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-series-sum-1",
+            "question": "ما صيغة المتسلسلة الحسابية؟",
+            "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2."
+          },
+          {
+            "key": "faq-series-sum-2",
+            "question": "ماذا يحدث عندما تكون النسبة الهندسية 1؟",
+            "answer": "يكون كل حد مساويًا للحد الأول، لذا يساوي المجموع n مضروبًا في الحد الأول."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة مجموع المتسلسلات",
+          "introduction": "احسب مجموع أول n حدًا من متسلسلة حسابية أو هندسية.",
+          "steps": [
+            {
+              "key": "series-sum-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "اختر وضع المتسلسلة الحسابية أو الهندسية."
+            },
+            {
+              "key": "series-sum-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "تحقق من أن الحد الأول والفرق أو النسبة أعداد محدودة."
+            },
+            {
+              "key": "series-sum-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "يجب أن يكون عدد الحدود عددًا صحيحًا من 1 إلى 100,000."
+            },
+            {
+              "key": "series-sum-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "طبّق صيغة المجموع المحدود، واستخدم Sₙ = n·a₁ عندما r = 1، ثم تحقق من المجموع والحد الأخير."
+            }
+          ],
+          "sections": [
+            {
+              "key": "series-sum-guide-section-1",
+              "heading": "صيغة الحساب",
+              "body": "حسابية: Sₙ = n[2a₁+(n−1)d]/2؛ هندسية: Sₙ = a₁(1−rⁿ)/(1−r)"
+            },
+            {
+              "key": "series-sum-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن يكون النوع حسابيًا أو هندسيًا؛ وأن تكون a وr محدودتين؛ وأن يكون n عددًا صحيحًا آمنًا من 1 إلى 100000؛ وأن يكون المجموع والحد الأخير محدودين."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة مجموع المتسلسلات | FinPulse Hub",
+          "metaDescription": "احسب مجموع أول n حدًا من متسلسلة حسابية أو هندسية.",
+          "h1": "حاسبة مجموع المتسلسلات",
+          "introduction": "احسب مجموع أول n حدًا من متسلسلة حسابية أو هندسية.",
+          "faq": [
+            {
+              "key": "faq-series-sum-1",
+              "question": "ما صيغة المتسلسلة الحسابية؟",
+              "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2."
+            },
+            {
+              "key": "faq-series-sum-2",
+              "question": "ماذا يحدث عندما تكون النسبة الهندسية 1؟",
+              "answer": "يكون كل حد مساويًا للحد الأول، لذا يساوي المجموع n مضروبًا في الحد الأول."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة مجموع المتسلسلات",
+          "formLabel": "نموذج حاسبة مجموع المتسلسلات",
+          "resultAnnouncement": "نتيجة حاسبة مجموع المتسلسلات",
+          "chartLabel": "تمثيل نتيجة المتسلسلة بيانيًا",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "نوع المتسلسلة"
+            },
+            {
+              "key": "a",
+              "label": "الحد الأول"
+            },
+            {
+              "key": "r",
+              "label": "الفرق المشترك / النسبة"
+            },
+            {
+              "key": "n",
+              "label": "عدد الحدود"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; sum and last term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-series-sum-1",
+          "faq-series-sum-2"
+        ],
+        "guideStepKeys": [
+          "series-sum-guide-step-1",
+          "series-sum-guide-step-2",
+          "series-sum-guide-step-3",
+          "series-sum-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "series-sum-guide-section-1",
+          "series-sum-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "series-sum",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "سلسلے کے مجموعے کا کیلکولیٹر",
+          "description": "حسابی یا ہندسی سلسلے کے پہلے n ارکان کا مجموعہ معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "اعلیٰ ریاضی اور نظریۂ اعداد"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "سلسلے کی قسم",
+            "helpText": "سلسلے کی قسم منتخب کریں۔",
+            "placeholder": "سلسلے کی قسم",
+            "validationMessage": "سلسلے کی درست قسم منتخب کریں۔",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "حسابی"
+              },
+              {
+                "key": "geometric",
+                "label": "ہندسی"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "پہلا رکن",
+            "helpText": "پہلا رکن درج کریں۔",
+            "placeholder": "پہلا رکن",
+            "validationMessage": "پہلا رکن محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "r",
+            "label": "مشترک فرق / نسبت",
+            "helpText": "مشترک فرق یا نسبت درج کریں۔",
+            "placeholder": "مشترک فرق / نسبت",
+            "validationMessage": "مشترک فرق یا نسبت محدود اور درست ہونی چاہیے۔"
+          },
+          {
+            "key": "n",
+            "label": "ارکان کی تعداد",
+            "helpText": "ارکان کی تعداد درج کریں۔",
+            "placeholder": "ارکان کی تعداد",
+            "validationMessage": "ارکان کی تعداد محدود اور درست ہونی چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "سلسلے کا مجموعہ",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "آخری رکن"
+            },
+            {
+              "key": "metric-2",
+              "label": "ارکان کی تعداد"
+            },
+            {
+              "key": "metric-3",
+              "label": "سلسلے کی قسم"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "آخری رکن"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "ارکان کی تعداد"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "سلسلے کی قسم"
+            }
+          ],
+          "chart": {
+            "title": "سلسلے کا مجموعی جمع",
+            "series": [
+              {
+                "key": "series",
+                "label": "حساب شدہ اقدار"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "حساب کا فارمولا",
+          "formulaDescription": "حسابی: Sₙ = n[2a₁+(n−1)d]/2؛ ہندسی: Sₙ = a₁(1−rⁿ)/(1−r)",
+          "steps": [
+            "حسابی یا ہندسی سلسلے کا طریقہ منتخب کریں۔",
+            "یقینی بنائیں کہ پہلا رکن اور فرق/نسبت محدود اعداد ہیں۔",
+            "ارکان کی تعداد 1 سے 100,000 تک مکمل عدد ہونی چاہیے۔",
+            "محدود مجموعے کا فارمولا استعمال کریں؛ r = 1 ہونے پر Sₙ = n·a₁ لگائیں، پھر مجموعے اور آخری رکن کی تصدیق کریں۔"
+          ],
+          "assumptions": [
+            "یہ محدود سلسلہ ہے، جو یا تو مستقل فرق کے ساتھ حسابی یا مستقل نسبت کے ساتھ ہندسی ہے۔",
+            "پہلا رکن اور مشترک فرق یا نسبت محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "چارٹ کا پیش منظر پہلے 30 مجموعی جوڑ تک محدود ہے۔",
+            "حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلومات کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "ارکان کی تعداد 1 سے 100000 تک صحیح عدد ہونی چاہیے۔",
+            "مجموعہ اور آخری رکن محدود رہنے چاہئیں۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "تمام عددی اندراجات محدود ہونے چاہئیں۔",
+            "recoveryHint": "a، r اور n کے لیے محدود اقدار درج کریں۔"
+          },
+          {
+            "key": "integer",
+            "message": "مکمل عدد درج کریں۔",
+            "recoveryHint": "ارکان کی تعداد مکمل عدد میں درج کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "ارکان کی تعداد 1–100000 کے درمیان ہونی چاہیے۔",
+            "recoveryHint": "1 سے 100000 تک درج کریں۔"
+          },
+          {
+            "key": "overflow",
+            "message": "سلسلے کا نتیجہ عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسے اندراجات منتخب کریں جن سے مجموعہ اور آخری رکن محدود رہیں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-series-sum-1",
+            "question": "حسابی سلسلے کا فارمولا کیا ہے؟",
+            "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2."
+          },
+          {
+            "key": "faq-series-sum-2",
+            "question": "جب ہندسی نسبت 1 ہو تو کیا ہوتا ہے؟",
+            "answer": "ہر رکن پہلے رکن کے برابر ہوتا ہے، اس لیے مجموعہ پہلے رکن کا n گنا ہوتا ہے۔"
+          }
+        ],
+        "guide": {
+          "title": "سلسلے کے مجموعے کے کیلکولیٹر کی رہنمائی",
+          "introduction": "حسابی یا ہندسی سلسلے کے پہلے n ارکان کا مجموعہ معلوم کریں۔",
+          "steps": [
+            {
+              "key": "series-sum-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "حسابی یا ہندسی سلسلے کا طریقہ منتخب کریں۔"
+            },
+            {
+              "key": "series-sum-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "یقینی بنائیں کہ پہلا رکن اور فرق/نسبت محدود اعداد ہیں۔"
+            },
+            {
+              "key": "series-sum-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "ارکان کی تعداد 1 سے 100,000 تک مکمل عدد ہونی چاہیے۔"
+            },
+            {
+              "key": "series-sum-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "محدود مجموعے کا فارمولا استعمال کریں؛ r = 1 ہونے پر Sₙ = n·a₁ لگائیں، پھر مجموعے اور آخری رکن کی تصدیق کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "series-sum-guide-section-1",
+              "heading": "حساب کا فارمولا",
+              "body": "حسابی: Sₙ = n[2a₁+(n−1)d]/2؛ ہندسی: Sₙ = a₁(1−rⁿ)/(1−r)"
+            },
+            {
+              "key": "series-sum-guide-section-2",
+              "heading": "پابندیاں اور حدود",
+              "body": "قسم حسابی یا ہندسی ہونی چاہیے؛ a اور r محدود ہوں؛ n، 1 سے 100000 تک محفوظ صحیح عدد ہو؛ مجموعہ اور آخری رکن محدود ہوں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "سلسلے کے مجموعے کا کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "حسابی یا ہندسی سلسلے کے پہلے n ارکان کا مجموعہ معلوم کریں۔",
+          "h1": "سلسلے کے مجموعے کا کیلکولیٹر",
+          "introduction": "حسابی یا ہندسی سلسلے کے پہلے n ارکان کا مجموعہ معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-series-sum-1",
+              "question": "حسابی سلسلے کا فارمولا کیا ہے؟",
+              "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2."
+            },
+            {
+              "key": "faq-series-sum-2",
+              "question": "جب ہندسی نسبت 1 ہو تو کیا ہوتا ہے؟",
+              "answer": "ہر رکن پہلے رکن کے برابر ہوتا ہے، اس لیے مجموعہ پہلے رکن کا n گنا ہوتا ہے۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "سلسلے کے مجموعے کا کیلکولیٹر",
+          "formLabel": "سلسلے کے مجموعے کے کیلکولیٹر کا فارم",
+          "resultAnnouncement": "سلسلے کے مجموعے کے کیلکولیٹر کا نتیجہ",
+          "chartLabel": "سلسلے کے نتیجے کی بصری نمائندگی",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "سلسلے کی قسم"
+            },
+            {
+              "key": "a",
+              "label": "پہلا رکن"
+            },
+            {
+              "key": "r",
+              "label": "مشترک فرق / نسبت"
+            },
+            {
+              "key": "n",
+              "label": "ارکان کی تعداد"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; sum and last term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-series-sum-1",
+          "faq-series-sum-2"
+        ],
+        "guideStepKeys": [
+          "series-sum-guide-step-1",
+          "series-sum-guide-step-2",
+          "series-sum-guide-step-3",
+          "series-sum-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "series-sum-guide-section-1",
+          "series-sum-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "series-sum",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "级数求和计算器",
+          "description": "计算等差数列或等比数列前 n 项的和。",
+          "category": "数学与统计",
+          "subcategory": "高等数学与数论"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "数列类型",
+            "helpText": "请选择数列类型。",
+            "placeholder": "数列类型",
+            "validationMessage": "请选择有效的数列类型。",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "等差数列"
+              },
+              {
+                "key": "geometric",
+                "label": "等比数列"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "首项",
+            "helpText": "请输入首项。",
+            "placeholder": "首项",
+            "validationMessage": "首项必须是有限且有效的数值。"
+          },
+          {
+            "key": "r",
+            "label": "公差 / 公比",
+            "helpText": "请输入公差或公比。",
+            "placeholder": "公差 / 公比",
+            "validationMessage": "公差或公比必须是有限且有效的数值。"
+          },
+          {
+            "key": "n",
+            "label": "项数",
+            "helpText": "请输入项数。",
+            "placeholder": "项数",
+            "validationMessage": "项数必须是有限且有效的数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "数列求和",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "末项"
+            },
+            {
+              "key": "metric-2",
+              "label": "项数"
+            },
+            {
+              "key": "metric-3",
+              "label": "数列类型"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "末项"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "项数"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "数列类型"
+            }
+          ],
+          "chart": {
+            "title": "数列累计和",
+            "series": [
+              {
+                "key": "series",
+                "label": "计算值"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "计算公式",
+          "formulaDescription": "等差：Sₙ = n[2a₁+(n−1)d]/2；等比：Sₙ = a₁(1−rⁿ)/(1−r)",
+          "steps": [
+            "选择等差数列或等比数列模式。",
+            "检查首项和公差/公比是否为有限数值。",
+            "项数必须是 1 至 100,000 之间的整数。",
+            "使用有限项求和公式；当 r = 1 时使用 Sₙ = n·a₁，并验证总和与末项。"
+          ],
+          "assumptions": [
+            "该数列为有限数列，且为公差恒定的等差数列或公比恒定的等比数列。",
+            "首项及公差或公比均为有限实数。"
+          ],
+          "notes": [
+            "图表预览最多显示前 30 个累计和。",
+            "所有计算均在浏览器本地完成。"
+          ],
+          "disclaimers": [
+            "本计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "项数必须是 1 至 100000 之间的整数。",
+            "总和与末项必须保持为有限数值。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "所有数值输入都必须是有限数值。",
+            "recoveryHint": "请输入有限的 a、r 和 n。"
+          },
+          {
+            "key": "integer",
+            "message": "请输入整数。",
+            "recoveryHint": "项数请输入整数。"
+          },
+          {
+            "key": "range",
+            "message": "项数必须在 1–100000 之间。",
+            "recoveryHint": "请输入 1 至 100000 之间的数值。"
+          },
+          {
+            "key": "overflow",
+            "message": "数列结果超出数值范围。",
+            "recoveryHint": "请选择能产生有限总和与末项的输入值。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-series-sum-1",
+            "question": "等差数列的求和公式是什么？",
+            "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2。"
+          },
+          {
+            "key": "faq-series-sum-2",
+            "question": "当等比数列的公比为 1 时会怎样？",
+            "answer": "每一项都等于首项，因此总和为首项的 n 倍。"
+          }
+        ],
+        "guide": {
+          "title": "级数求和计算器指南",
+          "introduction": "计算等差数列或等比数列前 n 项的和。",
+          "steps": [
+            {
+              "key": "series-sum-guide-step-1",
+              "title": "步骤 1",
+              "body": "选择等差数列或等比数列模式。"
+            },
+            {
+              "key": "series-sum-guide-step-2",
+              "title": "步骤 2",
+              "body": "检查首项和公差/公比是否为有限数值。"
+            },
+            {
+              "key": "series-sum-guide-step-3",
+              "title": "步骤 3",
+              "body": "项数必须是 1 至 100,000 之间的整数。"
+            },
+            {
+              "key": "series-sum-guide-step-4",
+              "title": "步骤 4",
+              "body": "使用有限项求和公式；当 r = 1 时使用 Sₙ = n·a₁，并验证总和与末项。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "series-sum-guide-section-1",
+              "heading": "计算公式",
+              "body": "等差：Sₙ = n[2a₁+(n−1)d]/2；等比：Sₙ = a₁(1−rⁿ)/(1−r)"
+            },
+            {
+              "key": "series-sum-guide-section-2",
+              "heading": "约束与限制",
+              "body": "类型必须为等差或等比；a 和 r 必须为有限值；n 必须是 1 至 100000 的安全整数；总和及末项必须为有限值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "级数求和计算器 | FinPulse Hub",
+          "metaDescription": "计算等差数列或等比数列前 n 项的和。",
+          "h1": "级数求和计算器",
+          "introduction": "计算等差数列或等比数列前 n 项的和。",
+          "faq": [
+            {
+              "key": "faq-series-sum-1",
+              "question": "等差数列的求和公式是什么？",
+              "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2。"
+            },
+            {
+              "key": "faq-series-sum-2",
+              "question": "当等比数列的公比为 1 时会怎样？",
+              "answer": "每一项都等于首项，因此总和为首项的 n 倍。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "级数求和计算器",
+          "formLabel": "级数求和计算器表单",
+          "resultAnnouncement": "级数求和计算结果",
+          "chartLabel": "数列结果可视化",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "数列类型"
+            },
+            {
+              "key": "a",
+              "label": "首项"
+            },
+            {
+              "key": "r",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "n",
+              "label": "项数"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; sum and last term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-series-sum-1",
+          "faq-series-sum-2"
+        ],
+        "guideStepKeys": [
+          "series-sum-guide-step-1",
+          "series-sum-guide-step-2",
+          "series-sum-guide-step-3",
+          "series-sum-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "series-sum-guide-section-1",
+          "series-sum-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "series-sum",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "数列の和計算機",
+          "description": "等差数列または等比数列の最初の n 項の和を計算します。",
+          "category": "数学・統計",
+          "subcategory": "高度な数学と数論"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "数列の種類",
+            "helpText": "数列の種類を選択してください。",
+            "placeholder": "数列の種類",
+            "validationMessage": "有効な数列の種類を選択してください。",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "等差数列"
+              },
+              {
+                "key": "geometric",
+                "label": "等比数列"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "初項",
+            "helpText": "初項を入力してください。",
+            "placeholder": "初項",
+            "validationMessage": "初項は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "r",
+            "label": "公差 / 公比",
+            "helpText": "公差または公比を入力してください。",
+            "placeholder": "公差 / 公比",
+            "validationMessage": "公差または公比は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "n",
+            "label": "項数",
+            "helpText": "項数を入力してください。",
+            "placeholder": "項数",
+            "validationMessage": "項数は有限の有効な数値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "数列の和",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "末項"
+            },
+            {
+              "key": "metric-2",
+              "label": "項数"
+            },
+            {
+              "key": "metric-3",
+              "label": "数列の種類"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "末項"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "項数"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "数列の種類"
+            }
+          ],
+          "chart": {
+            "title": "数列の累積和",
+            "series": [
+              {
+                "key": "series",
+                "label": "計算値"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "計算式",
+          "formulaDescription": "等差：Sₙ = n[2a₁+(n−1)d]/2；等比：Sₙ = a₁(1−rⁿ)/(1−r)",
+          "steps": [
+            "等差数列または等比数列のモードを選択してください。",
+            "初項と公差/公比が有限値であることを確認してください。",
+            "項数は 1 から 100,000 までの整数である必要があります。",
+            "有限和の公式を適用します。r = 1 の場合は Sₙ = n·a₁ を使用し、和と末項が有効であることを確認します。"
+          ],
+          "assumptions": [
+            "この数列は有限であり、公差が一定の等差数列または公比が一定の等比数列です。",
+            "初項と公差または公比は有限の実数です。"
+          ],
+          "notes": [
+            "グラフのプレビューは最初の 30 個の累積和に制限されます。",
+            "計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門家の助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "項数は 1 から 100000 までの整数である必要があります。",
+            "和と末項は有限値でなければなりません。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "すべての数値入力は有限値である必要があります。",
+            "recoveryHint": "a、r、n に有限値を入力してください。"
+          },
+          {
+            "key": "integer",
+            "message": "整数を入力してください。",
+            "recoveryHint": "項数には整数を使用してください。"
+          },
+          {
+            "key": "range",
+            "message": "項数は 1～100000 である必要があります。",
+            "recoveryHint": "1 から 100000 までの値を入力してください。"
+          },
+          {
+            "key": "overflow",
+            "message": "数列の結果が数値の範囲を超えています。",
+            "recoveryHint": "和と末項が有限になる入力値を選択してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-series-sum-1",
+            "question": "等差数列の和の公式は何ですか？",
+            "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2。"
+          },
+          {
+            "key": "faq-series-sum-2",
+            "question": "等比数列の公比が 1 の場合はどうなりますか？",
+            "answer": "すべての項が初項と等しくなるため、和は初項の n 倍になります。"
+          }
+        ],
+        "guide": {
+          "title": "数列の和計算機ガイド",
+          "introduction": "等差数列または等比数列の最初の n 項の和を計算します。",
+          "steps": [
+            {
+              "key": "series-sum-guide-step-1",
+              "title": "ステップ 1",
+              "body": "等差数列または等比数列のモードを選択してください。"
+            },
+            {
+              "key": "series-sum-guide-step-2",
+              "title": "ステップ 2",
+              "body": "初項と公差/公比が有限値であることを確認してください。"
+            },
+            {
+              "key": "series-sum-guide-step-3",
+              "title": "ステップ 3",
+              "body": "項数は 1 から 100,000 までの整数である必要があります。"
+            },
+            {
+              "key": "series-sum-guide-step-4",
+              "title": "ステップ 4",
+              "body": "有限和の公式を適用します。r = 1 の場合は Sₙ = n·a₁ を使用し、和と末項が有効であることを確認します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "series-sum-guide-section-1",
+              "heading": "計算式",
+              "body": "等差：Sₙ = n[2a₁+(n−1)d]/2；等比：Sₙ = a₁(1−rⁿ)/(1−r)"
+            },
+            {
+              "key": "series-sum-guide-section-2",
+              "heading": "制約と制限",
+              "body": "種類は等差または等比である必要があります。a と r は有限値、n は 1～100000 の安全な整数であり、和と末項も有限値である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "数列の和計算機 | FinPulse Hub",
+          "metaDescription": "等差数列または等比数列の最初の n 項の和を計算します。",
+          "h1": "数列の和計算機",
+          "introduction": "等差数列または等比数列の最初の n 項の和を計算します。",
+          "faq": [
+            {
+              "key": "faq-series-sum-1",
+              "question": "等差数列の和の公式は何ですか？",
+              "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2。"
+            },
+            {
+              "key": "faq-series-sum-2",
+              "question": "等比数列の公比が 1 の場合はどうなりますか？",
+              "answer": "すべての項が初項と等しくなるため、和は初項の n 倍になります。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "数列の和計算機",
+          "formLabel": "数列の和計算機の入力フォーム",
+          "resultAnnouncement": "数列の和計算機の計算結果",
+          "chartLabel": "数列の結果の可視化",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "数列の種類"
+            },
+            {
+              "key": "a",
+              "label": "初項"
+            },
+            {
+              "key": "r",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "n",
+              "label": "項数"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; sum and last term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-series-sum-1",
+          "faq-series-sum-2"
+        ],
+        "guideStepKeys": [
+          "series-sum-guide-step-1",
+          "series-sum-guide-step-2",
+          "series-sum-guide-step-3",
+          "series-sum-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "series-sum-guide-section-1",
+          "series-sum-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "series-sum",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор суммы ряда",
+          "description": "Вычислите сумму первых n членов арифметической или геометрической прогрессии.",
+          "category": "Математика и статистика",
+          "subcategory": "Продвинутая математика и теория чисел"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "Тип ряда",
+            "helpText": "Выберите тип ряда.",
+            "placeholder": "Тип ряда",
+            "validationMessage": "Выберите допустимый тип ряда.",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "Арифметическая"
+              },
+              {
+                "key": "geometric",
+                "label": "Геометрическая"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "Первый член",
+            "helpText": "Введите первый член.",
+            "placeholder": "Первый член",
+            "validationMessage": "Первый член должен быть конечным допустимым числом."
+          },
+          {
+            "key": "r",
+            "label": "Разность / знаменатель прогрессии",
+            "helpText": "Введите разность или знаменатель прогрессии.",
+            "placeholder": "Разность / знаменатель прогрессии",
+            "validationMessage": "Разность или знаменатель прогрессии должны быть конечными допустимыми числами."
+          },
+          {
+            "key": "n",
+            "label": "Количество членов",
+            "helpText": "Введите количество членов.",
+            "placeholder": "Количество членов",
+            "validationMessage": "Количество членов должно быть конечным допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Рассчитать",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "РЕЗУЛЬТАТ",
+          "summary": "СУММА РЯДА",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Последний член"
+            },
+            {
+              "key": "metric-2",
+              "label": "Количество членов"
+            },
+            {
+              "key": "metric-3",
+              "label": "Тип ряда"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Последний член"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Количество членов"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Тип ряда"
+            }
+          ],
+          "chart": {
+            "title": "Накопленная сумма ряда",
+            "series": [
+              {
+                "key": "series",
+                "label": "Вычисленные значения"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула вычисления",
+          "formulaDescription": "Арифметическая: Sₙ = n[2a₁+(n−1)d]/2; геометрическая: Sₙ = a₁(1−rⁿ)/(1−r)",
+          "steps": [
+            "Выберите режим арифметической или геометрической прогрессии.",
+            "Убедитесь, что первый член и разность/знаменатель являются конечными числами.",
+            "Количество членов должно быть целым числом от 1 до 100 000.",
+            "Примените формулу конечной суммы; при r = 1 используйте Sₙ = n·a₁ и проверьте сумму и последний член."
+          ],
+          "assumptions": [
+            "Ряд конечен и является арифметической прогрессией с постоянной разностью либо геометрической прогрессией с постоянным знаменателем.",
+            "Первый член, разность или знаменатель — конечные действительные числа."
+          ],
+          "notes": [
+            "Предварительный просмотр графика ограничен первыми 30 накопленными суммами.",
+            "Вычисления выполняются локально в браузере."
+          ],
+          "disclaimers": [
+            "Калькулятор предназначен для справки и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Количество членов должно быть целым числом от 1 до 100000.",
+            "Сумма и последний член должны оставаться конечными числами."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Все числовые входные данные должны быть конечными.",
+            "recoveryHint": "Введите конечные значения a, r и n."
+          },
+          {
+            "key": "integer",
+            "message": "Введите целое число.",
+            "recoveryHint": "Укажите целое количество членов."
+          },
+          {
+            "key": "range",
+            "message": "Количество членов должно быть от 1 до 100000.",
+            "recoveryHint": "Введите число от 1 до 100000."
+          },
+          {
+            "key": "overflow",
+            "message": "Результат ряда выходит за числовой диапазон.",
+            "recoveryHint": "Выберите значения, при которых сумма и последний член остаются конечными."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-series-sum-1",
+            "question": "Какова формула суммы арифметической прогрессии?",
+            "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2."
+          },
+          {
+            "key": "faq-series-sum-2",
+            "question": "Что происходит, когда знаменатель геометрической прогрессии равен 1?",
+            "answer": "Каждый член равен первому, поэтому сумма равна первому члену, умноженному на n."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору суммы ряда",
+          "introduction": "Вычислите сумму первых n членов арифметической или геометрической прогрессии.",
+          "steps": [
+            {
+              "key": "series-sum-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Выберите режим арифметической или геометрической прогрессии."
+            },
+            {
+              "key": "series-sum-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Убедитесь, что первый член и разность/знаменатель являются конечными числами."
+            },
+            {
+              "key": "series-sum-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Количество членов должно быть целым числом от 1 до 100 000."
+            },
+            {
+              "key": "series-sum-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Примените формулу конечной суммы; при r = 1 используйте Sₙ = n·a₁ и проверьте сумму и последний член."
+            }
+          ],
+          "sections": [
+            {
+              "key": "series-sum-guide-section-1",
+              "heading": "Формула вычисления",
+              "body": "Арифметическая: Sₙ = n[2a₁+(n−1)d]/2; геометрическая: Sₙ = a₁(1−rⁿ)/(1−r)"
+            },
+            {
+              "key": "series-sum-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "Тип должен быть арифметическим или геометрическим; a и r должны быть конечными; n — безопасным целым числом от 1 до 100000; сумма и последний член должны быть конечными."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор суммы ряда | FinPulse Hub",
+          "metaDescription": "Вычислите сумму первых n членов арифметической или геометрической прогрессии.",
+          "h1": "Калькулятор суммы ряда",
+          "introduction": "Вычислите сумму первых n членов арифметической или геометрической прогрессии.",
+          "faq": [
+            {
+              "key": "faq-series-sum-1",
+              "question": "Какова формула суммы арифметической прогрессии?",
+              "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2."
+            },
+            {
+              "key": "faq-series-sum-2",
+              "question": "Что происходит, когда знаменатель геометрической прогрессии равен 1?",
+              "answer": "Каждый член равен первому, поэтому сумма равна первому члену, умноженному на n."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор суммы ряда",
+          "formLabel": "Форма калькулятора суммы ряда",
+          "resultAnnouncement": "Результат расчёта суммы ряда",
+          "chartLabel": "Визуализация результата ряда",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "Тип ряда"
+            },
+            {
+              "key": "a",
+              "label": "Первый член"
+            },
+            {
+              "key": "r",
+              "label": "Разность / знаменатель прогрессии"
+            },
+            {
+              "key": "n",
+              "label": "Количество членов"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; sum and last term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-series-sum-1",
+          "faq-series-sum-2"
+        ],
+        "guideStepKeys": [
+          "series-sum-guide-step-1",
+          "series-sum-guide-step-2",
+          "series-sum-guide-step-3",
+          "series-sum-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "series-sum-guide-section-1",
+          "series-sum-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    }
+  ]
+}
