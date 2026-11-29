@@ -86,7 +86,9 @@ for (const sourceRecord of registry.records) {
         assert.ok(fields.results.chart.series.every(item => item.label?.trim()), "chart series labels");
       }
       assert.ok(fields.explanations.formulaTitle?.trim(), "formula title");
-      assert.equal(fields.explanations.formulaDescription, source.explanations.formula, "exact formula");
+      assert.ok(fields.explanations.formulaDescription?.trim(), "localized formula explanation");
+      assert.equal(record.sourceIntegrity.formula, source.explanations.formula, "exact source formula retained in integrity metadata");
+      assert.deepEqual(record.sourceIntegrity.numericConstraints, source.numericConstraints, "exact source numeric constraints retained");
       for (const group of ["steps","assumptions","notes","disclaimers","limitations"]) {
         assert.equal(fields.explanations[group].length, source.explanations[group].length, "explanation count " + group);
         assert.ok(fields.explanations[group].every(value => typeof value === "string" && value.trim()), "explanation text " + group);
