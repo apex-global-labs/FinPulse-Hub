@@ -1,0 +1,82 @@
+# Project Upgrade State — Localization Batch #71–80
+
+**Audit date:** 2026-11-29  
+**Repository:** https://github.com/apex-global-labs/FinPulse-Hub  
+**Candidate branch:** `feat/seven-language-translation-engine-phase-1`  
+**Pull request:** [#73](https://github.com/apex-global-labs/FinPulse-Hub/pull/73)  
+**Audited branch head:** `d26b84b7db7c0db2ec3d0853081bafe343eae781`
+
+## Release policy
+
+- Draft-only candidate work.
+- Do not merge PR #73, activate translations, or deploy to GitHub Pages.
+- English remains the active fallback.
+- Translation records must remain `draft` until linguistic/native-speaker and subject-domain review are complete.
+- Preserve source formulas, calculation logic, numeric constraints, stable IDs/keys, option values, and interpolation tokens exactly.
+
+## Scope and verified baseline
+
+Target tools #71–80 (10 tools):
+
+| # | Tool ID | English source record |
+|---:|---|---|
+| 71 | `linear-equation` | Complete |
+| 72 | `quadratic-equation` | Complete |
+| 73 | `simultaneous-equations` | Complete |
+| 74 | `polynomial-calculator` | Complete |
+| 75 | `logarithm` | Complete |
+| 76 | `matrix-operations` | Complete |
+| 77 | `matrix-determinant` | Complete |
+| 78 | `matrix-inverse` | Complete |
+| 79 | `complex-number` | Complete |
+| 80 | `sequence-calculator` | Complete |
+
+Target locales: `hi`, `ar`, `ur`, `zh-CN`, `ja`, `ru` (60 locale records).
+
+Source integrity inspection on the audited head found all 10/10 target English records populated with metadata, inputs, results, explanations/formula, FAQs, SEO, errors, accessibility labels, guide content, and numeric constraints. Input/control keys and repeated FAQ/guide/result keys were present and unique in the inspected source records.
+
+## Translation progress — NOT COMPLETE
+
+- Existing draft file: `translations/drafts/tool-content-l3-78-80.json`.
+- Existing records: 18 partial records, covering #78–80 × six locales.
+- Those 18 records contain metadata and source-integrity metadata, but are **not full field translations**.
+- Tools #71–77 currently have no draft records for these six locales.
+- Full field translation coverage: **0/60 complete records** at this audit point.
+- Remaining full field translations: **60/60**. The existing 18 partial records must be upgraded, not counted as complete.
+- No locale activation or approval was observed.
+
+## Automated validation evidence on the audited head
+
+The following runs are tied to exact candidate head `d26b84b7db7c0db2ec3d0853081bafe343eae781`:
+
+- [Finance Calculator CI #46225761876](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46225761876): completed successfully. Job log reports `npm run check` passed; Node tests 466 passed / 0 failed; API test 1 passed / 0 failed; Browser tests 61 passed / 0 failed; full functional audit 440/440 executions passed (220 desktop + 220 mobile), with zero runtime errors.
+- The same CI log reports the pre-existing locale/accessibility suites passed 70 axe WCAG audits for earlier batches. These are **not** evidence of #71–80 translated-route accessibility.
+- [Candidate Lighthouse/CLS #46225761905](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46225761905): completed successfully.
+- [Math Batch 71–77 Mobile Lighthouse #46225761871](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46225761871): completed successfully. The preceding project audit records seven routes below 1.9 s LCP, with CLS within the configured budget.
+
+## Remaining acceptance gates
+
+1. Complete all source-backed translatable fields for #71–80 × six locales (60/60 records). Include metadata, inputs/options, results, explanation headings/steps/assumptions/notes/disclaimers/limitations, errors and recovery hints, FAQs, guide, SEO and accessibility labels.
+2. Upgrade the 18 existing partial records for #78–80; do not duplicate their tool/locale keys.
+3. Add/extend automated checks for every record: required field completeness, stable key parity, placeholder/token parity, exact formula/source-integrity preservation, numeric constraints, enum values, and no changes to calculation/source data.
+4. Add browser coverage for all 10 target tools across all seven locales at desktop and mobile widths. Check rendering, persistence, locale fallback, and calculation invariance.
+5. Verify Arabic and Urdu RTL; Hindi, Simplified Chinese, Japanese, Russian and English LTR. Check formulas, numeric inputs, signs, and Latin identifiers remain readable/isolation-safe.
+6. Run accessibility checks for each target tool/locale combination, including accessible control names, result announcements, document language/direction, and WCAG 2.1 A/AA axe checks.
+7. Run calculation/source-parity regression for the 10 tools with representative edge cases; verify locale switching never changes numeric output.
+8. Update this tracker and PR #73 with exact commit/run evidence. Keep all records Draft and do not merge/deploy.
+
+## Gate status
+
+| Gate | Status |
+|---|---|
+| English source completeness #71–80 | PASS (10/10) |
+| Existing partial record inventory | PASS (18 found; 0 duplicates in inspected file) |
+| Full six-locale translation records | NOT STARTED (0/60 complete) |
+| Placeholder / formula / numeric integrity for new translations | PENDING |
+| Seven-locale desktop/mobile browser regression | PENDING |
+| RTL/LTR regression for #71–80 translations | PENDING |
+| #71–80 accessibility regression | PENDING |
+| #71–80 locale calculation regression | PENDING |
+| PR #73 audit update | PENDING |
+
+**Release decision:** HOLD. PR #73 remains Draft/open/unmerged. No translation activation, production merge, or deployment is authorized by this audit.
