@@ -27,30 +27,30 @@
           {
             "key": "a",
             "label": "A11",
-            "helpText": "मैट्रिक्स प्रविष्टि A11",
+            "helpText": "मैट्रिक्स प्रविष्टि A11 दर्ज करें。",
             "placeholder": "A11",
-            "validationMessage": "A11 सीमित और मान्य संख्या होनी चाहिए。"
+            "validationMessage": "A11 सीमित और मान्य संख्या होनी चाहिए।"
           },
           {
             "key": "b",
             "label": "A12",
-            "helpText": "मैट्रिक्स प्रविष्टि A12",
+            "helpText": "मैट्रिक्स प्रविष्टि A12 दर्ज करें。",
             "placeholder": "A12",
-            "validationMessage": "A12 सीमित और मान्य संख्या होनी चाहिए。"
+            "validationMessage": "A12 सीमित और मान्य संख्या होनी चाहिए।"
           },
           {
             "key": "c",
             "label": "A21",
-            "helpText": "मैट्रिक्स प्रविष्टि A21",
+            "helpText": "मैट्रिक्स प्रविष्टि A21 दर्ज करें。",
             "placeholder": "A21",
-            "validationMessage": "A21 सीमित और मान्य संख्या होनी चाहिए。"
+            "validationMessage": "A21 सीमित और मान्य संख्या होनी चाहिए।"
           },
           {
             "key": "d",
             "label": "A22",
-            "helpText": "मैट्रिक्स प्रविष्टि A22",
+            "helpText": "मैट्रिक्स प्रविष्टि A22 दर्ज करें。",
             "placeholder": "A22",
-            "validationMessage": "A22 सीमित और मान्य संख्या होनी चाहिए。"
+            "validationMessage": "A22 सीमित और मान्य संख्या होनी चाहिए।"
           }
         ],
         "actions": {
@@ -289,30 +289,30 @@
           {
             "key": "a",
             "label": "A11",
-            "helpText": "أدخل عنصر المصفوفة A11",
+            "helpText": "أدخل عنصر المصفوفة A11.",
             "placeholder": "A11",
-            "validationMessage": "A11 must be finite and valid."
+            "validationMessage": "يجب أن تكون A11 قيمة محدودة وصالحة."
           },
           {
             "key": "b",
             "label": "A12",
-            "helpText": "أدخل عنصر المصفوفة A12",
+            "helpText": "أدخل عنصر المصفوفة A12.",
             "placeholder": "A12",
-            "validationMessage": "A12 must be finite and valid."
+            "validationMessage": "يجب أن تكون A12 قيمة محدودة وصالحة."
           },
           {
             "key": "c",
             "label": "A21",
-            "helpText": "أدخل عنصر المصفوفة A21",
+            "helpText": "أدخل عنصر المصفوفة A21.",
             "placeholder": "A21",
-            "validationMessage": "A21 must be finite and valid."
+            "validationMessage": "يجب أن تكون A21 قيمة محدودة وصالحة."
           },
           {
             "key": "d",
             "label": "A22",
-            "helpText": "أدخل عنصر المصفوفة A22",
+            "helpText": "أدخل عنصر المصفوفة A22.",
             "placeholder": "A22",
-            "validationMessage": "A22 must be finite and valid."
+            "validationMessage": "يجب أن تكون A22 قيمة محدودة وصالحة."
           }
         ],
         "actions": {
@@ -551,30 +551,30 @@
           {
             "key": "a",
             "label": "A11",
-            "helpText": "میٹرکس کا اندراج A11",
+            "helpText": "میٹرکس کا اندراج A11 درج کریں۔",
             "placeholder": "A11",
-            "validationMessage": "A11 must be finite and valid."
+            "validationMessage": "A11 محدود اور درست عدد ہونا چاہیے۔"
           },
           {
             "key": "b",
             "label": "A12",
-            "helpText": "میٹرکس کا اندراج A12",
+            "helpText": "میٹرکس کا اندراج A12 درج کریں۔",
             "placeholder": "A12",
-            "validationMessage": "A12 must be finite and valid."
+            "validationMessage": "A12 محدود اور درست عدد ہونا چاہیے۔"
           },
           {
             "key": "c",
             "label": "A21",
-            "helpText": "میٹرکس کا اندراج A21",
+            "helpText": "میٹرکس کا اندراج A21 درج کریں۔",
             "placeholder": "A21",
-            "validationMessage": "A21 must be finite and valid."
+            "validationMessage": "A21 محدود اور درست عدد ہونا چاہیے۔"
           },
           {
             "key": "d",
             "label": "A22",
-            "helpText": "میٹرکس کا اندراج A22",
+            "helpText": "میٹرکس کا اندراج A22 درج کریں۔",
             "placeholder": "A22",
-            "validationMessage": "A22 must be finite and valid."
+            "validationMessage": "A22 محدود اور درست عدد ہونا چاہیے۔"
           }
         ],
         "actions": {
@@ -813,30 +813,30 @@
           {
             "key": "a",
             "label": "A11",
-            "helpText": "请输入矩阵元素 A11",
+            "helpText": "请输入矩阵元素 A11。",
             "placeholder": "A11",
-            "validationMessage": "A11 must be finite and valid."
+            "validationMessage": "A11 必须是有限且有效的数字。"
           },
           {
             "key": "b",
             "label": "A12",
-            "helpText": "请输入矩阵元素 A12",
+            "helpText": "请输入矩阵元素 A12。",
             "placeholder": "A12",
-            "validationMessage": "A12 must be finite and valid."
+            "validationMessage": "A12 必须是有限且有效的数字。"
           },
           {
             "key": "c",
             "label": "A21",
-            "helpText": "请输入矩阵元素 A21",
+            "helpText": "请输入矩阵元素 A21。",
             "placeholder": "A21",
-            "validationMessage": "A21 must be finite and valid."
+            "validationMessage": "A21 必须是有限且有效的数字。"
           },
           {
             "key": "d",
             "label": "A22",
-            "helpText": "请输入矩阵元素 A22",
+            "helpText": "请输入矩阵元素 A22。",
             "placeholder": "A22",
-            "validationMessage": "A22 must be finite and valid."
+            "validationMessage": "A22 必须是有限且有效的数字。"
           }
         ],
         "actions": {
@@ -1075,30 +1075,30 @@
           {
             "key": "a",
             "label": "A11",
-            "helpText": "行列の要素A11",
+            "helpText": "行列の要素A11を入力してください。",
             "placeholder": "A11",
-            "validationMessage": "A11 must be finite and valid."
+            "validationMessage": "A11は有限の有効な数値である必要があります。"
           },
           {
             "key": "b",
             "label": "A12",
-            "helpText": "行列の要素A12",
+            "helpText": "行列の要素A12を入力してください。",
             "placeholder": "A12",
-            "validationMessage": "A12 must be finite and valid."
+            "validationMessage": "A12は有限の有効な数値である必要があります。"
           },
           {
             "key": "c",
             "label": "A21",
-            "helpText": "行列の要素A21",
+            "helpText": "行列の要素A21を入力してください。",
             "placeholder": "A21",
-            "validationMessage": "A21 must be finite and valid."
+            "validationMessage": "A21は有限の有効な数値である必要があります。"
           },
           {
             "key": "d",
             "label": "A22",
-            "helpText": "行列の要素A22",
+            "helpText": "行列の要素A22を入力してください。",
             "placeholder": "A22",
-            "validationMessage": "A22 must be finite and valid."
+            "validationMessage": "A22は有限の有効な数値である必要があります。"
           }
         ],
         "actions": {
@@ -1337,30 +1337,30 @@
           {
             "key": "a",
             "label": "A11",
-            "helpText": "Введите элемент матрицы A11",
+            "helpText": "Введите элемент матрицы A11.",
             "placeholder": "A11",
-            "validationMessage": "A11 must be finite and valid."
+            "validationMessage": "A11 должно быть конечным допустимым числом."
           },
           {
             "key": "b",
             "label": "A12",
-            "helpText": "Введите элемент матрицы A12",
+            "helpText": "Введите элемент матрицы A12.",
             "placeholder": "A12",
-            "validationMessage": "A12 must be finite and valid."
+            "validationMessage": "A12 должно быть конечным допустимым числом."
           },
           {
             "key": "c",
             "label": "A21",
-            "helpText": "Введите элемент матрицы A21",
+            "helpText": "Введите элемент матрицы A21.",
             "placeholder": "A21",
-            "validationMessage": "A21 must be finite and valid."
+            "validationMessage": "A21 должно быть конечным допустимым числом."
           },
           {
             "key": "d",
             "label": "A22",
-            "helpText": "Введите элемент матрицы A22",
+            "helpText": "Введите элемент матрицы A22.",
             "placeholder": "A22",
-            "validationMessage": "A22 must be finite and valid."
+            "validationMessage": "A22 должно быть конечным допустимым числом."
           }
         ],
         "actions": {
