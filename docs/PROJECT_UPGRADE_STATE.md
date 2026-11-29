@@ -272,3 +272,38 @@ The prior root-level `PROJECT_UPGRADE_STATE.md` from PR #78 was reviewed and its
 - Native-speaker/domain review remains pending for all 60 records.
 
 **Release decision:** HOLD. PR #73 remains Open/Draft. No merge, deployment, locale activation or publication.
+
+
+## Final QA revalidation — localization #71–80 — 2026-11-29 07:05 UTC
+
+### Corrective findings resolved
+- The deep field-integrity audit found missing translated guide-section headings/bodies in #72 `quadratic-equation` and #73 `simultaneous-equations`; all six locale records for both tools are now complete.
+- The same audit found incomplete #78 `matrix-inverse` SEO fields and a missing guide-section body; all six locale records were completed.
+- #79 `complex-number` and #80 `sequence-calculator` remain complete across all six target locales.
+- Runtime inspection found that translated select-option labels existed in Draft data but were not rendered. `app.js` now applies locale option labels while preserving option values and safely escaping rendered text. No calculation logic or source formulas changed.
+
+### Combined integrity gate
+- #78–80: **18/18 PASS**, 0 failed.
+- #71–80: **60/60 PASS**, 0 failed; 60 unique tool/locale slots, 0 duplicate slots.
+- Rechecked stable input/option/result/error/FAQ/guide/accessibility keys, exact formula text and source-integrity formula, exact numeric constraints, error placeholders, explanation-group parity, SEO FAQ parity, chart-series keys, non-empty required fields, and Draft-only status.
+- All 60 target-locale records contain the expected locale script and remain `draft` with `full-field-draft-native-review-required`. English remains the runtime fallback; no locale was activated.
+
+### Browser, accessibility and calculation regression
+- Added `tests/localization-l3-71-80.browser.test.cjs` and included it in `test:browser`.
+- Isolated test fixture temporarily marks Draft records approved only in test memory; production translation registry/status files remain unchanged.
+- Finance Calculator CI run **46236055777** — success; job **141262217079**.
+  - `npm run check`: success.
+  - `npm test`: **466 passed, 0 failed**.
+  - Frankfurter reference-rate API check: **1/1 passed**.
+  - Desktop/mobile browser suite: **72 passed, 0 failed**.
+  - The new #71–80 matrix passed for all 10 tools × 7 locales on desktop and mobile; 60 target-locale axe WCAG 2.1 A/AA audits passed. Assertions cover RTL/LTR direction, translated input and select-option labels, result summaries/metrics, formula/steps, SEO/FAQ/accessibility labels, and calculation/input invariance.
+  - Existing 220-tool representative desktop/mobile execution audit also passed.
+- Candidate Lighthouse/CLS run **46236055801** — success; all four homepage/tool desktop/mobile audits passed the CLS budget (maximum observed CLS approximately 0.033).
+- Math Batch 71–77 mobile Lighthouse run **46236055831** — success; all seven requested routes audited.
+
+### Release and review status
+- Latest audited candidate head before this tracker-only update: `6cd7139481b1cd621a08e9416f82c608e0f7e04a`.
+- PR #73 remains **Open / Draft**. Native-speaker/domain review is still required before any locale approval.
+- No merge, deployment, publication, or production locale activation was performed.
+
+**QA decision:** Structural integrity and automated browser/accessibility/calculation gates PASS. **Release remains HOLD** pending native-language/domain review and separate release authorization.
