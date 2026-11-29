@@ -306,3 +306,14 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - **L4 progress:** source records **10/10**; locale Draft records **6/60**; remaining **54**. No duplicate English source extraction.
 - **Exact next resume point:** continue `translations/drafts/tool-content-l4-81-90.json` with #82 `permutation` (six full-field locales), then #83–90 in inventory order. After 60/60, run a dedicated combined gate for required fields, locale script/contamination, stable keys, placeholders, formula/numeric/source integrity and duplicate slots; add seven-locale desktop/mobile browser, RTL/LTR and accessibility coverage for #81–90; rerun final CI on the exact latest PR #73 head and update this tracker.
 - **Release state:** L4 is IN PROGRESS. No merge, approval/publishing, activation or deployment. Native-language review remains required before any release acceptance.
+
+
+## L4 micro-batches #81–83 — 2026-11-29 09:21 UTC
+
+- Extended the same L4 draft file; no new registry, schema or calculator logic was created.
+- Completed three tool micro-batches: #81 `series-sum`, #82 `permutation`, #83 `combination`; six target locales per tool. Draft records: **18/60**, six per locale, 18 unique tool/locale slots, all status `draft`; remaining **42** records (#84–90).
+- The combined local structural gate was rerun after #83: **18/18** records have all ten required groups; stable input/metric/breakdown/error/FAQ/SEO FAQ/guide step/guide section/accessibility keys match source; source formula and numeric constraints match; locale-script presence passes; no duplicate slots; all remain Draft. One combination FAQ/guide stable-key mismatch was found and corrected before this passing rerun. A Russian reset action mixed-script typo in #81 was also corrected.
+- Current draft file: `translations/drafts/tool-content-l4-81-90.json`; latest content blob SHA at the time of update: `61b1db90884da87e186bf0a9964b33b01cd591ee` (before the subsequent #83 stable-key correction commit below). Latest #83 correction commit: `a0f4bf9f82b65a9ff3ea7004fa3a626c074425ab`.
+- Latest PR #73 head: `a0f4bf9f82b65a9ff3ea7004fa3a626c074425ab`, Open / Draft / unmerged. New exact-head workflows: Finance CI `46246977082`, Candidate Lighthouse/CLS `46246977086`, Math Batch 71–77 Mobile Lighthouse `46246977106`; all were in progress at this note. Earlier green CI on pre-draft head does not verify these later commits. Capture final exact-head results before batch acceptance.
+- **Exact next resume point:** continue the same L4 draft file at #84 `mean-median-mode` (six locales), then #85–90. After reaching 60/60, add/run dedicated full L4 draft integrity and seven-locale browser/accessibility/RTL-LTR tests; update tracker with exact counts and latest-head CI.
+- **Status:** L4 source registry 10/10 verified; translation Draft 18/60; full batch gate not yet run; native-language review pending; no merge, activation or deployment.
