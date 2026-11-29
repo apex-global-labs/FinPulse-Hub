@@ -4,7 +4,7 @@
 **Repository:** https://github.com/apex-global-labs/FinPulse-Hub  
 **Candidate branch:** `feat/seven-language-translation-engine-phase-1`  
 **Pull request:** [#73](https://github.com/apex-global-labs/FinPulse-Hub/pull/73)  
-**Audited branch head:** `6bbeb7283d5ad1a8be81a5f033f80f804b1f83d7`
+**Audited branch head:** `undefined`
 
 ## Release policy
 
@@ -64,6 +64,21 @@ Source integrity inspection on the audited head found all 10/10 target English r
 - Included metadata, six coefficient/right-hand-side inputs, actions, result labels, formula/explanations, assumptions, notes, disclaimers, limitations, errors/recovery hints, FAQs, guide, SEO and accessibility labels.
 - Structural/source-integrity checks passed 6/6: input/result/error/FAQ/guide/accessibility counts and stable keys preserved; exact determinant/Cramer's-rule formula and numeric constraints retained.
 - These checks do not constitute native-speaker approval or browser/RTL/accessibility/calculation regression.
+
+
+
+### Tool #74 — Polynomial Calculator (2026-11-29)
+
+- Added `translations/drafts/tool-content-l1-74.json` in commit `undefined`.
+- Six full-field locale Draft records created: `hi`, `ar`, `ur`, `zh-CN`, `ja`, `ru`; all remain `draft` and require native-speaker review.
+- Included metadata, five inputs, actions, result labels, formula/explanations, assumptions, notes, disclaimers, limitations, errors/recovery hints, FAQs, guide, SEO and accessibility labels.
+- Structural/source-integrity checks passed 6/6: input/result/error/FAQ/guide/accessibility keys and counts preserved; exact polynomial formula and numeric constraints retained; all six records contain locale-script content and all required fields.
+- These checks do not constitute native-speaker approval or browser/RTL/accessibility/calculation regression.
+
+### Overall inventory after #74
+
+- Full-field Draft records: **24/60** (tools #71–74 × six locales).
+- Remaining: #75–80 (36 records), including upgrade of the 18 existing partial records for #78–80.
 
 ### Overall inventory after #73
 
