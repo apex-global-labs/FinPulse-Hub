@@ -13,12 +13,12 @@
   ],
   "completion": {
     "expectedRecords": 60,
-    "completedRecords": 54,
-    "remainingRecords": 6,
+    "completedRecords": 60,
+    "remainingRecords": 0,
     "scope": "partial draft; continue #88-90 before acceptance",
     "totalRecords": 60,
-    "percentage": 90,
-    "completedTools": 9,
+    "percentage": 100,
+    "completedTools": 10,
     "totalTools": 10
   },
   "records": [
@@ -15984,6 +15984,2076 @@
         "guideSectionKeys": [
           "linear-regression-guide-section-1",
           "linear-regression-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "confidence-interval",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "कॉन्फिडेंस इंटरवल कैलकुलेटर",
+          "description": "नमूना माध्य के लिए z-आधारित विश्वास अंतराल का अनुमान लगाएँ।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "सांख्यिकी और प्रायिकता"
+        },
+        "inputs": [
+          {
+            "key": "mean",
+            "label": "नमूना माध्य",
+            "helpText": "नमूना माध्य दर्ज करें।",
+            "placeholder": "नमूना माध्य",
+            "validationMessage": "नमूना माध्य सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "sd",
+            "label": "नमूना मानक विचलन",
+            "helpText": "नमूना मानक विचलन दर्ज करें।",
+            "placeholder": "नमूना मानक विचलन",
+            "validationMessage": "नमूना मानक विचलन सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "n",
+            "label": "नमूना आकार",
+            "helpText": "नमूना आकार दर्ज करें।",
+            "placeholder": "नमूना आकार",
+            "validationMessage": "नमूना आकार सीमित और मान्य होना चाहिए।",
+            "type": "integer"
+          },
+          {
+            "key": "level",
+            "label": "विश्वास स्तर (%)",
+            "helpText": "विश्वास स्तर (%) चुनें।",
+            "placeholder": "विश्वास स्तर (%)",
+            "validationMessage": "मान्य विश्वास स्तर (%) चुनें।",
+            "type": "select",
+            "options": [
+              {
+                "key": "90",
+                "label": "90%"
+              },
+              {
+                "key": "95",
+                "label": "95%"
+              },
+              {
+                "key": "99",
+                "label": "99%"
+              }
+            ]
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "विश्वास अंतराल",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "नमूना माध्य"
+            },
+            {
+              "key": "metric-2",
+              "label": "त्रुटि की सीमा"
+            },
+            {
+              "key": "metric-3",
+              "label": "निचली सीमा"
+            },
+            {
+              "key": "metric-4",
+              "label": "ऊपरी सीमा"
+            },
+            {
+              "key": "metric-5",
+              "label": "विश्वास स्तर"
+            },
+            {
+              "key": "metric-6",
+              "label": "क्रांतिक z"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "नमूना माध्य"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "त्रुटि की सीमा"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "निचली सीमा"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "ऊपरी सीमा"
+            },
+            {
+              "key": "breakdown-5",
+              "label": "विश्वास स्तर"
+            },
+            {
+              "key": "breakdown-6",
+              "label": "क्रांतिक z"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "CI = x̄ ± z*·s/√n",
+          "steps": [
+            "जाँचें कि नमूना माध्य और मानक विचलन सीमित हैं तथा मानक विचलन धनात्मक है।",
+            "नमूना आकार n कम-से-कम 2 का पूर्णांक होना चाहिए।",
+            "समर्थित 90%, 95% या 99% z क्रांतिक मान चुनें।",
+            "त्रुटि की सीमा निकालें और उसे माध्य से घटाएँ/जोड़ें; यह z-आधारित अंतराल है।"
+          ],
+          "assumptions": [
+            "यह दिया गया मानक विचलन उपयोग करने वाला दो-तरफ़ा z अंतराल है।",
+            "विश्वास स्तर केवल 90%, 95% या 99% हो सकता है।"
+          ],
+          "notes": [
+            "यह कैलकुलेटर t क्रांतिक मान के बजाय z क्रांतिक मान का उपयोग करता है।",
+            "गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "नमूना आकार कम-से-कम 2 का सुरक्षित पूर्णांक होना चाहिए।",
+            "मानक विचलन धनात्मक होना चाहिए।",
+            "केवल 90%, 95% और 99% विश्वास स्तर समर्थित हैं।",
+            "त्रुटि की सीमा और अंतराल की सीमाएँ सीमित होनी चाहिए।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "नमूना माध्य और मानक विचलन सीमित होने चाहिए।",
+            "recoveryHint": "सीमित मान दर्ज करें।"
+          },
+          {
+            "key": "positive",
+            "message": "मानक विचलन शून्य से अधिक होना चाहिए।",
+            "recoveryHint": "धनात्मक मानक विचलन दर्ज करें।"
+          },
+          {
+            "key": "integer",
+            "message": "नमूना आकार पूर्णांक होना चाहिए।",
+            "recoveryHint": "पूर्णांक नमूना आकार दर्ज करें।"
+          },
+          {
+            "key": "sample-size",
+            "message": "नमूना आकार कम-से-कम 2 होना चाहिए।",
+            "recoveryHint": "कम-से-कम दो प्रेक्षण दर्ज करें।"
+          },
+          {
+            "key": "level",
+            "message": "90%, 95% या 99% चुनें।",
+            "recoveryHint": "समर्थित विश्वास स्तर चुनें।"
+          },
+          {
+            "key": "overflow",
+            "message": "विश्वास अंतराल का परिणाम संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे मान चुनें जिनसे सीमित सीमाएँ प्राप्त हों।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-confidence-interval-1",
+            "question": "क्या यह t अंतराल है?",
+            "answer": "नहीं। यह कैलकुलेटर z क्रांतिक मान का उपयोग करता है; जब जनसंख्या मानक विचलन अज्ञात हो, विशेषकर छोटे नमूनों में, t विधि उपयुक्त हो सकती है।"
+          },
+          {
+            "key": "faq-confidence-interval-2",
+            "question": "95% विश्वास का क्या अर्थ है?",
+            "answer": "मान्यताओं के अंतर्गत यह अंतराल प्रक्रिया के दीर्घकालिक कवरेज को दर्शाता है; इसका अर्थ यह नहीं कि इस निश्चित अंतराल में पैरामीटर होने की 95% संभावना है।"
+          }
+        ],
+        "guide": {
+          "title": "कॉन्फिडेंस इंटरवल कैलकुलेटर मार्गदर्शिका",
+          "introduction": "नमूना माध्य के लिए z-आधारित विश्वास अंतराल का अनुमान लगाएँ।",
+          "steps": [
+            {
+              "key": "confidence-interval-guide-step-1",
+              "title": "चरण 1",
+              "body": "जाँचें कि नमूना माध्य और मानक विचलन सीमित हैं तथा मानक विचलन धनात्मक है।"
+            },
+            {
+              "key": "confidence-interval-guide-step-2",
+              "title": "चरण 2",
+              "body": "नमूना आकार n कम-से-कम 2 का पूर्णांक होना चाहिए।"
+            },
+            {
+              "key": "confidence-interval-guide-step-3",
+              "title": "चरण 3",
+              "body": "समर्थित 90%, 95% या 99% z क्रांतिक मान चुनें।"
+            },
+            {
+              "key": "confidence-interval-guide-step-4",
+              "title": "चरण 4",
+              "body": "त्रुटि की सीमा निकालें और उसे माध्य से घटाएँ/जोड़ें; यह z-आधारित अंतराल है।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "confidence-interval-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "CI = x̄ ± z*·s/√n"
+            },
+            {
+              "key": "confidence-interval-guide-section-2",
+              "heading": "नमूना आकार कम-से-कम 2 का सुरक्षित पूर्णांक होना चाहिए।",
+              "body": "माध्य सीमित होना चाहिए; sd सीमित और धनात्मक होना चाहिए; n कम-से-कम 2 का सुरक्षित पूर्णांक होना चाहिए; स्तर 90, 95 या 99 होना चाहिए; गणना की गई त्रुटि सीमा और सीमाएँ सीमित होनी चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "कॉन्फिडेंस इंटरवल कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "नमूना माध्य के लिए z-आधारित विश्वास अंतराल का अनुमान लगाएँ।",
+          "h1": "कॉन्फिडेंस इंटरवल कैलकुलेटर",
+          "introduction": "नमूना माध्य के लिए z-आधारित विश्वास अंतराल का अनुमान लगाएँ।",
+          "faq": [
+            {
+              "key": "faq-confidence-interval-1",
+              "question": "क्या यह t अंतराल है?",
+              "answer": "नहीं। यह कैलकुलेटर z क्रांतिक मान का उपयोग करता है; जब जनसंख्या मानक विचलन अज्ञात हो, विशेषकर छोटे नमूनों में, t विधि उपयुक्त हो सकती है।"
+            },
+            {
+              "key": "faq-confidence-interval-2",
+              "question": "95% विश्वास का क्या अर्थ है?",
+              "answer": "मान्यताओं के अंतर्गत यह अंतराल प्रक्रिया के दीर्घकालिक कवरेज को दर्शाता है; इसका अर्थ यह नहीं कि इस निश्चित अंतराल में पैरामीटर होने की 95% संभावना है।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "कॉन्फिडेंस इंटरवल कैलकुलेटर",
+          "formLabel": "कॉन्फिडेंस इंटरवल कैलकुलेटर",
+          "resultAnnouncement": "कॉन्फिडेंस इंटरवल कैलकुलेटर",
+          "chartLabel": "कॉन्फिडेंस इंटरवल कैलकुलेटर",
+          "controlLabels": [
+            {
+              "key": "mean",
+              "label": "नमूना माध्य"
+            },
+            {
+              "key": "sd",
+              "label": "नमूना मानक विचलन"
+            },
+            {
+              "key": "n",
+              "label": "नमूना आकार"
+            },
+            {
+              "key": "level",
+              "label": "विश्वास स्तर (%)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "CI = x̄ ± z*·s/√n",
+        "numericConstraints": {
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 2
+          },
+          "level": {
+            "type": "enum",
+            "values": [
+              "90",
+              "95",
+              "99"
+            ]
+          },
+          "rule": "Mean must be finite; sd must be finite and positive; n must be a safe integer ≥2; level must be 90, 95 or 99; calculated margin and bounds must be finite."
+        },
+        "stableInputKeys": [
+          "mean",
+          "sd",
+          "n",
+          "level"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4",
+          "metric-5",
+          "metric-6"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4",
+          "breakdown-5",
+          "breakdown-6"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "integer",
+          "sample-size",
+          "level",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-confidence-interval-1",
+          "faq-confidence-interval-2"
+        ],
+        "guideStepKeys": [
+          "confidence-interval-guide-step-1",
+          "confidence-interval-guide-step-2",
+          "confidence-interval-guide-step-3",
+          "confidence-interval-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "confidence-interval-guide-section-1",
+          "confidence-interval-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "confidence-interval",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة فترة الثقة",
+          "description": "قدّر فترة ثقة معتمدة على z لمتوسط العينة.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الإحصاء والاحتمالات"
+        },
+        "inputs": [
+          {
+            "key": "mean",
+            "label": "متوسط العينة",
+            "helpText": "أدخل متوسط العينة.",
+            "placeholder": "متوسط العينة",
+            "validationMessage": "يجب أن يكون متوسط العينة منتهيًا وصحيحًا."
+          },
+          {
+            "key": "sd",
+            "label": "الانحراف المعياري للعينة",
+            "helpText": "أدخل الانحراف المعياري للعينة.",
+            "placeholder": "الانحراف المعياري للعينة",
+            "validationMessage": "يجب أن يكون الانحراف المعياري للعينة منتهيًا وصحيحًا."
+          },
+          {
+            "key": "n",
+            "label": "حجم العينة",
+            "helpText": "أدخل حجم العينة.",
+            "placeholder": "حجم العينة",
+            "validationMessage": "يجب أن يكون حجم العينة منتهيًا وصحيحًا.",
+            "type": "integer"
+          },
+          {
+            "key": "level",
+            "label": "مستوى الثقة (%)",
+            "helpText": "اختر مستوى الثقة (%).",
+            "placeholder": "مستوى الثقة (%)",
+            "validationMessage": "اختر مستوى ثقة (%) صالحًا.",
+            "type": "select",
+            "options": [
+              {
+                "key": "90",
+                "label": "90%"
+              },
+              {
+                "key": "95",
+                "label": "95%"
+              },
+              {
+                "key": "99",
+                "label": "99%"
+              }
+            ]
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "إعادة الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "فترة الثقة",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "متوسط العينة"
+            },
+            {
+              "key": "metric-2",
+              "label": "هامش الخطأ"
+            },
+            {
+              "key": "metric-3",
+              "label": "الحد الأدنى"
+            },
+            {
+              "key": "metric-4",
+              "label": "الحد الأعلى"
+            },
+            {
+              "key": "metric-5",
+              "label": "مستوى الثقة"
+            },
+            {
+              "key": "metric-6",
+              "label": "قيمة z الحرجة"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "متوسط العينة"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "هامش الخطأ"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "الحد الأدنى"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "الحد الأعلى"
+            },
+            {
+              "key": "breakdown-5",
+              "label": "مستوى الثقة"
+            },
+            {
+              "key": "breakdown-6",
+              "label": "قيمة z الحرجة"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "صيغة الحساب",
+          "formulaDescription": "CI = x̄ ± z*·s/√n",
+          "steps": [
+            "تحقق من أن متوسط العينة والانحراف المعياري منتهيان وأن الانحراف المعياري موجب.",
+            "اشترط أن يكون حجم العينة n عددًا صحيحًا لا يقل عن 2.",
+            "اختر إحدى قيم z الحرجة المدعومة: 90% أو 95% أو 99%.",
+            "احسب هامش الخطأ واطرحه من المتوسط وأضفه إليه؛ هذه فترة معتمدة على z."
+          ],
+          "assumptions": [
+            "هذه فترة z ثنائية الطرف تستخدم الانحراف المعياري المُدخل.",
+            "يقتصر مستوى الثقة على 90% أو 95% أو 99%."
+          ],
+          "notes": [
+            "تستخدم هذه الحاسبة قيمة z الحرجة وليس قيمة t الحرجة.",
+            "تُجرى الحسابات محليًا في متصفحك."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض معلوماتية ولا تغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن يكون حجم العينة عددًا صحيحًا آمنًا لا يقل عن 2.",
+            "يجب أن يكون الانحراف المعياري موجبًا.",
+            "المستويات المدعومة فقط هي 90% و95% و99%.",
+            "يجب أن يكون هامش الخطأ وحدا الفترة منتهية."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن يكون متوسط العينة والانحراف المعياري منتهيين.",
+            "recoveryHint": "أدخل قيمًا منتهية."
+          },
+          {
+            "key": "positive",
+            "message": "يجب أن يكون الانحراف المعياري أكبر من صفر.",
+            "recoveryHint": "أدخل انحرافًا معياريًا موجبًا."
+          },
+          {
+            "key": "integer",
+            "message": "يجب أن يكون حجم العينة عددًا صحيحًا.",
+            "recoveryHint": "أدخل حجم عينة عددًا صحيحًا."
+          },
+          {
+            "key": "sample-size",
+            "message": "يجب ألا يقل حجم العينة عن 2.",
+            "recoveryHint": "أدخل ملاحظتين على الأقل."
+          },
+          {
+            "key": "level",
+            "message": "اختر 90% أو 95% أو 99%.",
+            "recoveryHint": "اختر مستوى ثقة مدعومًا."
+          },
+          {
+            "key": "overflow",
+            "message": "تتجاوز نتيجة فترة الثقة النطاق العددي.",
+            "recoveryHint": "اختر قيمًا تنتج حدودًا منتهية."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-confidence-interval-1",
+            "question": "هل هذه فترة t؟",
+            "answer": "لا. تستخدم هذه الحاسبة قيمة z الحرجة؛ وقد تكون طريقة t مناسبة عندما يكون الانحراف المعياري للمجتمع غير معروف، خاصةً للعينات الصغيرة."
+          },
+          {
+            "key": "faq-confidence-interval-2",
+            "question": "ماذا تعني ثقة 95%؟",
+            "answer": "تصف التغطية طويلة الأمد لإجراء بناء الفترة وفق افتراضاته؛ ولا تعني أن احتمال احتواء هذه الفترة المحددة على المعلمة هو 95%."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة فترة الثقة",
+          "introduction": "قدّر فترة ثقة معتمدة على z لمتوسط العينة.",
+          "steps": [
+            {
+              "key": "confidence-interval-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "تحقق من أن متوسط العينة والانحراف المعياري منتهيان وأن الانحراف المعياري موجب."
+            },
+            {
+              "key": "confidence-interval-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "اشترط أن يكون حجم العينة n عددًا صحيحًا لا يقل عن 2."
+            },
+            {
+              "key": "confidence-interval-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "اختر إحدى قيم z الحرجة المدعومة: 90% أو 95% أو 99%."
+            },
+            {
+              "key": "confidence-interval-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "احسب هامش الخطأ واطرحه من المتوسط وأضفه إليه؛ هذه فترة معتمدة على z."
+            }
+          ],
+          "sections": [
+            {
+              "key": "confidence-interval-guide-section-1",
+              "heading": "صيغة الحساب",
+              "body": "CI = x̄ ± z*·s/√n"
+            },
+            {
+              "key": "confidence-interval-guide-section-2",
+              "heading": "يجب أن يكون حجم العينة عددًا صحيحًا آمنًا لا يقل عن 2.",
+              "body": "يجب أن يكون المتوسط منتهيًا؛ ويجب أن يكون sd منتهيًا وموجبًا؛ ويجب أن يكون n عددًا صحيحًا آمنًا لا يقل عن 2؛ ويجب أن يكون المستوى 90 أو 95 أو 99؛ كما يجب أن يكون هامش الخطأ والحدان المحسوبان منتهية."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة فترة الثقة | FinPulse Hub",
+          "metaDescription": "قدّر فترة ثقة معتمدة على z لمتوسط العينة.",
+          "h1": "حاسبة فترة الثقة",
+          "introduction": "قدّر فترة ثقة معتمدة على z لمتوسط العينة.",
+          "faq": [
+            {
+              "key": "faq-confidence-interval-1",
+              "question": "هل هذه فترة t؟",
+              "answer": "لا. تستخدم هذه الحاسبة قيمة z الحرجة؛ وقد تكون طريقة t مناسبة عندما يكون الانحراف المعياري للمجتمع غير معروف، خاصةً للعينات الصغيرة."
+            },
+            {
+              "key": "faq-confidence-interval-2",
+              "question": "ماذا تعني ثقة 95%؟",
+              "answer": "تصف التغطية طويلة الأمد لإجراء بناء الفترة وفق افتراضاته؛ ولا تعني أن احتمال احتواء هذه الفترة المحددة على المعلمة هو 95%."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة فترة الثقة",
+          "formLabel": "حاسبة فترة الثقة",
+          "resultAnnouncement": "حاسبة فترة الثقة",
+          "chartLabel": "حاسبة فترة الثقة",
+          "controlLabels": [
+            {
+              "key": "mean",
+              "label": "متوسط العينة"
+            },
+            {
+              "key": "sd",
+              "label": "الانحراف المعياري للعينة"
+            },
+            {
+              "key": "n",
+              "label": "حجم العينة"
+            },
+            {
+              "key": "level",
+              "label": "مستوى الثقة (%)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "CI = x̄ ± z*·s/√n",
+        "numericConstraints": {
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 2
+          },
+          "level": {
+            "type": "enum",
+            "values": [
+              "90",
+              "95",
+              "99"
+            ]
+          },
+          "rule": "Mean must be finite; sd must be finite and positive; n must be a safe integer ≥2; level must be 90, 95 or 99; calculated margin and bounds must be finite."
+        },
+        "stableInputKeys": [
+          "mean",
+          "sd",
+          "n",
+          "level"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4",
+          "metric-5",
+          "metric-6"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4",
+          "breakdown-5",
+          "breakdown-6"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "integer",
+          "sample-size",
+          "level",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-confidence-interval-1",
+          "faq-confidence-interval-2"
+        ],
+        "guideStepKeys": [
+          "confidence-interval-guide-step-1",
+          "confidence-interval-guide-step-2",
+          "confidence-interval-guide-step-3",
+          "confidence-interval-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "confidence-interval-guide-section-1",
+          "confidence-interval-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "confidence-interval",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "اعتماد کے وقفے کا کیلکولیٹر",
+          "description": "نمونے کے اوسط کے لیے z پر مبنی اعتماد کا وقفہ معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "شماریات اور احتمال"
+        },
+        "inputs": [
+          {
+            "key": "mean",
+            "label": "نمونے کا اوسط",
+            "helpText": "نمونے کا اوسط درج کریں۔",
+            "placeholder": "نمونے کا اوسط",
+            "validationMessage": "نمونے کا اوسط محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "sd",
+            "label": "نمونے کا معیاری انحراف",
+            "helpText": "نمونے کا معیاری انحراف درج کریں۔",
+            "placeholder": "نمونے کا معیاری انحراف",
+            "validationMessage": "نمونے کا معیاری انحراف محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "n",
+            "label": "نمونے کا حجم",
+            "helpText": "نمونے کا حجم درج کریں۔",
+            "placeholder": "نمونے کا حجم",
+            "validationMessage": "نمونے کا حجم محدود اور درست ہونا چاہیے۔",
+            "type": "integer"
+          },
+          {
+            "key": "level",
+            "label": "اعتماد کی سطح (%)",
+            "helpText": "اعتماد کی سطح (%) منتخب کریں۔",
+            "placeholder": "اعتماد کی سطح (%)",
+            "validationMessage": "درست اعتماد کی سطح (%) منتخب کریں۔",
+            "type": "select",
+            "options": [
+              {
+                "key": "90",
+                "label": "90%"
+              },
+              {
+                "key": "95",
+                "label": "95%"
+              },
+              {
+                "key": "99",
+                "label": "99%"
+              }
+            ]
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ",
+          "copy": "کاپی",
+          "download": "ڈاؤن لوڈ",
+          "print": "پرنٹ"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "اعتماد کا وقفہ",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "نمونے کا اوسط"
+            },
+            {
+              "key": "metric-2",
+              "label": "غلطی کا حاشیہ"
+            },
+            {
+              "key": "metric-3",
+              "label": "نچلی حد"
+            },
+            {
+              "key": "metric-4",
+              "label": "اوپری حد"
+            },
+            {
+              "key": "metric-5",
+              "label": "اعتماد کی سطح"
+            },
+            {
+              "key": "metric-6",
+              "label": "تنقیدی z"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "نمونے کا اوسط"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "غلطی کا حاشیہ"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "نچلی حد"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "اوپری حد"
+            },
+            {
+              "key": "breakdown-5",
+              "label": "اعتماد کی سطح"
+            },
+            {
+              "key": "breakdown-6",
+              "label": "تنقیدی z"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "حساب کا فارمولا",
+          "formulaDescription": "CI = x̄ ± z*·s/√n",
+          "steps": [
+            "یقینی بنائیں کہ نمونے کا اوسط اور معیاری انحراف محدود ہیں اور معیاری انحراف مثبت ہے۔",
+            "نمونے کا حجم n کم از کم 2 کا صحیح عدد ہونا چاہیے۔",
+            "دستیاب 90%، 95% یا 99% z تنقیدی قدر منتخب کریں۔",
+            "غلطی کا حاشیہ نکالیں اور اسے اوسط سے منفی/جمع کریں؛ یہ z پر مبنی وقفہ ہے۔"
+          ],
+          "assumptions": [
+            "یہ فراہم کردہ معیاری انحراف استعمال کرنے والا دو طرفہ z وقفہ ہے۔",
+            "اعتماد کی سطح صرف 90%، 95% یا 99% ہو سکتی ہے۔"
+          ],
+          "notes": [
+            "یہ کیلکولیٹر t تنقیدی قدر کے بجائے z تنقیدی قدر استعمال کرتا ہے۔",
+            "حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلوماتی مقاصد کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "نمونے کا حجم کم از کم 2 کا محفوظ صحیح عدد ہونا چاہیے۔",
+            "معیاری انحراف مثبت ہونا چاہیے۔",
+            "صرف 90%، 95% اور 99% اعتماد کی سطحیں دستیاب ہیں۔",
+            "غلطی کا حاشیہ اور وقفے کی حدود محدود ہونی چاہئیں۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "نمونے کا اوسط اور معیاری انحراف محدود ہونے چاہئیں۔",
+            "recoveryHint": "محدود قدریں درج کریں۔"
+          },
+          {
+            "key": "positive",
+            "message": "معیاری انحراف صفر سے زیادہ ہونا چاہیے۔",
+            "recoveryHint": "مثبت معیاری انحراف درج کریں۔"
+          },
+          {
+            "key": "integer",
+            "message": "نمونے کا حجم صحیح عدد ہونا چاہیے۔",
+            "recoveryHint": "نمونے کا صحیح عددی حجم درج کریں۔"
+          },
+          {
+            "key": "sample-size",
+            "message": "نمونے کا حجم کم از کم 2 ہونا چاہیے۔",
+            "recoveryHint": "کم از کم دو مشاہدات درج کریں۔"
+          },
+          {
+            "key": "level",
+            "message": "90%، 95% یا 99% منتخب کریں۔",
+            "recoveryHint": "دستیاب اعتماد کی سطح منتخب کریں۔"
+          },
+          {
+            "key": "overflow",
+            "message": "اعتماد کے وقفے کا نتیجہ عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی قدریں منتخب کریں جن سے محدود حدود حاصل ہوں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-confidence-interval-1",
+            "question": "کیا یہ t وقفہ ہے؟",
+            "answer": "نہیں۔ یہ کیلکولیٹر z تنقیدی قدر استعمال کرتا ہے؛ جب آبادی کا معیاری انحراف نامعلوم ہو، خاص طور پر چھوٹے نمونوں میں، t طریقہ مناسب ہو سکتا ہے۔"
+          },
+          {
+            "key": "faq-confidence-interval-2",
+            "question": "95% اعتماد کا کیا مطلب ہے؟",
+            "answer": "یہ مفروضوں کے تحت وقفہ بنانے کے طریقے کی طویل مدتی کوریج بیان کرتا ہے؛ اس کا مطلب یہ نہیں کہ اس مخصوص وقفے میں پیرامیٹر ہونے کا امکان 95% ہے۔"
+          }
+        ],
+        "guide": {
+          "title": "اعتماد کے وقفے کے کیلکولیٹر کی رہنمائی",
+          "introduction": "نمونے کے اوسط کے لیے z پر مبنی اعتماد کا وقفہ معلوم کریں۔",
+          "steps": [
+            {
+              "key": "confidence-interval-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "یقینی بنائیں کہ نمونے کا اوسط اور معیاری انحراف محدود ہیں اور معیاری انحراف مثبت ہے۔"
+            },
+            {
+              "key": "confidence-interval-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "نمونے کا حجم n کم از کم 2 کا صحیح عدد ہونا چاہیے۔"
+            },
+            {
+              "key": "confidence-interval-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "دستیاب 90%، 95% یا 99% z تنقیدی قدر منتخب کریں۔"
+            },
+            {
+              "key": "confidence-interval-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "غلطی کا حاشیہ نکالیں اور اسے اوسط سے منفی/جمع کریں؛ یہ z پر مبنی وقفہ ہے۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "confidence-interval-guide-section-1",
+              "heading": "حساب کا فارمولا",
+              "body": "CI = x̄ ± z*·s/√n"
+            },
+            {
+              "key": "confidence-interval-guide-section-2",
+              "heading": "نمونے کا حجم کم از کم 2 کا محفوظ صحیح عدد ہونا چاہیے۔",
+              "body": "اوسط محدود ہونا چاہیے؛ sd محدود اور مثبت ہو؛ n کم از کم 2 کا محفوظ صحیح عدد ہو؛ سطح 90، 95 یا 99 ہو؛ حساب شدہ غلطی کا حاشیہ اور حدود محدود ہوں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "اعتماد کے وقفے کا کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "نمونے کے اوسط کے لیے z پر مبنی اعتماد کا وقفہ معلوم کریں۔",
+          "h1": "اعتماد کے وقفے کا کیلکولیٹر",
+          "introduction": "نمونے کے اوسط کے لیے z پر مبنی اعتماد کا وقفہ معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-confidence-interval-1",
+              "question": "کیا یہ t وقفہ ہے؟",
+              "answer": "نہیں۔ یہ کیلکولیٹر z تنقیدی قدر استعمال کرتا ہے؛ جب آبادی کا معیاری انحراف نامعلوم ہو، خاص طور پر چھوٹے نمونوں میں، t طریقہ مناسب ہو سکتا ہے۔"
+            },
+            {
+              "key": "faq-confidence-interval-2",
+              "question": "95% اعتماد کا کیا مطلب ہے؟",
+              "answer": "یہ مفروضوں کے تحت وقفہ بنانے کے طریقے کی طویل مدتی کوریج بیان کرتا ہے؛ اس کا مطلب یہ نہیں کہ اس مخصوص وقفے میں پیرامیٹر ہونے کا امکان 95% ہے۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "اعتماد کے وقفے کا کیلکولیٹر",
+          "formLabel": "اعتماد کے وقفے کا کیلکولیٹر",
+          "resultAnnouncement": "اعتماد کے وقفے کا کیلکولیٹر",
+          "chartLabel": "اعتماد کے وقفے کا کیلکولیٹر",
+          "controlLabels": [
+            {
+              "key": "mean",
+              "label": "نمونے کا اوسط"
+            },
+            {
+              "key": "sd",
+              "label": "نمونے کا معیاری انحراف"
+            },
+            {
+              "key": "n",
+              "label": "نمونے کا حجم"
+            },
+            {
+              "key": "level",
+              "label": "اعتماد کی سطح (%)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "CI = x̄ ± z*·s/√n",
+        "numericConstraints": {
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 2
+          },
+          "level": {
+            "type": "enum",
+            "values": [
+              "90",
+              "95",
+              "99"
+            ]
+          },
+          "rule": "Mean must be finite; sd must be finite and positive; n must be a safe integer ≥2; level must be 90, 95 or 99; calculated margin and bounds must be finite."
+        },
+        "stableInputKeys": [
+          "mean",
+          "sd",
+          "n",
+          "level"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4",
+          "metric-5",
+          "metric-6"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4",
+          "breakdown-5",
+          "breakdown-6"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "integer",
+          "sample-size",
+          "level",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-confidence-interval-1",
+          "faq-confidence-interval-2"
+        ],
+        "guideStepKeys": [
+          "confidence-interval-guide-step-1",
+          "confidence-interval-guide-step-2",
+          "confidence-interval-guide-step-3",
+          "confidence-interval-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "confidence-interval-guide-section-1",
+          "confidence-interval-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "confidence-interval",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "置信区间计算器",
+          "description": "估算样本均值的基于 z 值的置信区间。",
+          "category": "数学与统计",
+          "subcategory": "统计与概率"
+        },
+        "inputs": [
+          {
+            "key": "mean",
+            "label": "样本均值",
+            "helpText": "输入样本均值。",
+            "placeholder": "样本均值",
+            "validationMessage": "样本均值必须是有限且有效的数值。"
+          },
+          {
+            "key": "sd",
+            "label": "样本标准差",
+            "helpText": "输入样本标准差。",
+            "placeholder": "样本标准差",
+            "validationMessage": "样本标准差必须是有限且有效的数值。"
+          },
+          {
+            "key": "n",
+            "label": "样本量",
+            "helpText": "输入样本量。",
+            "placeholder": "样本量",
+            "validationMessage": "样本量必须是有限且有效的数值。",
+            "type": "integer"
+          },
+          {
+            "key": "level",
+            "label": "置信水平 (%)",
+            "helpText": "选择置信水平 (%)。",
+            "placeholder": "置信水平 (%)",
+            "validationMessage": "请选择有效的置信水平 (%)。",
+            "type": "select",
+            "options": [
+              {
+                "key": "90",
+                "label": "90%"
+              },
+              {
+                "key": "95",
+                "label": "95%"
+              },
+              {
+                "key": "99",
+                "label": "99%"
+              }
+            ]
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "置信区间",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "样本均值"
+            },
+            {
+              "key": "metric-2",
+              "label": "误差范围"
+            },
+            {
+              "key": "metric-3",
+              "label": "下限"
+            },
+            {
+              "key": "metric-4",
+              "label": "上限"
+            },
+            {
+              "key": "metric-5",
+              "label": "置信水平"
+            },
+            {
+              "key": "metric-6",
+              "label": "临界 z 值"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "样本均值"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "误差范围"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "下限"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "上限"
+            },
+            {
+              "key": "breakdown-5",
+              "label": "置信水平"
+            },
+            {
+              "key": "breakdown-6",
+              "label": "临界 z 值"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "计算公式",
+          "formulaDescription": "CI = x̄ ± z*·s/√n",
+          "steps": [
+            "检查样本均值和标准差是否为有限值，并确认标准差为正数。",
+            "样本量 n 必须是至少为 2 的整数。",
+            "选择支持的 90%、95% 或 99% z 临界值。",
+            "计算误差范围，并从均值中减去或加上该值；这是基于 z 值的区间。"
+          ],
+          "assumptions": [
+            "这是使用所提供标准差的双侧 z 区间。",
+            "置信水平仅支持 90%、95% 或 99%。"
+          ],
+          "notes": [
+            "此计算器使用 z 临界值，而不是 t 临界值。",
+            "计算在浏览器本地完成。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "样本量必须是至少为 2 的安全整数。",
+            "标准差必须为正数。",
+            "仅支持 90%、95% 和 99% 的置信水平。",
+            "误差范围和区间上下限必须为有限值。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "样本均值和标准差必须为有限值。",
+            "recoveryHint": "请输入有限数值。"
+          },
+          {
+            "key": "positive",
+            "message": "标准差必须大于零。",
+            "recoveryHint": "请输入正的标准差。"
+          },
+          {
+            "key": "integer",
+            "message": "样本量必须为整数。",
+            "recoveryHint": "请输入整数样本量。"
+          },
+          {
+            "key": "sample-size",
+            "message": "样本量必须至少为 2。",
+            "recoveryHint": "请输入至少两个观测值。"
+          },
+          {
+            "key": "level",
+            "message": "请选择 90%、95% 或 99%。",
+            "recoveryHint": "请选择支持的置信水平。"
+          },
+          {
+            "key": "overflow",
+            "message": "置信区间结果超出数值范围。",
+            "recoveryHint": "请选择可产生有限区间端点的数值。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-confidence-interval-1",
+            "question": "这是 t 区间吗？",
+            "answer": "不是。此计算器使用 z 临界值；当总体标准差未知时，尤其是样本较小时，t 方法可能更合适。"
+          },
+          {
+            "key": "faq-confidence-interval-2",
+            "question": "95% 置信度是什么意思？",
+            "answer": "在其假设条件下，它描述区间构造方法的长期覆盖率；并不表示该固定区间包含参数的概率为 95%。"
+          }
+        ],
+        "guide": {
+          "title": "置信区间计算器指南",
+          "introduction": "估算样本均值的基于 z 值的置信区间。",
+          "steps": [
+            {
+              "key": "confidence-interval-guide-step-1",
+              "title": "步骤 1",
+              "body": "检查样本均值和标准差是否为有限值，并确认标准差为正数。"
+            },
+            {
+              "key": "confidence-interval-guide-step-2",
+              "title": "步骤 2",
+              "body": "样本量 n 必须是至少为 2 的整数。"
+            },
+            {
+              "key": "confidence-interval-guide-step-3",
+              "title": "步骤 3",
+              "body": "选择支持的 90%、95% 或 99% z 临界值。"
+            },
+            {
+              "key": "confidence-interval-guide-step-4",
+              "title": "步骤 4",
+              "body": "计算误差范围，并从均值中减去或加上该值；这是基于 z 值的区间。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "confidence-interval-guide-section-1",
+              "heading": "计算公式",
+              "body": "CI = x̄ ± z*·s/√n"
+            },
+            {
+              "key": "confidence-interval-guide-section-2",
+              "heading": "样本量必须是至少为 2 的安全整数。",
+              "body": "均值必须为有限值；sd 必须为有限正数；n 必须是至少为 2 的安全整数；置信水平必须为 90、95 或 99；计算出的误差范围和上下限必须为有限值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "置信区间计算器 | FinPulse Hub",
+          "metaDescription": "估算样本均值的基于 z 值的置信区间。",
+          "h1": "置信区间计算器",
+          "introduction": "估算样本均值的基于 z 值的置信区间。",
+          "faq": [
+            {
+              "key": "faq-confidence-interval-1",
+              "question": "这是 t 区间吗？",
+              "answer": "不是。此计算器使用 z 临界值；当总体标准差未知时，尤其是样本较小时，t 方法可能更合适。"
+            },
+            {
+              "key": "faq-confidence-interval-2",
+              "question": "95% 置信度是什么意思？",
+              "answer": "在其假设条件下，它描述区间构造方法的长期覆盖率；并不表示该固定区间包含参数的概率为 95%。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "置信区间计算器",
+          "formLabel": "置信区间计算器",
+          "resultAnnouncement": "置信区间计算器",
+          "chartLabel": "置信区间计算器",
+          "controlLabels": [
+            {
+              "key": "mean",
+              "label": "样本均值"
+            },
+            {
+              "key": "sd",
+              "label": "样本标准差"
+            },
+            {
+              "key": "n",
+              "label": "样本量"
+            },
+            {
+              "key": "level",
+              "label": "置信水平 (%)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "CI = x̄ ± z*·s/√n",
+        "numericConstraints": {
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 2
+          },
+          "level": {
+            "type": "enum",
+            "values": [
+              "90",
+              "95",
+              "99"
+            ]
+          },
+          "rule": "Mean must be finite; sd must be finite and positive; n must be a safe integer ≥2; level must be 90, 95 or 99; calculated margin and bounds must be finite."
+        },
+        "stableInputKeys": [
+          "mean",
+          "sd",
+          "n",
+          "level"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4",
+          "metric-5",
+          "metric-6"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4",
+          "breakdown-5",
+          "breakdown-6"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "integer",
+          "sample-size",
+          "level",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-confidence-interval-1",
+          "faq-confidence-interval-2"
+        ],
+        "guideStepKeys": [
+          "confidence-interval-guide-step-1",
+          "confidence-interval-guide-step-2",
+          "confidence-interval-guide-step-3",
+          "confidence-interval-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "confidence-interval-guide-section-1",
+          "confidence-interval-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "confidence-interval",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "信頼区間計算機",
+          "description": "標本平均のz値に基づく信頼区間を推定します。",
+          "category": "数学・統計",
+          "subcategory": "統計・確率"
+        },
+        "inputs": [
+          {
+            "key": "mean",
+            "label": "標本平均",
+            "helpText": "標本平均を入力します。",
+            "placeholder": "標本平均",
+            "validationMessage": "標本平均は有限かつ有効な値である必要があります。"
+          },
+          {
+            "key": "sd",
+            "label": "標本標準偏差",
+            "helpText": "標本標準偏差を入力します。",
+            "placeholder": "標本標準偏差",
+            "validationMessage": "標本標準偏差は有限かつ有効な値である必要があります。"
+          },
+          {
+            "key": "n",
+            "label": "標本サイズ",
+            "helpText": "標本サイズを入力します。",
+            "placeholder": "標本サイズ",
+            "validationMessage": "標本サイズは有限かつ有効な値である必要があります。",
+            "type": "integer"
+          },
+          {
+            "key": "level",
+            "label": "信頼水準 (%)",
+            "helpText": "信頼水準 (%) を選択します。",
+            "placeholder": "信頼水準 (%)",
+            "validationMessage": "有効な信頼水準 (%) を選択してください。",
+            "type": "select",
+            "options": [
+              {
+                "key": "90",
+                "label": "90%"
+              },
+              {
+                "key": "95",
+                "label": "95%"
+              },
+              {
+                "key": "99",
+                "label": "99%"
+              }
+            ]
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "信頼区間",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "標本平均"
+            },
+            {
+              "key": "metric-2",
+              "label": "誤差範囲"
+            },
+            {
+              "key": "metric-3",
+              "label": "下限"
+            },
+            {
+              "key": "metric-4",
+              "label": "上限"
+            },
+            {
+              "key": "metric-5",
+              "label": "信頼水準"
+            },
+            {
+              "key": "metric-6",
+              "label": "臨界 z 値"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "標本平均"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "誤差範囲"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "下限"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "上限"
+            },
+            {
+              "key": "breakdown-5",
+              "label": "信頼水準"
+            },
+            {
+              "key": "breakdown-6",
+              "label": "臨界 z 値"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "計算式",
+          "formulaDescription": "CI = x̄ ± z*·s/√n",
+          "steps": [
+            "標本平均と標準偏差が有限であり、標準偏差が正であることを確認します。",
+            "標本サイズ n は2以上の整数である必要があります。",
+            "対応する90%、95%、99%のz臨界値から選択します。",
+            "誤差範囲を計算し、平均から差し引く／加えます。これはz値に基づく区間です。"
+          ],
+          "assumptions": [
+            "入力された標準偏差を使用する両側z区間です。",
+            "信頼水準は90%、95%、99%に限定されます。"
+          ],
+          "notes": [
+            "この計算機はt臨界値ではなくz臨界値を使用します。",
+            "計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供のみを目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "標本サイズは2以上の安全な整数である必要があります。",
+            "標準偏差は正である必要があります。",
+            "対応する信頼水準は90%、95%、99%のみです。",
+            "誤差範囲と区間の上下限は有限値である必要があります。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "標本平均と標準偏差は有限値である必要があります。",
+            "recoveryHint": "有限値を入力してください。"
+          },
+          {
+            "key": "positive",
+            "message": "標準偏差は0より大きい必要があります。",
+            "recoveryHint": "正の標準偏差を入力してください。"
+          },
+          {
+            "key": "integer",
+            "message": "標本サイズは整数である必要があります。",
+            "recoveryHint": "整数の標本サイズを入力してください。"
+          },
+          {
+            "key": "sample-size",
+            "message": "標本サイズは2以上である必要があります。",
+            "recoveryHint": "少なくとも2つの観測値を入力してください。"
+          },
+          {
+            "key": "level",
+            "message": "90%、95%、99%のいずれかを選択してください。",
+            "recoveryHint": "対応する信頼水準を選択してください。"
+          },
+          {
+            "key": "overflow",
+            "message": "信頼区間の結果が数値範囲を超えています。",
+            "recoveryHint": "上下限が有限になる値を選択してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-confidence-interval-1",
+            "question": "これはt区間ですか？",
+            "answer": "いいえ。この計算機はz臨界値を使用します。母標準偏差が不明な場合、特に標本が小さい場合は、t法が適切なことがあります。"
+          },
+          {
+            "key": "faq-confidence-interval-2",
+            "question": "95%の信頼度とは何ですか？",
+            "answer": "仮定のもとで区間推定手順が長期的に達成する被覆率を表します。この特定の区間が母数を含む確率が95%という意味ではありません。"
+          }
+        ],
+        "guide": {
+          "title": "信頼区間計算機ガイド",
+          "introduction": "標本平均のz値に基づく信頼区間を推定します。",
+          "steps": [
+            {
+              "key": "confidence-interval-guide-step-1",
+              "title": "ステップ 1",
+              "body": "標本平均と標準偏差が有限であり、標準偏差が正であることを確認します。"
+            },
+            {
+              "key": "confidence-interval-guide-step-2",
+              "title": "ステップ 2",
+              "body": "標本サイズ n は2以上の整数である必要があります。"
+            },
+            {
+              "key": "confidence-interval-guide-step-3",
+              "title": "ステップ 3",
+              "body": "対応する90%、95%、99%のz臨界値から選択します。"
+            },
+            {
+              "key": "confidence-interval-guide-step-4",
+              "title": "ステップ 4",
+              "body": "誤差範囲を計算し、平均から差し引く／加えます。これはz値に基づく区間です。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "confidence-interval-guide-section-1",
+              "heading": "計算式",
+              "body": "CI = x̄ ± z*·s/√n"
+            },
+            {
+              "key": "confidence-interval-guide-section-2",
+              "heading": "標本サイズは2以上の安全な整数である必要があります。",
+              "body": "平均は有限値である必要があります。sdは有限かつ正である必要があります。nは2以上の安全な整数、信頼水準は90、95、99のいずれかで、計算された誤差範囲と上下限も有限である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "信頼区間計算機 | FinPulse Hub",
+          "metaDescription": "標本平均のz値に基づく信頼区間を推定します。",
+          "h1": "信頼区間計算機",
+          "introduction": "標本平均のz値に基づく信頼区間を推定します。",
+          "faq": [
+            {
+              "key": "faq-confidence-interval-1",
+              "question": "これはt区間ですか？",
+              "answer": "いいえ。この計算機はz臨界値を使用します。母標準偏差が不明な場合、特に標本が小さい場合は、t法が適切なことがあります。"
+            },
+            {
+              "key": "faq-confidence-interval-2",
+              "question": "95%の信頼度とは何ですか？",
+              "answer": "仮定のもとで区間推定手順が長期的に達成する被覆率を表します。この特定の区間が母数を含む確率が95%という意味ではありません。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "信頼区間計算機",
+          "formLabel": "信頼区間計算機",
+          "resultAnnouncement": "信頼区間計算機",
+          "chartLabel": "信頼区間計算機",
+          "controlLabels": [
+            {
+              "key": "mean",
+              "label": "標本平均"
+            },
+            {
+              "key": "sd",
+              "label": "標本標準偏差"
+            },
+            {
+              "key": "n",
+              "label": "標本サイズ"
+            },
+            {
+              "key": "level",
+              "label": "信頼水準 (%)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "CI = x̄ ± z*·s/√n",
+        "numericConstraints": {
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 2
+          },
+          "level": {
+            "type": "enum",
+            "values": [
+              "90",
+              "95",
+              "99"
+            ]
+          },
+          "rule": "Mean must be finite; sd must be finite and positive; n must be a safe integer ≥2; level must be 90, 95 or 99; calculated margin and bounds must be finite."
+        },
+        "stableInputKeys": [
+          "mean",
+          "sd",
+          "n",
+          "level"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4",
+          "metric-5",
+          "metric-6"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4",
+          "breakdown-5",
+          "breakdown-6"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "integer",
+          "sample-size",
+          "level",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-confidence-interval-1",
+          "faq-confidence-interval-2"
+        ],
+        "guideStepKeys": [
+          "confidence-interval-guide-step-1",
+          "confidence-interval-guide-step-2",
+          "confidence-interval-guide-step-3",
+          "confidence-interval-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "confidence-interval-guide-section-1",
+          "confidence-interval-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "confidence-interval",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор доверительного интервала",
+          "description": "Оцените доверительный интервал для среднего выборки на основе z-критерия.",
+          "category": "Математика и статистика",
+          "subcategory": "Статистика и вероятность"
+        },
+        "inputs": [
+          {
+            "key": "mean",
+            "label": "Среднее выборки",
+            "helpText": "Введите среднее выборки.",
+            "placeholder": "Среднее выборки",
+            "validationMessage": "Среднее выборки должно быть конечным и допустимым."
+          },
+          {
+            "key": "sd",
+            "label": "Стандартное отклонение выборки",
+            "helpText": "Введите стандартное отклонение выборки.",
+            "placeholder": "Стандартное отклонение выборки",
+            "validationMessage": "Стандартное отклонение выборки должно быть конечным и допустимым."
+          },
+          {
+            "key": "n",
+            "label": "Объём выборки",
+            "helpText": "Введите объём выборки.",
+            "placeholder": "Объём выборки",
+            "validationMessage": "Объём выборки должен быть конечным и допустимым.",
+            "type": "integer"
+          },
+          {
+            "key": "level",
+            "label": "Уровень доверия (%)",
+            "helpText": "Выберите уровень доверия (%).",
+            "placeholder": "Уровень доверия (%)",
+            "validationMessage": "Выберите допустимый уровень доверия (%).",
+            "type": "select",
+            "options": [
+              {
+                "key": "90",
+                "label": "90%"
+              },
+              {
+                "key": "95",
+                "label": "95%"
+              },
+              {
+                "key": "99",
+                "label": "99%"
+              }
+            ]
+          }
+        ],
+        "actions": {
+          "calculate": "Рассчитать",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "РЕЗУЛЬТАТ",
+          "summary": "ДОВЕРИТЕЛЬНЫЙ ИНТЕРВАЛ",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Среднее выборки"
+            },
+            {
+              "key": "metric-2",
+              "label": "Предел погрешности"
+            },
+            {
+              "key": "metric-3",
+              "label": "Нижняя граница"
+            },
+            {
+              "key": "metric-4",
+              "label": "Верхняя граница"
+            },
+            {
+              "key": "metric-5",
+              "label": "Уровень доверия"
+            },
+            {
+              "key": "metric-6",
+              "label": "Критическое z"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Среднее выборки"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Предел погрешности"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Нижняя граница"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Верхняя граница"
+            },
+            {
+              "key": "breakdown-5",
+              "label": "Уровень доверия"
+            },
+            {
+              "key": "breakdown-6",
+              "label": "Критическое z"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "Формула расчёта",
+          "formulaDescription": "CI = x̄ ± z*·s/√n",
+          "steps": [
+            "Убедитесь, что среднее и стандартное отклонение выборки конечны, а стандартное отклонение положительно.",
+            "Объём выборки n должен быть целым числом не меньше 2.",
+            "Выберите одно из поддерживаемых критических значений z для 90%, 95% или 99%.",
+            "Вычислите предел погрешности и вычтите его из среднего/прибавьте к нему; это интервал на основе z."
+          ],
+          "assumptions": [
+            "Это двусторонний z-интервал с использованием заданного стандартного отклонения.",
+            "Поддерживаются только уровни доверия 90%, 95% и 99%."
+          ],
+          "notes": [
+            "Калькулятор использует критическое значение z, а не t.",
+            "Вычисления выполняются локально в браузере."
+          ],
+          "disclaimers": [
+            "Калькулятор предназначен только для информации и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Объём выборки должен быть безопасным целым числом не меньше 2.",
+            "Стандартное отклонение должно быть положительным.",
+            "Поддерживаются только уровни доверия 90%, 95% и 99%.",
+            "Предел погрешности и границы интервала должны быть конечными."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Среднее и стандартное отклонение выборки должны быть конечными.",
+            "recoveryHint": "Введите конечные значения."
+          },
+          {
+            "key": "positive",
+            "message": "Стандартное отклонение должно быть больше нуля.",
+            "recoveryHint": "Введите положительное стандартное отклонение."
+          },
+          {
+            "key": "integer",
+            "message": "Объём выборки должен быть целым числом.",
+            "recoveryHint": "Введите целый объём выборки."
+          },
+          {
+            "key": "sample-size",
+            "message": "Объём выборки должен быть не меньше 2.",
+            "recoveryHint": "Введите не менее двух наблюдений."
+          },
+          {
+            "key": "level",
+            "message": "Выберите 90%, 95% или 99%.",
+            "recoveryHint": "Выберите поддерживаемый уровень доверия."
+          },
+          {
+            "key": "overflow",
+            "message": "Результат доверительного интервала выходит за числовой диапазон.",
+            "recoveryHint": "Выберите значения, дающие конечные границы."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-confidence-interval-1",
+            "question": "Это t-интервал?",
+            "answer": "Нет. Калькулятор использует критическое значение z; метод t может быть уместен, когда стандартное отклонение генеральной совокупности неизвестно, особенно при малых выборках."
+          },
+          {
+            "key": "faq-confidence-interval-2",
+            "question": "Что означает доверие 95%?",
+            "answer": "Это долгосрочная частота охвата для процедуры построения интервала при заданных предположениях, а не вероятность 95%, что этот фиксированный интервал содержит параметр."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору доверительного интервала",
+          "introduction": "Оцените доверительный интервал для среднего выборки на основе z-критерия.",
+          "steps": [
+            {
+              "key": "confidence-interval-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Убедитесь, что среднее и стандартное отклонение выборки конечны, а стандартное отклонение положительно."
+            },
+            {
+              "key": "confidence-interval-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Объём выборки n должен быть целым числом не меньше 2."
+            },
+            {
+              "key": "confidence-interval-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Выберите одно из поддерживаемых критических значений z для 90%, 95% или 99%."
+            },
+            {
+              "key": "confidence-interval-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Вычислите предел погрешности и вычтите его из среднего/прибавьте к нему; это интервал на основе z."
+            }
+          ],
+          "sections": [
+            {
+              "key": "confidence-interval-guide-section-1",
+              "heading": "Формула расчёта",
+              "body": "CI = x̄ ± z*·s/√n"
+            },
+            {
+              "key": "confidence-interval-guide-section-2",
+              "heading": "Объём выборки должен быть безопасным целым числом не меньше 2.",
+              "body": "Среднее должно быть конечным; sd должно быть конечным и положительным; n должно быть безопасным целым числом не меньше 2; уровень должен быть 90, 95 или 99; вычисленные предел погрешности и границы должны быть конечными."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор доверительного интервала | FinPulse Hub",
+          "metaDescription": "Оцените доверительный интервал для среднего выборки на основе z-критерия.",
+          "h1": "Калькулятор доверительного интервала",
+          "introduction": "Оцените доверительный интервал для среднего выборки на основе z-критерия.",
+          "faq": [
+            {
+              "key": "faq-confidence-interval-1",
+              "question": "Это t-интервал?",
+              "answer": "Нет. Калькулятор использует критическое значение z; метод t может быть уместен, когда стандартное отклонение генеральной совокупности неизвестно, особенно при малых выборках."
+            },
+            {
+              "key": "faq-confidence-interval-2",
+              "question": "Что означает доверие 95%?",
+              "answer": "Это долгосрочная частота охвата для процедуры построения интервала при заданных предположениях, а не вероятность 95%, что этот фиксированный интервал содержит параметр."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор доверительного интервала",
+          "formLabel": "Калькулятор доверительного интервала",
+          "resultAnnouncement": "Калькулятор доверительного интервала",
+          "chartLabel": "Калькулятор доверительного интервала",
+          "controlLabels": [
+            {
+              "key": "mean",
+              "label": "Среднее выборки"
+            },
+            {
+              "key": "sd",
+              "label": "Стандартное отклонение выборки"
+            },
+            {
+              "key": "n",
+              "label": "Объём выборки"
+            },
+            {
+              "key": "level",
+              "label": "Уровень доверия (%)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "CI = x̄ ± z*·s/√n",
+        "numericConstraints": {
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 2
+          },
+          "level": {
+            "type": "enum",
+            "values": [
+              "90",
+              "95",
+              "99"
+            ]
+          },
+          "rule": "Mean must be finite; sd must be finite and positive; n must be a safe integer ≥2; level must be 90, 95 or 99; calculated margin and bounds must be finite."
+        },
+        "stableInputKeys": [
+          "mean",
+          "sd",
+          "n",
+          "level"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4",
+          "metric-5",
+          "metric-6"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4",
+          "breakdown-5",
+          "breakdown-6"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "integer",
+          "sample-size",
+          "level",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-confidence-interval-1",
+          "faq-confidence-interval-2"
+        ],
+        "guideStepKeys": [
+          "confidence-interval-guide-step-1",
+          "confidence-interval-guide-step-2",
+          "confidence-interval-guide-step-3",
+          "confidence-interval-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "confidence-interval-guide-section-1",
+          "confidence-interval-guide-section-2"
         ]
       },
       "translationCoverage": "full-field-draft-native-review-required"
