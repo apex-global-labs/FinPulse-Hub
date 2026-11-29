@@ -1,0 +1,983 @@
+{
+  "schemaVersion": 1,
+  "kind": "non-runtime-localization-drafts",
+  "batch": "L3-78-80",
+  "sourceCommit": "c44a059123cdee19f8b74bd73905b3de4e2656f3",
+  "supportedLocales": [
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "records": [
+    {
+      "toolId": "matrix-inverse",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "मैट्रिक्स व्युत्क्रम कैलकुलेटर",
+          "description": "एक गैर-एकवचन 2×2 मैट्रिक्स का व्युत्क्रम ज्ञात करें।"
+        },
+        "sourceIntegrity": {
+          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "numericConstraints": {
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "determinant": {
+              "type": "finite-real",
+              "rule": "ad−bc must be non-zero"
+            },
+            "inverseEntries": {
+              "type": "finite-real"
+            },
+            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+          },
+          "stableInputKeys": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-matrix-inverse-1",
+            "faq-matrix-inverse-2"
+          ],
+          "guideStepKeys": [
+            "matrix-inverse-guide-step-1",
+            "matrix-inverse-guide-step-2",
+            "matrix-inverse-guide-step-3",
+            "matrix-inverse-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "matrix-inverse",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة معكوس المصفوفة",
+          "description": "أوجد معكوس مصفوفة 2×2 غير منفردة."
+        },
+        "sourceIntegrity": {
+          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "numericConstraints": {
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "determinant": {
+              "type": "finite-real",
+              "rule": "ad−bc must be non-zero"
+            },
+            "inverseEntries": {
+              "type": "finite-real"
+            },
+            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+          },
+          "stableInputKeys": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-matrix-inverse-1",
+            "faq-matrix-inverse-2"
+          ],
+          "guideStepKeys": [
+            "matrix-inverse-guide-step-1",
+            "matrix-inverse-guide-step-2",
+            "matrix-inverse-guide-step-3",
+            "matrix-inverse-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "matrix-inverse",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "میٹرکس معکوس کیلکولیٹر",
+          "description": "ایک غیر منفرد 2×2 میٹرکس کا معکوس معلوم کریں۔"
+        },
+        "sourceIntegrity": {
+          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "numericConstraints": {
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "determinant": {
+              "type": "finite-real",
+              "rule": "ad−bc must be non-zero"
+            },
+            "inverseEntries": {
+              "type": "finite-real"
+            },
+            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+          },
+          "stableInputKeys": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-matrix-inverse-1",
+            "faq-matrix-inverse-2"
+          ],
+          "guideStepKeys": [
+            "matrix-inverse-guide-step-1",
+            "matrix-inverse-guide-step-2",
+            "matrix-inverse-guide-step-3",
+            "matrix-inverse-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "matrix-inverse",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "矩阵逆计算器",
+          "description": "求一个非奇异 2×2 矩阵的逆矩阵。"
+        },
+        "sourceIntegrity": {
+          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "numericConstraints": {
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "determinant": {
+              "type": "finite-real",
+              "rule": "ad−bc must be non-zero"
+            },
+            "inverseEntries": {
+              "type": "finite-real"
+            },
+            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+          },
+          "stableInputKeys": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-matrix-inverse-1",
+            "faq-matrix-inverse-2"
+          ],
+          "guideStepKeys": [
+            "matrix-inverse-guide-step-1",
+            "matrix-inverse-guide-step-2",
+            "matrix-inverse-guide-step-3",
+            "matrix-inverse-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "matrix-inverse",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "逆行列計算機",
+          "description": "正則な2×2行列の逆行列を求めます。"
+        },
+        "sourceIntegrity": {
+          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "numericConstraints": {
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "determinant": {
+              "type": "finite-real",
+              "rule": "ad−bc must be non-zero"
+            },
+            "inverseEntries": {
+              "type": "finite-real"
+            },
+            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+          },
+          "stableInputKeys": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-matrix-inverse-1",
+            "faq-matrix-inverse-2"
+          ],
+          "guideStepKeys": [
+            "matrix-inverse-guide-step-1",
+            "matrix-inverse-guide-step-2",
+            "matrix-inverse-guide-step-3",
+            "matrix-inverse-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "matrix-inverse",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор обратной матрицы",
+          "description": "Найдите обратную матрицу для невырожденной матрицы 2×2。"
+        },
+        "sourceIntegrity": {
+          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "numericConstraints": {
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "determinant": {
+              "type": "finite-real",
+              "rule": "ad−bc must be non-zero"
+            },
+            "inverseEntries": {
+              "type": "finite-real"
+            },
+            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+          },
+          "stableInputKeys": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-matrix-inverse-1",
+            "faq-matrix-inverse-2"
+          ],
+          "guideStepKeys": [
+            "matrix-inverse-guide-step-1",
+            "matrix-inverse-guide-step-2",
+            "matrix-inverse-guide-step-3",
+            "matrix-inverse-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "सम्मिश्र संख्या कैलकुलेटर",
+          "description": "दो सम्मिश्र संख्याओं को जोड़ें, घटाएँ, गुणा करें या भाग दें।"
+        },
+        "sourceIntegrity": {
+          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "numericConstraints": {
+            "operation": {
+              "type": "enum",
+              "values": [
+                "add",
+                "subtract",
+                "multiply",
+                "divide"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+          },
+          "stableInputKeys": [
+            "operation",
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-complex-number-1",
+            "faq-complex-number-2"
+          ],
+          "guideStepKeys": [
+            "complex-number-guide-step-1",
+            "complex-number-guide-step-2",
+            "complex-number-guide-step-3",
+            "complex-number-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة الأعداد المركبة",
+          "description": "اجمع عددين مركبين أو اطرحهما أو اضربهما أو اقسمهما."
+        },
+        "sourceIntegrity": {
+          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "numericConstraints": {
+            "operation": {
+              "type": "enum",
+              "values": [
+                "add",
+                "subtract",
+                "multiply",
+                "divide"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+          },
+          "stableInputKeys": [
+            "operation",
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-complex-number-1",
+            "faq-complex-number-2"
+          ],
+          "guideStepKeys": [
+            "complex-number-guide-step-1",
+            "complex-number-guide-step-2",
+            "complex-number-guide-step-3",
+            "complex-number-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "مختلط عدد کیلکولیٹر",
+          "description": "دو مختلط اعداد کو جمع، تفریق، ضرب یا تقسیم کریں۔"
+        },
+        "sourceIntegrity": {
+          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "numericConstraints": {
+            "operation": {
+              "type": "enum",
+              "values": [
+                "add",
+                "subtract",
+                "multiply",
+                "divide"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+          },
+          "stableInputKeys": [
+            "operation",
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-complex-number-1",
+            "faq-complex-number-2"
+          ],
+          "guideStepKeys": [
+            "complex-number-guide-step-1",
+            "complex-number-guide-step-2",
+            "complex-number-guide-step-3",
+            "complex-number-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "复数计算器",
+          "description": "对两个复数进行加、减、乘或除运算。"
+        },
+        "sourceIntegrity": {
+          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "numericConstraints": {
+            "operation": {
+              "type": "enum",
+              "values": [
+                "add",
+                "subtract",
+                "multiply",
+                "divide"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+          },
+          "stableInputKeys": [
+            "operation",
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-complex-number-1",
+            "faq-complex-number-2"
+          ],
+          "guideStepKeys": [
+            "complex-number-guide-step-1",
+            "complex-number-guide-step-2",
+            "complex-number-guide-step-3",
+            "complex-number-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "複素数計算機",
+          "description": "2つの複素数の加算、減算、乗算、除算を行います。"
+        },
+        "sourceIntegrity": {
+          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "numericConstraints": {
+            "operation": {
+              "type": "enum",
+              "values": [
+                "add",
+                "subtract",
+                "multiply",
+                "divide"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+          },
+          "stableInputKeys": [
+            "operation",
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-complex-number-1",
+            "faq-complex-number-2"
+          ],
+          "guideStepKeys": [
+            "complex-number-guide-step-1",
+            "complex-number-guide-step-2",
+            "complex-number-guide-step-3",
+            "complex-number-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор комплексных чисел",
+          "description": "Складывайте, вычитайте, умножайте или делите два комплексных числа。"
+        },
+        "sourceIntegrity": {
+          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "numericConstraints": {
+            "operation": {
+              "type": "enum",
+              "values": [
+                "add",
+                "subtract",
+                "multiply",
+                "divide"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "b": {
+              "type": "finite-real"
+            },
+            "c": {
+              "type": "finite-real"
+            },
+            "d": {
+              "type": "finite-real"
+            },
+            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+          },
+          "stableInputKeys": [
+            "operation",
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "faqKeys": [
+            "faq-complex-number-1",
+            "faq-complex-number-2"
+          ],
+          "guideStepKeys": [
+            "complex-number-guide-step-1",
+            "complex-number-guide-step-2",
+            "complex-number-guide-step-3",
+            "complex-number-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर",
+          "description": "अंकगणितीय और ज्यामितीय श्रेणियों के पद ज्ञात करें।"
+        },
+        "sourceIntegrity": {
+          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "numericConstraints": {
+            "kind": {
+              "type": "enum",
+              "values": [
+                "arithmetic",
+                "geometric"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "r": {
+              "type": "finite-real"
+            },
+            "n": {
+              "type": "safe-integer",
+              "min": 1,
+              "max": 100000
+            },
+            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+          },
+          "stableInputKeys": [
+            "kind",
+            "a",
+            "r",
+            "n"
+          ],
+          "faqKeys": [
+            "faq-sequence-calculator-1",
+            "faq-sequence-calculator-2"
+          ],
+          "guideStepKeys": [
+            "sequence-calculator-guide-step-1",
+            "sequence-calculator-guide-step-2",
+            "sequence-calculator-guide-step-3",
+            "sequence-calculator-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة المتتاليات الحسابية والهندسية",
+          "description": "أوجد حدود المتتاليات الحسابية والهندسية."
+        },
+        "sourceIntegrity": {
+          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "numericConstraints": {
+            "kind": {
+              "type": "enum",
+              "values": [
+                "arithmetic",
+                "geometric"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "r": {
+              "type": "finite-real"
+            },
+            "n": {
+              "type": "safe-integer",
+              "min": 1,
+              "max": 100000
+            },
+            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+          },
+          "stableInputKeys": [
+            "kind",
+            "a",
+            "r",
+            "n"
+          ],
+          "faqKeys": [
+            "faq-sequence-calculator-1",
+            "faq-sequence-calculator-2"
+          ],
+          "guideStepKeys": [
+            "sequence-calculator-guide-step-1",
+            "sequence-calculator-guide-step-2",
+            "sequence-calculator-guide-step-3",
+            "sequence-calculator-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حسابی اور ہندسی سلسلہ کیلکولیٹر",
+          "description": "حسابی اور ہندسی سلسلوں کی حدود معلوم کریں۔"
+        },
+        "sourceIntegrity": {
+          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "numericConstraints": {
+            "kind": {
+              "type": "enum",
+              "values": [
+                "arithmetic",
+                "geometric"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "r": {
+              "type": "finite-real"
+            },
+            "n": {
+              "type": "safe-integer",
+              "min": 1,
+              "max": 100000
+            },
+            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+          },
+          "stableInputKeys": [
+            "kind",
+            "a",
+            "r",
+            "n"
+          ],
+          "faqKeys": [
+            "faq-sequence-calculator-1",
+            "faq-sequence-calculator-2"
+          ],
+          "guideStepKeys": [
+            "sequence-calculator-guide-step-1",
+            "sequence-calculator-guide-step-2",
+            "sequence-calculator-guide-step-3",
+            "sequence-calculator-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "等差与等比数列计算器",
+          "description": "求等差数列和等比数列的项。"
+        },
+        "sourceIntegrity": {
+          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "numericConstraints": {
+            "kind": {
+              "type": "enum",
+              "values": [
+                "arithmetic",
+                "geometric"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "r": {
+              "type": "finite-real"
+            },
+            "n": {
+              "type": "safe-integer",
+              "min": 1,
+              "max": 100000
+            },
+            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+          },
+          "stableInputKeys": [
+            "kind",
+            "a",
+            "r",
+            "n"
+          ],
+          "faqKeys": [
+            "faq-sequence-calculator-1",
+            "faq-sequence-calculator-2"
+          ],
+          "guideStepKeys": [
+            "sequence-calculator-guide-step-1",
+            "sequence-calculator-guide-step-2",
+            "sequence-calculator-guide-step-3",
+            "sequence-calculator-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "等差・等比数列計算機",
+          "description": "等差数列と等比数列の項を求めます。"
+        },
+        "sourceIntegrity": {
+          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "numericConstraints": {
+            "kind": {
+              "type": "enum",
+              "values": [
+                "arithmetic",
+                "geometric"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "r": {
+              "type": "finite-real"
+            },
+            "n": {
+              "type": "safe-integer",
+              "min": 1,
+              "max": 100000
+            },
+            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+          },
+          "stableInputKeys": [
+            "kind",
+            "a",
+            "r",
+            "n"
+          ],
+          "faqKeys": [
+            "faq-sequence-calculator-1",
+            "faq-sequence-calculator-2"
+          ],
+          "guideStepKeys": [
+            "sequence-calculator-guide-step-1",
+            "sequence-calculator-guide-step-2",
+            "sequence-calculator-guide-step-3",
+            "sequence-calculator-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор арифметической и геометрической прогрессии",
+          "description": "Найдите члены арифметической и геометрической прогрессий。"
+        },
+        "sourceIntegrity": {
+          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "numericConstraints": {
+            "kind": {
+              "type": "enum",
+              "values": [
+                "arithmetic",
+                "geometric"
+              ]
+            },
+            "a": {
+              "type": "finite-real"
+            },
+            "r": {
+              "type": "finite-real"
+            },
+            "n": {
+              "type": "safe-integer",
+              "min": 1,
+              "max": 100000
+            },
+            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+          },
+          "stableInputKeys": [
+            "kind",
+            "a",
+            "r",
+            "n"
+          ],
+          "faqKeys": [
+            "faq-sequence-calculator-1",
+            "faq-sequence-calculator-2"
+          ],
+          "guideStepKeys": [
+            "sequence-calculator-guide-step-1",
+            "sequence-calculator-guide-step-2",
+            "sequence-calculator-guide-step-3",
+            "sequence-calculator-guide-step-4"
+          ]
+        },
+        "translationCoverage": "partial-draft-native-review-required"
+      }
+    }
+  ],
+  "notice": "These are partial editorial drafts only. They are deliberately outside the runtime catalogue and must not be activated. Full field translation, placeholder and locale-specific QA remain required."
+}
