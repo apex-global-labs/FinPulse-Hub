@@ -55,6 +55,21 @@ Source integrity inspection on the audited head found all 10/10 target English r
 - Structural/source-integrity checks passed 6/6: source input/result/error/FAQ/guide/control counts and stable keys preserved; formula and numeric constraints match the English source exactly.
 - These checks do not constitute native-speaker approval or browser/RTL/accessibility/calculation regression.
 
+
+
+### Tool #73 — Simultaneous Equations Solver (2026-11-29)
+
+- Added `translations/drafts/tool-content-l1-73.json` in commit `422c10c35b65367da5cf2ed17063ff59f72d0577`.
+- Six full-field locale Draft records created: `hi`, `ar`, `ur`, `zh-CN`, `ja`, `ru`; all remain `draft` and require native-speaker/domain review.
+- Included metadata, six coefficient/right-hand-side inputs, actions, result labels, formula/explanations, assumptions, notes, disclaimers, limitations, errors/recovery hints, FAQs, guide, SEO and accessibility labels.
+- Structural/source-integrity checks passed 6/6: input/result/error/FAQ/guide/accessibility counts and stable keys preserved; exact determinant/Cramer's-rule formula and numeric constraints retained.
+- These checks do not constitute native-speaker approval or browser/RTL/accessibility/calculation regression.
+
+### Overall inventory after #73
+
+- Full-field Draft records: **18/60** (tools #71–73 × six locales).
+- Remaining: #74–80 (42 records), plus upgrade the 18 existing partial records for #78–80.
+
 ### Overall inventory after #72
 
 - Full-field Draft records: **12/60** (tools #71 and #72 × six locales).
@@ -70,7 +85,7 @@ Source integrity inspection on the audited head found all 10/10 target English r
 - Existing records: 18 partial records, covering #78–80 × six locales.
 - Those 18 records contain metadata and source-integrity metadata, but are **not full field translations**.
 - Tools #71–77 currently have no draft records for these six locales.
-- Full field translation coverage before #71: **0/60**. After the #71 draft commit: **12/60 records** have complete field structure and draft translations.
+- Full field translation coverage before #71: **0/60**. After the #71 draft commit: **18/60 records** have complete field structure and draft translations.
 - Remaining full field translations: **54/60** for #72–80. The existing 18 partial records for #78–80 must be upgraded, not counted as complete.
 - No locale activation or approval was observed.
 
@@ -109,9 +124,9 @@ The audit/tracker-only branch head `6bbeb7283d5ad1a8be81a5f033f80f804b1f83d7` wa
 |---|---|
 | English source completeness #71–80 | PASS (10/10) |
 | Existing partial record inventory | PASS (18 found; 0 duplicates in inspected file) |
-| Full six-locale translation records | IN PROGRESS (12/60 structurally complete; #71–72) |
+| Full six-locale translation records | IN PROGRESS (18/60 structurally complete; #71–73) |
 | Placeholder / formula / numeric integrity for #71 | PASS (structural/source equality; native review pending) |
-| Placeholder / formula / numeric integrity for #71–72 | PASS (structural/source equality; native review pending) |
+| Placeholder / formula / numeric integrity for #71–73 | PASS (structural/source equality; native review pending) |
 | Placeholder / formula / numeric integrity for #73–80 | PENDING |
 | Seven-locale desktop/mobile browser regression | PENDING |
 | RTL/LTR regression for #71–80 translations | PENDING |
