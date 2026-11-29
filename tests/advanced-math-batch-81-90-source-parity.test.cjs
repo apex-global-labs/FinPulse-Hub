@@ -3,8 +3,9 @@ const test=require("node:test"),assert=require("node:assert/strict"),fs=require(
 const M=require("../advanced-math-core.js"),old=global.window;
 global.window={FinPulseAdvancedMath:M};require("../advanced-math-tools.js");const runtime=global.window.FinPulseAdvancedMathTools.registry;
 if(old===undefined)delete global.window;else global.window=old;
-const ids=["series-sum","permutation","combination","probability","mean-median-mode","variance-standard-deviation","z-score","correlation","linear-regression","confidence-interval"],locales=["hi","ar","ur","zh-CN","ja","ru"];\nconst canonical=require("../translations/load-tool-content.cjs");\nconst batch={records:canonical.tools.filter(x=>ids.includes(x.id))};
 const ids=["series-sum","permutation","combination","probability","mean-median-mode","variance-standard-deviation","z-score","correlation","linear-regression","confidence-interval"],locales=["hi","ar","ur","zh-CN","ja","ru"];
+const canonical=require("../translations/load-tool-content.cjs");
+const batch={records:canonical.tools.filter(x=>ids.includes(x.id))};
 test("L4 source registry contains ten complete English records and 60 locale slots",()=>{
  assert.equal(batch.records.length,10);
  for(const id of ids){const r=batch.records.find(x=>x.id===id);assert.ok(r);for(const g of ["description","inputs","results","explanations","faqs","seo","errors","accessibility","guide","numericConstraints"])assert.ok(r.source[g],id+" missing "+g);assert.deepEqual(Object.keys(r.locales).sort(),locales.sort());for(const l of locales)assert.equal(r.locales[l].status,"not-started");}
