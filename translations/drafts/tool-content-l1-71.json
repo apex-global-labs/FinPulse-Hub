@@ -1,0 +1,1420 @@
+{
+  "schemaVersion": 1,
+  "kind": "non-runtime-localization-drafts",
+  "batch": "L1-71",
+  "sourceCommit": "0ac3afd50407a505376bdf77f8301b7f1676fd99",
+  "supportedLocales": [
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "records": [
+    {
+      "toolId": "linear-equation",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "रैखिक समीकरण हलकर्ता",
+          "description": "ax + b = 0 हल करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "बीजगणित और रैखिक बीजगणित"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "गुणांक A",
+            "helpText": "गुणांक a दर्ज करें।",
+            "placeholder": "गुणांक A",
+            "validationMessage": "गुणांक A सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "b",
+            "label": "अचर B",
+            "helpText": "अचर b दर्ज करें।",
+            "placeholder": "अचर B",
+            "validationMessage": "अचर B सीमित और मान्य संख्या होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "फिर से गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "x का हल",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "समीकरण"
+            },
+            {
+              "key": "metric-2",
+              "label": "जाँच"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "समीकरण"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "जाँच"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "ax + b = 0  ⇒  x = −b/a",
+          "steps": [
+            "दोनों गुणांकों की जाँच करें कि वे सीमित संख्याएँ हैं।",
+            "यदि a = 0 और b = 0, तो हर x एक हल है; यदि a = 0 और b ≠ 0, तो कोई हल नहीं है।",
+            "जब a ≠ 0 हो, तो −b को a से भाग दें।",
+            "परिणाम को ax + b में रखकर शेष मान की जाँच करें।"
+          ],
+          "assumptions": [
+            "a=0,b=0: अनंत हल; a=0,b!=0: कोई हल नहीं; एकमात्र हल के लिए a!=0 होना चाहिए।",
+            "जब तक कोई अधिक विशिष्ट डोमेन सीमा न दी गई हो, इनपुट सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "आपके दर्ज किए गए मानों से गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "a=0,b=0: अनंत हल; a=0,b!=0: कोई हल नहीं; एकमात्र हल के लिए a!=0 होना चाहिए।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} सीमित संख्या होना चाहिए।",
+            "recoveryHint": "प्रत्येक गुणांक के लिए एक सीमित वास्तविक संख्या दर्ज करें।"
+          },
+          {
+            "key": "zero-coefficient",
+            "message": "एकमात्र हल के लिए A शून्य नहीं हो सकता।",
+            "recoveryHint": "एकमात्र हल पाने के लिए A का गैर-शून्य मान दें।"
+          },
+          {
+            "key": "range",
+            "message": "हल समर्थित संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे गुणांक दें जिनसे सीमित हल प्राप्त हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-equation-1",
+            "question": "यदि A शून्य हो तो क्या होगा?",
+            "answer": "यदि दोनों गुणांक शून्य हैं, तो हर वास्तविक संख्या हल है; अन्यथा कोई हल नहीं है।"
+          },
+          {
+            "key": "faq-linear-equation-2",
+            "question": "क्या ऋणात्मक गुणांक समर्थित हैं?",
+            "answer": "हाँ। ऋणात्मक और दशमलव गुणांक समर्थित हैं।"
+          }
+        ],
+        "guide": {
+          "title": "रैखिक समीकरण हलकर्ता मार्गदर्शिका",
+          "introduction": "ax + b = 0 हल करें।",
+          "steps": [
+            {
+              "key": "linear-equation-guide-step-1",
+              "title": "चरण 1",
+              "body": "जाँच करें कि दोनों गुणांक सीमित संख्याएँ हैं।"
+            },
+            {
+              "key": "linear-equation-guide-step-2",
+              "title": "चरण 2",
+              "body": "यदि a = 0 और b = 0, तो हर x हल है; यदि a = 0 और b ≠ 0, तो कोई हल नहीं है।"
+            },
+            {
+              "key": "linear-equation-guide-step-3",
+              "title": "चरण 3",
+              "body": "जब a ≠ 0 हो, तो −b को a से भाग दें।"
+            },
+            {
+              "key": "linear-equation-guide-step-4",
+              "title": "चरण 4",
+              "body": "परिणाम को ax + b में रखकर शेष मान की जाँच करें।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-equation-guide-section-1",
+              "heading": "गणना की विधि",
+              "body": "ax + b = 0  ⇒  x = −b/a"
+            },
+            {
+              "key": "linear-equation-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "a=0,b=0: अनंत हल; a=0,b!=0: कोई हल नहीं; एकमात्र हल के लिए a!=0 होना चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "रैखिक समीकरण हलकर्ता | FinPulse Hub",
+          "metaDescription": "ax + b = 0 हल करें।",
+          "h1": "रैखिक समीकरण हलकर्ता",
+          "introduction": "ax + b = 0 हल करें।",
+          "faq": [
+            {
+              "key": "faq-linear-equation-1",
+              "question": "यदि A शून्य हो तो क्या होगा?",
+              "answer": "यदि दोनों गुणांक शून्य हैं, तो हर वास्तविक संख्या हल है; अन्यथा कोई हल नहीं है।"
+            },
+            {
+              "key": "faq-linear-equation-2",
+              "question": "क्या ऋणात्मक गुणांक समर्थित हैं?",
+              "answer": "हाँ। ऋणात्मक और दशमलव गुणांक समर्थित हैं।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "रैखिक समीकरण हलकर्ता",
+          "formLabel": "रैखिक समीकरण हलकर्ता कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "रैखिक समीकरण हलकर्ता का गणना परिणाम",
+          "chartLabel": "रैखिक समीकरण के परिणाम का दृश्य",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "गुणांक A"
+            },
+            {
+              "key": "b",
+              "label": "अचर B"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ax + b = 0  ⇒  x = −b/a",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "rule": "a=0,b=0: infinitely many solutions; a=0,b!=0: no solution; unique solution requires a!=0."
+        },
+        "stableInputKeys": [
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-coefficient",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-linear-equation-1",
+          "faq-linear-equation-2"
+        ],
+        "guideStepKeys": [
+          "linear-equation-guide-step-1",
+          "linear-equation-guide-step-2",
+          "linear-equation-guide-step-3",
+          "linear-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-equation-guide-section-1",
+          "linear-equation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-equation",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حل المعادلة الخطية",
+          "description": "حل المعادلة ax + b = 0.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الجبر والجبر الخطي"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "المعامل A",
+            "helpText": "أدخل المعامل a.",
+            "placeholder": "المعامل A",
+            "validationMessage": "يجب أن يكون المعامل A عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "b",
+            "label": "الثابت B",
+            "helpText": "أدخل الثابت b.",
+            "placeholder": "الثابت B",
+            "validationMessage": "يجب أن يكون الثابت B عددًا محدودًا وصالحًا."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة تعيين",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "حل x",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "المعادلة"
+            },
+            {
+              "key": "metric-2",
+              "label": "التحقق"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "المعادلة"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "التحقق"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "ax + b = 0  ⇒  x = −b/a",
+          "steps": [
+            "تحقق من أن كلا المعاملين عددان محدودان.",
+            "إذا كان a = 0 و b = 0، فكل قيمة لـ x حل؛ وإذا كان a = 0 و b ≠ 0، فلا يوجد حل.",
+            "عندما يكون a ≠ 0، اقسم −b على a.",
+            "عوّض بالنتيجة في ax + b وتحقق من قيمة المتبقي."
+          ],
+          "assumptions": [
+            "a=0,b=0: عدد لا نهائي من الحلول؛ a=0,b!=0: لا يوجد حل؛ يتطلب الحل الوحيد أن يكون a!=0.",
+            "المدخلات أعداد حقيقية محدودة ما لم يُذكر قيد مجال أكثر تحديدًا."
+          ],
+          "notes": [
+            "تُجرى الحسابات محليًا في متصفحك باستخدام القيم التي تدخلها."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض معلوماتية ولا تغني عن الاستشارة المتخصصة."
+          ],
+          "limitations": [
+            "a=0,b=0: عدد لا نهائي من الحلول؛ a=0,b!=0: لا يوجد حل؛ يتطلب الحل الوحيد أن يكون a!=0."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن يكون {field} عددًا محدودًا.",
+            "recoveryHint": "أدخل عددًا حقيقيًا محدودًا لكل معامل."
+          },
+          {
+            "key": "zero-coefficient",
+            "message": "لا يمكن أن تكون A صفرًا للحصول على حل وحيد.",
+            "recoveryHint": "استخدم قيمة غير صفرية لـ A للحصول على حل وحيد."
+          },
+          {
+            "key": "range",
+            "message": "الحل خارج النطاق العددي المدعوم.",
+            "recoveryHint": "استخدم معاملات تنتج حلًا محدودًا."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-equation-1",
+            "question": "ماذا يحدث إذا كانت A تساوي صفرًا؟",
+            "answer": "إذا كان كلا المعاملين صفرًا، فكل عدد حقيقي حل؛ وإلا فلا يوجد حل."
+          },
+          {
+            "key": "faq-linear-equation-2",
+            "question": "هل المعاملات السالبة مدعومة؟",
+            "answer": "نعم. المعاملات السالبة والعشرية مدعومة."
+          }
+        ],
+        "guide": {
+          "title": "دليل حل المعادلة الخطية",
+          "introduction": "حل المعادلة ax + b = 0.",
+          "steps": [
+            {
+              "key": "linear-equation-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "تحقق من أن كلا المعاملين عددان محدودان."
+            },
+            {
+              "key": "linear-equation-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "إذا كان a = 0 و b = 0، فكل قيمة لـ x حل؛ وإذا كان a = 0 و b ≠ 0، فلا يوجد حل."
+            },
+            {
+              "key": "linear-equation-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "عندما يكون a ≠ 0، اقسم −b على a."
+            },
+            {
+              "key": "linear-equation-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "عوّض بالنتيجة في ax + b وتحقق من قيمة المتبقي."
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-equation-guide-section-1",
+              "heading": "طريقة الحساب",
+              "body": "ax + b = 0  ⇒  x = −b/a"
+            },
+            {
+              "key": "linear-equation-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "a=0,b=0: عدد لا نهائي من الحلول؛ a=0,b!=0: لا يوجد حل؛ يتطلب الحل الوحيد أن يكون a!=0."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حل المعادلة الخطية | FinPulse Hub",
+          "metaDescription": "حل المعادلة ax + b = 0.",
+          "h1": "حل المعادلة الخطية",
+          "introduction": "حل المعادلة ax + b = 0.",
+          "faq": [
+            {
+              "key": "faq-linear-equation-1",
+              "question": "ماذا يحدث إذا كانت A تساوي صفرًا؟",
+              "answer": "إذا كان كلا المعاملين صفرًا، فكل عدد حقيقي حل؛ وإلا فلا يوجد حل."
+            },
+            {
+              "key": "faq-linear-equation-2",
+              "question": "هل المعاملات السالبة مدعومة؟",
+              "answer": "نعم. المعاملات السالبة والعشرية مدعومة."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حل المعادلة الخطية",
+          "formLabel": "نموذج حاسبة المعادلة الخطية",
+          "resultAnnouncement": "نتيجة حساب المعادلة الخطية",
+          "chartLabel": "تصور نتيجة المعادلة الخطية",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "المعامل A"
+            },
+            {
+              "key": "b",
+              "label": "الثابت B"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ax + b = 0  ⇒  x = −b/a",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "rule": "a=0,b=0: infinitely many solutions; a=0,b!=0: no solution; unique solution requires a!=0."
+        },
+        "stableInputKeys": [
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-coefficient",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-linear-equation-1",
+          "faq-linear-equation-2"
+        ],
+        "guideStepKeys": [
+          "linear-equation-guide-step-1",
+          "linear-equation-guide-step-2",
+          "linear-equation-guide-step-3",
+          "linear-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-equation-guide-section-1",
+          "linear-equation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-equation",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "خطی مساوات حل کرنے والا",
+          "description": "ax + b = 0 حل کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "الجبرا اور خطی الجبرا"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "ضریب A",
+            "helpText": "ضریب a درج کریں۔",
+            "placeholder": "ضریب A",
+            "validationMessage": "ضریب A ایک محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "b",
+            "label": "مستقل B",
+            "helpText": "مستقل b درج کریں۔",
+            "placeholder": "مستقل B",
+            "validationMessage": "مستقل B ایک محدود اور درست عدد ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "x کا حل",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "مساوات"
+            },
+            {
+              "key": "metric-2",
+              "label": "جانچ"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "مساوات"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "جانچ"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "ax + b = 0  ⇒  x = −b/a",
+          "steps": [
+            "جانچیں کہ دونوں ضرائب محدود اعداد ہیں۔",
+            "اگر a = 0 اور b = 0 ہو تو ہر x ایک حل ہے؛ اگر a = 0 اور b ≠ 0 ہو تو کوئی حل نہیں۔",
+            "جب a ≠ 0 ہو تو −b کو a سے تقسیم کریں۔",
+            "نتیجے کو ax + b میں رکھ کر باقی مقدار جانچیں۔"
+          ],
+          "assumptions": [
+            "a=0,b=0: لامحدود حل؛ a=0,b!=0: کوئی حل نہیں؛ منفرد حل کے لیے a!=0 ہونا ضروری ہے۔",
+            "جب تک زیادہ مخصوص دائرۂ کار کی پابندی نہ دی جائے، ان پٹس محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "آپ کی درج کردہ اقدار سے حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلوماتی مقاصد کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "a=0,b=0: لامحدود حل؛ a=0,b!=0: کوئی حل نہیں؛ منفرد حل کے لیے a!=0 ہونا ضروری ہے۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} ایک محدود عدد ہونا چاہیے۔",
+            "recoveryHint": "ہر ضریب کے لیے ایک محدود حقیقی عدد درج کریں۔"
+          },
+          {
+            "key": "zero-coefficient",
+            "message": "منفرد حل کے لیے A صفر نہیں ہو سکتا۔",
+            "recoveryHint": "منفرد حل کے لیے A کی غیر صفر قدر استعمال کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "حل معاون عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسے ضرائب استعمال کریں جن سے محدود حل حاصل ہو۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-equation-1",
+            "question": "اگر A صفر ہو تو کیا ہوگا؟",
+            "answer": "اگر دونوں ضرائب صفر ہوں تو ہر حقیقی عدد حل ہے؛ ورنہ کوئی حل نہیں۔"
+          },
+          {
+            "key": "faq-linear-equation-2",
+            "question": "کیا منفی ضرائب قابلِ قبول ہیں؟",
+            "answer": "جی ہاں۔ منفی اور اعشاری ضرائب قابلِ قبول ہیں۔"
+          }
+        ],
+        "guide": {
+          "title": "خطی مساوات حل کرنے کی رہنما",
+          "introduction": "ax + b = 0 حل کریں۔",
+          "steps": [
+            {
+              "key": "linear-equation-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "جانچیں کہ دونوں ضرائب محدود اعداد ہیں۔"
+            },
+            {
+              "key": "linear-equation-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "اگر a = 0 اور b = 0 ہو تو ہر x حل ہے؛ اگر a = 0 اور b ≠ 0 ہو تو کوئی حل نہیں۔"
+            },
+            {
+              "key": "linear-equation-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "جب a ≠ 0 ہو تو −b کو a سے تقسیم کریں۔"
+            },
+            {
+              "key": "linear-equation-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "نتیجے کو ax + b میں رکھ کر باقی مقدار جانچیں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-equation-guide-section-1",
+              "heading": "حساب کا طریقہ",
+              "body": "ax + b = 0  ⇒  x = −b/a"
+            },
+            {
+              "key": "linear-equation-guide-section-2",
+              "heading": "پابندیاں اور حدود",
+              "body": "a=0,b=0: لامحدود حل؛ a=0,b!=0: کوئی حل نہیں؛ منفرد حل کے لیے a!=0 ہونا ضروری ہے۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "خطی مساوات حل کرنے والا | FinPulse Hub",
+          "metaDescription": "ax + b = 0 حل کریں۔",
+          "h1": "خطی مساوات حل کرنے والا",
+          "introduction": "ax + b = 0 حل کریں۔",
+          "faq": [
+            {
+              "key": "faq-linear-equation-1",
+              "question": "اگر A صفر ہو تو کیا ہوگا؟",
+              "answer": "اگر دونوں ضرائب صفر ہوں تو ہر حقیقی عدد حل ہے؛ ورنہ کوئی حل نہیں۔"
+            },
+            {
+              "key": "faq-linear-equation-2",
+              "question": "کیا منفی ضرائب قابلِ قبول ہیں؟",
+              "answer": "جی ہاں۔ منفی اور اعشاری ضرائب قابلِ قبول ہیں۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "خطی مساوات حل کرنے والا",
+          "formLabel": "خطی مساوات کیلکولیٹر فارم",
+          "resultAnnouncement": "خطی مساوات کے حساب کا نتیجہ",
+          "chartLabel": "خطی مساوات کے نتیجے کا خاکہ",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "ضریب A"
+            },
+            {
+              "key": "b",
+              "label": "مستقل B"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ax + b = 0  ⇒  x = −b/a",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "rule": "a=0,b=0: infinitely many solutions; a=0,b!=0: no solution; unique solution requires a!=0."
+        },
+        "stableInputKeys": [
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-coefficient",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-linear-equation-1",
+          "faq-linear-equation-2"
+        ],
+        "guideStepKeys": [
+          "linear-equation-guide-step-1",
+          "linear-equation-guide-step-2",
+          "linear-equation-guide-step-3",
+          "linear-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-equation-guide-section-1",
+          "linear-equation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-equation",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "一次方程求解器",
+          "description": "求解 ax + b = 0。",
+          "category": "数学与统计",
+          "subcategory": "代数与线性代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "系数 A",
+            "helpText": "输入系数 a。",
+            "placeholder": "系数 A",
+            "validationMessage": "系数 A 必须是有限且有效的数值。"
+          },
+          {
+            "key": "b",
+            "label": "常数 B",
+            "helpText": "输入常数 b。",
+            "placeholder": "常数 B",
+            "validationMessage": "常数 B 必须是有限且有效的数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "x 的解",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "方程"
+            },
+            {
+              "key": "metric-2",
+              "label": "检验"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "方程"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "检验"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "ax + b = 0  ⇒  x = −b/a",
+          "steps": [
+            "检查两个系数是否都是有限数值。",
+            "如果 a = 0 且 b = 0，则任意 x 都是解；如果 a = 0 且 b ≠ 0，则无解。",
+            "当 a ≠ 0 时，用 −b 除以 a。",
+            "将结果代入 ax + b，并检查残差。"
+          ],
+          "assumptions": [
+            "a=0,b=0：有无穷多个解；a=0,b!=0：无解；唯一解要求 a!=0。",
+            "除非另有更具体的定义域限制，否则输入必须是有限实数。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成，使用你输入的数值。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "a=0,b=0：有无穷多个解；a=0,b!=0：无解；唯一解要求 a!=0。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} 必须是有限数值。",
+            "recoveryHint": "为每个系数输入一个有限实数。"
+          },
+          {
+            "key": "zero-coefficient",
+            "message": "要得到唯一解，A 不能为零。",
+            "recoveryHint": "如需唯一解，请使用非零的 A。"
+          },
+          {
+            "key": "range",
+            "message": "解超出支持的数值范围。",
+            "recoveryHint": "请使用能够产生有限解的系数。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-equation-1",
+            "question": "如果 A 为零会怎样？",
+            "answer": "如果两个系数都为零，则每个实数都是解；否则无解。"
+          },
+          {
+            "key": "faq-linear-equation-2",
+            "question": "是否支持负系数？",
+            "answer": "支持。可以使用负数和小数系数。"
+          }
+        ],
+        "guide": {
+          "title": "一次方程求解指南",
+          "introduction": "求解 ax + b = 0。",
+          "steps": [
+            {
+              "key": "linear-equation-guide-step-1",
+              "title": "步骤 1",
+              "body": "检查两个系数是否都是有限数值。"
+            },
+            {
+              "key": "linear-equation-guide-step-2",
+              "title": "步骤 2",
+              "body": "如果 a = 0 且 b = 0，则任意 x 都是解；如果 a = 0 且 b ≠ 0，则无解。"
+            },
+            {
+              "key": "linear-equation-guide-step-3",
+              "title": "步骤 3",
+              "body": "当 a ≠ 0 时，用 −b 除以 a。"
+            },
+            {
+              "key": "linear-equation-guide-step-4",
+              "title": "步骤 4",
+              "body": "将结果代入 ax + b，并检查残差。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-equation-guide-section-1",
+              "heading": "计算方法",
+              "body": "ax + b = 0  ⇒  x = −b/a"
+            },
+            {
+              "key": "linear-equation-guide-section-2",
+              "heading": "约束与限制",
+              "body": "a=0,b=0：有无穷多个解；a=0,b!=0：无解；唯一解要求 a!=0。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "一次方程求解器 | FinPulse Hub",
+          "metaDescription": "求解 ax + b = 0。",
+          "h1": "一次方程求解器",
+          "introduction": "求解 ax + b = 0。",
+          "faq": [
+            {
+              "key": "faq-linear-equation-1",
+              "question": "如果 A 为零会怎样？",
+              "answer": "如果两个系数都为零，则每个实数都是解；否则无解。"
+            },
+            {
+              "key": "faq-linear-equation-2",
+              "question": "是否支持负系数？",
+              "answer": "支持。可以使用负数和小数系数。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "一次方程求解器",
+          "formLabel": "一次方程计算器表单",
+          "resultAnnouncement": "一次方程计算结果",
+          "chartLabel": "一次方程结果可视化",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "系数 A"
+            },
+            {
+              "key": "b",
+              "label": "常数 B"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ax + b = 0  ⇒  x = −b/a",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "rule": "a=0,b=0: infinitely many solutions; a=0,b!=0: no solution; unique solution requires a!=0."
+        },
+        "stableInputKeys": [
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-coefficient",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-linear-equation-1",
+          "faq-linear-equation-2"
+        ],
+        "guideStepKeys": [
+          "linear-equation-guide-step-1",
+          "linear-equation-guide-step-2",
+          "linear-equation-guide-step-3",
+          "linear-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-equation-guide-section-1",
+          "linear-equation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-equation",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "一次方程ソルバー",
+          "description": "ax + b = 0 を解きます。",
+          "category": "数学・統計",
+          "subcategory": "代数・線形代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "係数 A",
+            "helpText": "係数 a を入力してください。",
+            "placeholder": "係数 A",
+            "validationMessage": "係数 A は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "b",
+            "label": "定数 B",
+            "helpText": "定数 b を入力してください。",
+            "placeholder": "定数 B",
+            "validationMessage": "定数 B は有限の有効な数値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "x の解",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "方程式"
+            },
+            {
+              "key": "metric-2",
+              "label": "検算"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "方程式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "検算"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "ax + b = 0  ⇒  x = −b/a",
+          "steps": [
+            "両方の係数が有限値であることを確認します。",
+            "a = 0 かつ b = 0 の場合、すべての x が解です。a = 0 かつ b ≠ 0 の場合、解はありません。",
+            "a ≠ 0 の場合、−b を a で割ります。",
+            "結果を ax + b に代入し、残差を確認します。"
+          ],
+          "assumptions": [
+            "a=0,b=0：解は無数にあります。a=0,b!=0：解はありません。一意の解には a!=0 が必要です。",
+            "より具体的な定義域の制約が指定されない限り、入力は有限の実数です。"
+          ],
+          "notes": [
+            "入力した値を使い、計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算ツールは情報提供を目的としており、専門家の助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "a=0,b=0：解は無数にあります。a=0,b!=0：解はありません。一意の解には a!=0 が必要です。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} は有限の数値である必要があります。",
+            "recoveryHint": "各係数に有限の実数を入力してください。"
+          },
+          {
+            "key": "zero-coefficient",
+            "message": "一意の解を得るには A を 0 にできません。",
+            "recoveryHint": "一意の解には A に 0 以外の値を使用してください。"
+          },
+          {
+            "key": "range",
+            "message": "解がサポートされる数値範囲を超えています。",
+            "recoveryHint": "有限の解になる係数を使用してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-equation-1",
+            "question": "A が 0 の場合はどうなりますか？",
+            "answer": "両方の係数が 0 なら、すべての実数が解です。それ以外の場合、解はありません。"
+          },
+          {
+            "key": "faq-linear-equation-2",
+            "question": "負の係数は使用できますか？",
+            "answer": "はい。負の係数と小数の係数を使用できます。"
+          }
+        ],
+        "guide": {
+          "title": "一次方程式ソルバーガイド",
+          "introduction": "ax + b = 0 を解きます。",
+          "steps": [
+            {
+              "key": "linear-equation-guide-step-1",
+              "title": "ステップ 1",
+              "body": "両方の係数が有限値であることを確認します。"
+            },
+            {
+              "key": "linear-equation-guide-step-2",
+              "title": "ステップ 2",
+              "body": "a = 0 かつ b = 0 の場合、すべての x が解です。a = 0 かつ b ≠ 0 の場合、解はありません。"
+            },
+            {
+              "key": "linear-equation-guide-step-3",
+              "title": "ステップ 3",
+              "body": "a ≠ 0 の場合、−b を a で割ります。"
+            },
+            {
+              "key": "linear-equation-guide-step-4",
+              "title": "ステップ 4",
+              "body": "結果を ax + b に代入し、残差を確認します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-equation-guide-section-1",
+              "heading": "計算方法",
+              "body": "ax + b = 0  ⇒  x = −b/a"
+            },
+            {
+              "key": "linear-equation-guide-section-2",
+              "heading": "制約と制限",
+              "body": "a=0,b=0：解は無数にあります。a=0,b!=0：解はありません。一意の解には a!=0 が必要です。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "一次方程式ソルバー | FinPulse Hub",
+          "metaDescription": "ax + b = 0 を解きます。",
+          "h1": "一次方程式ソルバー",
+          "introduction": "ax + b = 0 を解きます。",
+          "faq": [
+            {
+              "key": "faq-linear-equation-1",
+              "question": "A が 0 の場合はどうなりますか？",
+              "answer": "両方の係数が 0 なら、すべての実数が解です。それ以外の場合、解はありません。"
+            },
+            {
+              "key": "faq-linear-equation-2",
+              "question": "負の係数は使用できますか？",
+              "answer": "はい。負の係数と小数の係数を使用できます。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "一次方程式ソルバー",
+          "formLabel": "一次方程式ソルバーの計算フォーム",
+          "resultAnnouncement": "一次方程式の計算結果",
+          "chartLabel": "一次方程式の結果表示",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "係数 A"
+            },
+            {
+              "key": "b",
+              "label": "定数 B"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ax + b = 0  ⇒  x = −b/a",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "rule": "a=0,b=0: infinitely many solutions; a=0,b!=0: no solution; unique solution requires a!=0."
+        },
+        "stableInputKeys": [
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-coefficient",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-linear-equation-1",
+          "faq-linear-equation-2"
+        ],
+        "guideStepKeys": [
+          "linear-equation-guide-step-1",
+          "linear-equation-guide-step-2",
+          "linear-equation-guide-step-3",
+          "linear-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-equation-guide-section-1",
+          "linear-equation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-equation",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Решатель линейных уравнений",
+          "description": "Решите ax + b = 0.",
+          "category": "Математика и статистика",
+          "subcategory": "Алгебра и линейная алгебра"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "Коэффициент A",
+            "helpText": "Введите коэффициент a.",
+            "placeholder": "Коэффициент A",
+            "validationMessage": "Коэффициент A должен быть конечным допустимым числом."
+          },
+          {
+            "key": "b",
+            "label": "Константа B",
+            "helpText": "Введите константу b.",
+            "placeholder": "Константа B",
+            "validationMessage": "Константа B должна быть конечным допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Решение для x",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Уравнение"
+            },
+            {
+              "key": "metric-2",
+              "label": "Проверка"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Уравнение"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Проверка"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "ax + b = 0  ⇒  x = −b/a",
+          "steps": [
+            "Убедитесь, что оба коэффициента являются конечными числами.",
+            "Если a = 0 и b = 0, любое x является решением; если a = 0 и b ≠ 0, решений нет.",
+            "При a ≠ 0 разделите −b на a.",
+            "Подставьте результат в ax + b и проверьте остаток."
+          ],
+          "assumptions": [
+            "a=0,b=0: бесконечно много решений; a=0,b!=0: решений нет; для единственного решения требуется a!=0.",
+            "Входные данные должны быть конечными действительными числами, если не задано более конкретное ограничение области определения."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере с использованием введённых вами значений."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен для справки и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "a=0,b=0: бесконечно много решений; a=0,b!=0: решений нет; для единственного решения требуется a!=0."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} должно быть конечным числом.",
+            "recoveryHint": "Введите конечное действительное число для каждого коэффициента."
+          },
+          {
+            "key": "zero-coefficient",
+            "message": "A не может быть равно нулю, если требуется единственное решение.",
+            "recoveryHint": "Для единственного решения укажите ненулевое значение A."
+          },
+          {
+            "key": "range",
+            "message": "Решение выходит за поддерживаемый числовой диапазон.",
+            "recoveryHint": "Используйте коэффициенты, при которых получается конечное решение."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-equation-1",
+            "question": "Что произойдёт, если A равно нулю?",
+            "answer": "Если оба коэффициента равны нулю, решением является любое действительное число; в противном случае решений нет."
+          },
+          {
+            "key": "faq-linear-equation-2",
+            "question": "Поддерживаются ли отрицательные коэффициенты?",
+            "answer": "Да. Поддерживаются отрицательные и десятичные коэффициенты."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по решению линейных уравнений",
+          "introduction": "Решите ax + b = 0.",
+          "steps": [
+            {
+              "key": "linear-equation-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Убедитесь, что оба коэффициента являются конечными числами."
+            },
+            {
+              "key": "linear-equation-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Если a = 0 и b = 0, любое x является решением; если a = 0 и b ≠ 0, решений нет."
+            },
+            {
+              "key": "linear-equation-guide-step-3",
+              "title": "Шаг 3",
+              "body": "При a ≠ 0 разделите −b на a."
+            },
+            {
+              "key": "linear-equation-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Подставьте результат в ax + b и проверьте остаток."
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-equation-guide-section-1",
+              "heading": "Метод вычисления",
+              "body": "ax + b = 0  ⇒  x = −b/a"
+            },
+            {
+              "key": "linear-equation-guide-section-2",
+              "heading": "Ограничения и особенности",
+              "body": "a=0,b=0: бесконечно много решений; a=0,b!=0: решений нет; для единственного решения требуется a!=0."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Решатель линейных уравнений | FinPulse Hub",
+          "metaDescription": "Решите ax + b = 0.",
+          "h1": "Решатель линейных уравнений",
+          "introduction": "Решите ax + b = 0.",
+          "faq": [
+            {
+              "key": "faq-linear-equation-1",
+              "question": "Что произойдёт, если A равно нулю?",
+              "answer": "Если оба коэффициента равны нулю, решением является любое действительное число; в противном случае решений нет."
+            },
+            {
+              "key": "faq-linear-equation-2",
+              "question": "Поддерживаются ли отрицательные коэффициенты?",
+              "answer": "Да. Поддерживаются отрицательные и десятичные коэффициенты."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Решатель линейных уравнений",
+          "formLabel": "Форма калькулятора линейных уравнений",
+          "resultAnnouncement": "Результат вычисления линейного уравнения",
+          "chartLabel": "Визуализация результата линейного уравнения",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "Коэффициент A"
+            },
+            {
+              "key": "b",
+              "label": "Константа B"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ax + b = 0  ⇒  x = −b/a",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "rule": "a=0,b=0: infinitely many solutions; a=0,b!=0: no solution; unique solution requires a!=0."
+        },
+        "stableInputKeys": [
+          "a",
+          "b"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-coefficient",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-linear-equation-1",
+          "faq-linear-equation-2"
+        ],
+        "guideStepKeys": [
+          "linear-equation-guide-step-1",
+          "linear-equation-guide-step-2",
+          "linear-equation-guide-step-3",
+          "linear-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-equation-guide-section-1",
+          "linear-equation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    }
+  ]
+}
