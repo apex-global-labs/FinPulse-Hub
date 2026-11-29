@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "kind": "composed-canonical-tool-content-registry",
+  "base": "translations/tool-content.json",
+  "overlays": [
+    {
+      "path": "translations/sources/tool-content-l4-81-90.json",
+      "mode": "source-override",
+      "toolIds": [
+        "series-sum",
+        "permutation",
+        "combination",
+        "probability",
+        "mean-median-mode",
+        "variance-standard-deviation",
+        "z-score",
+        "correlation",
+        "linear-regression",
+        "confidence-interval"
+      ],
+      "localePolicy": "preserve-base-not-started"
+    }
+  ]
+}
