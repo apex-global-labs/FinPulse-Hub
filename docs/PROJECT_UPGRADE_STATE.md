@@ -217,3 +217,27 @@ The audit/tracker-only branch head `6bbeb7283d5ad1a8be81a5f033f80f804b1f83d7` wa
 - Candidate Lighthouse run `46232458672` and Math Batch 71–77 Mobile Lighthouse run `46232458654` were still in progress at this note's timestamp.
 - Translation implementation status remains **0/18 full-field records**. This source gate is preparatory; it does not count as translation completion.
 - Exact next implementation action: upgrade the six existing `matrix-inverse` locale records in `translations/drafts/tool-content-l3-78-80.json` to full-field Drafts, then #79, then #80. Preserve all 18 existing record identities and source-integrity values.
+
+
+## Consolidation from legacy tracker PR #78 — 2026-11-29
+
+The prior root-level `PROJECT_UPGRADE_STATE.md` from PR #78 was reviewed and its durable architecture decisions and workstream history are consolidated here. This `docs/PROJECT_UPGRADE_STATE.md` is the canonical tracker going forward; the root-level tracker is legacy and must not be maintained as a second source of truth. PR #78 remains open/Draft; no PR was closed or merged.
+
+### Imported architecture decisions
+- Reuse the seven-locale architecture and existing `translations/content-schema.json`, `translations/tool-content.json`, `translations/tool-catalogue.json`, `translations/catalogue.json`; do not create a second dictionary, registry or runtime.
+- Locales: `en`, `hi`, `ar`, `ur`, `zh-CN`, `ja`, `ru`; Arabic and Urdu use RTL. English is the fallback until a locale field is reviewed and approved.
+- Country context reuses `global-context.js`; tax uses `tax-data.js`, `tax-state-data.js`, `tax-engine.js`; date/holiday support reuses existing Date & Time tools. No unsupported rate may be inferred.
+- Auto-fetch state contract: a manual edit switches the field to manual ownership and background responses cannot overwrite it. Country change or explicit Reset to Auto re-arms fetching. Stale responses must be rejected by request identity/version. API failure/missing data leaves manual entry usable.
+- Translation must not alter formulas, runtime calculations, stable IDs/keys, option enum values, placeholders, numeric constraints, currency codes, jurisdiction identifiers or API payloads.
+
+### Imported prior workstream history
+- Localization PR #73 already contains earlier candidate Draft work for #53–60 (48 records) and #61–70 (60 records); preserve those records and their prior integrity/QA history. They are not approved or published; native-language review remains outstanding.
+- Current PR #73 branch also contains #71–74 full-field locale Drafts (24/60 for the #71–80 scope) and the existing 18 partial #78–80 records. Current authoritative #71–80 count is maintained in the sections above; never reuse the older root-tracker status that said all 60 were not-started.
+- Country coverage PR #76 records 49 Partial, 2 Missing, 169 Not Applicable, 0 Complete. PR #77 contains candidate Country/Currency/Tax/Holiday linkage. Both remain Draft candidates; their work must be revalidated against their current heads before any Country work resumes.
+- Prior PR #73 #53–60 and #61–70 browser/axe audits are historical evidence for those batches only; they do not establish translated-route QA for #71–80.
+
+### Current source-of-truth and release boundary
+- Canonical tracker: `docs/PROJECT_UPGRADE_STATE.md` on PR #73.
+- Legacy tracker location: root `PROJECT_UPGRADE_STATE.md`, PR #78; do not update it in parallel.
+- Keep PRs #73, #76, #77 and #78 open/Draft unless the user separately authorizes another release action.
+- No merge, approval, translation activation/publication or production deployment is authorized.
