@@ -13,12 +13,12 @@
   ],
   "completion": {
     "expectedRecords": 60,
-    "completedRecords": 42,
-    "remainingRecords": 18,
+    "completedRecords": 48,
+    "remainingRecords": 12,
     "scope": "partial draft; continue #88-90 before acceptance",
     "totalRecords": 60,
-    "percentage": 70,
-    "completedTools": 7,
+    "percentage": 80,
+    "completedTools": 8,
     "totalTools": 10
   },
   "records": [
@@ -11898,6 +11898,2016 @@
         "guideSectionKeys": [
           "probability-guide-section-1",
           "probability-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "correlation",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "सहसंबंध कैलकुलेटर",
+          "description": "पाँच युग्मित प्रेक्षणों से पियर्सन सहसंबंध का अनुमान लगाएँ।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "सांख्यिकी और प्रायिकता"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "पियर्सन सहसंबंध",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "गुणांक"
+            },
+            {
+              "key": "metric-2",
+              "label": "युग्मित प्रेक्षण"
+            },
+            {
+              "key": "metric-3",
+              "label": "सीमा"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "गुणांक"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "युग्मित प्रेक्षण"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "सीमा"
+            }
+          ],
+          "chart": {
+            "title": "युग्मित प्रेक्षण",
+            "series": [
+              {
+                "key": "series",
+                "label": "गणना किए गए मान"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "पियर्सन सूत्र",
+          "formulaDescription": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+          "steps": [
+            "कम-से-कम दो मेल खाते सीमित X/Y प्रेक्षण आवश्यक हैं।",
+            "प्रत्येक चर का माध्य और केंद्रित विचलन निकालें।",
+            "यदि किसी चर में परिवर्तन नहीं है, तो गणना अस्वीकार करें।",
+            "क्रॉस-विचलन योग को सामान्यीकृत करें; r −1 से +1 के बीच होता है और कारणता नहीं दर्शाता।"
+          ],
+          "assumptions": [
+            "प्रत्येक X मान उसी क्रम में दिए गए Y मान से युग्मित है।",
+            "पियर्सन सहसंबंध रैखिक संबंध मापता है और कारणता स्थापित नहीं करता।"
+          ],
+          "notes": [
+            "स्कैटर पूर्वावलोकन दर्ज किए गए X/Y युग्मों का उपयोग करता है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "सभी युग्मित मान सीमित होने चाहिए।",
+            "दोनों चरों में परिवर्तन होना चाहिए; स्थिर चर होने पर सहसंबंध अपरिभाषित है।",
+            "सहसंबंध कारणता सिद्ध नहीं करता।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "सभी युग्मित मान सीमित होने चाहिए।",
+            "recoveryHint": "सीमित X और Y मान दर्ज करें।"
+          },
+          {
+            "key": "no-variation",
+            "message": "डेटा में पर्याप्त परिवर्तन नहीं है।",
+            "recoveryHint": "मान बदलें ताकि आवश्यक चर में परिवर्तन हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-correlation-1",
+            "question": "+1 का क्या अर्थ है?",
+            "answer": "पूर्ण सकारात्मक रैखिक संबंध।"
+          },
+          {
+            "key": "faq-correlation-2",
+            "question": "क्या सहसंबंध कारणता सिद्ध करता है?",
+            "answer": "नहीं। सहसंबंध संबंध का वर्णन करता है और कारणता स्थापित नहीं करता।"
+          }
+        ],
+        "guide": {
+          "title": "सहसंबंध कैलकुलेटर मार्गदर्शिका",
+          "introduction": "पाँच युग्मित प्रेक्षणों से पियर्सन सहसंबंध का अनुमान लगाएँ।",
+          "steps": [
+            {
+              "key": "correlation-guide-step-1",
+              "title": "चरण 1",
+              "body": "कम-से-कम दो मेल खाते सीमित X/Y प्रेक्षण आवश्यक हैं।"
+            },
+            {
+              "key": "correlation-guide-step-2",
+              "title": "चरण 2",
+              "body": "प्रत्येक चर का माध्य और केंद्रित विचलन निकालें।"
+            },
+            {
+              "key": "correlation-guide-step-3",
+              "title": "चरण 3",
+              "body": "यदि किसी चर में परिवर्तन नहीं है, तो गणना अस्वीकार करें।"
+            },
+            {
+              "key": "correlation-guide-step-4",
+              "title": "चरण 4",
+              "body": "क्रॉस-विचलन योग को सामान्यीकृत करें; r −1 से +1 के बीच होता है और कारणता नहीं दर्शाता।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "correlation-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)"
+            },
+            {
+              "key": "correlation-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "पाँच मेल खाते X/Y युग्म आवश्यक हैं; सभी मान सीमित होने चाहिए; कोई भी चर स्थिर नहीं होना चाहिए; परिणाम [−1,1] में है।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "सहसंबंध कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "पाँच युग्मित प्रेक्षणों से पियर्सन सहसंबंध का अनुमान लगाएँ।",
+          "h1": "सहसंबंध कैलकुलेटर",
+          "introduction": "पाँच युग्मित प्रेक्षणों से पियर्सन सहसंबंध का अनुमान लगाएँ।",
+          "faq": [
+            {
+              "key": "faq-correlation-1",
+              "question": "+1 का क्या अर्थ है?",
+              "answer": "पूर्ण सकारात्मक रैखिक संबंध।"
+            },
+            {
+              "key": "faq-correlation-2",
+              "question": "क्या सहसंबंध कारणता सिद्ध करता है?",
+              "answer": "नहीं। सहसंबंध संबंध का वर्णन करता है और कारणता स्थापित नहीं करता।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "सहसंबंध कैलकुलेटर",
+          "formLabel": "सहसंबंध कैलकुलेटर",
+          "resultAnnouncement": "सहसंबंध कैलकुलेटर",
+          "chartLabel": "सहसंबंध कैलकुलेटर",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; neither variable may be constant; result is in [−1,1]."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-correlation-1",
+          "faq-correlation-2"
+        ],
+        "guideStepKeys": [
+          "correlation-guide-step-1",
+          "correlation-guide-step-2",
+          "correlation-guide-step-3",
+          "correlation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "correlation-guide-section-1",
+          "correlation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "correlation",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة الارتباط",
+          "description": "قدّر معامل ارتباط بيرسون باستخدام خمس ملاحظات مزدوجة.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الإحصاء والاحتمالات"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "إعادة الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "ارتباط بيرسون",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "المعامل"
+            },
+            {
+              "key": "metric-2",
+              "label": "الملاحظات المزدوجة"
+            },
+            {
+              "key": "metric-3",
+              "label": "النطاق"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "المعامل"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الملاحظات المزدوجة"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "النطاق"
+            }
+          ],
+          "chart": {
+            "title": "الملاحظات المزدوجة",
+            "series": [
+              {
+                "key": "series",
+                "label": "القيم المحسوبة"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "صيغة بيرسون",
+          "formulaDescription": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+          "steps": [
+            "يلزم وجود ملاحظتين مزدوجتين على الأقل بقيم X/Y منتهية.",
+            "احسب متوسط كل متغير والانحرافات عن المتوسط.",
+            "ارفض الحساب إذا لم يكن لدى أي من المتغيرين تباين.",
+            "طبّع مجموع الانحرافات المتقاطعة؛ تقع r بين −1 و+1 ولا تعني السببية."
+          ],
+          "assumptions": [
+            "ترتبط كل قيمة X بقيمة Y في الموضع نفسه.",
+            "يقيس ارتباط بيرسون العلاقة الخطية ولا يثبت السببية."
+          ],
+          "notes": [
+            "يعرض المخطط المبعثر أزواج X/Y المُدخلة."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض معلوماتية فقط ولا تغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن تكون جميع القيم المزدوجة منتهية.",
+            "يجب أن يتغير كلا المتغيرين؛ فالمتغير الثابت يجعل الارتباط غير معرّف.",
+            "الارتباط لا يثبت السببية."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون جميع القيم المزدوجة منتهية.",
+            "recoveryHint": "أدخل قيم X وY منتهية."
+          },
+          {
+            "key": "no-variation",
+            "message": "لا تتضمن البيانات تباينًا كافيًا.",
+            "recoveryHint": "غيّر القيم بحيث يتغير المتغير المطلوب."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-correlation-1",
+            "question": "ماذا تعني +1؟",
+            "answer": "علاقة خطية إيجابية تامة."
+          },
+          {
+            "key": "faq-correlation-2",
+            "question": "هل يثبت الارتباط السببية؟",
+            "answer": "لا. يصف الارتباط العلاقة ولا يثبت أن أحد المتغيرات يسبب الآخر."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة الارتباط",
+          "introduction": "قدّر معامل ارتباط بيرسون باستخدام خمس ملاحظات مزدوجة.",
+          "steps": [
+            {
+              "key": "correlation-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "يلزم وجود ملاحظتين مزدوجتين على الأقل بقيم X/Y منتهية."
+            },
+            {
+              "key": "correlation-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "احسب متوسط كل متغير والانحرافات عن المتوسط."
+            },
+            {
+              "key": "correlation-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "ارفض الحساب إذا لم يكن لدى أي من المتغيرين تباين."
+            },
+            {
+              "key": "correlation-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "طبّع مجموع الانحرافات المتقاطعة؛ تقع r بين −1 و+1 ولا تعني السببية."
+            }
+          ],
+          "sections": [
+            {
+              "key": "correlation-guide-section-1",
+              "heading": "صيغة الحساب",
+              "body": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)"
+            },
+            {
+              "key": "correlation-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يلزم وجود خمسة أزواج X/Y متطابقة؛ يجب أن تكون جميع القيم منتهية؛ يجب ألا يكون أي متغير ثابتًا؛ النتيجة ضمن [−1,1]."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة الارتباط | FinPulse Hub",
+          "metaDescription": "قدّر معامل ارتباط بيرسون باستخدام خمس ملاحظات مزدوجة.",
+          "h1": "حاسبة الارتباط",
+          "introduction": "قدّر معامل ارتباط بيرسون باستخدام خمس ملاحظات مزدوجة.",
+          "faq": [
+            {
+              "key": "faq-correlation-1",
+              "question": "ماذا تعني +1؟",
+              "answer": "علاقة خطية إيجابية تامة."
+            },
+            {
+              "key": "faq-correlation-2",
+              "question": "هل يثبت الارتباط السببية؟",
+              "answer": "لا. يصف الارتباط العلاقة ولا يثبت أن أحد المتغيرات يسبب الآخر."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة الارتباط",
+          "formLabel": "حاسبة الارتباط",
+          "resultAnnouncement": "حاسبة الارتباط",
+          "chartLabel": "حاسبة الارتباط",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; neither variable may be constant; result is in [−1,1]."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-correlation-1",
+          "faq-correlation-2"
+        ],
+        "guideStepKeys": [
+          "correlation-guide-step-1",
+          "correlation-guide-step-2",
+          "correlation-guide-step-3",
+          "correlation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "correlation-guide-section-1",
+          "correlation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "correlation",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "ارتباط کیلکولیٹر",
+          "description": "پانچ جوڑی دار مشاہدات سے پیئرسن ارتباط کا اندازہ لگائیں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "شماریات اور احتمال"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ",
+          "copy": "کاپی",
+          "download": "ڈاؤن لوڈ",
+          "print": "پرنٹ"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "پیئرسن ارتباط",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "ضریب"
+            },
+            {
+              "key": "metric-2",
+              "label": "جوڑی دار مشاہدات"
+            },
+            {
+              "key": "metric-3",
+              "label": "حد"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "ضریب"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "جوڑی دار مشاہدات"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "حد"
+            }
+          ],
+          "chart": {
+            "title": "جوڑی دار مشاہدات",
+            "series": [
+              {
+                "key": "series",
+                "label": "حساب شدہ قدریں"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "پیئرسن فارمولا",
+          "formulaDescription": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+          "steps": [
+            "کم از کم دو مماثل محدود X/Y مشاہدات درکار ہیں۔",
+            "ہر متغیر کا اوسط اور اوسط سے انحرافات نکالیں۔",
+            "اگر کسی متغیر میں تغیر نہ ہو تو حساب مسترد کریں۔",
+            "مشترک انحرافات کے مجموعے کو معمول پر لائیں؛ r کی حد −1 سے +1 ہے اور یہ سببیت ظاہر نہیں کرتا۔"
+          ],
+          "assumptions": [
+            "ہر X قدر اسی ترتیب میں موجود Y قدر کے ساتھ جوڑی جاتی ہے۔",
+            "پیئرسن ارتباط خطی تعلق ناپتا ہے اور سببیت ثابت نہیں کرتا۔"
+          ],
+          "notes": [
+            "اسکیٹر پیش منظر درج کردہ X/Y جوڑوں کو استعمال کرتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر صرف معلوماتی مقاصد کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔",
+            "دونوں متغیرات میں تغیر ہونا چاہیے؛ مستقل متغیر کی صورت میں ارتباط غیر متعین ہے۔",
+            "ارتباط سببیت ثابت نہیں کرتا۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔",
+            "recoveryHint": "محدود X اور Y قدریں درج کریں۔"
+          },
+          {
+            "key": "no-variation",
+            "message": "ڈیٹا میں کافی تغیر موجود نہیں۔",
+            "recoveryHint": "قدریں تبدیل کریں تاکہ مطلوبہ متغیر میں تغیر ہو۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-correlation-1",
+            "question": "+1 کا کیا مطلب ہے؟",
+            "answer": "مکمل مثبت خطی تعلق۔"
+          },
+          {
+            "key": "faq-correlation-2",
+            "question": "کیا ارتباط سببیت ثابت کرتا ہے؟",
+            "answer": "نہیں۔ ارتباط تعلق بیان کرتا ہے، سببیت ثابت نہیں کرتا۔"
+          }
+        ],
+        "guide": {
+          "title": "ارتباط کیلکولیٹر رہنما",
+          "introduction": "پانچ جوڑی دار مشاہدات سے پیئرسن ارتباط کا اندازہ لگائیں۔",
+          "steps": [
+            {
+              "key": "correlation-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "کم از کم دو مماثل محدود X/Y مشاہدات درکار ہیں۔"
+            },
+            {
+              "key": "correlation-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "ہر متغیر کا اوسط اور اوسط سے انحرافات نکالیں۔"
+            },
+            {
+              "key": "correlation-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "اگر کسی متغیر میں تغیر نہ ہو تو حساب مسترد کریں۔"
+            },
+            {
+              "key": "correlation-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "مشترک انحرافات کے مجموعے کو معمول پر لائیں؛ r کی حد −1 سے +1 ہے اور یہ سببیت ظاہر نہیں کرتا۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "correlation-guide-section-1",
+              "heading": "حساب کا فارمولا",
+              "body": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)"
+            },
+            {
+              "key": "correlation-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "پانچ مماثل X/Y جوڑے درکار ہیں؛ تمام قدریں محدود ہوں؛ کوئی متغیر مستقل نہ ہو؛ نتیجہ [−1,1] میں ہو۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "ارتباط کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "پانچ جوڑی دار مشاہدات سے پیئرسن ارتباط کا اندازہ لگائیں۔",
+          "h1": "ارتباط کیلکولیٹر",
+          "introduction": "پانچ جوڑی دار مشاہدات سے پیئرسن ارتباط کا اندازہ لگائیں۔",
+          "faq": [
+            {
+              "key": "faq-correlation-1",
+              "question": "+1 کا کیا مطلب ہے؟",
+              "answer": "مکمل مثبت خطی تعلق۔"
+            },
+            {
+              "key": "faq-correlation-2",
+              "question": "کیا ارتباط سببیت ثابت کرتا ہے؟",
+              "answer": "نہیں۔ ارتباط تعلق بیان کرتا ہے، سببیت ثابت نہیں کرتا۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "ارتباط کیلکولیٹر",
+          "formLabel": "ارتباط کیلکولیٹر",
+          "resultAnnouncement": "ارتباط کیلکولیٹر",
+          "chartLabel": "ارتباط کیلکولیٹر",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; neither variable may be constant; result is in [−1,1]."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-correlation-1",
+          "faq-correlation-2"
+        ],
+        "guideStepKeys": [
+          "correlation-guide-step-1",
+          "correlation-guide-step-2",
+          "correlation-guide-step-3",
+          "correlation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "correlation-guide-section-1",
+          "correlation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "correlation",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "相关系数计算器",
+          "description": "根据五组配对观测值估算皮尔逊相关系数。",
+          "category": "数学与统计",
+          "subcategory": "统计与概率"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "皮尔逊相关系数",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "相关系数"
+            },
+            {
+              "key": "metric-2",
+              "label": "配对观测值"
+            },
+            {
+              "key": "metric-3",
+              "label": "范围"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "相关系数"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "配对观测值"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "范围"
+            }
+          ],
+          "chart": {
+            "title": "配对观测值",
+            "series": [
+              {
+                "key": "series",
+                "label": "计算值"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "皮尔逊计算公式",
+          "formulaDescription": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+          "steps": [
+            "至少需要两组匹配且有限的 X/Y 观测值。",
+            "计算每个变量的均值及其离均差。",
+            "如果任一变量没有变化，则不进行计算。",
+            "将交叉离差和标准化；r 的范围为 −1 到 +1，且不代表因果关系。"
+          ],
+          "assumptions": [
+            "每个 X 值都与相同位置的 Y 值配对。",
+            "皮尔逊相关系数衡量线性关联，不能证明因果关系。"
+          ],
+          "notes": [
+            "散点图预览使用输入的 X/Y 配对值。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "所有配对值都必须是有限数值。",
+            "两个变量都必须有变化；常量变量会导致相关系数未定义。",
+            "相关性不能证明因果关系。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "所有配对值都必须是有限数值。",
+            "recoveryHint": "请输入有限的 X 和 Y 数值。"
+          },
+          {
+            "key": "no-variation",
+            "message": "数据的变化程度不足。",
+            "recoveryHint": "请更改数值，使所需变量具有变化。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-correlation-1",
+            "question": "+1 表示什么？",
+            "answer": "完全正线性关系。"
+          },
+          {
+            "key": "faq-correlation-2",
+            "question": "相关性可以证明因果关系吗？",
+            "answer": "不能。相关性描述变量关联，不能证明因果关系。"
+          }
+        ],
+        "guide": {
+          "title": "相关系数计算器指南",
+          "introduction": "根据五组配对观测值估算皮尔逊相关系数。",
+          "steps": [
+            {
+              "key": "correlation-guide-step-1",
+              "title": "步骤 1",
+              "body": "至少需要两组匹配且有限的 X/Y 观测值。"
+            },
+            {
+              "key": "correlation-guide-step-2",
+              "title": "步骤 2",
+              "body": "计算每个变量的均值及其离均差。"
+            },
+            {
+              "key": "correlation-guide-step-3",
+              "title": "步骤 3",
+              "body": "如果任一变量没有变化，则不进行计算。"
+            },
+            {
+              "key": "correlation-guide-step-4",
+              "title": "步骤 4",
+              "body": "将交叉离差和标准化；r 的范围为 −1 到 +1，且不代表因果关系。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "correlation-guide-section-1",
+              "heading": "计算公式",
+              "body": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)"
+            },
+            {
+              "key": "correlation-guide-section-2",
+              "heading": "约束与限制",
+              "body": "需要五组匹配的 X/Y 数据；所有数值必须有限；两个变量都不能为常量；结果范围为 [−1,1]。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "相关系数计算器 | FinPulse Hub",
+          "metaDescription": "根据五组配对观测值估算皮尔逊相关系数。",
+          "h1": "相关系数计算器",
+          "introduction": "根据五组配对观测值估算皮尔逊相关系数。",
+          "faq": [
+            {
+              "key": "faq-correlation-1",
+              "question": "+1 表示什么？",
+              "answer": "完全正线性关系。"
+            },
+            {
+              "key": "faq-correlation-2",
+              "question": "相关性可以证明因果关系吗？",
+              "answer": "不能。相关性描述变量关联，不能证明因果关系。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "相关系数计算器",
+          "formLabel": "相关系数计算器",
+          "resultAnnouncement": "相关系数计算器",
+          "chartLabel": "相关系数计算器",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; neither variable may be constant; result is in [−1,1]."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-correlation-1",
+          "faq-correlation-2"
+        ],
+        "guideStepKeys": [
+          "correlation-guide-step-1",
+          "correlation-guide-step-2",
+          "correlation-guide-step-3",
+          "correlation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "correlation-guide-section-1",
+          "correlation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "correlation",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "相関係数計算機",
+          "description": "5組の対応する観測値からピアソン相関係数を推定します。",
+          "category": "数学・統計",
+          "subcategory": "統計・確率"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "ピアソン相関",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "相関係数"
+            },
+            {
+              "key": "metric-2",
+              "label": "対応する観測値"
+            },
+            {
+              "key": "metric-3",
+              "label": "範囲"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "相関係数"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "対応する観測値"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "範囲"
+            }
+          ],
+          "chart": {
+            "title": "対応する観測値",
+            "series": [
+              {
+                "key": "series",
+                "label": "計算値"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "ピアソンの計算式",
+          "formulaDescription": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+          "steps": [
+            "少なくとも2組の対応する有限なX/Y観測値が必要です。",
+            "各変数の平均と平均との差を計算します。",
+            "いずれかの変数に変動がない場合、計算を行いません。",
+            "偏差積和を標準化します。rは−1から+1の範囲で、因果関係を意味しません。"
+          ],
+          "assumptions": [
+            "各X値は同じ位置のY値と対応しています。",
+            "ピアソン相関は線形関係を測定するもので、因果関係を立証しません。"
+          ],
+          "notes": [
+            "散布図プレビューには入力されたX/Yの組を使用します。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供のみを目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "対応するすべての値は有限である必要があります。",
+            "両方の変数に変動が必要です。定数の変数では相関は定義されません。",
+            "相関は因果関係を証明しません。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "対応するすべての値は有限である必要があります。",
+            "recoveryHint": "有限なX値とY値を入力してください。"
+          },
+          {
+            "key": "no-variation",
+            "message": "データに十分な変動がありません。",
+            "recoveryHint": "必要な変数に変動が生じるよう値を変更してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-correlation-1",
+            "question": "+1は何を意味しますか？",
+            "answer": "完全な正の線形関係です。"
+          },
+          {
+            "key": "faq-correlation-2",
+            "question": "相関は因果関係を証明しますか？",
+            "answer": "いいえ。相関は関連性を示すもので、因果関係を示しません。"
+          }
+        ],
+        "guide": {
+          "title": "相関係数計算機ガイド",
+          "introduction": "5組の対応する観測値からピアソン相関係数を推定します。",
+          "steps": [
+            {
+              "key": "correlation-guide-step-1",
+              "title": "ステップ 1",
+              "body": "少なくとも2組の対応する有限なX/Y観測値が必要です。"
+            },
+            {
+              "key": "correlation-guide-step-2",
+              "title": "ステップ 2",
+              "body": "各変数の平均と平均との差を計算します。"
+            },
+            {
+              "key": "correlation-guide-step-3",
+              "title": "ステップ 3",
+              "body": "いずれかの変数に変動がない場合、計算を行いません。"
+            },
+            {
+              "key": "correlation-guide-step-4",
+              "title": "ステップ 4",
+              "body": "偏差積和を標準化します。rは−1から+1の範囲で、因果関係を意味しません。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "correlation-guide-section-1",
+              "heading": "計算式",
+              "body": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)"
+            },
+            {
+              "key": "correlation-guide-section-2",
+              "heading": "制約と制限",
+              "body": "5組の対応するX/Y値が必要です。すべて有限で、どちらの変数も定数であってはなりません。結果は[−1,1]の範囲です。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "相関係数計算機 | FinPulse Hub",
+          "metaDescription": "5組の対応する観測値からピアソン相関係数を推定します。",
+          "h1": "相関係数計算機",
+          "introduction": "5組の対応する観測値からピアソン相関係数を推定します。",
+          "faq": [
+            {
+              "key": "faq-correlation-1",
+              "question": "+1は何を意味しますか？",
+              "answer": "完全な正の線形関係です。"
+            },
+            {
+              "key": "faq-correlation-2",
+              "question": "相関は因果関係を証明しますか？",
+              "answer": "いいえ。相関は関連性を示すもので、因果関係を示しません。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "相関係数計算機",
+          "formLabel": "相関係数計算機",
+          "resultAnnouncement": "相関係数計算機",
+          "chartLabel": "相関係数計算機",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; neither variable may be constant; result is in [−1,1]."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-correlation-1",
+          "faq-correlation-2"
+        ],
+        "guideStepKeys": [
+          "correlation-guide-step-1",
+          "correlation-guide-step-2",
+          "correlation-guide-step-3",
+          "correlation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "correlation-guide-section-1",
+          "correlation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "correlation",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор корреляции",
+          "description": "Оцените корреляцию Пирсона по пяти парам наблюдений.",
+          "category": "Математика и статистика",
+          "subcategory": "Статистика и вероятность"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "Все парные значения должны быть конечными."
+          }
+        ],
+        "actions": {
+          "calculate": "Рассчитать",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "РЕЗУЛЬТАТ",
+          "summary": "Корреляция Пирсона",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Коэффициент"
+            },
+            {
+              "key": "metric-2",
+              "label": "Парные наблюдения"
+            },
+            {
+              "key": "metric-3",
+              "label": "Диапазон"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Коэффициент"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Парные наблюдения"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Диапазон"
+            }
+          ],
+          "chart": {
+            "title": "Парные наблюдения",
+            "series": [
+              {
+                "key": "series",
+                "label": "Расчётные значения"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула Пирсона",
+          "formulaDescription": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+          "steps": [
+            "Требуются как минимум две согласованные пары конечных значений X/Y.",
+            "Вычислите среднее каждого показателя и отклонения от среднего.",
+            "Не выполняйте расчёт, если хотя бы один показатель не изменяется.",
+            "Нормализуйте сумму произведений отклонений; r находится в диапазоне от −1 до +1 и не означает причинность."
+          ],
+          "assumptions": [
+            "Каждому значению X соответствует значение Y на той же позиции.",
+            "Корреляция Пирсона измеряет линейную связь и не устанавливает причинность."
+          ],
+          "notes": [
+            "Предварительный график рассеяния использует введённые пары X/Y."
+          ],
+          "disclaimers": [
+            "Калькулятор предназначен только для информации и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Все парные значения должны быть конечными.",
+            "Оба показателя должны изменяться; для постоянной переменной корреляция не определена.",
+            "Корреляция не доказывает причинно-следственную связь."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Все парные значения должны быть конечными.",
+            "recoveryHint": "Введите конечные значения X и Y."
+          },
+          {
+            "key": "no-variation",
+            "message": "В данных недостаточно вариации.",
+            "recoveryHint": "Измените значения так, чтобы необходимые переменные менялись."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-correlation-1",
+            "question": "Что означает +1?",
+            "answer": "Идеальная положительная линейная связь."
+          },
+          {
+            "key": "faq-correlation-2",
+            "question": "Доказывает ли корреляция причинность?",
+            "answer": "Нет. Корреляция описывает связь и не устанавливает причинность."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору корреляции",
+          "introduction": "Оцените корреляцию Пирсона по пяти парам наблюдений.",
+          "steps": [
+            {
+              "key": "correlation-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Требуются как минимум две согласованные пары конечных значений X/Y."
+            },
+            {
+              "key": "correlation-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Вычислите среднее каждого показателя и отклонения от среднего."
+            },
+            {
+              "key": "correlation-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Не выполняйте расчёт, если хотя бы один показатель не изменяется."
+            },
+            {
+              "key": "correlation-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Нормализуйте сумму произведений отклонений; r находится в диапазоне от −1 до +1 и не означает причинность."
+            }
+          ],
+          "sections": [
+            {
+              "key": "correlation-guide-section-1",
+              "heading": "Формула расчёта",
+              "body": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)"
+            },
+            {
+              "key": "correlation-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "Требуются пять согласованных пар X/Y; все значения должны быть конечными; ни одна переменная не должна быть постоянной; результат находится в [−1,1]."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор корреляции | FinPulse Hub",
+          "metaDescription": "Оцените корреляцию Пирсона по пяти парам наблюдений.",
+          "h1": "Калькулятор корреляции",
+          "introduction": "Оцените корреляцию Пирсона по пяти парам наблюдений.",
+          "faq": [
+            {
+              "key": "faq-correlation-1",
+              "question": "Что означает +1?",
+              "answer": "Идеальная положительная линейная связь."
+            },
+            {
+              "key": "faq-correlation-2",
+              "question": "Доказывает ли корреляция причинность?",
+              "answer": "Нет. Корреляция описывает связь и не устанавливает причинность."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор корреляции",
+          "formLabel": "Калькулятор корреляции",
+          "resultAnnouncement": "Калькулятор корреляции",
+          "chartLabel": "Калькулятор корреляции",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; neither variable may be constant; result is in [−1,1]."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-correlation-1",
+          "faq-correlation-2"
+        ],
+        "guideStepKeys": [
+          "correlation-guide-step-1",
+          "correlation-guide-step-2",
+          "correlation-guide-step-3",
+          "correlation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "correlation-guide-section-1",
+          "correlation-guide-section-2"
         ]
       },
       "translationCoverage": "full-field-draft-native-review-required"
