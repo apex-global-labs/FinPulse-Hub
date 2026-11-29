@@ -150,3 +150,18 @@ The audit/tracker-only branch head `6bbeb7283d5ad1a8be81a5f033f80f804b1f83d7` wa
 | PR #73 audit update | PENDING — add #71 progress evidence after tracker commit |
 
 **Release decision:** HOLD. PR #73 remains Draft/open/unmerged. No translation activation, production merge, or deployment is authorized by this audit.
+
+
+### Tool #75 — Logarithm Calculator (2026-11-29)
+
+- Added `translations/drafts/tool-content-l1-75.json` in commit `f666031987da6d22be7fd0071ccffb613f31d6fd`.
+- Six full-field locale Draft records: `hi`, `ar`, `ur`, `zh-CN`, `ja`, `ru`; all remain `draft` pending native-speaker/domain review.
+- Covers metadata, both inputs, all seven actions, results, formula/explanations, assumptions, notes, disclaimers, limitations, five error/recovery pairs, FAQs, guide, SEO and accessibility.
+- Structural/source-integrity checks passed 6/6. Input/result/FAQ/error/guide/accessibility keys and counts match English source; exact change-of-base formula and numeric constraints are preserved.
+- Logarithm constraints retained exactly: value x > 0; base b > 0 and b ≠ 1; result finite. No runtime or calculation code changed.
+- Native-speaker, browser, RTL/LTR and assistive-technology checks remain pending.
+
+### Overall inventory after #75
+
+- Full-field Draft records: **30/60** (tools #71–75 × six locales).
+- Remaining: #76–80 (30 records), including completion of the 18 partial records for #78–80.
