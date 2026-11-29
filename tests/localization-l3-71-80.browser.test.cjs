@@ -43,9 +43,16 @@ function assertLocaleRecord(source, record, id, locale) {
   assert.deepEqual(keys(fields.results?.metrics), keys(source.results.metrics), "metric keys");
   assert.deepEqual(keys(fields.results?.breakdown), keys(source.results.breakdown), "breakdown keys");
   assert.ok(fields.results.heading?.trim() && fields.results.summary?.trim(), "result labels");
+  assert.deepEqual(keys(fields.results.chart?.series), keys(source.results.chart?.series), "chart series keys");
   assert.deepEqual(keys(fields.errors), keys(source.errors), "error keys");
   assert.ok(fields.errors.every(item => item.message?.trim() && item.recoveryHint?.trim()), "error messages and recovery hints");
+  assert.equal(fields.explanations.steps.length, source.explanations.steps.length, "formula step count");
+  for (const group of ["steps", "assumptions", "notes", "disclaimers", "limitations"]) {
+    assert.ok(Array.isArray(fields.explanations[group]) && fields.explanations[group].length === source.explanations[group].length, "explanation group: " + group);
+    assert.ok(fields.explanations[group].every(value => typeof value === "string" && value.trim()), "explanation text: " + group);
+  }
   assert.deepEqual(keys(fields.faqs), keys(source.faqs), "FAQ keys");
+  assert.deepEqual(keys(fields.seo?.faq), keys(source.seo?.faq), "SEO FAQ keys");
   assert.ok(fields.faqs.every(item => item.question?.trim() && item.answer?.trim()), "FAQ content");
   assert.deepEqual(keys(fields.guide?.steps), keys(source.guide.steps), "guide step keys");
   assert.deepEqual(keys(fields.guide?.sections), keys(source.guide.sections), "guide section keys");
