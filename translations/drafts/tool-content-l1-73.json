@@ -551,7 +551,7 @@
             },
             {
               "key": "simultaneous-equations-guide-section-2",
-              "body": "يجب أن يكون D=a*e-d*b غير صفري، وأن تكون قيم D وx وy محدودة."
+              "body": "يجب أن تكون D=a*e-d*b غير صفرية، وأن تكون D وx وy قيمًا محدودة."
             }
           ]
         }
@@ -1157,7 +1157,7 @@
             },
             {
               "key": "simultaneous-equations-guide-section-2",
-              "body": "D=a*e-d*b 必须非零；D、x 和 y 必须是有限值。"
+              "body": "D=a*e-d*b 必须非零；D、x 和 y 都必须是有限值。"
             }
           ]
         }
@@ -1460,7 +1460,7 @@
             },
             {
               "key": "simultaneous-equations-guide-section-2",
-              "body": "D=a*e-d*b はゼロ以外である必要があり、D、x、y は有限値である必要があります。"
+              "body": "D=a*e-d*b は 0 以外である必要があり、D、x、y は有限値でなければなりません。"
             }
           ]
         }
@@ -1763,7 +1763,7 @@
             },
             {
               "key": "simultaneous-equations-guide-section-2",
-              "body": "D=a*e-d*b должен быть отличен от нуля; D, x и y должны быть конечными."
+              "body": "D=a*e-d*b должно быть ненулевым; D, x и y должны быть конечными."
             }
           ]
         }
