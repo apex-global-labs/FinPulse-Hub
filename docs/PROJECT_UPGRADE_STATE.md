@@ -35,14 +35,28 @@ Target locales: `hi`, `ar`, `ur`, `zh-CN`, `ja`, `ru` (60 locale records).
 
 Source integrity inspection on the audited head found all 10/10 target English records populated with metadata, inputs, results, explanations/formula, FAQs, SEO, errors, accessibility labels, guide content, and numeric constraints. Input/control keys and repeated FAQ/guide/result keys were present and unique in the inspected source records.
 
-## Translation progress — NOT COMPLETE
+## Translation progress — IN PROGRESS
+
+### Tool #71 — Linear Equation Solver (2026-11-29)
+
+- Added `translations/drafts/tool-content-l1-71.json` in commit `f129a5ff4bbe67c006aa60c83f797340ac81b1a0`.
+- Six full-field records created: `hi`, `ar`, `ur`, `zh-CN`, `ja`, `ru`; every record remains `draft` and is marked `full-field-draft-native-review-required`.
+- Included metadata, inputs, actions, results, formula/explanations, assumptions, notes, disclaimers, limitations, errors/recovery hints, FAQs, guide, SEO, accessibility labels, and source-integrity metadata.
+- Structural parity check: 6/6 records have matching input/metric/breakdown/error/FAQ/guide/control counts and stable keys; formula and numeric constraints match the English source exactly; `{field}` placeholder preserved in all six locales.
+- This is a structural/source-integrity check, not native-speaker linguistic approval or browser/accessibility/runtime regression. Those gates remain pending.
+
+### Overall inventory after #71
+
+- Full-field records completed: **6/60** (one tool × six locales).
+- Remaining: #72–80 (54 records), plus upgrade the 18 existing partial records for #78–80.
+- Existing L3 records remain partial and are not included in the 6/60 count.
 
 - Existing draft file: `translations/drafts/tool-content-l3-78-80.json`.
 - Existing records: 18 partial records, covering #78–80 × six locales.
 - Those 18 records contain metadata and source-integrity metadata, but are **not full field translations**.
 - Tools #71–77 currently have no draft records for these six locales.
-- Full field translation coverage: **0/60 complete records** at this audit point.
-- Remaining full field translations: **60/60**. The existing 18 partial records must be upgraded, not counted as complete.
+- Full field translation coverage before #71: **0/60**. After the #71 draft commit: **6/60 records** have complete field structure and draft translations.
+- Remaining full field translations: **54/60** for #72–80. The existing 18 partial records for #78–80 must be upgraded, not counted as complete.
 - No locale activation or approval was observed.
 
 ## Automated validation evidence on the audited head
@@ -80,12 +94,13 @@ The audit/tracker-only branch head `6bbeb7283d5ad1a8be81a5f033f80f804b1f83d7` wa
 |---|---|
 | English source completeness #71–80 | PASS (10/10) |
 | Existing partial record inventory | PASS (18 found; 0 duplicates in inspected file) |
-| Full six-locale translation records | NOT STARTED (0/60 complete) |
-| Placeholder / formula / numeric integrity for new translations | PENDING |
+| Full six-locale translation records | IN PROGRESS (6/60 structurally complete; #71 only) |
+| Placeholder / formula / numeric integrity for #71 | PASS (structural/source equality; native review pending) |
+| Placeholder / formula / numeric integrity for #72–80 | PENDING |
 | Seven-locale desktop/mobile browser regression | PENDING |
 | RTL/LTR regression for #71–80 translations | PENDING |
 | #71–80 accessibility regression | PENDING |
 | #71–80 locale calculation regression | PENDING |
-| PR #73 audit update | DONE — comment #7250931994 added; tracker committed as `8e33e6e0f80faeafabcac233466874529ad3f64c` |
+| PR #73 audit update | PENDING — add #71 progress evidence after tracker commit |
 
 **Release decision:** HOLD. PR #73 remains Draft/open/unmerged. No translation activation, production merge, or deployment is authorized by this audit.
