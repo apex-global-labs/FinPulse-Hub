@@ -5,7 +5,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const root = path.resolve(__dirname, "..");
-const content = JSON.parse(fs.readFileSync(path.join(root, "translations/tool-content.json"), "utf8"));
+const content = require("../translations/load-tool-content.cjs");
 const catalogue = JSON.parse(fs.readFileSync(path.join(root, "translations/tool-catalogue.json"), "utf8"));
 const schema = JSON.parse(fs.readFileSync(path.join(root, "translations/content-schema.json"), "utf8"));
 
