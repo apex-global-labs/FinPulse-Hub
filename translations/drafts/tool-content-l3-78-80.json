@@ -3373,7 +3373,249 @@
       "fields": {
         "metadata": {
           "title": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर",
-          "description": "अंकगणितीय और ज्यामितीय श्रेणियों के पद ज्ञात करें।"
+          "description": "अंकगणितीय या ज्यामितीय श्रेणी का nवाँ पद ज्ञात करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "श्रेणी का प्रकार",
+            "helpText": "अंकगणितीय या ज्यामितीय श्रेणी चुनें।",
+            "placeholder": "श्रेणी का प्रकार",
+            "validationMessage": "श्रेणी का प्रकार: {field} सीमित होना चाहिए।",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "अंकगणितीय"
+              },
+              {
+                "key": "geometric",
+                "label": "ज्यामितीय"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "प्रथम पद",
+            "helpText": "प्रथम पद a दर्ज करें।",
+            "placeholder": "प्रथम पद",
+            "validationMessage": "प्रथम पद: {field} सीमित होना चाहिए।"
+          },
+          {
+            "key": "r",
+            "label": "समान अंतर / अनुपात",
+            "helpText": "समान अंतर d या समान अनुपात r दर्ज करें।",
+            "placeholder": "समान अंतर / अनुपात",
+            "validationMessage": "समान अंतर / अनुपात: {field} सीमित होना चाहिए।"
+          },
+          {
+            "key": "n",
+            "label": "पद संख्या",
+            "helpText": "1 से 100000 तक पूर्णांक दर्ज करें।",
+            "placeholder": "पद संख्या",
+            "validationMessage": "पूर्ण संख्या दर्ज करें।",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "nवाँ पद",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "प्रथम पद"
+            },
+            {
+              "key": "metric-2",
+              "label": "समान अंतर / अनुपात"
+            },
+            {
+              "key": "metric-3",
+              "label": "पिछला पद"
+            },
+            {
+              "key": "metric-4",
+              "label": "पद संख्या"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "प्रथम पद"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "समान अंतर / अनुपात"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "पिछला पद"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "पद संख्या"
+            }
+          ],
+          "chart": {
+            "title": "श्रेणी के पद",
+            "series": [
+              {
+                "key": "series",
+                "label": "पद मान"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "अंकगणितीय या ज्यामितीय श्रेणी मोड चुनें।",
+            "जाँचें कि प्रथम पद और अंतर/अनुपात सीमित हैं।",
+            "1 से 100,000 तक पूर्णांक पद-सूचक आवश्यक है।",
+            "सूचक का उपयोग करके गणना करें और संख्यात्मक सीमा से बाहर परिणाम अस्वीकार करें।"
+          ],
+          "assumptions": [
+            "श्रेणी या तो स्थिर अंतर वाली अंकगणितीय है या स्थिर अनुपात वाली ज्यामितीय।",
+            "प्रथम पद और समान अंतर या अनुपात सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "चार्ट पूर्वावलोकन पहले 30 पदों तक सीमित है।",
+            "गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "पद संख्या 1 से 100000 तक होनी चाहिए।",
+            "सीमित संख्यात्मक सीमा से बाहर के पद अस्वीकार किए जाते हैं।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} सीमित होना चाहिए।",
+            "recoveryHint": "प्रथम पद और अंतर या अनुपात के लिए सीमित मान दर्ज करें।"
+          },
+          {
+            "key": "integer",
+            "message": "पूर्ण संख्या दर्ज करें।",
+            "recoveryHint": "बिना दशमलव वाला पूर्णांक उपयोग करें।"
+          },
+          {
+            "key": "range",
+            "message": "पद संख्या 1–100000 के बीच होनी चाहिए।",
+            "recoveryHint": "1 से 100000 तक पद संख्या दर्ज करें।"
+          },
+          {
+            "key": "overflow",
+            "message": "पद संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे मान और पद संख्या चुनें जिनसे पद सीमित रहे।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "अंकगणितीय श्रेणी क्या है?",
+            "answer": "ऐसी श्रेणी जिसमें लगातार पदों के बीच अंतर स्थिर होता है।"
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "ज्यामितीय श्रेणी क्या है?",
+            "answer": "ऐसी श्रेणी जिसमें लगातार पदों का अनुपात स्थिर होता है।"
+          }
+        ],
+        "guide": {
+          "title": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर मार्गदर्शिका",
+          "introduction": "अंकगणितीय या ज्यामितीय श्रेणी का चुना हुआ पद ज्ञात करें।",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "चरण 1",
+              "body": "अंकगणितीय या ज्यामितीय श्रेणी मोड चुनें।"
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "चरण 2",
+              "body": "जाँचें कि प्रथम पद और अंतर/अनुपात सीमित हैं।"
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "चरण 3",
+              "body": "1 से 100,000 तक पूर्णांक पद-सूचक आवश्यक है।"
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "चरण 4",
+              "body": "सूचक का उपयोग करके गणना करें और संख्यात्मक सीमा से बाहर परिणाम अस्वीकार करें।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "nवें पद के सूत्र",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "पद सूचक 1 से 100000 तक पूर्णांक होना चाहिए; गणना किए गए पद सीमित होने चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "अंकगणितीय या ज्यामितीय श्रेणी का चुना हुआ पद ज्ञात करें।",
+          "h1": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर",
+          "introduction": "अंकगणितीय या ज्यामितीय श्रेणी का nवाँ पद निकालें।",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "अंकगणितीय श्रेणी क्या है?",
+              "answer": "ऐसी श्रेणी जिसमें लगातार पदों के बीच अंतर स्थिर होता है।"
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "ज्यामितीय श्रेणी क्या है?",
+              "answer": "ऐसी श्रेणी जिसमें लगातार पदों का अनुपात स्थिर होता है।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर",
+          "formLabel": "श्रेणी कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "श्रेणी पद की गणना का परिणाम",
+          "chartLabel": "पहले 30 पदों के श्रेणी मान",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "श्रेणी का प्रकार"
+            },
+            {
+              "key": "a",
+              "label": "प्रथम पद"
+            },
+            {
+              "key": "r",
+              "label": "समान अंतर / अनुपात"
+            },
+            {
+              "key": "n",
+              "label": "पद संख्या"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
@@ -3415,7 +3657,7 @@
             "sequence-calculator-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -3425,7 +3667,249 @@
       "fields": {
         "metadata": {
           "title": "حاسبة المتتاليات الحسابية والهندسية",
-          "description": "أوجد حدود المتتاليات الحسابية والهندسية."
+          "description": "أوجد الحد النوني لمتتالية حسابية أو هندسية.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الرياضيات المتقدمة ونظرية الأعداد"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "نوع المتتالية",
+            "helpText": "اختر متتالية حسابية أو هندسية.",
+            "placeholder": "نوع المتتالية",
+            "validationMessage": "نوع المتتالية: يجب أن تكون {field} قيمة محدودة.",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "حسابية"
+              },
+              {
+                "key": "geometric",
+                "label": "هندسية"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "الحد الأول",
+            "helpText": "أدخل الحد الأول a.",
+            "placeholder": "الحد الأول",
+            "validationMessage": "الحد الأول: يجب أن تكون {field} قيمة محدودة."
+          },
+          {
+            "key": "r",
+            "label": "الفرق المشترك / النسبة",
+            "helpText": "أدخل الفرق المشترك d أو النسبة المشتركة r.",
+            "placeholder": "الفرق المشترك / النسبة",
+            "validationMessage": "الفرق المشترك / النسبة: يجب أن تكون {field} قيمة محدودة."
+          },
+          {
+            "key": "n",
+            "label": "رقم الحد",
+            "helpText": "أدخل عددًا صحيحًا من 1 إلى 100000.",
+            "placeholder": "رقم الحد",
+            "validationMessage": "أدخل عددًا صحيحًا.",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "الحد النوني",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "الحد الأول"
+            },
+            {
+              "key": "metric-2",
+              "label": "الفرق المشترك / النسبة"
+            },
+            {
+              "key": "metric-3",
+              "label": "الحد السابق"
+            },
+            {
+              "key": "metric-4",
+              "label": "رقم الحد"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "الحد الأول"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الفرق المشترك / النسبة"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "الحد السابق"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "رقم الحد"
+            }
+          ],
+          "chart": {
+            "title": "حدود المتتالية",
+            "series": [
+              {
+                "key": "series",
+                "label": "قيم الحدود"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "اختر وضع المتتالية الحسابية أو الهندسية.",
+            "تحقق من أن الحد الأول والفرق أو النسبة قيم محدودة.",
+            "يجب أن يكون رقم الحد عددًا صحيحًا من 1 إلى 100000.",
+            "عوّض رقم الحد وارفض أي نتيجة تتجاوز النطاق العددي."
+          ],
+          "assumptions": [
+            "المتتالية إما حسابية ذات فرق ثابت أو هندسية ذات نسبة ثابتة.",
+            "الحد الأول والفرق أو النسبة المشتركة أعداد حقيقية محدودة."
+          ],
+          "notes": [
+            "تقتصر معاينة الرسم البياني على أول 30 حدًا.",
+            "تُجرى الحسابات محليًا في متصفحك."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة للمعلومات ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن يكون رقم الحد بين 1 و100000.",
+            "تُرفض الحدود التي تتجاوز النطاق العددي المحدود."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون {field} قيمة محدودة.",
+            "recoveryHint": "أدخل قيمًا محدودة للحد الأول والفرق أو النسبة."
+          },
+          {
+            "key": "integer",
+            "message": "أدخل عددًا صحيحًا.",
+            "recoveryHint": "استخدم عددًا صحيحًا دون كسور."
+          },
+          {
+            "key": "range",
+            "message": "يجب أن يكون رقم الحد بين 1 و100000.",
+            "recoveryHint": "أدخل رقم حد من 1 إلى 100000."
+          },
+          {
+            "key": "overflow",
+            "message": "الحد يتجاوز النطاق العددي.",
+            "recoveryHint": "اختر قيمًا ورقم حد ينتجان حدًا محدودًا."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "ما المتتالية الحسابية؟",
+            "answer": "متتالية يكون الفرق بين حدودها المتتالية ثابتًا."
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "ما المتتالية الهندسية؟",
+            "answer": "متتالية تكون النسبة بين حدودها المتتالية ثابتة."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة المتتاليات الحسابية والهندسية",
+          "introduction": "أوجد حدًا محددًا من متتالية حسابية أو هندسية.",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "اختر وضع المتتالية الحسابية أو الهندسية."
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "تحقق من أن الحد الأول والفرق أو النسبة قيم محدودة."
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "يجب أن يكون رقم الحد عددًا صحيحًا من 1 إلى 100000."
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "عوّض رقم الحد وارفض أي نتيجة تتجاوز النطاق العددي."
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "صيغ الحد النوني",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن يكون رقم الحد عددًا صحيحًا من 1 إلى 100000، ويجب أن تكون الحدود المحسوبة محدودة."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة المتتاليات الحسابية والهندسية | FinPulse Hub",
+          "metaDescription": "أوجد حدًا محددًا في متتالية حسابية أو هندسية.",
+          "h1": "حاسبة المتتاليات الحسابية والهندسية",
+          "introduction": "احسب الحد النوني لمتتالية حسابية أو هندسية.",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "ما المتتالية الحسابية؟",
+              "answer": "متتالية يكون الفرق بين حدودها المتتالية ثابتًا."
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "ما المتتالية الهندسية؟",
+              "answer": "متتالية تكون النسبة بين حدودها المتتالية ثابتة."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة المتتاليات الحسابية والهندسية",
+          "formLabel": "نموذج حاسبة المتتاليات",
+          "resultAnnouncement": "نتيجة حساب حد المتتالية",
+          "chartLabel": "قيم حدود المتتالية لأول 30 حدًا",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "نوع المتتالية"
+            },
+            {
+              "key": "a",
+              "label": "الحد الأول"
+            },
+            {
+              "key": "r",
+              "label": "الفرق المشترك / النسبة"
+            },
+            {
+              "key": "n",
+              "label": "رقم الحد"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
@@ -3467,7 +3951,7 @@
             "sequence-calculator-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -3477,7 +3961,249 @@
       "fields": {
         "metadata": {
           "title": "حسابی اور ہندسی سلسلہ کیلکولیٹر",
-          "description": "حسابی اور ہندسی سلسلوں کی حدود معلوم کریں۔"
+          "description": "حسابی یا ہندسی سلسلے کی nویں حد معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "اعلیٰ ریاضی اور نظریۂ اعداد"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "سلسلے کی قسم",
+            "helpText": "حسابی یا ہندسی سلسلہ منتخب کریں۔",
+            "placeholder": "سلسلے کی قسم",
+            "validationMessage": "سلسلے کی قسم: {field} محدود ہونا چاہیے۔",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "حسابی"
+              },
+              {
+                "key": "geometric",
+                "label": "ہندسی"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "پہلی حد",
+            "helpText": "پہلی حد a درج کریں۔",
+            "placeholder": "پہلی حد",
+            "validationMessage": "پہلی حد: {field} محدود ہونا چاہیے۔"
+          },
+          {
+            "key": "r",
+            "label": "مشترک فرق / نسبت",
+            "helpText": "مشترک فرق d یا مشترک نسبت r درج کریں۔",
+            "placeholder": "مشترک فرق / نسبت",
+            "validationMessage": "مشترک فرق / نسبت: {field} محدود ہونا چاہیے۔"
+          },
+          {
+            "key": "n",
+            "label": "حد کا نمبر",
+            "helpText": "1 سے 100000 تک صحیح عدد درج کریں۔",
+            "placeholder": "حد کا نمبر",
+            "validationMessage": "پورا عدد درج کریں۔",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "nویں حد",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "پہلی حد"
+            },
+            {
+              "key": "metric-2",
+              "label": "مشترک فرق / نسبت"
+            },
+            {
+              "key": "metric-3",
+              "label": "پچھلی حد"
+            },
+            {
+              "key": "metric-4",
+              "label": "حد کا نمبر"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "پہلی حد"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "مشترک فرق / نسبت"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "پچھلی حد"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "حد کا نمبر"
+            }
+          ],
+          "chart": {
+            "title": "سلسلے کی حدود",
+            "series": [
+              {
+                "key": "series",
+                "label": "حدوں کی قدریں"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "حسابی یا ہندسی سلسلے کا طریقہ منتخب کریں۔",
+            "یقینی بنائیں کہ پہلی حد اور فرق یا نسبت محدود ہیں۔",
+            "حد کا نمبر 1 سے 100000 تک صحیح عدد ہونا چاہیے۔",
+            "حد کے نمبر کو فارمولے میں رکھیں اور عددی حد سے باہر نتیجہ مسترد کریں۔"
+          ],
+          "assumptions": [
+            "سلسلہ یا تو مستقل فرق والا حسابی ہے یا مستقل نسبت والا ہندسی۔",
+            "پہلی حد اور مشترک فرق یا نسبت محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "چارٹ کا پیش منظر صرف پہلی 30 حدود دکھاتا ہے۔",
+            "حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلوماتی ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "حد کا نمبر 1 سے 100000 کے درمیان ہونا چاہیے۔",
+            "محدود عددی حد سے باہر حدود مسترد کی جاتی ہیں۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} محدود ہونا چاہیے۔",
+            "recoveryHint": "پہلی حد اور فرق یا نسبت کے لیے محدود قدریں درج کریں۔"
+          },
+          {
+            "key": "integer",
+            "message": "پورا عدد درج کریں۔",
+            "recoveryHint": "بغیر اعشاریہ کے صحیح عدد استعمال کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "حد کا نمبر 1 سے 100000 کے درمیان ہونا چاہیے۔",
+            "recoveryHint": "1 سے 100000 تک حد کا نمبر درج کریں۔"
+          },
+          {
+            "key": "overflow",
+            "message": "حد عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی قدریں اور حد کا نمبر منتخب کریں جن سے نتیجہ محدود رہے۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "حسابی سلسلہ کیا ہے؟",
+            "answer": "ایسا سلسلہ جس میں مسلسل حدود کے درمیان فرق مستقل ہو۔"
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "ہندسی سلسلہ کیا ہے؟",
+            "answer": "ایسا سلسلہ جس میں مسلسل حدود کا تناسب مستقل ہو۔"
+          }
+        ],
+        "guide": {
+          "title": "حسابی اور ہندسی سلسلہ کیلکولیٹر رہنما",
+          "introduction": "حسابی یا ہندسی سلسلے کی منتخب حد معلوم کریں۔",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "حسابی یا ہندسی سلسلے کا طریقہ منتخب کریں۔"
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "یقینی بنائیں کہ پہلی حد اور فرق یا نسبت محدود ہیں۔"
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "حد کا نمبر 1 سے 100000 تک صحیح عدد ہونا چاہیے۔"
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "حد کے نمبر کو فارمولے میں رکھیں اور عددی حد سے باہر نتیجہ مسترد کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "nویں حد کے فارمولے",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "حد کا نمبر 1 سے 100000 تک صحیح عدد ہونا چاہیے؛ حساب شدہ حدود محدود ہونی چاہییں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "حسابی اور ہندسی سلسلہ کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "حسابی یا ہندسی سلسلے کی منتخب حد معلوم کریں۔",
+          "h1": "حسابی اور ہندسی سلسلہ کیلکولیٹر",
+          "introduction": "حسابی یا ہندسی سلسلے کی nویں حد معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "حسابی سلسلہ کیا ہے؟",
+              "answer": "ایسا سلسلہ جس میں مسلسل حدود کے درمیان فرق مستقل ہو۔"
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "ہندسی سلسلہ کیا ہے؟",
+              "answer": "ایسا سلسلہ جس میں مسلسل حدود کا تناسب مستقل ہو۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حسابی اور ہندسی سلسلہ کیلکولیٹر",
+          "formLabel": "سلسلہ کیلکولیٹر فارم",
+          "resultAnnouncement": "سلسلے کی حد کے حساب کا نتیجہ",
+          "chartLabel": "پہلی 30 حدود کی قدریں",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "سلسلے کی قسم"
+            },
+            {
+              "key": "a",
+              "label": "پہلی حد"
+            },
+            {
+              "key": "r",
+              "label": "مشترک فرق / نسبت"
+            },
+            {
+              "key": "n",
+              "label": "حد کا نمبر"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
@@ -3519,7 +4245,7 @@
             "sequence-calculator-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -3529,7 +4255,249 @@
       "fields": {
         "metadata": {
           "title": "等差与等比数列计算器",
-          "description": "求等差数列和等比数列的项。"
+          "description": "求等差数列或等比数列的第 n 项。",
+          "category": "数学与统计",
+          "subcategory": "高等数学与数论"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "数列类型",
+            "helpText": "选择等差数列或等比数列。",
+            "placeholder": "数列类型",
+            "validationMessage": "数列类型: {field} 必须为有限值。",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "等差数列"
+              },
+              {
+                "key": "geometric",
+                "label": "等比数列"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "首项",
+            "helpText": "输入首项 a。",
+            "placeholder": "首项",
+            "validationMessage": "首项: {field} 必须为有限值。"
+          },
+          {
+            "key": "r",
+            "label": "公差 / 公比",
+            "helpText": "输入公差 d 或公比 r。",
+            "placeholder": "公差 / 公比",
+            "validationMessage": "公差 / 公比: {field} 必须为有限值。"
+          },
+          {
+            "key": "n",
+            "label": "项数",
+            "helpText": "输入 1 到 100000 之间的整数。",
+            "placeholder": "项数",
+            "validationMessage": "请输入整数。",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "第 n 项",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "首项"
+            },
+            {
+              "key": "metric-2",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "metric-3",
+              "label": "前一项"
+            },
+            {
+              "key": "metric-4",
+              "label": "项数"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "首项"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "前一项"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "项数"
+            }
+          ],
+          "chart": {
+            "title": "数列各项",
+            "series": [
+              {
+                "key": "series",
+                "label": "各项数值"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "选择等差数列或等比数列模式。",
+            "确认首项和公差/公比均为有限值。",
+            "项数必须是 1 到 100000 之间的整数。",
+            "代入项数进行计算，并拒绝超出数值范围的结果。"
+          ],
+          "assumptions": [
+            "数列为公差恒定的等差数列，或公比恒定的等比数列。",
+            "首项以及公差或公比均为有限实数。"
+          ],
+          "notes": [
+            "图表预览最多显示前 30 项。",
+            "计算在浏览器本地完成。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "项数必须在 1 到 100000 之间。",
+            "超出有限数值范围的项将被拒绝。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} 必须为有限值。",
+            "recoveryHint": "请输入有限的首项和公差或公比。"
+          },
+          {
+            "key": "integer",
+            "message": "请输入整数。",
+            "recoveryHint": "请使用不含小数的整数。"
+          },
+          {
+            "key": "range",
+            "message": "项数必须为 1–100000。",
+            "recoveryHint": "请输入 1 到 100000 之间的项数。"
+          },
+          {
+            "key": "overflow",
+            "message": "该项超出数值范围。",
+            "recoveryHint": "请选择能产生有限项的数值和项数。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "什么是等差数列？",
+            "answer": "相邻两项之差保持不变的数列。"
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "什么是等比数列？",
+            "answer": "相邻两项之比保持不变的数列。"
+          }
+        ],
+        "guide": {
+          "title": "等差与等比数列计算器指南",
+          "introduction": "求等差或等比数列中的指定项。",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "步骤 1",
+              "body": "选择等差数列或等比数列模式。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "步骤 2",
+              "body": "确认首项和公差/公比均为有限值。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "步骤 3",
+              "body": "项数必须是 1 到 100000 之间的整数。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "步骤 4",
+              "body": "代入项数进行计算，并拒绝超出数值范围的结果。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "第 n 项公式",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "约束与限制",
+              "body": "项数必须是 1 到 100000 之间的整数；计算结果必须为有限值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "等差与等比数列计算器 | FinPulse Hub",
+          "metaDescription": "求等差数列或等比数列中的指定项。",
+          "h1": "等差与等比数列计算器",
+          "introduction": "计算等差数列或等比数列的第 n 项。",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "什么是等差数列？",
+              "answer": "相邻两项之差保持不变的数列。"
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "什么是等比数列？",
+              "answer": "相邻两项之比保持不变的数列。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "等差与等比数列计算器",
+          "formLabel": "数列计算器表单",
+          "resultAnnouncement": "数列项计算结果",
+          "chartLabel": "前 30 项的数列值",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "数列类型"
+            },
+            {
+              "key": "a",
+              "label": "首项"
+            },
+            {
+              "key": "r",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "n",
+              "label": "项数"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
@@ -3571,7 +4539,7 @@
             "sequence-calculator-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -3581,7 +4549,249 @@
       "fields": {
         "metadata": {
           "title": "等差・等比数列計算機",
-          "description": "等差数列と等比数列の項を求めます。"
+          "description": "等差数列または等比数列の第 n 項を求めます。",
+          "category": "数学・統計",
+          "subcategory": "高度な数学と数論"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "数列の種類",
+            "helpText": "等差数列または等比数列を選択します。",
+            "placeholder": "数列の種類",
+            "validationMessage": "数列の種類: {field} は有限値である必要があります。",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "等差数列"
+              },
+              {
+                "key": "geometric",
+                "label": "等比数列"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "初項",
+            "helpText": "初項 a を入力します。",
+            "placeholder": "初項",
+            "validationMessage": "初項: {field} は有限値である必要があります。"
+          },
+          {
+            "key": "r",
+            "label": "公差 / 公比",
+            "helpText": "公差 d または公比 r を入力します。",
+            "placeholder": "公差 / 公比",
+            "validationMessage": "公差 / 公比: {field} は有限値である必要があります。"
+          },
+          {
+            "key": "n",
+            "label": "項番号",
+            "helpText": "1 から 100000 までの整数を入力します。",
+            "placeholder": "項番号",
+            "validationMessage": "整数を入力してください。",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "第 n 項",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "初項"
+            },
+            {
+              "key": "metric-2",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "metric-3",
+              "label": "前の項"
+            },
+            {
+              "key": "metric-4",
+              "label": "項番号"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "初項"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "前の項"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "項番号"
+            }
+          ],
+          "chart": {
+            "title": "数列の各項",
+            "series": [
+              {
+                "key": "series",
+                "label": "各項の値"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "等差数列または等比数列のモードを選択します。",
+            "初項と公差または公比が有限値であることを確認します。",
+            "項番号は 1 から 100000 までの整数である必要があります。",
+            "項番号を代入して計算し、数値範囲外の結果を拒否します。"
+          ],
+          "assumptions": [
+            "数列は、公差が一定の等差数列または公比が一定の等比数列です。",
+            "初項と公差または公比は有限の実数です。"
+          ],
+          "notes": [
+            "グラフのプレビューは最初の 30 項に制限されます。",
+            "計算はブラウザー内でローカルに行われます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門家の助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "項番号は 1 から 100000 までである必要があります。",
+            "有限の数値範囲を超える項は拒否されます。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} は有限値である必要があります。",
+            "recoveryHint": "初項と公差または公比に有限値を入力してください。"
+          },
+          {
+            "key": "integer",
+            "message": "整数を入力してください。",
+            "recoveryHint": "小数を含まない整数を使用してください。"
+          },
+          {
+            "key": "range",
+            "message": "項番号は 1～100000 である必要があります。",
+            "recoveryHint": "1 から 100000 までの項番号を入力してください。"
+          },
+          {
+            "key": "overflow",
+            "message": "項が数値範囲を超えています。",
+            "recoveryHint": "有限の項になる値と項番号を選択してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "等差数列とは何ですか？",
+            "answer": "隣り合う項の差が一定の数列です。"
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "等比数列とは何ですか？",
+            "answer": "隣り合う項の比が一定の数列です。"
+          }
+        ],
+        "guide": {
+          "title": "等差・等比数列計算機ガイド",
+          "introduction": "等差数列または等比数列の指定した項を求めます。",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "手順 1",
+              "body": "等差数列または等比数列のモードを選択します。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "手順 2",
+              "body": "初項と公差または公比が有限値であることを確認します。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "手順 3",
+              "body": "項番号は 1 から 100000 までの整数である必要があります。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "手順 4",
+              "body": "項番号を代入して計算し、数値範囲外の結果を拒否します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "第 n 項の公式",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "制約と制限",
+              "body": "項番号は 1 から 100000 までの整数であり、計算結果は有限値である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "等差・等比数列計算機 | FinPulse Hub",
+          "metaDescription": "等差数列または等比数列の指定した項を求めます。",
+          "h1": "等差・等比数列計算機",
+          "introduction": "等差数列または等比数列の第 n 項を計算します。",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "等差数列とは何ですか？",
+              "answer": "隣り合う項の差が一定の数列です。"
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "等比数列とは何ですか？",
+              "answer": "隣り合う項の比が一定の数列です。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "等差・等比数列計算機",
+          "formLabel": "数列計算機フォーム",
+          "resultAnnouncement": "数列項の計算結果",
+          "chartLabel": "最初の 30 項の数列値",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "数列の種類"
+            },
+            {
+              "key": "a",
+              "label": "初項"
+            },
+            {
+              "key": "r",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "n",
+              "label": "項番号"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
@@ -3623,7 +4833,7 @@
             "sequence-calculator-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -3633,7 +4843,249 @@
       "fields": {
         "metadata": {
           "title": "Калькулятор арифметической и геометрической прогрессии",
-          "description": "Найдите члены арифметической и геометрической прогрессий。"
+          "description": "Найдите n-й член арифметической или геометрической прогрессии.",
+          "category": "Математика и статистика",
+          "subcategory": "Продвинутая математика и теория чисел"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "Тип последовательности",
+            "helpText": "Выберите арифметическую или геометрическую прогрессию.",
+            "placeholder": "Тип последовательности",
+            "validationMessage": "Тип последовательности: Значение {field} должно быть конечным.",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "Арифметическая"
+              },
+              {
+                "key": "geometric",
+                "label": "Геометрическая"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "Первый член",
+            "helpText": "Введите первый член a.",
+            "placeholder": "Первый член",
+            "validationMessage": "Первый член: Значение {field} должно быть конечным."
+          },
+          {
+            "key": "r",
+            "label": "Разность / отношение",
+            "helpText": "Введите разность d или отношение r.",
+            "placeholder": "Разность / отношение",
+            "validationMessage": "Разность / отношение: Значение {field} должно быть конечным."
+          },
+          {
+            "key": "n",
+            "label": "Номер члена",
+            "helpText": "Введите целое число от 1 до 100000.",
+            "placeholder": "Номер члена",
+            "validationMessage": "Введите целое число.",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "n-й член",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Первый член"
+            },
+            {
+              "key": "metric-2",
+              "label": "Разность / отношение"
+            },
+            {
+              "key": "metric-3",
+              "label": "Предыдущий член"
+            },
+            {
+              "key": "metric-4",
+              "label": "Номер члена"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Первый член"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Разность / отношение"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Предыдущий член"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Номер члена"
+            }
+          ],
+          "chart": {
+            "title": "Члены последовательности",
+            "series": [
+              {
+                "key": "series",
+                "label": "Значения членов"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "Выберите режим арифметической или геометрической прогрессии.",
+            "Убедитесь, что первый член и разность/отношение конечны.",
+            "Номер члена должен быть целым числом от 1 до 100000.",
+            "Подставьте номер и отклоните результат за пределами числового диапазона."
+          ],
+          "assumptions": [
+            "Последовательность является арифметической с постоянной разностью или геометрической с постоянным отношением.",
+            "Первый член и общая разность или отношение — конечные действительные числа."
+          ],
+          "notes": [
+            "Предварительный просмотр графика ограничен первыми 30 членами.",
+            "Вычисления выполняются локально в браузере."
+          ],
+          "disclaimers": [
+            "Калькулятор предназначен для справки и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Номер члена должен быть от 1 до 100000.",
+            "Члены за пределами конечного числового диапазона отклоняются."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Значение {field} должно быть конечным.",
+            "recoveryHint": "Введите конечные значения первого члена и разности или отношения."
+          },
+          {
+            "key": "integer",
+            "message": "Введите целое число.",
+            "recoveryHint": "Используйте целое число без дробной части."
+          },
+          {
+            "key": "range",
+            "message": "Номер члена должен быть от 1 до 100000.",
+            "recoveryHint": "Введите номер члена от 1 до 100000."
+          },
+          {
+            "key": "overflow",
+            "message": "Член выходит за числовой диапазон.",
+            "recoveryHint": "Выберите значения и номер, при которых член будет конечным."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "Что такое арифметическая прогрессия?",
+            "answer": "Последовательность с постоянной разностью между соседними членами."
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "Что такое геометрическая прогрессия?",
+            "answer": "Последовательность с постоянным отношением соседних членов."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору прогрессий",
+          "introduction": "Найдите заданный член арифметической или геометрической прогрессии.",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Выберите режим арифметической или геометрической прогрессии."
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Убедитесь, что первый член и разность/отношение конечны."
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Номер члена должен быть целым числом от 1 до 100000."
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Подставьте номер и отклоните результат за пределами числового диапазона."
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "Формулы n-го члена",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "Ограничения",
+              "body": "Номер члена должен быть целым числом от 1 до 100000; вычисленные члены должны быть конечными."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор арифметической и геометрической прогрессии | FinPulse Hub",
+          "metaDescription": "Найдите выбранный член арифметической или геометрической прогрессии.",
+          "h1": "Калькулятор арифметической и геометрической прогрессии",
+          "introduction": "Вычислите n-й член арифметической или геометрической прогрессии.",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "Что такое арифметическая прогрессия?",
+              "answer": "Последовательность с постоянной разностью между соседними членами."
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "Что такое геометрическая прогрессия?",
+              "answer": "Последовательность с постоянным отношением соседних членов."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор арифметической и геометрической прогрессии",
+          "formLabel": "Форма калькулятора последовательности",
+          "resultAnnouncement": "Результат вычисления члена последовательности",
+          "chartLabel": "Значения первых 30 членов",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "Тип последовательности"
+            },
+            {
+              "key": "a",
+              "label": "Первый член"
+            },
+            {
+              "key": "r",
+              "label": "Разность / отношение"
+            },
+            {
+              "key": "n",
+              "label": "Номер члена"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
@@ -3675,7 +5127,7 @@
             "sequence-calculator-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     }
   ],
