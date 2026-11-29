@@ -205,3 +205,15 @@ The audit/tracker-only branch head `6bbeb7283d5ad1a8be81a5f033f80f804b1f83d7` wa
 - Do not change runtime calculation logic or publish locale records.
 - After the records are complete, run source-integrity checks and seven-locale browser/RTL/LTR/accessibility tests; update this tracker with exact pass/fail totals and workflow run IDs.
 - Release policy remains Draft-only: no merge, approval, locale activation, or deployment.
+
+
+### Batch 1 initial source-integrity gate — 2026-11-29 06:13 UTC
+
+- Tracker consolidation commit: `6700ce51740a9f8e0c619792e1b0059f8f5ee5a6`.
+- The tracker now records the exact audited PR head instead of `undefined`.
+- Re-inspected English source records for #78–80 and the existing partial-draft registry. Source records include all required content groups; the existing draft file has 18 unique tool/locale slots.
+- Confirmed `tests/advanced-math-batch-71-77-source-parity.test.cjs` contains explicit #78–80 source/runtime parity tests and is included in the `npm test` script.
+- On the tracker commit head `6700ce51740a9f8e0c619792e1b0059f8f5ee5a6`, Finance CI run `46232458650` reports `npm run check` completed successfully and `npm test` completed successfully. The workflow's Browser, API and full 220-tool audit steps are not yet complete at this note's timestamp; do not infer their final results.
+- Candidate Lighthouse run `46232458672` and Math Batch 71–77 Mobile Lighthouse run `46232458654` were still in progress at this note's timestamp.
+- Translation implementation status remains **0/18 full-field records**. This source gate is preparatory; it does not count as translation completion.
+- Exact next implementation action: upgrade the six existing `matrix-inverse` locale records in `translations/drafts/tool-content-l3-78-80.json` to full-field Drafts, then #79, then #80. Preserve all 18 existing record identities and source-integrity values.
