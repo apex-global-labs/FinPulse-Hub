@@ -26,7 +26,7 @@
         "category": "Math & Statistics",
         "subcategory": "Advanced Math & Number Theory",
         "file": "advanced-math-tools.js",
-        "description": "Sum the first n terms of a finite arithmetic or geometric series.",
+        "description": "Sum the first n terms of an arithmetic or geometric series.",
         "inputs": [
           {
             "key": "kind",
@@ -111,12 +111,12 @@
           }
         },
         "explanations": {
-          "formula": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r), with Sₙ = na₁ when r = 1.",
+          "formula": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)",
           "steps": [
             "Select arithmetic or geometric series mode.",
             "Check the first term and difference/ratio are finite.",
             "Require a whole-number term count from 1 to 100,000.",
-            "Evaluate the finite sum and last term; reject non-finite results."
+            "Evaluate the finite-sum formula, using Sₙ = n·a₁ when r = 1, and validate the sum and last term."
           ],
           "assumptions": [
             "The series is finite and either arithmetic with a constant difference or geometric with a constant ratio.",
@@ -148,9 +148,9 @@
         ],
         "seo": {
           "title": "Series Sum Calculator | FinPulse Hub",
-          "metaDescription": "Sum the first n terms of a finite arithmetic or geometric series.",
+          "metaDescription": "Sum the first n terms of an arithmetic or geometric series.",
           "h1": "Series Sum Calculator",
-          "introduction": "Sum the first n terms of a finite arithmetic or geometric series.",
+          "introduction": "Sum the first n terms of an arithmetic or geometric series.",
           "faq": [
             {
               "key": "faq-series-sum-1",
@@ -212,7 +212,7 @@
         },
         "guide": {
           "title": "Series Sum Calculator Guide",
-          "introduction": "Sum the first n terms of a finite arithmetic or geometric series.",
+          "introduction": "Sum the first n terms of an arithmetic or geometric series.",
           "steps": [
             {
               "key": "series-sum-guide-step-1",
@@ -232,14 +232,14 @@
             {
               "key": "series-sum-guide-step-4",
               "title": "Step 4",
-              "body": "Evaluate the finite sum and last term; reject non-finite results."
+              "body": "Evaluate the finite-sum formula, using Sₙ = n·a₁ when r = 1, and validate the sum and last term."
             }
           ],
           "sections": [
             {
               "key": "series-sum-guide-section-1",
               "heading": "Calculation formula",
-              "body": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r), with Sₙ = na₁ when r = 1."
+              "body": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r)"
             },
             {
               "key": "series-sum-guide-section-2",
@@ -304,7 +304,7 @@
         "category": "Math & Statistics",
         "subcategory": "Advanced Math & Number Theory",
         "file": "advanced-math-tools.js",
-        "description": "Calculate the number of ordered arrangements of r objects selected from n distinct objects.",
+        "description": "Calculate ordered arrangements of r objects selected from n.",
         "inputs": [
           {
             "key": "n",
@@ -358,24 +358,26 @@
         "explanations": {
           "formula": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
           "steps": [
-            "Enter the total number of objects n and the number selected r.",
-            "Require both inputs to be safe whole numbers.",
-            "Check that 0 ≤ r ≤ n ≤ 170.",
-            "Multiply the r descending factors; the empty selection r = 0 has one arrangement."
+            "Require safe whole numbers with 0 ≤ r ≤ n ≤ 170.",
+            "Remember that order matters for permutations.",
+            "Multiply the r descending factors from n.",
+            "The empty selection r = 0 has one arrangement."
           ],
           "assumptions": [
             "Objects are distinct and order matters.",
             "The result is an exact integer within the supported factorial input limit."
           ],
           "notes": [
-            "Calculated locally in your browser."
+            "Calculated locally in your browser.",
+            "Large factorial counts are represented with JavaScript Number precision; very large integer results may be rounded."
           ],
           "disclaimers": [
             "This calculator is informational and does not replace professional advice."
           ],
           "limitations": [
             "Both n and r must be safe integers.",
-            "Require 0 ≤ r ≤ n ≤ 170."
+            "Require 0 ≤ r ≤ n ≤ 170.",
+            "The JavaScript Number representation does not preserve every integer exactly at large magnitudes."
           ]
         },
         "faqs": [
@@ -392,9 +394,9 @@
         ],
         "seo": {
           "title": "Permutation Calculator | FinPulse Hub",
-          "metaDescription": "Calculate the number of ordered arrangements of r objects selected from n distinct objects.",
+          "metaDescription": "Calculate ordered arrangements of r objects selected from n.",
           "h1": "Permutation Calculator",
-          "introduction": "Calculate the number of ordered arrangements of r objects selected from n distinct objects.",
+          "introduction": "Calculate ordered arrangements of r objects selected from n.",
           "faq": [
             {
               "key": "faq-permutation-1",
@@ -438,27 +440,27 @@
         },
         "guide": {
           "title": "Permutation Calculator Guide",
-          "introduction": "Calculate the number of ordered arrangements of r objects selected from n distinct objects.",
+          "introduction": "Calculate ordered arrangements of r objects selected from n.",
           "steps": [
             {
               "key": "permutation-guide-step-1",
               "title": "Step 1",
-              "body": "Enter the total number of objects n and the number selected r."
+              "body": "Require safe whole numbers with 0 ≤ r ≤ n ≤ 170."
             },
             {
               "key": "permutation-guide-step-2",
               "title": "Step 2",
-              "body": "Require both inputs to be safe whole numbers."
+              "body": "Remember that order matters for permutations."
             },
             {
               "key": "permutation-guide-step-3",
               "title": "Step 3",
-              "body": "Check that 0 ≤ r ≤ n ≤ 170."
+              "body": "Multiply the r descending factors from n."
             },
             {
               "key": "permutation-guide-step-4",
               "title": "Step 4",
-              "body": "Multiply the r descending factors; the empty selection r = 0 has one arrangement."
+              "body": "The empty selection r = 0 has one arrangement."
             }
           ],
           "sections": [
@@ -522,7 +524,7 @@
         "category": "Math & Statistics",
         "subcategory": "Advanced Math & Number Theory",
         "file": "advanced-math-tools.js",
-        "description": "Calculate the number of unordered selections of r objects from n distinct objects.",
+        "description": "Calculate unordered selections of r objects from n.",
         "inputs": [
           {
             "key": "n",
@@ -576,24 +578,26 @@
         "explanations": {
           "formula": "C(n,r) = n!/[r!(n−r)!]",
           "steps": [
-            "Enter the total number of objects n and the number selected r.",
-            "Require both inputs to be safe whole numbers.",
-            "Check that 0 ≤ r ≤ n ≤ 170.",
-            "Use symmetry C(n,r) = C(n,n−r) and calculate the integer selection count."
+            "Require safe whole numbers with 0 ≤ r ≤ n ≤ 170.",
+            "Use symmetry C(n,r) = C(n,n−r) to reduce work.",
+            "Multiply the successive factors while dividing by each step.",
+            "Round the exact integer result and return the number of selections."
           ],
           "assumptions": [
             "Objects are distinct and order does not matter.",
-            "The result is an integer within the supported factorial input limit."
+            "The result is represented as a JavaScript Number; large counts may not be exact integers."
           ],
           "notes": [
-            "Calculated locally in your browser."
+            "Calculated locally in your browser.",
+            "Large factorial counts are represented with JavaScript Number precision; very large integer results may be rounded."
           ],
           "disclaimers": [
             "This calculator is informational and does not replace professional advice."
           ],
           "limitations": [
             "Both n and r must be safe integers.",
-            "Require 0 ≤ r ≤ n ≤ 170."
+            "Require 0 ≤ r ≤ n ≤ 170.",
+            "The JavaScript Number representation does not preserve every integer exactly at large magnitudes."
           ]
         },
         "faqs": [
@@ -610,9 +614,9 @@
         ],
         "seo": {
           "title": "Combination Calculator | FinPulse Hub",
-          "metaDescription": "Calculate the number of unordered selections of r objects from n distinct objects.",
+          "metaDescription": "Calculate unordered selections of r objects from n.",
           "h1": "Combination Calculator",
-          "introduction": "Calculate the number of unordered selections of r objects from n distinct objects.",
+          "introduction": "Calculate unordered selections of r objects from n.",
           "faq": [
             {
               "key": "faq-combination-1",
@@ -656,27 +660,27 @@
         },
         "guide": {
           "title": "Combination Calculator Guide",
-          "introduction": "Calculate the number of unordered selections of r objects from n distinct objects.",
+          "introduction": "Calculate unordered selections of r objects from n.",
           "steps": [
             {
               "key": "combination-guide-step-1",
               "title": "Step 1",
-              "body": "Enter the total number of objects n and the number selected r."
+              "body": "Require safe whole numbers with 0 ≤ r ≤ n ≤ 170."
             },
             {
               "key": "combination-guide-step-2",
               "title": "Step 2",
-              "body": "Require both inputs to be safe whole numbers."
+              "body": "Use symmetry C(n,r) = C(n,n−r) to reduce work."
             },
             {
               "key": "combination-guide-step-3",
               "title": "Step 3",
-              "body": "Check that 0 ≤ r ≤ n ≤ 170."
+              "body": "Multiply the successive factors while dividing by each step."
             },
             {
               "key": "combination-guide-step-4",
               "title": "Step 4",
-              "body": "Use symmetry C(n,r) = C(n,n−r) and calculate the integer selection count."
+              "body": "Round the exact integer result and return the number of selections."
             }
           ],
           "sections": [
@@ -740,7 +744,7 @@
         "category": "Math & Statistics",
         "subcategory": "Statistics & Probability",
         "file": "advanced-math-tools.js",
-        "description": "Calculate AND, OR or neither probabilities for two independent events.",
+        "description": "Calculate AND, OR or neither probabilities for independent events.",
         "inputs": [
           {
             "key": "mode",
@@ -829,12 +833,12 @@
           }
         },
         "explanations": {
-          "formula": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B); P(neither)=(1−P(A))(1−P(B)).",
+          "formula": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)",
           "steps": [
-            "Enter probabilities for events A and B between 0 and 1 inclusive.",
-            "Select AND, OR or neither mode.",
-            "Apply the independent-event formula for the selected mode.",
-            "Return the resulting probability and its percentage equivalent."
+            "Require both probabilities to be between 0 and 1 inclusive.",
+            "Confirm the model's independence assumption.",
+            "Apply the selected AND, OR or neither formula.",
+            "Return the result as a probability; convert to percent for display."
           ],
           "assumptions": [
             "Events A and B are independent; this assumption is required by the formulas.",
@@ -871,9 +875,9 @@
         ],
         "seo": {
           "title": "Probability Calculator | FinPulse Hub",
-          "metaDescription": "Calculate AND, OR or neither probabilities for two independent events.",
+          "metaDescription": "Calculate AND, OR or neither probabilities for independent events.",
           "h1": "Probability Calculator",
-          "introduction": "Calculate AND, OR or neither probabilities for two independent events.",
+          "introduction": "Calculate AND, OR or neither probabilities for independent events.",
           "faq": [
             {
               "key": "faq-probability-1",
@@ -931,34 +935,34 @@
         },
         "guide": {
           "title": "Probability Calculator Guide",
-          "introduction": "Calculate AND, OR or neither probabilities for two independent events.",
+          "introduction": "Calculate AND, OR or neither probabilities for independent events.",
           "steps": [
             {
               "key": "probability-guide-step-1",
               "title": "Step 1",
-              "body": "Enter probabilities for events A and B between 0 and 1 inclusive."
+              "body": "Require both probabilities to be between 0 and 1 inclusive."
             },
             {
               "key": "probability-guide-step-2",
               "title": "Step 2",
-              "body": "Select AND, OR or neither mode."
+              "body": "Confirm the model's independence assumption."
             },
             {
               "key": "probability-guide-step-3",
               "title": "Step 3",
-              "body": "Apply the independent-event formula for the selected mode."
+              "body": "Apply the selected AND, OR or neither formula."
             },
             {
               "key": "probability-guide-step-4",
               "title": "Step 4",
-              "body": "Return the resulting probability and its percentage equivalent."
+              "body": "Return the result as a probability; convert to percent for display."
             }
           ],
           "sections": [
             {
               "key": "probability-guide-section-1",
               "heading": "Calculation formula",
-              "body": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B); P(neither)=(1−P(A))(1−P(B))."
+              "body": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B)"
             },
             {
               "key": "probability-guide-section-2",
@@ -1023,7 +1027,7 @@
         "category": "Math & Statistics",
         "subcategory": "Statistics & Probability",
         "file": "advanced-math-tools.js",
-        "description": "Find the mean, median and mode of five entered values.",
+        "description": "Find mean, median and mode of five entered values.",
         "inputs": [
           {
             "key": "x1",
@@ -1111,10 +1115,10 @@
           }
         },
         "explanations": {
-          "formula": "Mean = Σx/n; median = middle ordered value(s); mode = value(s) with the highest frequency.",
+          "formula": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
           "steps": [
             "Check that all entered observations are finite.",
-            "Sort a copy of the data for the median and minimum/maximum.",
+            "Sort a copy of the data for median and minimum/maximum.",
             "Calculate the mean using a stable average.",
             "Count frequencies; report every value tied for highest frequency, or no repeated mode."
           ],
@@ -1147,9 +1151,9 @@
         ],
         "seo": {
           "title": "Mean Median Mode Calculator | FinPulse Hub",
-          "metaDescription": "Find the mean, median and mode of five entered values.",
+          "metaDescription": "Find mean, median and mode of five entered values.",
           "h1": "Mean Median Mode Calculator",
-          "introduction": "Find the mean, median and mode of five entered values.",
+          "introduction": "Find mean, median and mode of five entered values.",
           "faq": [
             {
               "key": "faq-mean-median-mode-1",
@@ -1210,7 +1214,7 @@
         },
         "guide": {
           "title": "Mean Median Mode Calculator Guide",
-          "introduction": "Find the mean, median and mode of five entered values.",
+          "introduction": "Find mean, median and mode of five entered values.",
           "steps": [
             {
               "key": "mean-median-mode-guide-step-1",
@@ -1220,7 +1224,7 @@
             {
               "key": "mean-median-mode-guide-step-2",
               "title": "Step 2",
-              "body": "Sort a copy of the data for the median and minimum/maximum."
+              "body": "Sort a copy of the data for median and minimum/maximum."
             },
             {
               "key": "mean-median-mode-guide-step-3",
@@ -1237,7 +1241,7 @@
             {
               "key": "mean-median-mode-guide-section-1",
               "heading": "Calculation formula",
-              "body": "Mean = Σx/n; median = middle ordered value(s); mode = value(s) with the highest frequency."
+              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
             },
             {
               "key": "mean-median-mode-guide-section-2",
@@ -1284,7 +1288,7 @@
         "category": "Math & Statistics",
         "subcategory": "Statistics & Probability",
         "file": "advanced-math-tools.js",
-        "description": "Calculate population or sample variance and standard deviation for five values.",
+        "description": "Calculate population or sample variance and standard deviation.",
         "inputs": [
           {
             "key": "kind",
@@ -1390,7 +1394,7 @@
           }
         },
         "explanations": {
-          "formula": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); standard deviation = √variance.",
+          "formula": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
           "steps": [
             "Choose population or sample mode.",
             "Calculate the arithmetic mean.",
@@ -1426,9 +1430,9 @@
         ],
         "seo": {
           "title": "Variance & Standard Deviation Calculator | FinPulse Hub",
-          "metaDescription": "Calculate population or sample variance and standard deviation for five values.",
+          "metaDescription": "Calculate population or sample variance and standard deviation.",
           "h1": "Variance & Standard Deviation Calculator",
-          "introduction": "Calculate population or sample variance and standard deviation for five values.",
+          "introduction": "Calculate population or sample variance and standard deviation.",
           "faq": [
             {
               "key": "faq-variance-standard-deviation-1",
@@ -1493,7 +1497,7 @@
         },
         "guide": {
           "title": "Variance & Standard Deviation Calculator Guide",
-          "introduction": "Calculate population or sample variance and standard deviation for five values.",
+          "introduction": "Calculate population or sample variance and standard deviation.",
           "steps": [
             {
               "key": "variance-standard-deviation-guide-step-1",
@@ -1520,7 +1524,7 @@
             {
               "key": "variance-standard-deviation-guide-section-1",
               "heading": "Calculation formula",
-              "body": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); standard deviation = √variance."
+              "body": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance"
             },
             {
               "key": "variance-standard-deviation-guide-section-2",
@@ -1574,7 +1578,7 @@
         "category": "Math & Statistics",
         "subcategory": "Statistics & Probability",
         "file": "advanced-math-tools.js",
-        "description": "Calculate how many standard deviations an observed value is from the mean.",
+        "description": "Calculate how many standard deviations a value is from the mean.",
         "inputs": [
           {
             "key": "x",
@@ -1639,7 +1643,7 @@
           ]
         },
         "explanations": {
-          "formula": "z = (x − μ)/σ, where σ > 0.",
+          "formula": "z = (x − μ)/σ, where σ > 0",
           "steps": [
             "Check the observed value and mean are finite.",
             "Require a positive standard deviation.",
@@ -1675,9 +1679,9 @@
         ],
         "seo": {
           "title": "Z-Score Calculator | FinPulse Hub",
-          "metaDescription": "Calculate how many standard deviations an observed value is from the mean.",
+          "metaDescription": "Calculate how many standard deviations a value is from the mean.",
           "h1": "Z-Score Calculator",
-          "introduction": "Calculate how many standard deviations an observed value is from the mean.",
+          "introduction": "Calculate how many standard deviations a value is from the mean.",
           "faq": [
             {
               "key": "faq-z-score-1",
@@ -1730,7 +1734,7 @@
         },
         "guide": {
           "title": "Z-Score Calculator Guide",
-          "introduction": "Calculate how many standard deviations an observed value is from the mean.",
+          "introduction": "Calculate how many standard deviations a value is from the mean.",
           "steps": [
             {
               "key": "z-score-guide-step-1",
@@ -1757,7 +1761,7 @@
             {
               "key": "z-score-guide-section-1",
               "heading": "Calculation formula",
-              "body": "z = (x − μ)/σ, where σ > 0."
+              "body": "z = (x − μ)/σ, where σ > 0"
             },
             {
               "key": "z-score-guide-section-2",
@@ -1814,7 +1818,7 @@
         "category": "Math & Statistics",
         "subcategory": "Statistics & Probability",
         "file": "advanced-math-tools.js",
-        "description": "Calculate Pearson correlation from five paired X and Y observations.",
+        "description": "Estimate Pearson correlation from five paired observations.",
         "inputs": [
           {
             "key": "x1",
@@ -1929,7 +1933,7 @@
           }
         },
         "explanations": {
-          "formula": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²).",
+          "formula": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)",
           "steps": [
             "Require at least two matched finite X/Y observations.",
             "Calculate each variable's mean and centered deviations.",
@@ -1966,9 +1970,9 @@
         ],
         "seo": {
           "title": "Correlation Calculator | FinPulse Hub",
-          "metaDescription": "Calculate Pearson correlation from five paired X and Y observations.",
+          "metaDescription": "Estimate Pearson correlation from five paired observations.",
           "h1": "Correlation Calculator",
-          "introduction": "Calculate Pearson correlation from five paired X and Y observations.",
+          "introduction": "Estimate Pearson correlation from five paired observations.",
           "faq": [
             {
               "key": "faq-correlation-1",
@@ -2044,7 +2048,7 @@
         },
         "guide": {
           "title": "Correlation Calculator Guide",
-          "introduction": "Calculate Pearson correlation from five paired X and Y observations.",
+          "introduction": "Estimate Pearson correlation from five paired observations.",
           "steps": [
             {
               "key": "correlation-guide-step-1",
@@ -2071,7 +2075,7 @@
             {
               "key": "correlation-guide-section-1",
               "heading": "Calculation formula",
-              "body": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)."
+              "body": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)"
             },
             {
               "key": "correlation-guide-section-2",
@@ -2118,7 +2122,7 @@
         "category": "Math & Statistics",
         "subcategory": "Statistics & Probability",
         "file": "advanced-math-tools.js",
-        "description": "Fit a least-squares line to five paired observations and report slope, intercept and R-squared.",
+        "description": "Fit a least-squares line to five paired observations.",
         "inputs": [
           {
             "key": "x1",
@@ -2241,7 +2245,7 @@
           }
         },
         "explanations": {
-          "formula": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄.",
+          "formula": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
           "steps": [
             "Require at least two matched finite observations.",
             "Calculate the X and Y means and centered values.",
@@ -2279,9 +2283,9 @@
         ],
         "seo": {
           "title": "Linear Regression Calculator | FinPulse Hub",
-          "metaDescription": "Fit a least-squares line to five paired observations and report slope, intercept and R-squared.",
+          "metaDescription": "Fit a least-squares line to five paired observations.",
           "h1": "Linear Regression Calculator",
-          "introduction": "Fit a least-squares line to five paired observations and report slope, intercept and R-squared.",
+          "introduction": "Fit a least-squares line to five paired observations.",
           "faq": [
             {
               "key": "faq-linear-regression-1",
@@ -2357,7 +2361,7 @@
         },
         "guide": {
           "title": "Linear Regression Calculator Guide",
-          "introduction": "Fit a least-squares line to five paired observations and report slope, intercept and R-squared.",
+          "introduction": "Fit a least-squares line to five paired observations.",
           "steps": [
             {
               "key": "linear-regression-guide-step-1",
@@ -2384,7 +2388,7 @@
             {
               "key": "linear-regression-guide-section-1",
               "heading": "Calculation formula",
-              "body": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄."
+              "body": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄"
             },
             {
               "key": "linear-regression-guide-section-2",
@@ -2431,7 +2435,7 @@
         "category": "Math & Statistics",
         "subcategory": "Statistics & Probability",
         "file": "advanced-math-tools.js",
-        "description": "Estimate a two-sided z-based confidence interval for a sample mean using the supplied standard deviation.",
+        "description": "Estimate a z-based confidence interval for a sample mean.",
         "inputs": [
           {
             "key": "mean",
@@ -2535,12 +2539,12 @@
           ]
         },
         "explanations": {
-          "formula": "CI = x̄ ± z*·s/√n; z* = 1.6448536269514722 (90%), 1.959963984540054 (95%) or 2.5758293035489004 (99%).",
+          "formula": "CI = x̄ ± z*·s/√n",
           "steps": [
             "Check the sample mean and standard deviation are finite and standard deviation is positive.",
             "Require sample size n to be a whole number of at least 2.",
-            "Choose 90%, 95% or 99% confidence level.",
-            "Calculate the z-based margin of error and subtract/add it to the sample mean."
+            "Choose one of the supported 90%, 95% or 99% z critical values.",
+            "Calculate margin of error and subtract/add it to the mean; this is a z-based interval."
           ],
           "assumptions": [
             "This is a two-sided z interval using the supplied standard deviation.",
@@ -2574,9 +2578,9 @@
         ],
         "seo": {
           "title": "Confidence Interval Calculator | FinPulse Hub",
-          "metaDescription": "Estimate a two-sided z-based confidence interval for a sample mean using the supplied standard deviation.",
+          "metaDescription": "Estimate a z-based confidence interval for a sample mean.",
           "h1": "Confidence Interval Calculator",
-          "introduction": "Estimate a two-sided z-based confidence interval for a sample mean using the supplied standard deviation.",
+          "introduction": "Estimate a z-based confidence interval for a sample mean.",
           "faq": [
             {
               "key": "faq-confidence-interval-1",
@@ -2648,7 +2652,7 @@
         },
         "guide": {
           "title": "Confidence Interval Calculator Guide",
-          "introduction": "Estimate a two-sided z-based confidence interval for a sample mean using the supplied standard deviation.",
+          "introduction": "Estimate a z-based confidence interval for a sample mean.",
           "steps": [
             {
               "key": "confidence-interval-guide-step-1",
@@ -2663,19 +2667,19 @@
             {
               "key": "confidence-interval-guide-step-3",
               "title": "Step 3",
-              "body": "Choose 90%, 95% or 99% confidence level."
+              "body": "Choose one of the supported 90%, 95% or 99% z critical values."
             },
             {
               "key": "confidence-interval-guide-step-4",
               "title": "Step 4",
-              "body": "Calculate the z-based margin of error and subtract/add it to the sample mean."
+              "body": "Calculate margin of error and subtract/add it to the mean; this is a z-based interval."
             }
           ],
           "sections": [
             {
               "key": "confidence-interval-guide-section-1",
               "heading": "Calculation formula",
-              "body": "CI = x̄ ± z*·s/√n; z* = 1.6448536269514722 (90%), 1.959963984540054 (95%) or 2.5758293035489004 (99%)."
+              "body": "CI = x̄ ± z*·s/√n"
             },
             {
               "key": "confidence-interval-guide-section-2",
