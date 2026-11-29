@@ -317,3 +317,5 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - Latest PR #73 head: `a0f4bf9f82b65a9ff3ea7004fa3a626c074425ab`, Open / Draft / unmerged. New exact-head workflows: Finance CI `46246977082`, Candidate Lighthouse/CLS `46246977086`, Math Batch 71–77 Mobile Lighthouse `46246977106`; all were in progress at this note. Earlier green CI on pre-draft head does not verify these later commits. Capture final exact-head results before batch acceptance.
 - **Exact next resume point:** continue the same L4 draft file at #84 `mean-median-mode` (six locales), then #85–90. After reaching 60/60, add/run dedicated full L4 draft integrity and seven-locale browser/accessibility/RTL-LTR tests; update tracker with exact counts and latest-head CI.
 - **Status:** L4 source registry 10/10 verified; translation Draft 18/60; full batch gate not yet run; native-language review pending; no merge, activation or deployment.
+
+- Final L4 draft artifact after #83 key correction: `translations/drafts/tool-content-l4-81-90.json`, blob SHA `a0c148aa541f58c7b2b0d21aa9d2b5533661c498`, 148,930 characters, **18/60** records.
