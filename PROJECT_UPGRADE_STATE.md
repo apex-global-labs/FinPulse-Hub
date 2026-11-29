@@ -331,3 +331,12 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - PR #73 and PR #78 remain open Drafts; no merge, activation, publishing or deployment.
 - **Exact next resume point:** #85 `variance-standard-deviation` — six full-field locales. Then #86–90, 60/60 combined integrity, seven-locale browser/RTL-LTR/accessibility regression, exact latest-head CI verification, and final tracker update.
 - **Release status:** L4 Draft progress 24/60; batch acceptance HOLD pending remaining translations, full combined gates, native-language review and latest-head CI.
+
+
+## L4 micro-batch #85 — 2026-11-29 09:26 UTC
+
+- Completed #85 `variance-standard-deviation` with six full-field locale Drafts (hi, ar, ur, zh-CN, ja, ru). Population/sample selector options and enum keys, five finite-real observation inputs, population/sample variance and standard-deviation formula, sample n−1 requirement, metric/breakdown keys, errors, FAQs, guide and accessibility keys match the English source. All records remain `draft`; no runtime/calculation code changed.
+- Re-fetched source and draft and reran the combined structural gate over **30/60** records (#81–85): **30/30 PASS**, 0 failed; 30 unique tool/locale slots; five records per locale; all ten field groups present; stable keys, formula metadata, full numericConstraints (including population/sample enum), locale-script presence, and Draft-only status verified.
+- Latest PR #73 head: `43eb2c30cbffb2c0e131ef649f0b5d746bc26b8b`. Exact-head workflows currently in progress: Finance Calculator CI [46247537452](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46247537452), Candidate Lighthouse/CLS [46247537437](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46247537437), Math Batch 71–77 Mobile Lighthouse [46247537431](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46247537431). No latest-head CI pass is claimed yet.
+- Draft file completion: **30/60 (50%)**, 30 remaining (#86–90). PR #73 and tracker PR #78 remain Draft; no merge, activation, publishing or deployment.
+- **Exact next resume point:** #86 `z-score` — six full-field locales, then #87–90; after 60/60, run combined integrity, seven-locale Browser/RTL-LTR/Accessibility regression, verify final exact-head CI and update tracker.
