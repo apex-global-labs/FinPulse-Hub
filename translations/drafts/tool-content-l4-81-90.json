@@ -14,7 +14,7 @@
   "completion": {
     "expectedRecords": 60,
     "completedRecords": 24,
-    "remainingRecords": 42,
+    "remainingRecords": 36,
     "scope": "partial draft; continue #84-90 before acceptance",
     "totalRecords": 60,
     "percentage": 40,
