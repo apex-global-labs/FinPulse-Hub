@@ -3395,7 +3395,7 @@
             "answer": "नहीं। चुनी गई वस्तुओं का क्रम चाहे जो हो, प्रत्येक चयन केवल एक बार गिना जाता है।"
           },
           {
-            "key": "faq-permutation-2",
+            "key": "faq-combination-2",
             "question": "इनपुट की सीमाएँ क्या हैं?",
             "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
           }
@@ -3427,12 +3427,12 @@
           ],
           "sections": [
             {
-              "key": "permutation-guide-section-1",
+              "key": "combination-guide-section-1",
               "heading": "गणना का सूत्र",
               "body": "C(n,r) = n!/[r!(n−r)!]"
             },
             {
-              "key": "permutation-guide-section-2",
+              "key": "combination-guide-section-2",
               "heading": "सीमाएँ और प्रतिबंध",
               "body": "n और r सुरक्षित पूर्णांक होने चाहिए तथा 0 ≤ r ≤ n ≤ 170 होना चाहिए।"
             }
@@ -3450,7 +3450,7 @@
               "answer": "नहीं। चुनी गई वस्तुओं का क्रम चाहे जो हो, प्रत्येक चयन केवल एक बार गिना जाता है।"
             },
             {
-              "key": "faq-permutation-2",
+              "key": "faq-combination-2",
               "question": "इनपुट की सीमाएँ क्या हैं?",
               "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
             }
@@ -3636,7 +3636,7 @@
             "answer": "لا. يُحسب كل اختيار مرة واحدة بغض النظر عن ترتيب اختيار عناصره."
           },
           {
-            "key": "faq-permutation-2",
+            "key": "faq-combination-2",
             "question": "इनपुट की सीमाएँ क्या हैं?",
             "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
           }
@@ -3668,12 +3668,12 @@
           ],
           "sections": [
             {
-              "key": "permutation-guide-section-1",
+              "key": "combination-guide-section-1",
               "heading": "गणना का सूत्र",
               "body": "C(n,r) = n!/[r!(n−r)!]"
             },
             {
-              "key": "permutation-guide-section-2",
+              "key": "combination-guide-section-2",
               "heading": "सीमाएँ और प्रतिबंध",
               "body": "يجب أن يكون n وr عددين صحيحين آمنين يحققان 0 ≤ r ≤ n ≤ 170."
             }
@@ -3691,7 +3691,7 @@
               "answer": "لا. يُحسب كل اختيار مرة واحدة بغض النظر عن ترتيب اختيار عناصره."
             },
             {
-              "key": "faq-permutation-2",
+              "key": "faq-combination-2",
               "question": "इनपुट की सीमाएँ क्या हैं?",
               "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
             }
@@ -3877,7 +3877,7 @@
             "answer": "نہیں۔ منتخب اشیا کی ترتیب سے قطع نظر ہر انتخاب صرف ایک بار شمار ہوتا ہے۔"
           },
           {
-            "key": "faq-permutation-2",
+            "key": "faq-combination-2",
             "question": "इनपुट की सीमाएँ क्या हैं?",
             "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
           }
@@ -3909,12 +3909,12 @@
           ],
           "sections": [
             {
-              "key": "permutation-guide-section-1",
+              "key": "combination-guide-section-1",
               "heading": "गणना का सूत्र",
               "body": "C(n,r) = n!/[r!(n−r)!]"
             },
             {
-              "key": "permutation-guide-section-2",
+              "key": "combination-guide-section-2",
               "heading": "सीमाएँ और प्रतिबंध",
               "body": "n اور r محفوظ مکمل اعداد ہونے چاہئیں اور 0 ≤ r ≤ n ≤ 170 کی شرط پوری کریں۔"
             }
@@ -3932,7 +3932,7 @@
               "answer": "نہیں۔ منتخب اشیا کی ترتیب سے قطع نظر ہر انتخاب صرف ایک بار شمار ہوتا ہے۔"
             },
             {
-              "key": "faq-permutation-2",
+              "key": "faq-combination-2",
               "question": "इनपुट की सीमाएँ क्या हैं?",
               "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
             }
@@ -4118,7 +4118,7 @@
             "answer": "不重要。无论选择对象的顺序如何，每种选择只计数一次。"
           },
           {
-            "key": "faq-permutation-2",
+            "key": "faq-combination-2",
             "question": "इनपुट की सीमाएँ क्या हैं?",
             "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
           }
@@ -4150,12 +4150,12 @@
           ],
           "sections": [
             {
-              "key": "permutation-guide-section-1",
+              "key": "combination-guide-section-1",
               "heading": "गणना का सूत्र",
               "body": "C(n,r) = n!/[r!(n−r)!]"
             },
             {
-              "key": "permutation-guide-section-2",
+              "key": "combination-guide-section-2",
               "heading": "सीमाएँ और प्रतिबंध",
               "body": "n 和 r 必须是满足 0 ≤ r ≤ n ≤ 170 的安全整数。"
             }
@@ -4173,7 +4173,7 @@
               "answer": "不重要。无论选择对象的顺序如何，每种选择只计数一次。"
             },
             {
-              "key": "faq-permutation-2",
+              "key": "faq-combination-2",
               "question": "इनपुट की सीमाएँ क्या हैं?",
               "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
             }
@@ -4359,7 +4359,7 @@
             "answer": "いいえ。選択する順番に関係なく、それぞれの組合せは 1 回だけ数えます。"
           },
           {
-            "key": "faq-permutation-2",
+            "key": "faq-combination-2",
             "question": "इनपुट की सीमाएँ क्या हैं?",
             "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
           }
@@ -4391,12 +4391,12 @@
           ],
           "sections": [
             {
-              "key": "permutation-guide-section-1",
+              "key": "combination-guide-section-1",
               "heading": "गणना का सूत्र",
               "body": "C(n,r) = n!/[r!(n−r)!]"
             },
             {
-              "key": "permutation-guide-section-2",
+              "key": "combination-guide-section-2",
               "heading": "सीमाएँ और प्रतिबंध",
               "body": "n と r は 0 ≤ r ≤ n ≤ 170 を満たす安全な整数である必要があります。"
             }
@@ -4414,7 +4414,7 @@
               "answer": "いいえ。選択する順番に関係なく、それぞれの組合せは 1 回だけ数えます。"
             },
             {
-              "key": "faq-permutation-2",
+              "key": "faq-combination-2",
               "question": "इनपुट की सीमाएँ क्या हैं?",
               "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
             }
@@ -4600,7 +4600,7 @@
             "answer": "Нет. Каждый набор считается один раз независимо от порядка выбора объектов."
           },
           {
-            "key": "faq-permutation-2",
+            "key": "faq-combination-2",
             "question": "इनपुट की सीमाएँ क्या हैं?",
             "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
           }
@@ -4632,12 +4632,12 @@
           ],
           "sections": [
             {
-              "key": "permutation-guide-section-1",
+              "key": "combination-guide-section-1",
               "heading": "गणना का सूत्र",
               "body": "C(n,r) = n!/[r!(n−r)!]"
             },
             {
-              "key": "permutation-guide-section-2",
+              "key": "combination-guide-section-2",
               "heading": "सीमाएँ और प्रतिबंध",
               "body": "n и r должны быть безопасными целыми числами, удовлетворяющими условию 0 ≤ r ≤ n ≤ 170."
             }
@@ -4655,7 +4655,7 @@
               "answer": "Нет. Каждый набор считается один раз независимо от порядка выбора объектов."
             },
             {
-              "key": "faq-permutation-2",
+              "key": "faq-combination-2",
               "question": "इनपुट की सीमाएँ क्या हैं?",
               "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
             }
