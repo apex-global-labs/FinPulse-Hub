@@ -241,3 +241,34 @@ The prior root-level `PROJECT_UPGRADE_STATE.md` from PR #78 was reviewed and its
 - Legacy tracker location: root `PROJECT_UPGRADE_STATE.md`, PR #78; do not update it in parallel.
 - Keep PRs #73, #76, #77 and #78 open/Draft unless the user separately authorizes another release action.
 - No merge, approval, translation activation/publication or production deployment is authorized.
+
+
+## Batch 1 localization completion — 2026-11-29
+
+### #79 Complex Number and #80 Sequence Calculator
+- Completed the six existing locale slots for #79 `complex-number` and #80 `sequence-calculator` in `translations/drafts/tool-content-l3-78-80.json`; no duplicate tool/locale records were added.
+- #79 includes translated operation selector/options, four numeric component fields, result labels, explanations, assumptions, notes, limitations, four error/recovery pairs, FAQs, guide, SEO and accessibility labels.
+- #80 includes translated sequence selector/options, first term, difference/ratio, integer term index, result metrics/breakdown/chart labels, explanations, assumptions, notes, limitations, four error/recovery pairs, FAQs, guide, SEO and accessibility labels.
+- Preserved source formulas exactly:
+  - #79: `(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate`.
+  - #80: `Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹`.
+- Preserved operation/sequence enum keys, input keys, metric/breakdown keys, error keys, FAQ keys, guide step/section keys, placeholders and exact numeric constraints.
+- All 18 records (#78–80 × six locales) remain `draft` and carry `full-field-draft-native-review-required`; no locale activation or runtime catalogue change was made.
+- Canonical record layout was aligned with `translations/content-schema.json`: `sourceIntegrity` and `translationCoverage` are root-level locale-record properties, consistent with #71–77.
+
+### Integrity gate evidence
+- #79 Complex Number: 6/6 locale records passed field completeness, no-empty-field, stable input/option/result/error/FAQ/guide key parity, exact formula, numeric-constraint equality, placeholder and Draft-status checks.
+- #80 Sequence Calculator: 6/6 passed the same checks.
+- #78–80 combined: **18/18 passed, 0 failed**.
+- #71–80 combined: **60/60 passed, 0 failed**, with 60 unique tool/locale slots and no duplicates.
+- Combined gate checked source-backed input/option keys, metric and breakdown keys, exact formula, exact numeric constraints, error/FAQ/guide step/section keys, placeholder preservation, full field groups, non-empty text, and Draft-only status.
+- These are structural/source-integrity checks; they do not establish native-language approval or rendered browser/accessibility correctness.
+
+### Candidate CI and remaining QA
+- Candidate PR #73 head after localization edits: `36079d0a4fb8eda73397243e418259bc5f5129b2`.
+- Finance Calculator CI run `46233929627`, Candidate Lighthouse/CLS run `46233929586`, and Math Batch 71–77 Mobile Lighthouse run `46233929594` were observed in progress on this head at the time of this tracker update. Their completion is not claimed here.
+- Existing `tests/tool-content-translations.browser.test.cjs` does not include the ten #71–80 tools in its browser matrix. Therefore it cannot be treated as seven-locale browser evidence for this batch.
+- Seven-locale browser rendering, RTL/LTR, accessibility/axe and locale-invariant calculation regression for #71–80 remain **PENDING**. They require a dedicated isolated test fixture for the draft records; do not activate draft translations in the runtime catalogue merely to run QA.
+- Native-speaker/domain review remains pending for all 60 records.
+
+**Release decision:** HOLD. PR #73 remains Open/Draft. No merge, deployment, locale activation or publication.
