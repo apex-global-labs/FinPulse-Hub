@@ -307,3 +307,45 @@ The prior root-level `PROJECT_UPGRADE_STATE.md` from PR #78 was reviewed and its
 - No merge, deployment, publication, or production locale activation was performed.
 
 **QA decision:** Structural integrity and automated browser/accessibility/calculation gates PASS. **Release remains HOLD** pending native-language/domain review and separate release authorization.
+## Localization L4 #81–90 completion and automated QA — 2026-11-29 10:10 UTC
+
+### Draft inventory and release state
+- L4 source registry `translations/sources/tool-content-l4-81-90.json`: **10/10** English source records verified for #81–90.
+- L4 draft file `translations/drafts/tool-content-l4-81-90.json`: **60/60** full-field target-locale records across `hi`, `ar`, `ur`, `zh-CN`, `ja`, and `ru`; 10 tools × 6 locales, 60 unique slots, no duplicates.
+- Completed tools: #81 `series-sum`, #82 `permutation`, #83 `combination`, #84 `probability`, #85 `mean-median-mode`, #86 `variance-standard-deviation`, #87 `z-score`, #88 `correlation`, #89 `linear-regression`, #90 `confidence-interval`.
+- All 60 records remain `draft` with `full-field-draft-native-review-required`. English remains the runtime fallback; no locale is approved, activated, or published.
+
+### Combined source-integrity gate
+- Added permanent Node test `tests/localization-l4-81-90-integrity.test.cjs` to `npm test`.
+- Final combined preflight: **1,560/1,560 checks passed; 0 failed** across all 60 records.
+- Checked all ten schema field groups; metadata/actions; stable input, enum, result, chart, error, FAQ, SEO FAQ, guide and accessibility keys; input type/numeric constraints; exact formula strings; placeholder parity; source-integrity snapshots; non-empty fields; Draft-only state; and expected locale script with no cross-locale script contamination.
+- Corrective findings resolved before acceptance: restored missing source input type contracts, exact formula text, #87 chart-presence parity, and all six #83 Combination translations where cross-locale Hindi text had remained in five locale records.
+- This gate verifies structural/source parity; it does not replace human linguistic or domain review.
+
+### Browser, RTL/LTR, accessibility and regression
+- Added `tests/localization-l4-81-90.browser.test.cjs` to `npm run test:browser`. It uses an isolated Draft fixture and does not activate locale records in the production catalogue.
+- Browser matrix: 10 tools × 6 locales × desktop/mobile = **120 viewport cases**; RTL direction for Arabic/Urdu and LTR for Hindi, Chinese, Japanese and Russian; formula LTR isolation; keyboard focus/activation; input/select interaction; horizontal overflow; accessible labels and headings.
+- axe-core WCAG 2.1 A/AA: **120/120 viewport audits passed**.
+- Full desktop/mobile browser suite on tested code head: **253/253 passed, 0 failed**.
+- Existing runtime/source calculation parity remains covered by `tests/advanced-math-batch-81-90-source-parity.test.cjs`; no calculation logic or runtime catalogue activation was performed.
+
+### CI and performance evidence
+- Tested code head: `1c97c3eedf06f8f6e83c99a46b9fef0bb1235d8f`.
+- Finance Calculator CI run **46250659589** — success:
+  - `npm run check`: success.
+  - `npm test`: **547 passed, 0 failed** (includes the permanent 60-record L4 integrity gate).
+  - Frankfurter reference-rate API: **1/1 passed**.
+  - Desktop/mobile browser suite: **253 passed, 0 failed**.
+- Candidate Lighthouse/CLS run **46250659635** — success; all four desktop/mobile homepage and `triangle-area` route audits passed the CLS budget of 0.10:
+  - Mobile homepage: Performance 92, Accessibility 96, Best Practices 96, SEO 100; CLS 0.00011.
+  - Mobile tool route: Performance 93, Accessibility 100, Best Practices 93, SEO 100; CLS 0.03260.
+  - Desktop homepage: Performance 100, Accessibility 100, Best Practices 96, SEO 100; CLS 0.
+  - Desktop tool route: Performance 100, Accessibility 100, Best Practices 96, SEO 100; CLS 0.00868.
+- Math Batch 71–77 mobile Lighthouse run **46250659570** — success; separate adjacent-batch route audit, not counted as L4 locale browser evidence.
+- A metadata-only draft completion update and this tracker update follow the tested code head; final-head workflow revalidation is required before closing this audit note.
+
+### Review and release gate
+- Native-speaker linguistic review and subject-domain review remain **PENDING** for all 60 records.
+- PR #73 remains Open/Draft. No merge, deployment, locale approval, activation, or publication was performed.
+- Release decision: **HOLD** until human review and separate release authorization.
+
