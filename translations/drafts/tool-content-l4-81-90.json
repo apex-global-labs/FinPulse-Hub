@@ -13,9 +13,13 @@
   ],
   "completion": {
     "expectedRecords": 60,
-    "completedRecords": 18,
+    "completedRecords": 24,
     "remainingRecords": 42,
-    "scope": "partial draft; continue #84-90 before acceptance"
+    "scope": "partial draft; continue #84-90 before acceptance",
+    "totalRecords": 60,
+    "percentage": 40,
+    "completedTools": 4,
+    "totalTools": 10
   },
   "records": [
     {
@@ -4724,6 +4728,1746 @@
         "guideSectionKeys": [
           "combination-guide-section-1",
           "combination-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "mean-median-mode",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "माध्य, माध्यिका और बहुलक कैलकुलेटर",
+          "description": "दर्ज किए गए पाँच मानों का माध्य, माध्यिका और बहुलक ज्ञात करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "सांख्यिकी और प्रायिकता"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1 दर्ज करें।",
+            "placeholder": "X1",
+            "validationMessage": "X1 सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2 दर्ज करें।",
+            "placeholder": "X2",
+            "validationMessage": "X2 सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3 दर्ज करें।",
+            "placeholder": "X3",
+            "validationMessage": "X3 सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4 दर्ज करें।",
+            "placeholder": "X4",
+            "validationMessage": "X4 सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5 दर्ज करें।",
+            "placeholder": "X5",
+            "validationMessage": "X5 सीमित और मान्य होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "केंद्रीय प्रवृत्ति",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "माध्य"
+            },
+            {
+              "key": "metric-2",
+              "label": "माध्यिका"
+            },
+            {
+              "key": "metric-3",
+              "label": "बहुलक"
+            },
+            {
+              "key": "metric-4",
+              "label": "न्यूनतम / अधिकतम"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "माध्य"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "माध्यिका"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "बहुलक"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "न्यूनतम / अधिकतम"
+            }
+          ],
+          "chart": {
+            "title": "दर्ज किए गए मान",
+            "series": [
+              {
+                "key": "series",
+                "label": "गणना किए गए मान"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "steps": [
+            "जाँचें कि दर्ज किए गए सभी प्रेक्षण सीमित संख्याएँ हैं।",
+            "माध्यिका और न्यूनतम/अधिकतम के लिए डेटा की एक प्रति क्रमबद्ध करें।",
+            "स्थिर औसत विधि से माध्य की गणना करें।",
+            "आवृत्तियाँ गिनें; सबसे अधिक आवृत्ति से जुड़े सभी मान दिखाएँ, या बताएँ कि कोई दोहराया हुआ बहुलक नहीं है।"
+          ],
+          "assumptions": [
+            "प्रत्येक दर्ज किया गया मान एक सीमित वास्तविक संख्या है।",
+            "सभी पाँच प्रेक्षणों का भार समान है।"
+          ],
+          "notes": [
+            "चार्ट पूर्वावलोकन में इनपुट का क्रम बनाए रखा जाता है; क्रमबद्ध करना केवल सांख्यिकी के लिए होता है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "सभी पाँच इनपुट मान सीमित होने चाहिए।",
+            "यह कैलकुलेटर दर्ज किए गए प्रेक्षणों का सारांश देता है और जनसंख्या वितरण का अनुमान नहीं लगाता।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "सभी इनपुट मान सीमित होने चाहिए।",
+            "recoveryHint": "सीमित संख्यात्मक मान दर्ज करें।"
+          },
+          {
+            "key": "mode",
+            "message": "मान्य गणना मोड चुनें।",
+            "recoveryHint": "उपलब्ध मोड में से एक चुनें।"
+          },
+          {
+            "key": "range",
+            "message": "इनपुट समर्थित सीमा से बाहर हैं।",
+            "recoveryHint": "दस्तावेज़ीकृत इनपुट सीमाएँ जाँचें।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-mean-median-mode-1",
+            "question": "क्या किसी डेटा सेट में एक से अधिक बहुलक हो सकते हैं?",
+            "answer": "हाँ। सबसे अधिक आवृत्ति से जुड़े प्रत्येक मान को दिखाया जाता है।"
+          },
+          {
+            "key": "faq-mean-median-mode-2",
+            "question": "यदि कोई मान दोहराया न जाए तो क्या होगा?",
+            "answer": "कैलकुलेटर बताएगा कि कोई दोहराया हुआ बहुलक नहीं है।"
+          }
+        ],
+        "guide": {
+          "title": "माध्य, माध्यिका और बहुलक कैलकुलेटर मार्गदर्शिका",
+          "introduction": "दर्ज किए गए पाँच मानों का माध्य, माध्यिका और बहुलक ज्ञात करें।",
+          "steps": [
+            {
+              "key": "mean-median-mode-guide-step-1",
+              "title": "चरण 1",
+              "body": "जाँचें कि दर्ज किए गए सभी प्रेक्षण सीमित संख्याएँ हैं।"
+            },
+            {
+              "key": "mean-median-mode-guide-step-2",
+              "title": "चरण 2",
+              "body": "माध्यिका और न्यूनतम/अधिकतम के लिए डेटा की एक प्रति क्रमबद्ध करें।"
+            },
+            {
+              "key": "mean-median-mode-guide-step-3",
+              "title": "चरण 3",
+              "body": "स्थिर औसत विधि से माध्य की गणना करें।"
+            },
+            {
+              "key": "mean-median-mode-guide-step-4",
+              "title": "चरण 4",
+              "body": "आवृत्तियाँ गिनें; सबसे अधिक आवृत्ति से जुड़े सभी मान दिखाएँ, या बताएँ कि कोई दोहराया हुआ बहुलक नहीं है।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "mean-median-mode-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+            },
+            {
+              "key": "mean-median-mode-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "सभी पाँच इनपुट मान सीमित होने चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "माध्य, माध्यिका और बहुलक कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "दर्ज किए गए पाँच मानों का माध्य, माध्यिका और बहुलक ज्ञात करें।",
+          "h1": "माध्य, माध्यिका और बहुलक कैलकुलेटर",
+          "introduction": "दर्ज किए गए पाँच मानों का माध्य, माध्यिका और बहुलक ज्ञात करें।",
+          "faq": [
+            {
+              "key": "faq-mean-median-mode-1",
+              "question": "क्या किसी डेटा सेट में एक से अधिक बहुलक हो सकते हैं?",
+              "answer": "हाँ। सबसे अधिक आवृत्ति से जुड़े प्रत्येक मान को दिखाया जाता है।"
+            },
+            {
+              "key": "faq-mean-median-mode-2",
+              "question": "यदि कोई मान दोहराया न जाए तो क्या होगा?",
+              "answer": "कैलकुलेटर बताएगा कि कोई दोहराया हुआ बहुलक नहीं है।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "माध्य, माध्यिका और बहुलक कैलकुलेटर",
+          "formLabel": "माध्य, माध्यिका और बहुलक कैलकुलेटर गणना फ़ॉर्म",
+          "resultAnnouncement": "माध्य, माध्यिका और बहुलक कैलकुलेटर का गणना परिणाम",
+          "chartLabel": "माध्य, माध्यिका और बहुलक कैलकुलेटर परिणाम चार्ट",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+        "numericConstraints": {
+          "rule": "All five observations must be finite real numbers."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-mean-median-mode-1",
+          "faq-mean-median-mode-2"
+        ],
+        "guideStepKeys": [
+          "mean-median-mode-guide-step-1",
+          "mean-median-mode-guide-step-2",
+          "mean-median-mode-guide-step-3",
+          "mean-median-mode-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "mean-median-mode-guide-section-1",
+          "mean-median-mode-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "mean-median-mode",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة المتوسط والوسيط والمنوال",
+          "description": "احسب المتوسط والوسيط والمنوال لخمس قيم مُدخلة.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الإحصاء والاحتمالات"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "أدخل X1.",
+            "placeholder": "X1",
+            "validationMessage": "يجب أن تكون X1 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "أدخل X2.",
+            "placeholder": "X2",
+            "validationMessage": "يجب أن تكون X2 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "أدخل X3.",
+            "placeholder": "X3",
+            "validationMessage": "يجب أن تكون X3 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "أدخل X4.",
+            "placeholder": "X4",
+            "validationMessage": "يجب أن تكون X4 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "أدخل X5.",
+            "placeholder": "X5",
+            "validationMessage": "يجب أن تكون X5 قيمة محدودة وصالحة."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "إعادة الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "النزعة المركزية",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "المتوسط"
+            },
+            {
+              "key": "metric-2",
+              "label": "الوسيط"
+            },
+            {
+              "key": "metric-3",
+              "label": "المنوال"
+            },
+            {
+              "key": "metric-4",
+              "label": "الحد الأدنى / الأقصى"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "المتوسط"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الوسيط"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "المنوال"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "الحد الأدنى / الأقصى"
+            }
+          ],
+          "chart": {
+            "title": "القيم المُدخلة",
+            "series": [
+              {
+                "key": "series",
+                "label": "القيم المحسوبة"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "صيغة الحساب",
+          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "steps": [
+            "تحقق من أن جميع القيم المُدخلة أعداد محدودة.",
+            "رتّب نسخة من البيانات لحساب الوسيط والحد الأدنى/الأقصى.",
+            "احسب المتوسط باستخدام طريقة متوسط مستقرة.",
+            "احسب التكرارات؛ واعرض كل قيمة تتعادل في أعلى تكرار، أو وضّح عدم وجود منوال متكرر."
+          ],
+          "assumptions": [
+            "كل قيمة مُدخلة عدد حقيقي محدود.",
+            "للمشاهدات الخمس الوزن نفسه."
+          ],
+          "notes": [
+            "يُحافظ على ترتيب الإدخال في معاينة الرسم؛ ويُستخدم الترتيب للإحصاءات فقط."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض المعلومات فقط ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن تكون قيم الإدخال الخمس كلها محدودة.",
+            "تلخّص هذه الحاسبة المشاهدات المُدخلة ولا تستنتج توزيع المجتمع الإحصائي."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون جميع قيم الإدخال محدودة.",
+            "recoveryHint": "أدخل قيماً رقمية محدودة."
+          },
+          {
+            "key": "mode",
+            "message": "اختر وضع حساب صالحاً.",
+            "recoveryHint": "حدد أحد أوضاع الحساب المتاحة."
+          },
+          {
+            "key": "range",
+            "message": "المدخلات خارج النطاق المدعوم.",
+            "recoveryHint": "تحقق من قيود الإدخال الموثقة."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-mean-median-mode-1",
+            "question": "هل يمكن أن تحتوي مجموعة البيانات على أكثر من منوال؟",
+            "answer": "نعم. تُعرض كل قيمة تتعادل في أعلى تكرار."
+          },
+          {
+            "key": "faq-mean-median-mode-2",
+            "question": "ماذا يحدث إذا لم تتكرر أي قيمة؟",
+            "answer": "تُفيد الحاسبة بعدم وجود منوال متكرر."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة المتوسط والوسيط والمنوال",
+          "introduction": "احسب المتوسط والوسيط والمنوال لخمس قيم مُدخلة.",
+          "steps": [
+            {
+              "key": "mean-median-mode-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "تحقق من أن جميع القيم المُدخلة أعداد محدودة."
+            },
+            {
+              "key": "mean-median-mode-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "رتّب نسخة من البيانات لحساب الوسيط والحد الأدنى/الأقصى."
+            },
+            {
+              "key": "mean-median-mode-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "احسب المتوسط باستخدام طريقة متوسط مستقرة."
+            },
+            {
+              "key": "mean-median-mode-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "احسب التكرارات؛ واعرض كل قيمة تتعادل في أعلى تكرار، أو وضّح عدم وجود منوال متكرر."
+            }
+          ],
+          "sections": [
+            {
+              "key": "mean-median-mode-guide-section-1",
+              "heading": "صيغة الحساب",
+              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+            },
+            {
+              "key": "mean-median-mode-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن تكون قيم الإدخال الخمس كلها محدودة."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة المتوسط والوسيط والمنوال | FinPulse Hub",
+          "metaDescription": "احسب المتوسط والوسيط والمنوال لخمس قيم مُدخلة.",
+          "h1": "حاسبة المتوسط والوسيط والمنوال",
+          "introduction": "احسب المتوسط والوسيط والمنوال لخمس قيم مُدخلة.",
+          "faq": [
+            {
+              "key": "faq-mean-median-mode-1",
+              "question": "هل يمكن أن تحتوي مجموعة البيانات على أكثر من منوال؟",
+              "answer": "نعم. تُعرض كل قيمة تتعادل في أعلى تكرار."
+            },
+            {
+              "key": "faq-mean-median-mode-2",
+              "question": "ماذا يحدث إذا لم تتكرر أي قيمة؟",
+              "answer": "تُفيد الحاسبة بعدم وجود منوال متكرر."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة المتوسط والوسيط والمنوال",
+          "formLabel": "حاسبة المتوسط والوسيط والمنوال نموذج الحاسبة",
+          "resultAnnouncement": "حاسبة المتوسط والوسيط والمنوال  — نتيجة الحساب",
+          "chartLabel": "حاسبة المتوسط والوسيط والمنوال  — مخطط النتيجة",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+        "numericConstraints": {
+          "rule": "All five observations must be finite real numbers."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-mean-median-mode-1",
+          "faq-mean-median-mode-2"
+        ],
+        "guideStepKeys": [
+          "mean-median-mode-guide-step-1",
+          "mean-median-mode-guide-step-2",
+          "mean-median-mode-guide-step-3",
+          "mean-median-mode-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "mean-median-mode-guide-section-1",
+          "mean-median-mode-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "mean-median-mode",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "اوسط، میڈین اور موڈ کیلکولیٹر",
+          "description": "درج کردہ پانچ اقدار کا اوسط، میڈین اور موڈ معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "شماریات اور احتمال"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1 درج کریں۔",
+            "placeholder": "X1",
+            "validationMessage": "X1 محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2 درج کریں۔",
+            "placeholder": "X2",
+            "validationMessage": "X2 محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3 درج کریں۔",
+            "placeholder": "X3",
+            "validationMessage": "X3 محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4 درج کریں۔",
+            "placeholder": "X4",
+            "validationMessage": "X4 محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5 درج کریں۔",
+            "placeholder": "X5",
+            "validationMessage": "X5 محدود اور درست ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "مرکزی رجحان",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "اوسط"
+            },
+            {
+              "key": "metric-2",
+              "label": "میڈین"
+            },
+            {
+              "key": "metric-3",
+              "label": "موڈ"
+            },
+            {
+              "key": "metric-4",
+              "label": "کم سے کم / زیادہ سے زیادہ"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "اوسط"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "میڈین"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "موڈ"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "کم سے کم / زیادہ سے زیادہ"
+            }
+          ],
+          "chart": {
+            "title": "درج کردہ اقدار",
+            "series": [
+              {
+                "key": "series",
+                "label": "حساب شدہ اقدار"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "حساب کا فارمولا",
+          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "steps": [
+            "تصدیق کریں کہ درج کردہ تمام مشاہدات محدود اعداد ہیں۔",
+            "میڈین اور کم سے کم/زیادہ سے زیادہ کے لیے ڈیٹا کی ایک نقل ترتیب دیں۔",
+            "مستحکم اوسط طریقے سے اوسط کا حساب کریں۔",
+            "تعدادِ تکرار گنیں؛ سب سے زیادہ تکرار پر برابر آنے والی ہر قدر دکھائیں، یا بتائیں کہ کوئی دہرایا گیا موڈ نہیں ہے۔"
+          ],
+          "assumptions": [
+            "ہر درج کردہ قدر ایک محدود حقیقی عدد ہے۔",
+            "پانچوں مشاہدات کا وزن برابر ہے۔"
+          ],
+          "notes": [
+            "چارٹ کے پیش منظر میں ان پٹ کی ترتیب برقرار رہتی ہے؛ ترتیب صرف شماریات کے لیے استعمال ہوتی ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر صرف معلومات کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "تمام پانچ ان پٹ اقدار محدود ہونی چاہئیں۔",
+            "یہ کیلکولیٹر درج کردہ مشاہدات کا خلاصہ کرتا ہے اور آبادی کی تقسیم اخذ نہیں کرتا۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "تمام ان پٹ اقدار محدود ہونی چاہئیں۔",
+            "recoveryHint": "محدود عددی اقدار درج کریں۔"
+          },
+          {
+            "key": "mode",
+            "message": "درست حسابی موڈ منتخب کریں۔",
+            "recoveryHint": "دستیاب موڈز میں سے ایک منتخب کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "ان پٹس معاون حد سے باہر ہیں۔",
+            "recoveryHint": "دستاویزی ان پٹ پابندیاں چیک کریں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-mean-median-mode-1",
+            "question": "کیا ڈیٹا سیٹ میں ایک سے زیادہ موڈ ہو سکتے ہیں؟",
+            "answer": "جی ہاں۔ سب سے زیادہ تکرار پر برابر آنے والی ہر قدر دکھائی جاتی ہے۔"
+          },
+          {
+            "key": "faq-mean-median-mode-2",
+            "question": "اگر کوئی قدر دہرائی نہ جائے تو کیا ہوگا؟",
+            "answer": "کیلکولیٹر بتاتا ہے کہ کوئی دہرایا گیا موڈ نہیں ہے۔"
+          }
+        ],
+        "guide": {
+          "title": "اوسط، میڈین اور موڈ کیلکولیٹر گائیڈ",
+          "introduction": "درج کردہ پانچ اقدار کا اوسط، میڈین اور موڈ معلوم کریں۔",
+          "steps": [
+            {
+              "key": "mean-median-mode-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "تصدیق کریں کہ درج کردہ تمام مشاہدات محدود اعداد ہیں۔"
+            },
+            {
+              "key": "mean-median-mode-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "میڈین اور کم سے کم/زیادہ سے زیادہ کے لیے ڈیٹا کی ایک نقل ترتیب دیں۔"
+            },
+            {
+              "key": "mean-median-mode-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "مستحکم اوسط طریقے سے اوسط کا حساب کریں۔"
+            },
+            {
+              "key": "mean-median-mode-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "تعدادِ تکرار گنیں؛ سب سے زیادہ تکرار پر برابر آنے والی ہر قدر دکھائیں، یا بتائیں کہ کوئی دہرایا گیا موڈ نہیں ہے۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "mean-median-mode-guide-section-1",
+              "heading": "حساب کا فارمولا",
+              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+            },
+            {
+              "key": "mean-median-mode-guide-section-2",
+              "heading": "پابندیاں اور حدود",
+              "body": "تمام پانچ ان پٹ اقدار محدود ہونی چاہئیں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "اوسط، میڈین اور موڈ کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "درج کردہ پانچ اقدار کا اوسط، میڈین اور موڈ معلوم کریں۔",
+          "h1": "اوسط، میڈین اور موڈ کیلکولیٹر",
+          "introduction": "درج کردہ پانچ اقدار کا اوسط، میڈین اور موڈ معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-mean-median-mode-1",
+              "question": "کیا ڈیٹا سیٹ میں ایک سے زیادہ موڈ ہو سکتے ہیں؟",
+              "answer": "جی ہاں۔ سب سے زیادہ تکرار پر برابر آنے والی ہر قدر دکھائی جاتی ہے۔"
+            },
+            {
+              "key": "faq-mean-median-mode-2",
+              "question": "اگر کوئی قدر دہرائی نہ جائے تو کیا ہوگا؟",
+              "answer": "کیلکولیٹر بتاتا ہے کہ کوئی دہرایا گیا موڈ نہیں ہے۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "اوسط، میڈین اور موڈ کیلکولیٹر",
+          "formLabel": "اوسط، میڈین اور موڈ کیلکولیٹر کیلکولیٹر فارم",
+          "resultAnnouncement": "اوسط، میڈین اور موڈ کیلکولیٹر  کا حسابی نتیجہ",
+          "chartLabel": "اوسط، میڈین اور موڈ کیلکولیٹر  کے نتیجے کا چارٹ",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+        "numericConstraints": {
+          "rule": "All five observations must be finite real numbers."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-mean-median-mode-1",
+          "faq-mean-median-mode-2"
+        ],
+        "guideStepKeys": [
+          "mean-median-mode-guide-step-1",
+          "mean-median-mode-guide-step-2",
+          "mean-median-mode-guide-step-3",
+          "mean-median-mode-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "mean-median-mode-guide-section-1",
+          "mean-median-mode-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "mean-median-mode",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "平均数、中位数和众数计算器",
+          "description": "计算输入的五个数值的平均数、中位数和众数。",
+          "category": "数学与统计",
+          "subcategory": "统计与概率"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "请输入 X1。",
+            "placeholder": "X1",
+            "validationMessage": "X1 必须是有限且有效的数值。"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "请输入 X2。",
+            "placeholder": "X2",
+            "validationMessage": "X2 必须是有限且有效的数值。"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "请输入 X3。",
+            "placeholder": "X3",
+            "validationMessage": "X3 必须是有限且有效的数值。"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "请输入 X4。",
+            "placeholder": "X4",
+            "validationMessage": "X4 必须是有限且有效的数值。"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "请输入 X5。",
+            "placeholder": "X5",
+            "validationMessage": "X5 必须是有限且有效的数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "集中趋势",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "平均数"
+            },
+            {
+              "key": "metric-2",
+              "label": "中位数"
+            },
+            {
+              "key": "metric-3",
+              "label": "众数"
+            },
+            {
+              "key": "metric-4",
+              "label": "最小值 / 最大值"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "平均数"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "中位数"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "众数"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "最小值 / 最大值"
+            }
+          ],
+          "chart": {
+            "title": "输入的数值",
+            "series": [
+              {
+                "key": "series",
+                "label": "计算结果"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "计算公式",
+          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "steps": [
+            "检查所有输入观测值是否均为有限数值。",
+            "复制一份数据并排序，用于计算中位数和最小值/最大值。",
+            "使用稳定的平均值算法计算平均数。",
+            "统计各值的出现次数；报告所有并列最高频次的值，或说明没有重复众数。"
+          ],
+          "assumptions": [
+            "每个输入值都是有限实数。",
+            "五个观测值的权重相同。"
+          ],
+          "notes": [
+            "图表预览保留输入顺序；仅在统计计算时进行排序。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "五个输入值都必须是有限数值。",
+            "此计算器仅汇总输入的观测值，不推断总体分布。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "所有输入值都必须是有限数值。",
+            "recoveryHint": "请输入有限数值。"
+          },
+          {
+            "key": "mode",
+            "message": "请选择有效的计算模式。",
+            "recoveryHint": "请选择一个可用的计算模式。"
+          },
+          {
+            "key": "range",
+            "message": "输入值超出支持范围。",
+            "recoveryHint": "请检查文档说明的输入限制。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-mean-median-mode-1",
+            "question": "一个数据集可以有多个众数吗？",
+            "answer": "可以。所有出现频次并列最高的值都会被报告。"
+          },
+          {
+            "key": "faq-mean-median-mode-2",
+            "question": "如果没有任何数值重复会怎样？",
+            "answer": "计算器会报告不存在重复众数。"
+          }
+        ],
+        "guide": {
+          "title": "平均数、中位数和众数计算器指南",
+          "introduction": "计算输入的五个数值的平均数、中位数和众数。",
+          "steps": [
+            {
+              "key": "mean-median-mode-guide-step-1",
+              "title": "步骤 1",
+              "body": "检查所有输入观测值是否均为有限数值。"
+            },
+            {
+              "key": "mean-median-mode-guide-step-2",
+              "title": "步骤 2",
+              "body": "复制一份数据并排序，用于计算中位数和最小值/最大值。"
+            },
+            {
+              "key": "mean-median-mode-guide-step-3",
+              "title": "步骤 3",
+              "body": "使用稳定的平均值算法计算平均数。"
+            },
+            {
+              "key": "mean-median-mode-guide-step-4",
+              "title": "步骤 4",
+              "body": "统计各值的出现次数；报告所有并列最高频次的值，或说明没有重复众数。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "mean-median-mode-guide-section-1",
+              "heading": "计算公式",
+              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+            },
+            {
+              "key": "mean-median-mode-guide-section-2",
+              "heading": "约束与限制",
+              "body": "五个输入值都必须是有限数值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "平均数、中位数和众数计算器 | FinPulse Hub",
+          "metaDescription": "计算输入的五个数值的平均数、中位数和众数。",
+          "h1": "平均数、中位数和众数计算器",
+          "introduction": "计算输入的五个数值的平均数、中位数和众数。",
+          "faq": [
+            {
+              "key": "faq-mean-median-mode-1",
+              "question": "一个数据集可以有多个众数吗？",
+              "answer": "可以。所有出现频次并列最高的值都会被报告。"
+            },
+            {
+              "key": "faq-mean-median-mode-2",
+              "question": "如果没有任何数值重复会怎样？",
+              "answer": "计算器会报告不存在重复众数。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "平均数、中位数和众数计算器",
+          "formLabel": "平均数、中位数和众数计算器 计算表单",
+          "resultAnnouncement": "平均数、中位数和众数计算器 的计算结果",
+          "chartLabel": "平均数、中位数和众数计算器 结果图表",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+        "numericConstraints": {
+          "rule": "All five observations must be finite real numbers."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-mean-median-mode-1",
+          "faq-mean-median-mode-2"
+        ],
+        "guideStepKeys": [
+          "mean-median-mode-guide-step-1",
+          "mean-median-mode-guide-step-2",
+          "mean-median-mode-guide-step-3",
+          "mean-median-mode-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "mean-median-mode-guide-section-1",
+          "mean-median-mode-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "mean-median-mode",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "平均値・中央値・最頻値計算機",
+          "description": "入力した5つの値の平均値、中央値、最頻値を求めます。",
+          "category": "数学・統計",
+          "subcategory": "統計・確率"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1 を入力してください。",
+            "placeholder": "X1",
+            "validationMessage": "X1 は有限で有効な値である必要があります。"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2 を入力してください。",
+            "placeholder": "X2",
+            "validationMessage": "X2 は有限で有効な値である必要があります。"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3 を入力してください。",
+            "placeholder": "X3",
+            "validationMessage": "X3 は有限で有効な値である必要があります。"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4 を入力してください。",
+            "placeholder": "X4",
+            "validationMessage": "X4 は有限で有効な値である必要があります。"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5 を入力してください。",
+            "placeholder": "X5",
+            "validationMessage": "X5 は有限で有効な値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "代表値",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "平均値"
+            },
+            {
+              "key": "metric-2",
+              "label": "中央値"
+            },
+            {
+              "key": "metric-3",
+              "label": "最頻値"
+            },
+            {
+              "key": "metric-4",
+              "label": "最小値 / 最大値"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "平均値"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "中央値"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "最頻値"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "最小値 / 最大値"
+            }
+          ],
+          "chart": {
+            "title": "入力値",
+            "series": [
+              {
+                "key": "series",
+                "label": "計算値"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "計算式",
+          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "steps": [
+            "入力したすべての観測値が有限であることを確認します。",
+            "中央値と最小値・最大値を求めるため、データのコピーを並べ替えます。",
+            "安定した平均計算を使用して平均値を求めます。",
+            "度数を数え、最大度数で並ぶすべての値を表示するか、繰り返しの最頻値がないことを示します。"
+          ],
+          "assumptions": [
+            "各入力値は有限の実数です。",
+            "5つの観測値はすべて同じ重みです。"
+          ],
+          "notes": [
+            "グラフのプレビューでは入力順を保持し、並べ替えは統計計算にのみ使用します。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供のみを目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "5つの入力値はすべて有限でなければなりません。",
+            "この計算機は入力された観測値を要約するもので、母集団の分布を推定しません。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "すべての入力値は有限でなければなりません。",
+            "recoveryHint": "有限の数値を入力してください。"
+          },
+          {
+            "key": "mode",
+            "message": "有効な計算モードを選択してください。",
+            "recoveryHint": "利用可能なモードから1つ選択してください。"
+          },
+          {
+            "key": "range",
+            "message": "入力値が対応範囲外です。",
+            "recoveryHint": "文書に記載された入力制約を確認してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-mean-median-mode-1",
+            "question": "データセットに最頻値が複数あることはありますか？",
+            "answer": "はい。最大度数で並ぶすべての値を表示します。"
+          },
+          {
+            "key": "faq-mean-median-mode-2",
+            "question": "値が一度も繰り返されない場合はどうなりますか？",
+            "answer": "繰り返しの最頻値がないことを表示します。"
+          }
+        ],
+        "guide": {
+          "title": "平均値・中央値・最頻値計算機ガイド",
+          "introduction": "入力した5つの値の平均値、中央値、最頻値を求めます。",
+          "steps": [
+            {
+              "key": "mean-median-mode-guide-step-1",
+              "title": "ステップ 1",
+              "body": "入力したすべての観測値が有限であることを確認します。"
+            },
+            {
+              "key": "mean-median-mode-guide-step-2",
+              "title": "ステップ 2",
+              "body": "中央値と最小値・最大値を求めるため、データのコピーを並べ替えます。"
+            },
+            {
+              "key": "mean-median-mode-guide-step-3",
+              "title": "ステップ 3",
+              "body": "安定した平均計算を使用して平均値を求めます。"
+            },
+            {
+              "key": "mean-median-mode-guide-step-4",
+              "title": "ステップ 4",
+              "body": "度数を数え、最大度数で並ぶすべての値を表示するか、繰り返しの最頻値がないことを示します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "mean-median-mode-guide-section-1",
+              "heading": "計算式",
+              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+            },
+            {
+              "key": "mean-median-mode-guide-section-2",
+              "heading": "制約と制限",
+              "body": "5つの入力値はすべて有限でなければなりません。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "平均値・中央値・最頻値計算機 | FinPulse Hub",
+          "metaDescription": "入力した5つの値の平均値、中央値、最頻値を求めます。",
+          "h1": "平均値・中央値・最頻値計算機",
+          "introduction": "入力した5つの値の平均値、中央値、最頻値を求めます。",
+          "faq": [
+            {
+              "key": "faq-mean-median-mode-1",
+              "question": "データセットに最頻値が複数あることはありますか？",
+              "answer": "はい。最大度数で並ぶすべての値を表示します。"
+            },
+            {
+              "key": "faq-mean-median-mode-2",
+              "question": "値が一度も繰り返されない場合はどうなりますか？",
+              "answer": "繰り返しの最頻値がないことを表示します。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "平均値・中央値・最頻値計算機",
+          "formLabel": "平均値・中央値・最頻値計算機 入力フォーム",
+          "resultAnnouncement": "平均値・中央値・最頻値計算機 の計算結果",
+          "chartLabel": "平均値・中央値・最頻値計算機 の結果グラフ",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+        "numericConstraints": {
+          "rule": "All five observations must be finite real numbers."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-mean-median-mode-1",
+          "faq-mean-median-mode-2"
+        ],
+        "guideStepKeys": [
+          "mean-median-mode-guide-step-1",
+          "mean-median-mode-guide-step-2",
+          "mean-median-mode-guide-step-3",
+          "mean-median-mode-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "mean-median-mode-guide-section-1",
+          "mean-median-mode-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "mean-median-mode",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор среднего, медианы и моды",
+          "description": "Найдите среднее значение, медиану и моду пяти введённых чисел.",
+          "category": "Математика и статистика",
+          "subcategory": "Статистика и теория вероятностей"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "Введите X1.",
+            "placeholder": "X1",
+            "validationMessage": "X1 должно быть конечным и допустимым числом."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "Введите X2.",
+            "placeholder": "X2",
+            "validationMessage": "X2 должно быть конечным и допустимым числом."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "Введите X3.",
+            "placeholder": "X3",
+            "validationMessage": "X3 должно быть конечным и допустимым числом."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "Введите X4.",
+            "placeholder": "X4",
+            "validationMessage": "X4 должно быть конечным и допустимым числом."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "Введите X5.",
+            "placeholder": "X5",
+            "validationMessage": "X5 должно быть конечным и допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Центральная тенденция",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Среднее"
+            },
+            {
+              "key": "metric-2",
+              "label": "Медиана"
+            },
+            {
+              "key": "metric-3",
+              "label": "Мода"
+            },
+            {
+              "key": "metric-4",
+              "label": "Минимум / максимум"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Среднее"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Медиана"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Мода"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Минимум / максимум"
+            }
+          ],
+          "chart": {
+            "title": "Введённые значения",
+            "series": [
+              {
+                "key": "series",
+                "label": "Вычисленные значения"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула расчёта",
+          "formulaDescription": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+          "steps": [
+            "Убедитесь, что все введённые наблюдения являются конечными числами.",
+            "Отсортируйте копию данных для вычисления медианы и минимума/максимума.",
+            "Вычислите среднее с помощью численно устойчивого метода усреднения.",
+            "Подсчитайте частоты; выведите все значения с наибольшей частотой или укажите, что повторяющейся моды нет."
+          ],
+          "assumptions": [
+            "Каждое введённое значение является конечным действительным числом.",
+            "Все пять наблюдений имеют одинаковый вес."
+          ],
+          "notes": [
+            "В предварительном просмотре диаграммы сохраняется порядок ввода; сортировка используется только для статистических расчётов."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен только для ознакомления и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Все пять входных значений должны быть конечными.",
+            "Калькулятор обобщает введённые наблюдения и не делает выводов о распределении генеральной совокупности."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Все входные значения должны быть конечными.",
+            "recoveryHint": "Введите конечные числовые значения."
+          },
+          {
+            "key": "mode",
+            "message": "Выберите допустимый режим вычисления.",
+            "recoveryHint": "Выберите один из доступных режимов."
+          },
+          {
+            "key": "range",
+            "message": "Входные данные выходят за поддерживаемый диапазон.",
+            "recoveryHint": "Проверьте документированные ограничения ввода."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-mean-median-mode-1",
+            "question": "Может ли набор данных иметь несколько мод?",
+            "answer": "Да. Отображаются все значения с одинаковой наибольшей частотой."
+          },
+          {
+            "key": "faq-mean-median-mode-2",
+            "question": "Что произойдёт, если ни одно значение не повторяется?",
+            "answer": "Калькулятор сообщит, что повторяющейся моды нет."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору среднего, медианы и моды",
+          "introduction": "Найдите среднее значение, медиану и моду пяти введённых чисел.",
+          "steps": [
+            {
+              "key": "mean-median-mode-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Убедитесь, что все введённые наблюдения являются конечными числами."
+            },
+            {
+              "key": "mean-median-mode-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Отсортируйте копию данных для вычисления медианы и минимума/максимума."
+            },
+            {
+              "key": "mean-median-mode-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Вычислите среднее с помощью численно устойчивого метода усреднения."
+            },
+            {
+              "key": "mean-median-mode-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Подсчитайте частоты; выведите все значения с наибольшей частотой или укажите, что повторяющейся моды нет."
+            }
+          ],
+          "sections": [
+            {
+              "key": "mean-median-mode-guide-section-1",
+              "heading": "Формула расчёта",
+              "body": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)"
+            },
+            {
+              "key": "mean-median-mode-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "Все пять входных значений должны быть конечными."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор среднего, медианы и моды | FinPulse Hub",
+          "metaDescription": "Найдите среднее значение, медиану и моду пяти введённых чисел.",
+          "h1": "Калькулятор среднего, медианы и моды",
+          "introduction": "Найдите среднее значение, медиану и моду пяти введённых чисел.",
+          "faq": [
+            {
+              "key": "faq-mean-median-mode-1",
+              "question": "Может ли набор данных иметь несколько мод?",
+              "answer": "Да. Отображаются все значения с одинаковой наибольшей частотой."
+            },
+            {
+              "key": "faq-mean-median-mode-2",
+              "question": "Что произойдёт, если ни одно значение не повторяется?",
+              "answer": "Калькулятор сообщит, что повторяющейся моды нет."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор среднего, медианы и моды",
+          "formLabel": "Калькулятор среднего, медианы и моды форма калькулятора",
+          "resultAnnouncement": "Калькулятор среднего, медианы и моды — результат вычисления",
+          "chartLabel": "Калькулятор среднего, медианы и моды — визуализация результата",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Mean = Σx/n; median = middle ordered value(s); mode = most frequent value(s)",
+        "numericConstraints": {
+          "rule": "All five observations must be finite real numbers."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-mean-median-mode-1",
+          "faq-mean-median-mode-2"
+        ],
+        "guideStepKeys": [
+          "mean-median-mode-guide-step-1",
+          "mean-median-mode-guide-step-2",
+          "mean-median-mode-guide-step-3",
+          "mean-median-mode-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "mean-median-mode-guide-section-1",
+          "mean-median-mode-guide-section-2"
         ]
       },
       "translationCoverage": "full-field-draft-native-review-required"
