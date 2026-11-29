@@ -165,3 +165,17 @@ The audit/tracker-only branch head `6bbeb7283d5ad1a8be81a5f033f80f804b1f83d7` wa
 
 - Full-field Draft records: **30/60** (tools #71–75 × six locales).
 - Remaining: #76–80 (30 records), including completion of the 18 partial records for #78–80.
+
+
+### Tools #76–77 — Matrix Operations & Matrix Determinant (2026-11-29)
+
+- Added `translations/drafts/tool-content-l1-76.json` (commit `9e6e87ab07a2073ad10a5352bd2088802c0eeecb`) and `translations/drafts/tool-content-l1-77.json` (commit `71ff47b5bb8477240d63a37724db046c57d40fdf`).
+- Each file contains six full-field Draft records for `hi`, `ar`, `ur`, `zh-CN`, `ja`, `ru`; all remain non-active pending native-speaker review.
+- Structural/source-integrity verification passed 12/12 records, including input and operation-option stable keys, result keys, error keys, FAQs, guide sections, accessibility labels, exact formulas and numeric constraints.
+- Matrix Operations preserves 2×2 dimensions and multiplication order A × B. Matrix Determinant preserves det(A)=ad−bc and finite-result constraints.
+- No calculation/runtime code changed. Browser, RTL/LTR and assistive-technology QA remains pending.
+
+### Overall inventory after #77
+
+- Full-field Draft records: **42/60** (tools #71–77 × six locales).
+- Remaining: #78–80 (18 records); existing 18 partial records are still to be expanded to full-field drafts.
