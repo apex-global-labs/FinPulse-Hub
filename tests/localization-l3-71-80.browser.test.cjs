@@ -219,7 +219,12 @@ test("Localization L3 #71-80: seven-locale desktop/mobile rendering, RTL/LTR, ac
               assert.equal(await page.locator("#app").getAttribute("aria-label"), fields.accessibility.pageLabel, id + " / " + locale + " page label");
               assert.equal(await page.locator("#form").getAttribute("aria-label"), fields.accessibility.formLabel, id + " / " + locale + " form label");
               assert.equal(await page.locator(".result").getAttribute("aria-label"), fields.accessibility.resultAnnouncement, id + " / " + locale + " result label");
+              assert.equal(normalize(await page.locator(".result .label").innerText()), normalize(fields.results.summary), id + " / " + locale + " result summary");
               assert.equal(normalize(await page.locator("#formula-panel h3").innerText()), normalize(fields.explanations.formulaTitle), id + " / " + locale + " formula heading");
+              const formulaText = await page.locator("#formula-panel p").first().innerText();
+              assert.ok(normalize(formulaText).includes(normalize(fields.explanations.formulaDescription)), id + " / " + locale + " exact formula text");
+              const actualSteps = await page.locator("#formula-panel ol li").allInnerTexts();
+              assert.deepEqual(actualSteps.map(normalize), fields.explanations.steps.map(normalize), id + " / " + locale + " explanation steps");
               const actualLabels = await page.locator("#form label[for^='f-']").evaluateAll(nodes => nodes.map(node => [node.htmlFor, node.textContent.trim()]));
               for (const input of fields.inputs) {
                 const found = actualLabels.find(([forId]) => forId === "f-" + input.key);
