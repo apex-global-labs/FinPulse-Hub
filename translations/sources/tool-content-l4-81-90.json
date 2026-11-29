@@ -1,0 +1,2738 @@
+{
+  "schemaVersion": 1,
+  "batch": "L4",
+  "range": {
+    "start": 81,
+    "end": 90
+  },
+  "sourceLocale": "en",
+  "supportedLocales": [
+    "en",
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "canonicalSchema": "translations/content-schema.json",
+  "runtimeSource": "advanced-math-tools.js",
+  "numericSource": "advanced-math-core.js",
+  "records": [
+    {
+      "id": "series-sum",
+      "source": {
+        "title": "Series Sum Calculator",
+        "category": "Math & Statistics",
+        "subcategory": "Advanced Math & Number Theory",
+        "file": "advanced-math-tools.js",
+        "description": "Sum the first n terms of a finite arithmetic or geometric series.",
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "Series type",
+            "helpText": "Choose series type.",
+            "placeholder": "Series type",
+            "validationMessage": "Choose a valid series type.",
+            "type": "select",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "Arithmetic"
+              },
+              {
+                "key": "geometric",
+                "label": "Geometric"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "First term",
+            "helpText": "Enter first term.",
+            "placeholder": "First term",
+            "validationMessage": "First term must be finite and valid."
+          },
+          {
+            "key": "r",
+            "label": "Common difference / ratio",
+            "helpText": "Enter common difference / ratio.",
+            "placeholder": "Common difference / ratio",
+            "validationMessage": "Common difference / ratio must be finite and valid."
+          },
+          {
+            "key": "n",
+            "label": "Number of terms",
+            "helpText": "Enter number of terms.",
+            "placeholder": "Number of terms",
+            "validationMessage": "Number of terms must be finite and valid.",
+            "type": "integer"
+          }
+        ],
+        "results": {
+          "heading": "RESULT",
+          "summary": "SERIES SUM",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Last term"
+            },
+            {
+              "key": "metric-2",
+              "label": "Number of terms"
+            },
+            {
+              "key": "metric-3",
+              "label": "Series type"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Last term"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Number of terms"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Series type"
+            }
+          ],
+          "chart": {
+            "title": "Cumulative series sum",
+            "series": [
+              {
+                "key": "series",
+                "label": "Calculated values"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formula": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r), with Sₙ = na₁ when r = 1.",
+          "steps": [
+            "Select arithmetic or geometric series mode.",
+            "Check the first term and difference/ratio are finite.",
+            "Require a whole-number term count from 1 to 100,000.",
+            "Evaluate the finite sum and last term; reject non-finite results."
+          ],
+          "assumptions": [
+            "The series is finite and either arithmetic with a constant difference or geometric with a constant ratio.",
+            "The first term and common difference or ratio are finite real numbers."
+          ],
+          "notes": [
+            "The chart preview is limited to the first 30 cumulative sums.",
+            "Calculated locally in your browser."
+          ],
+          "disclaimers": [
+            "This calculator is informational and does not replace professional advice."
+          ],
+          "limitations": [
+            "Term count must be an integer from 1 through 100000.",
+            "The sum and last term must remain finite."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-series-sum-1",
+            "question": "What is the arithmetic series formula?",
+            "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2."
+          },
+          {
+            "key": "faq-series-sum-2",
+            "question": "What happens when the geometric ratio is 1?",
+            "answer": "Every term equals the first term, so the sum is n times the first term."
+          }
+        ],
+        "seo": {
+          "title": "Series Sum Calculator | FinPulse Hub",
+          "metaDescription": "Sum the first n terms of a finite arithmetic or geometric series.",
+          "h1": "Series Sum Calculator",
+          "introduction": "Sum the first n terms of a finite arithmetic or geometric series.",
+          "faq": [
+            {
+              "key": "faq-series-sum-1",
+              "question": "What is the arithmetic series formula?",
+              "answer": "Sₙ = n[2a₁ + (n−1)d] ÷ 2."
+            },
+            {
+              "key": "faq-series-sum-2",
+              "question": "What happens when the geometric ratio is 1?",
+              "answer": "Every term equals the first term, so the sum is n times the first term."
+            }
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "All numeric inputs must be finite.",
+            "recoveryHint": "Enter finite values for a, r and n."
+          },
+          {
+            "key": "integer",
+            "message": "Enter a whole number.",
+            "recoveryHint": "Use a whole-number term count."
+          },
+          {
+            "key": "range",
+            "message": "Term count must be 1–100000.",
+            "recoveryHint": "Enter 1 through 100000."
+          },
+          {
+            "key": "overflow",
+            "message": "Series result exceeds numeric range.",
+            "recoveryHint": "Choose inputs that produce a finite sum and last term."
+          }
+        ],
+        "accessibility": {
+          "pageLabel": "Series Sum Calculator",
+          "formLabel": "Series Sum Calculator calculator form",
+          "resultAnnouncement": "Calculation result for Series Sum Calculator",
+          "chartLabel": "Result visualization for Series Sum Calculator",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "Series type"
+            },
+            {
+              "key": "a",
+              "label": "First term"
+            },
+            {
+              "key": "r",
+              "label": "Common difference / ratio"
+            },
+            {
+              "key": "n",
+              "label": "Number of terms"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Series Sum Calculator Guide",
+          "introduction": "Sum the first n terms of a finite arithmetic or geometric series.",
+          "steps": [
+            {
+              "key": "series-sum-guide-step-1",
+              "title": "Step 1",
+              "body": "Select arithmetic or geometric series mode."
+            },
+            {
+              "key": "series-sum-guide-step-2",
+              "title": "Step 2",
+              "body": "Check the first term and difference/ratio are finite."
+            },
+            {
+              "key": "series-sum-guide-step-3",
+              "title": "Step 3",
+              "body": "Require a whole-number term count from 1 to 100,000."
+            },
+            {
+              "key": "series-sum-guide-step-4",
+              "title": "Step 4",
+              "body": "Evaluate the finite sum and last term; reject non-finite results."
+            }
+          ],
+          "sections": [
+            {
+              "key": "series-sum-guide-section-1",
+              "heading": "Calculation formula",
+              "body": "Arithmetic: Sₙ = n[2a₁+(n−1)d]/2; geometric: Sₙ = a₁(1−rⁿ)/(1−r), with Sₙ = na₁ when r = 1."
+            },
+            {
+              "key": "series-sum-guide-section-2",
+              "heading": "Constraints and limitations",
+              "body": "Kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; sum and last term must be finite."
+            }
+          ]
+        },
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; sum and last term must be finite."
+        }
+      },
+      "locales": {
+        "hi": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ar": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ur": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "zh-CN": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ja": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ru": {
+          "status": "not-started",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "id": "permutation",
+      "source": {
+        "title": "Permutation Calculator",
+        "category": "Math & Statistics",
+        "subcategory": "Advanced Math & Number Theory",
+        "file": "advanced-math-tools.js",
+        "description": "Calculate the number of ordered arrangements of r objects selected from n distinct objects.",
+        "inputs": [
+          {
+            "key": "n",
+            "label": "Total objects (n)",
+            "helpText": "Enter total objects (n).",
+            "placeholder": "Total objects (n)",
+            "validationMessage": "Total objects (n) must be finite and valid.",
+            "type": "integer"
+          },
+          {
+            "key": "r",
+            "label": "Selected objects (r)",
+            "helpText": "Enter selected objects (r).",
+            "placeholder": "Selected objects (r)",
+            "validationMessage": "Selected objects (r) must be finite and valid.",
+            "type": "integer"
+          }
+        ],
+        "results": {
+          "heading": "RESULT",
+          "summary": "PERMUTATIONS",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Formula"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Formula"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formula": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+          "steps": [
+            "Enter the total number of objects n and the number selected r.",
+            "Require both inputs to be safe whole numbers.",
+            "Check that 0 ≤ r ≤ n ≤ 170.",
+            "Multiply the r descending factors; the empty selection r = 0 has one arrangement."
+          ],
+          "assumptions": [
+            "Objects are distinct and order matters.",
+            "The result is an exact integer within the supported factorial input limit."
+          ],
+          "notes": [
+            "Calculated locally in your browser."
+          ],
+          "disclaimers": [
+            "This calculator is informational and does not replace professional advice."
+          ],
+          "limitations": [
+            "Both n and r must be safe integers.",
+            "Require 0 ≤ r ≤ n ≤ 170."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-permutation-1",
+            "question": "Does order matter in a permutation?",
+            "answer": "Yes. Different arrangements of the same selected objects are counted separately."
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "What are the input limits?",
+            "answer": "The inputs must satisfy 0 ≤ r ≤ n ≤ 170."
+          }
+        ],
+        "seo": {
+          "title": "Permutation Calculator | FinPulse Hub",
+          "metaDescription": "Calculate the number of ordered arrangements of r objects selected from n distinct objects.",
+          "h1": "Permutation Calculator",
+          "introduction": "Calculate the number of ordered arrangements of r objects selected from n distinct objects.",
+          "faq": [
+            {
+              "key": "faq-permutation-1",
+              "question": "Does order matter in a permutation?",
+              "answer": "Yes. Different arrangements of the same selected objects are counted separately."
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "What are the input limits?",
+              "answer": "The inputs must satisfy 0 ≤ r ≤ n ≤ 170."
+            }
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "Enter a whole number.",
+            "recoveryHint": "Use whole-number values for n and r."
+          },
+          {
+            "key": "range",
+            "message": "Require 0 ≤ r ≤ n ≤ 170.",
+            "recoveryHint": "Check r does not exceed n and n does not exceed 170."
+          }
+        ],
+        "accessibility": {
+          "pageLabel": "Permutation Calculator",
+          "formLabel": "Permutation Calculator calculator form",
+          "resultAnnouncement": "Calculation result for Permutation Calculator",
+          "chartLabel": "Result visualization for Permutation Calculator",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "Total objects (n)"
+            },
+            {
+              "key": "r",
+              "label": "Selected objects (r)"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Permutation Calculator Guide",
+          "introduction": "Calculate the number of ordered arrangements of r objects selected from n distinct objects.",
+          "steps": [
+            {
+              "key": "permutation-guide-step-1",
+              "title": "Step 1",
+              "body": "Enter the total number of objects n and the number selected r."
+            },
+            {
+              "key": "permutation-guide-step-2",
+              "title": "Step 2",
+              "body": "Require both inputs to be safe whole numbers."
+            },
+            {
+              "key": "permutation-guide-step-3",
+              "title": "Step 3",
+              "body": "Check that 0 ≤ r ≤ n ≤ 170."
+            },
+            {
+              "key": "permutation-guide-step-4",
+              "title": "Step 4",
+              "body": "Multiply the r descending factors; the empty selection r = 0 has one arrangement."
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "Calculation formula",
+              "body": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "Constraints and limitations",
+              "body": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+            }
+          ]
+        },
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        }
+      },
+      "locales": {
+        "hi": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ar": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ur": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "zh-CN": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ja": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ru": {
+          "status": "not-started",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "id": "combination",
+      "source": {
+        "title": "Combination Calculator",
+        "category": "Math & Statistics",
+        "subcategory": "Advanced Math & Number Theory",
+        "file": "advanced-math-tools.js",
+        "description": "Calculate the number of unordered selections of r objects from n distinct objects.",
+        "inputs": [
+          {
+            "key": "n",
+            "label": "Total objects (n)",
+            "helpText": "Enter total objects (n).",
+            "placeholder": "Total objects (n)",
+            "validationMessage": "Total objects (n) must be finite and valid.",
+            "type": "integer"
+          },
+          {
+            "key": "r",
+            "label": "Selected objects (r)",
+            "helpText": "Enter selected objects (r).",
+            "placeholder": "Selected objects (r)",
+            "validationMessage": "Selected objects (r) must be finite and valid.",
+            "type": "integer"
+          }
+        ],
+        "results": {
+          "heading": "RESULT",
+          "summary": "COMBINATIONS",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Formula"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Formula"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formula": "C(n,r) = n!/[r!(n−r)!]",
+          "steps": [
+            "Enter the total number of objects n and the number selected r.",
+            "Require both inputs to be safe whole numbers.",
+            "Check that 0 ≤ r ≤ n ≤ 170.",
+            "Use symmetry C(n,r) = C(n,n−r) and calculate the integer selection count."
+          ],
+          "assumptions": [
+            "Objects are distinct and order does not matter.",
+            "The result is an integer within the supported factorial input limit."
+          ],
+          "notes": [
+            "Calculated locally in your browser."
+          ],
+          "disclaimers": [
+            "This calculator is informational and does not replace professional advice."
+          ],
+          "limitations": [
+            "Both n and r must be safe integers.",
+            "Require 0 ≤ r ≤ n ≤ 170."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-combination-1",
+            "question": "Does order matter in a combination?",
+            "answer": "No. Each selection is counted once regardless of the order in which its objects are chosen."
+          },
+          {
+            "key": "faq-combination-2",
+            "question": "What are the input limits?",
+            "answer": "The inputs must satisfy 0 ≤ r ≤ n ≤ 170."
+          }
+        ],
+        "seo": {
+          "title": "Combination Calculator | FinPulse Hub",
+          "metaDescription": "Calculate the number of unordered selections of r objects from n distinct objects.",
+          "h1": "Combination Calculator",
+          "introduction": "Calculate the number of unordered selections of r objects from n distinct objects.",
+          "faq": [
+            {
+              "key": "faq-combination-1",
+              "question": "Does order matter in a combination?",
+              "answer": "No. Each selection is counted once regardless of the order in which its objects are chosen."
+            },
+            {
+              "key": "faq-combination-2",
+              "question": "What are the input limits?",
+              "answer": "The inputs must satisfy 0 ≤ r ≤ n ≤ 170."
+            }
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "Enter a whole number.",
+            "recoveryHint": "Use whole-number values for n and r."
+          },
+          {
+            "key": "range",
+            "message": "Require 0 ≤ r ≤ n ≤ 170.",
+            "recoveryHint": "Check r does not exceed n and n does not exceed 170."
+          }
+        ],
+        "accessibility": {
+          "pageLabel": "Combination Calculator",
+          "formLabel": "Combination Calculator calculator form",
+          "resultAnnouncement": "Calculation result for Combination Calculator",
+          "chartLabel": "Result visualization for Combination Calculator",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "Total objects (n)"
+            },
+            {
+              "key": "r",
+              "label": "Selected objects (r)"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Combination Calculator Guide",
+          "introduction": "Calculate the number of unordered selections of r objects from n distinct objects.",
+          "steps": [
+            {
+              "key": "combination-guide-step-1",
+              "title": "Step 1",
+              "body": "Enter the total number of objects n and the number selected r."
+            },
+            {
+              "key": "combination-guide-step-2",
+              "title": "Step 2",
+              "body": "Require both inputs to be safe whole numbers."
+            },
+            {
+              "key": "combination-guide-step-3",
+              "title": "Step 3",
+              "body": "Check that 0 ≤ r ≤ n ≤ 170."
+            },
+            {
+              "key": "combination-guide-step-4",
+              "title": "Step 4",
+              "body": "Use symmetry C(n,r) = C(n,n−r) and calculate the integer selection count."
+            }
+          ],
+          "sections": [
+            {
+              "key": "combination-guide-section-1",
+              "heading": "Calculation formula",
+              "body": "C(n,r) = n!/[r!(n−r)!]"
+            },
+            {
+              "key": "combination-guide-section-2",
+              "heading": "Constraints and limitations",
+              "body": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+            }
+          ]
+        },
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        }
+      },
+      "locales": {
+        "hi": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ar": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ur": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "zh-CN": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ja": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ru": {
+          "status": "not-started",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "id": "probability",
+      "source": {
+        "title": "Probability Calculator",
+        "category": "Math & Statistics",
+        "subcategory": "Statistics & Probability",
+        "file": "advanced-math-tools.js",
+        "description": "Calculate AND, OR or neither probabilities for two independent events.",
+        "inputs": [
+          {
+            "key": "mode",
+            "label": "Probability mode",
+            "helpText": "Choose probability mode.",
+            "placeholder": "Probability mode",
+            "validationMessage": "Choose a valid probability mode.",
+            "type": "select",
+            "options": [
+              {
+                "key": "and",
+                "label": "AND"
+              },
+              {
+                "key": "or",
+                "label": "OR"
+              },
+              {
+                "key": "neither",
+                "label": "Neither"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "Probability of A (0–1)",
+            "helpText": "Enter probability of a (0–1).",
+            "placeholder": "Probability of A (0–1)",
+            "validationMessage": "Probability of A (0–1) must be finite and valid."
+          },
+          {
+            "key": "b",
+            "label": "Probability of B (0–1)",
+            "helpText": "Enter probability of b (0–1).",
+            "placeholder": "Probability of B (0–1)",
+            "validationMessage": "Probability of B (0–1) must be finite and valid."
+          }
+        ],
+        "results": {
+          "heading": "RESULT",
+          "summary": "RESULTING PROBABILITY",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Event A"
+            },
+            {
+              "key": "metric-2",
+              "label": "Event B"
+            },
+            {
+              "key": "metric-3",
+              "label": "Assumption"
+            },
+            {
+              "key": "metric-4",
+              "label": "Mode"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Event A"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Event B"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Assumption"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Mode"
+            }
+          ],
+          "chart": {
+            "title": "Event probabilities",
+            "series": [
+              {
+                "key": "series",
+                "label": "Calculated values"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formula": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B); P(neither)=(1−P(A))(1−P(B)).",
+          "steps": [
+            "Enter probabilities for events A and B between 0 and 1 inclusive.",
+            "Select AND, OR or neither mode.",
+            "Apply the independent-event formula for the selected mode.",
+            "Return the resulting probability and its percentage equivalent."
+          ],
+          "assumptions": [
+            "Events A and B are independent; this assumption is required by the formulas.",
+            "Each input is a probability in the inclusive range 0 to 1."
+          ],
+          "notes": [
+            "The result is calculated locally in your browser.",
+            "The output is shown as a probability and percentage."
+          ],
+          "disclaimers": [
+            "This calculator is informational and does not replace professional advice."
+          ],
+          "limitations": [
+            "Both event probabilities must be between 0 and 1 inclusive.",
+            "The calculator assumes independence; it does not model dependent events."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-probability-1",
+            "question": "What does AND mean?",
+            "answer": "Both events occur: P(A) × P(B) for independent events."
+          },
+          {
+            "key": "faq-probability-2",
+            "question": "What does OR mean?",
+            "answer": "At least one event occurs: P(A) + P(B) − P(A)P(B) for independent events."
+          },
+          {
+            "key": "faq-probability-3",
+            "question": "What does neither mean?",
+            "answer": "Neither event occurs: (1 − P(A)) × (1 − P(B)) for independent events."
+          }
+        ],
+        "seo": {
+          "title": "Probability Calculator | FinPulse Hub",
+          "metaDescription": "Calculate AND, OR or neither probabilities for two independent events.",
+          "h1": "Probability Calculator",
+          "introduction": "Calculate AND, OR or neither probabilities for two independent events.",
+          "faq": [
+            {
+              "key": "faq-probability-1",
+              "question": "What does AND mean?",
+              "answer": "Both events occur: P(A) × P(B) for independent events."
+            },
+            {
+              "key": "faq-probability-2",
+              "question": "What does OR mean?",
+              "answer": "At least one event occurs: P(A) + P(B) − P(A)P(B) for independent events."
+            },
+            {
+              "key": "faq-probability-3",
+              "question": "What does neither mean?",
+              "answer": "Neither event occurs: (1 − P(A)) × (1 − P(B)) for independent events."
+            }
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Probabilities must be finite.",
+            "recoveryHint": "Enter finite probability values."
+          },
+          {
+            "key": "range",
+            "message": "Probabilities must be between 0 and 1.",
+            "recoveryHint": "Enter values from 0 through 1."
+          },
+          {
+            "key": "mode",
+            "message": "Choose a probability mode.",
+            "recoveryHint": "Select AND, OR or neither."
+          }
+        ],
+        "accessibility": {
+          "pageLabel": "Probability Calculator",
+          "formLabel": "Probability Calculator calculator form",
+          "resultAnnouncement": "Calculation result for Probability Calculator",
+          "chartLabel": "Result visualization for Probability Calculator",
+          "controlLabels": [
+            {
+              "key": "mode",
+              "label": "Probability mode"
+            },
+            {
+              "key": "a",
+              "label": "Probability of A (0–1)"
+            },
+            {
+              "key": "b",
+              "label": "Probability of B (0–1)"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Probability Calculator Guide",
+          "introduction": "Calculate AND, OR or neither probabilities for two independent events.",
+          "steps": [
+            {
+              "key": "probability-guide-step-1",
+              "title": "Step 1",
+              "body": "Enter probabilities for events A and B between 0 and 1 inclusive."
+            },
+            {
+              "key": "probability-guide-step-2",
+              "title": "Step 2",
+              "body": "Select AND, OR or neither mode."
+            },
+            {
+              "key": "probability-guide-step-3",
+              "title": "Step 3",
+              "body": "Apply the independent-event formula for the selected mode."
+            },
+            {
+              "key": "probability-guide-step-4",
+              "title": "Step 4",
+              "body": "Return the resulting probability and its percentage equivalent."
+            }
+          ],
+          "sections": [
+            {
+              "key": "probability-guide-section-1",
+              "heading": "Calculation formula",
+              "body": "Independent events: P(A∩B)=P(A)P(B); P(A∪B)=P(A)+P(B)−P(A)P(B); P(neither)=(1−P(A))(1−P(B))."
+            },
+            {
+              "key": "probability-guide-section-2",
+              "heading": "Constraints and limitations",
+              "body": "Both probabilities must be finite values in [0,1] and mode must be and, or or neither; independence is assumed."
+            }
+          ]
+        },
+        "numericConstraints": {
+          "mode": {
+            "type": "enum",
+            "values": [
+              "and",
+              "or",
+              "neither"
+            ]
+          },
+          "a": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "b": {
+            "type": "finite-real",
+            "min": 0,
+            "max": 1
+          },
+          "rule": "Both probabilities must be finite values in [0,1] and mode must be and, or or neither; independence is assumed."
+        }
+      },
+      "locales": {
+        "hi": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ar": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ur": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "zh-CN": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ja": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ru": {
+          "status": "not-started",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "id": "mean-median-mode",
+      "source": {
+        "title": "Mean Median Mode Calculator",
+        "category": "Math & Statistics",
+        "subcategory": "Statistics & Probability",
+        "file": "advanced-math-tools.js",
+        "description": "Find the mean, median and mode of five entered values.",
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "Enter x1.",
+            "placeholder": "X1",
+            "validationMessage": "X1 must be finite and valid."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "Enter x2.",
+            "placeholder": "X2",
+            "validationMessage": "X2 must be finite and valid."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "Enter x3.",
+            "placeholder": "X3",
+            "validationMessage": "X3 must be finite and valid."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "Enter x4.",
+            "placeholder": "X4",
+            "validationMessage": "X4 must be finite and valid."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "Enter x5.",
+            "placeholder": "X5",
+            "validationMessage": "X5 must be finite and valid."
+          }
+        ],
+        "results": {
+          "heading": "RESULT",
+          "summary": "CENTRAL TENDENCY",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Mean"
+            },
+            {
+              "key": "metric-2",
+              "label": "Median"
+            },
+            {
+              "key": "metric-3",
+              "label": "Mode"
+            },
+            {
+              "key": "metric-4",
+              "label": "Minimum / maximum"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Mean"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Median"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Mode"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Minimum / maximum"
+            }
+          ],
+          "chart": {
+            "title": "Entered values",
+            "series": [
+              {
+                "key": "series",
+                "label": "Calculated values"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formula": "Mean = Σx/n; median = middle ordered value(s); mode = value(s) with the highest frequency.",
+          "steps": [
+            "Check that all entered observations are finite.",
+            "Sort a copy of the data for the median and minimum/maximum.",
+            "Calculate the mean using a stable average.",
+            "Count frequencies; report every value tied for highest frequency, or no repeated mode."
+          ],
+          "assumptions": [
+            "Each entered value is a finite real number.",
+            "All five observations have equal weight."
+          ],
+          "notes": [
+            "The input order is preserved for the chart preview; sorting is used only for statistics."
+          ],
+          "disclaimers": [
+            "This calculator is informational and does not replace professional advice."
+          ],
+          "limitations": [
+            "All five input values must be finite.",
+            "This calculator summarizes the entered observations and does not infer a population distribution."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-mean-median-mode-1",
+            "question": "Can a data set have more than one mode?",
+            "answer": "Yes. Every value tied for the highest frequency is reported."
+          },
+          {
+            "key": "faq-mean-median-mode-2",
+            "question": "What if no value repeats?",
+            "answer": "The calculator reports that there is no repeated mode."
+          }
+        ],
+        "seo": {
+          "title": "Mean Median Mode Calculator | FinPulse Hub",
+          "metaDescription": "Find the mean, median and mode of five entered values.",
+          "h1": "Mean Median Mode Calculator",
+          "introduction": "Find the mean, median and mode of five entered values.",
+          "faq": [
+            {
+              "key": "faq-mean-median-mode-1",
+              "question": "Can a data set have more than one mode?",
+              "answer": "Yes. Every value tied for the highest frequency is reported."
+            },
+            {
+              "key": "faq-mean-median-mode-2",
+              "question": "What if no value repeats?",
+              "answer": "The calculator reports that there is no repeated mode."
+            }
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "All input values must be finite.",
+            "recoveryHint": "Enter finite numerical values."
+          },
+          {
+            "key": "mode",
+            "message": "Choose a valid calculation mode.",
+            "recoveryHint": "Select one of the available modes."
+          },
+          {
+            "key": "range",
+            "message": "The inputs are outside the supported range.",
+            "recoveryHint": "Check the documented input constraints."
+          }
+        ],
+        "accessibility": {
+          "pageLabel": "Mean Median Mode Calculator",
+          "formLabel": "Mean Median Mode Calculator calculator form",
+          "resultAnnouncement": "Calculation result for Mean Median Mode Calculator",
+          "chartLabel": "Result visualization for Mean Median Mode Calculator",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Mean Median Mode Calculator Guide",
+          "introduction": "Find the mean, median and mode of five entered values.",
+          "steps": [
+            {
+              "key": "mean-median-mode-guide-step-1",
+              "title": "Step 1",
+              "body": "Check that all entered observations are finite."
+            },
+            {
+              "key": "mean-median-mode-guide-step-2",
+              "title": "Step 2",
+              "body": "Sort a copy of the data for the median and minimum/maximum."
+            },
+            {
+              "key": "mean-median-mode-guide-step-3",
+              "title": "Step 3",
+              "body": "Calculate the mean using a stable average."
+            },
+            {
+              "key": "mean-median-mode-guide-step-4",
+              "title": "Step 4",
+              "body": "Count frequencies; report every value tied for highest frequency, or no repeated mode."
+            }
+          ],
+          "sections": [
+            {
+              "key": "mean-median-mode-guide-section-1",
+              "heading": "Calculation formula",
+              "body": "Mean = Σx/n; median = middle ordered value(s); mode = value(s) with the highest frequency."
+            },
+            {
+              "key": "mean-median-mode-guide-section-2",
+              "heading": "Constraints and limitations",
+              "body": "All five observations must be finite real numbers."
+            }
+          ]
+        },
+        "numericConstraints": {
+          "rule": "All five observations must be finite real numbers."
+        }
+      },
+      "locales": {
+        "hi": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ar": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ur": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "zh-CN": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ja": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ru": {
+          "status": "not-started",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "id": "variance-standard-deviation",
+      "source": {
+        "title": "Variance & Standard Deviation Calculator",
+        "category": "Math & Statistics",
+        "subcategory": "Statistics & Probability",
+        "file": "advanced-math-tools.js",
+        "description": "Calculate population or sample variance and standard deviation for five values.",
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "Data type",
+            "helpText": "Choose data type.",
+            "placeholder": "Data type",
+            "validationMessage": "Choose a valid data type.",
+            "type": "select",
+            "options": [
+              {
+                "key": "population",
+                "label": "Population"
+              },
+              {
+                "key": "sample",
+                "label": "Sample"
+              }
+            ]
+          },
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "Enter x1.",
+            "placeholder": "X1",
+            "validationMessage": "X1 must be finite and valid."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "Enter x2.",
+            "placeholder": "X2",
+            "validationMessage": "X2 must be finite and valid."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "Enter x3.",
+            "placeholder": "X3",
+            "validationMessage": "X3 must be finite and valid."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "Enter x4.",
+            "placeholder": "X4",
+            "validationMessage": "X4 must be finite and valid."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "Enter x5.",
+            "placeholder": "X5",
+            "validationMessage": "X5 must be finite and valid."
+          }
+        ],
+        "results": {
+          "heading": "RESULT",
+          "summary": "STANDARD DEVIATION",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Variance"
+            },
+            {
+              "key": "metric-2",
+              "label": "Mean"
+            },
+            {
+              "key": "metric-3",
+              "label": "Standard deviation"
+            },
+            {
+              "key": "metric-4",
+              "label": "Data type"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Variance"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Mean"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Standard deviation"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Data type"
+            }
+          ],
+          "chart": {
+            "title": "Entered values",
+            "series": [
+              {
+                "key": "series",
+                "label": "Calculated values"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formula": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); standard deviation = √variance.",
+          "steps": [
+            "Choose population or sample mode.",
+            "Calculate the arithmetic mean.",
+            "Find each value's squared deviation from the mean and sum the deviations.",
+            "Divide by n for a population or n−1 for a sample; sample mode requires at least two observations."
+          ],
+          "assumptions": [
+            "Population mode treats the entered observations as the complete population.",
+            "Sample mode treats the entered observations as a sample and uses n−1 degrees of freedom."
+          ],
+          "notes": [
+            "The calculator uses the five entered observations."
+          ],
+          "disclaimers": [
+            "This calculator is informational and does not replace professional advice."
+          ],
+          "limitations": [
+            "All observations must be finite.",
+            "Sample variance requires at least two observations."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-variance-standard-deviation-1",
+            "question": "Which denominator is used?",
+            "answer": "Population variance divides by n; sample variance divides by n−1."
+          },
+          {
+            "key": "faq-variance-standard-deviation-2",
+            "question": "Why does sample mode require two values?",
+            "answer": "The sample variance denominator is n−1, so at least two observations are required."
+          }
+        ],
+        "seo": {
+          "title": "Variance & Standard Deviation Calculator | FinPulse Hub",
+          "metaDescription": "Calculate population or sample variance and standard deviation for five values.",
+          "h1": "Variance & Standard Deviation Calculator",
+          "introduction": "Calculate population or sample variance and standard deviation for five values.",
+          "faq": [
+            {
+              "key": "faq-variance-standard-deviation-1",
+              "question": "Which denominator is used?",
+              "answer": "Population variance divides by n; sample variance divides by n−1."
+            },
+            {
+              "key": "faq-variance-standard-deviation-2",
+              "question": "Why does sample mode require two values?",
+              "answer": "The sample variance denominator is n−1, so at least two observations are required."
+            }
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "All input values must be finite.",
+            "recoveryHint": "Enter finite numerical values."
+          },
+          {
+            "key": "mode",
+            "message": "Choose a valid calculation mode.",
+            "recoveryHint": "Select one of the available modes."
+          },
+          {
+            "key": "range",
+            "message": "The inputs are outside the supported range.",
+            "recoveryHint": "Check the documented input constraints."
+          }
+        ],
+        "accessibility": {
+          "pageLabel": "Variance & Standard Deviation Calculator",
+          "formLabel": "Variance & Standard Deviation Calculator calculator form",
+          "resultAnnouncement": "Calculation result for Variance & Standard Deviation Calculator",
+          "chartLabel": "Result visualization for Variance & Standard Deviation Calculator",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "Data type"
+            },
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Variance & Standard Deviation Calculator Guide",
+          "introduction": "Calculate population or sample variance and standard deviation for five values.",
+          "steps": [
+            {
+              "key": "variance-standard-deviation-guide-step-1",
+              "title": "Step 1",
+              "body": "Choose population or sample mode."
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-2",
+              "title": "Step 2",
+              "body": "Calculate the arithmetic mean."
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-3",
+              "title": "Step 3",
+              "body": "Find each value's squared deviation from the mean and sum the deviations."
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-4",
+              "title": "Step 4",
+              "body": "Divide by n for a population or n−1 for a sample; sample mode requires at least two observations."
+            }
+          ],
+          "sections": [
+            {
+              "key": "variance-standard-deviation-guide-section-1",
+              "heading": "Calculation formula",
+              "body": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); standard deviation = √variance."
+            },
+            {
+              "key": "variance-standard-deviation-guide-section-2",
+              "heading": "Constraints and limitations",
+              "body": "All five values must be finite; kind must be population or sample; sample mode requires at least two values."
+            }
+          ]
+        },
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "population",
+              "sample"
+            ]
+          },
+          "rule": "All five values must be finite; kind must be population or sample; sample mode requires at least two values."
+        }
+      },
+      "locales": {
+        "hi": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ar": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ur": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "zh-CN": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ja": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ru": {
+          "status": "not-started",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "id": "z-score",
+      "source": {
+        "title": "Z-Score Calculator",
+        "category": "Math & Statistics",
+        "subcategory": "Statistics & Probability",
+        "file": "advanced-math-tools.js",
+        "description": "Calculate how many standard deviations an observed value is from the mean.",
+        "inputs": [
+          {
+            "key": "x",
+            "label": "Observed value",
+            "helpText": "Enter observed value.",
+            "placeholder": "Observed value",
+            "validationMessage": "Observed value must be finite and valid."
+          },
+          {
+            "key": "mean",
+            "label": "Mean",
+            "helpText": "Enter mean.",
+            "placeholder": "Mean",
+            "validationMessage": "Mean must be finite and valid."
+          },
+          {
+            "key": "sd",
+            "label": "Standard deviation",
+            "helpText": "Enter standard deviation.",
+            "placeholder": "Standard deviation",
+            "validationMessage": "Standard deviation must be finite and valid."
+          }
+        ],
+        "results": {
+          "heading": "RESULT",
+          "summary": "Z-SCORE",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Observed value"
+            },
+            {
+              "key": "metric-2",
+              "label": "Mean"
+            },
+            {
+              "key": "metric-3",
+              "label": "Standard deviation"
+            },
+            {
+              "key": "metric-4",
+              "label": "Position"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Observed value"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Mean"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Standard deviation"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Position"
+            }
+          ]
+        },
+        "explanations": {
+          "formula": "z = (x − μ)/σ, where σ > 0.",
+          "steps": [
+            "Check the observed value and mean are finite.",
+            "Require a positive standard deviation.",
+            "Subtract the mean from the observed value.",
+            "Divide by standard deviation; positive and negative scores indicate above and below the mean."
+          ],
+          "assumptions": [
+            "The supplied standard deviation is positive and describes the distribution being used.",
+            "The inputs are finite real numbers."
+          ],
+          "notes": [
+            "A positive z-score is above the mean; a negative z-score is below the mean; zero is at the mean."
+          ],
+          "disclaimers": [
+            "This calculator is informational and does not replace professional advice."
+          ],
+          "limitations": [
+            "Standard deviation must be greater than zero.",
+            "The result must be a finite number."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-z-score-1",
+            "question": "What does a positive z-score mean?",
+            "answer": "The observed value is above the mean."
+          },
+          {
+            "key": "faq-z-score-2",
+            "question": "Can standard deviation be zero?",
+            "answer": "No. A z-score requires a positive standard deviation."
+          }
+        ],
+        "seo": {
+          "title": "Z-Score Calculator | FinPulse Hub",
+          "metaDescription": "Calculate how many standard deviations an observed value is from the mean.",
+          "h1": "Z-Score Calculator",
+          "introduction": "Calculate how many standard deviations an observed value is from the mean.",
+          "faq": [
+            {
+              "key": "faq-z-score-1",
+              "question": "What does a positive z-score mean?",
+              "answer": "The observed value is above the mean."
+            },
+            {
+              "key": "faq-z-score-2",
+              "question": "Can standard deviation be zero?",
+              "answer": "No. A z-score requires a positive standard deviation."
+            }
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Value and mean must be finite.",
+            "recoveryHint": "Enter finite values."
+          },
+          {
+            "key": "positive",
+            "message": "Standard deviation must be greater than zero.",
+            "recoveryHint": "Enter a positive standard deviation."
+          },
+          {
+            "key": "overflow",
+            "message": "Z-score exceeds numeric range.",
+            "recoveryHint": "Choose values producing a finite z-score."
+          }
+        ],
+        "accessibility": {
+          "pageLabel": "Z-Score Calculator",
+          "formLabel": "Z-Score Calculator calculator form",
+          "resultAnnouncement": "Calculation result for Z-Score Calculator",
+          "chartLabel": "Result visualization for Z-Score Calculator",
+          "controlLabels": [
+            {
+              "key": "x",
+              "label": "Observed value"
+            },
+            {
+              "key": "mean",
+              "label": "Mean"
+            },
+            {
+              "key": "sd",
+              "label": "Standard deviation"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Z-Score Calculator Guide",
+          "introduction": "Calculate how many standard deviations an observed value is from the mean.",
+          "steps": [
+            {
+              "key": "z-score-guide-step-1",
+              "title": "Step 1",
+              "body": "Check the observed value and mean are finite."
+            },
+            {
+              "key": "z-score-guide-step-2",
+              "title": "Step 2",
+              "body": "Require a positive standard deviation."
+            },
+            {
+              "key": "z-score-guide-step-3",
+              "title": "Step 3",
+              "body": "Subtract the mean from the observed value."
+            },
+            {
+              "key": "z-score-guide-step-4",
+              "title": "Step 4",
+              "body": "Divide by standard deviation; positive and negative scores indicate above and below the mean."
+            }
+          ],
+          "sections": [
+            {
+              "key": "z-score-guide-section-1",
+              "heading": "Calculation formula",
+              "body": "z = (x − μ)/σ, where σ > 0."
+            },
+            {
+              "key": "z-score-guide-section-2",
+              "heading": "Constraints and limitations",
+              "body": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+            }
+          ]
+        },
+        "numericConstraints": {
+          "x": {
+            "type": "finite-real"
+          },
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "rule": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+        }
+      },
+      "locales": {
+        "hi": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ar": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ur": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "zh-CN": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ja": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ru": {
+          "status": "not-started",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "id": "correlation",
+      "source": {
+        "title": "Correlation Calculator",
+        "category": "Math & Statistics",
+        "subcategory": "Statistics & Probability",
+        "file": "advanced-math-tools.js",
+        "description": "Calculate Pearson correlation from five paired X and Y observations.",
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "Enter x1.",
+            "placeholder": "X1",
+            "validationMessage": "X1 must be finite and valid."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "Enter x2.",
+            "placeholder": "X2",
+            "validationMessage": "X2 must be finite and valid."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "Enter x3.",
+            "placeholder": "X3",
+            "validationMessage": "X3 must be finite and valid."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "Enter x4.",
+            "placeholder": "X4",
+            "validationMessage": "X4 must be finite and valid."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "Enter x5.",
+            "placeholder": "X5",
+            "validationMessage": "X5 must be finite and valid."
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Enter y1.",
+            "placeholder": "Y1",
+            "validationMessage": "Y1 must be finite and valid."
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Enter y2.",
+            "placeholder": "Y2",
+            "validationMessage": "Y2 must be finite and valid."
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Enter y3.",
+            "placeholder": "Y3",
+            "validationMessage": "Y3 must be finite and valid."
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Enter y4.",
+            "placeholder": "Y4",
+            "validationMessage": "Y4 must be finite and valid."
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Enter y5.",
+            "placeholder": "Y5",
+            "validationMessage": "Y5 must be finite and valid."
+          }
+        ],
+        "results": {
+          "heading": "RESULT",
+          "summary": "PEARSON CORRELATION",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Coefficient"
+            },
+            {
+              "key": "metric-2",
+              "label": "Paired observations"
+            },
+            {
+              "key": "metric-3",
+              "label": "Range"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Coefficient"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Paired observations"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Range"
+            }
+          ],
+          "chart": {
+            "title": "Paired observations",
+            "series": [
+              {
+                "key": "series",
+                "label": "Calculated values"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formula": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²).",
+          "steps": [
+            "Require at least two matched finite X/Y observations.",
+            "Calculate each variable's mean and centered deviations.",
+            "Reject the calculation if either variable has no variation.",
+            "Normalize the cross-deviation sum; r is bounded from −1 to +1 and does not imply causation."
+          ],
+          "assumptions": [
+            "Each X value is paired with the Y value in the same position.",
+            "Pearson correlation measures linear association and does not establish causation."
+          ],
+          "notes": [
+            "The scatter preview uses the entered X/Y pairs."
+          ],
+          "disclaimers": [
+            "This calculator is informational and does not replace professional advice."
+          ],
+          "limitations": [
+            "All paired values must be finite.",
+            "Both variables must vary; a constant variable makes correlation undefined.",
+            "Correlation does not prove causation."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-correlation-1",
+            "question": "What does +1 mean?",
+            "answer": "A perfect positive linear relationship."
+          },
+          {
+            "key": "faq-correlation-2",
+            "question": "Does correlation prove causation?",
+            "answer": "No. Correlation describes association and does not establish that one variable causes another."
+          }
+        ],
+        "seo": {
+          "title": "Correlation Calculator | FinPulse Hub",
+          "metaDescription": "Calculate Pearson correlation from five paired X and Y observations.",
+          "h1": "Correlation Calculator",
+          "introduction": "Calculate Pearson correlation from five paired X and Y observations.",
+          "faq": [
+            {
+              "key": "faq-correlation-1",
+              "question": "What does +1 mean?",
+              "answer": "A perfect positive linear relationship."
+            },
+            {
+              "key": "faq-correlation-2",
+              "question": "Does correlation prove causation?",
+              "answer": "No. Correlation describes association and does not establish that one variable causes another."
+            }
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "All paired values must be finite.",
+            "recoveryHint": "Enter finite X and Y values."
+          },
+          {
+            "key": "no-variation",
+            "message": "The data do not have sufficient variation.",
+            "recoveryHint": "Change values so the required variable(s) vary."
+          }
+        ],
+        "accessibility": {
+          "pageLabel": "Correlation Calculator",
+          "formLabel": "Correlation Calculator calculator form",
+          "resultAnnouncement": "Calculation result for Correlation Calculator",
+          "chartLabel": "Result visualization for Correlation Calculator",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Correlation Calculator Guide",
+          "introduction": "Calculate Pearson correlation from five paired X and Y observations.",
+          "steps": [
+            {
+              "key": "correlation-guide-step-1",
+              "title": "Step 1",
+              "body": "Require at least two matched finite X/Y observations."
+            },
+            {
+              "key": "correlation-guide-step-2",
+              "title": "Step 2",
+              "body": "Calculate each variable's mean and centered deviations."
+            },
+            {
+              "key": "correlation-guide-step-3",
+              "title": "Step 3",
+              "body": "Reject the calculation if either variable has no variation."
+            },
+            {
+              "key": "correlation-guide-step-4",
+              "title": "Step 4",
+              "body": "Normalize the cross-deviation sum; r is bounded from −1 to +1 and does not imply causation."
+            }
+          ],
+          "sections": [
+            {
+              "key": "correlation-guide-section-1",
+              "heading": "Calculation formula",
+              "body": "Pearson r = Σ[(x−x̄)(y−ȳ)] / √(Σ(x−x̄)² Σ(y−ȳ)²)."
+            },
+            {
+              "key": "correlation-guide-section-2",
+              "heading": "Constraints and limitations",
+              "body": "Five matched X/Y pairs are required; all values must be finite; neither variable may be constant; result is in [−1,1]."
+            }
+          ]
+        },
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; neither variable may be constant; result is in [−1,1]."
+        }
+      },
+      "locales": {
+        "hi": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ar": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ur": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "zh-CN": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ja": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ru": {
+          "status": "not-started",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "id": "linear-regression",
+      "source": {
+        "title": "Linear Regression Calculator",
+        "category": "Math & Statistics",
+        "subcategory": "Statistics & Probability",
+        "file": "advanced-math-tools.js",
+        "description": "Fit a least-squares line to five paired observations and report slope, intercept and R-squared.",
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "Enter x1.",
+            "placeholder": "X1",
+            "validationMessage": "X1 must be finite and valid."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "Enter x2.",
+            "placeholder": "X2",
+            "validationMessage": "X2 must be finite and valid."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "Enter x3.",
+            "placeholder": "X3",
+            "validationMessage": "X3 must be finite and valid."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "Enter x4.",
+            "placeholder": "X4",
+            "validationMessage": "X4 must be finite and valid."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "Enter x5.",
+            "placeholder": "X5",
+            "validationMessage": "X5 must be finite and valid."
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Enter y1.",
+            "placeholder": "Y1",
+            "validationMessage": "Y1 must be finite and valid."
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Enter y2.",
+            "placeholder": "Y2",
+            "validationMessage": "Y2 must be finite and valid."
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Enter y3.",
+            "placeholder": "Y3",
+            "validationMessage": "Y3 must be finite and valid."
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Enter y4.",
+            "placeholder": "Y4",
+            "validationMessage": "Y4 must be finite and valid."
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Enter y5.",
+            "placeholder": "Y5",
+            "validationMessage": "Y5 must be finite and valid."
+          }
+        ],
+        "results": {
+          "heading": "RESULT",
+          "summary": "BEST-FIT LINE",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Slope"
+            },
+            {
+              "key": "metric-2",
+              "label": "Intercept"
+            },
+            {
+              "key": "metric-3",
+              "label": "R²"
+            },
+            {
+              "key": "metric-4",
+              "label": "Observations"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Slope"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Intercept"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "R²"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Observations"
+            }
+          ],
+          "chart": {
+            "title": "Paired observations",
+            "series": [
+              {
+                "key": "series",
+                "label": "Calculated values"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formula": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄.",
+          "steps": [
+            "Require at least two matched finite observations.",
+            "Calculate the X and Y means and centered values.",
+            "Reject the fit if all X values are equal.",
+            "Calculate slope and intercept by least squares, then compute R² from residual and total variation."
+          ],
+          "assumptions": [
+            "The model is simple linear regression with an intercept.",
+            "Each X observation is paired with the Y observation at the same index.",
+            "R² describes fit to the entered data and does not establish causation."
+          ],
+          "notes": [
+            "The chart preview shows observed pairs and the fitted line."
+          ],
+          "disclaimers": [
+            "This calculator is informational and does not replace professional advice."
+          ],
+          "limitations": [
+            "All values must be finite and X must have non-zero variation.",
+            "At least two matched pairs are required; this tool collects five pairs.",
+            "The fitted relationship is descriptive and does not prove causation."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-linear-regression-1",
+            "question": "What does R-squared indicate?",
+            "answer": "It is the proportion of observed Y variation explained by the fitted line for this data set."
+          },
+          {
+            "key": "faq-linear-regression-2",
+            "question": "Can all X values be equal?",
+            "answer": "No. A slope cannot be calculated when X has no variation."
+          }
+        ],
+        "seo": {
+          "title": "Linear Regression Calculator | FinPulse Hub",
+          "metaDescription": "Fit a least-squares line to five paired observations and report slope, intercept and R-squared.",
+          "h1": "Linear Regression Calculator",
+          "introduction": "Fit a least-squares line to five paired observations and report slope, intercept and R-squared.",
+          "faq": [
+            {
+              "key": "faq-linear-regression-1",
+              "question": "What does R-squared indicate?",
+              "answer": "It is the proportion of observed Y variation explained by the fitted line for this data set."
+            },
+            {
+              "key": "faq-linear-regression-2",
+              "question": "Can all X values be equal?",
+              "answer": "No. A slope cannot be calculated when X has no variation."
+            }
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "All paired values must be finite.",
+            "recoveryHint": "Enter finite X and Y values."
+          },
+          {
+            "key": "no-variation",
+            "message": "The data do not have sufficient variation.",
+            "recoveryHint": "Change values so the required variable(s) vary."
+          }
+        ],
+        "accessibility": {
+          "pageLabel": "Linear Regression Calculator",
+          "formLabel": "Linear Regression Calculator calculator form",
+          "resultAnnouncement": "Calculation result for Linear Regression Calculator",
+          "chartLabel": "Result visualization for Linear Regression Calculator",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Linear Regression Calculator Guide",
+          "introduction": "Fit a least-squares line to five paired observations and report slope, intercept and R-squared.",
+          "steps": [
+            {
+              "key": "linear-regression-guide-step-1",
+              "title": "Step 1",
+              "body": "Require at least two matched finite observations."
+            },
+            {
+              "key": "linear-regression-guide-step-2",
+              "title": "Step 2",
+              "body": "Calculate the X and Y means and centered values."
+            },
+            {
+              "key": "linear-regression-guide-step-3",
+              "title": "Step 3",
+              "body": "Reject the fit if all X values are equal."
+            },
+            {
+              "key": "linear-regression-guide-step-4",
+              "title": "Step 4",
+              "body": "Calculate slope and intercept by least squares, then compute R² from residual and total variation."
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-regression-guide-section-1",
+              "heading": "Calculation formula",
+              "body": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄."
+            },
+            {
+              "key": "linear-regression-guide-section-2",
+              "heading": "Constraints and limitations",
+              "body": "Five matched X/Y pairs are required; all values must be finite; X must have non-zero variation; slope, intercept and R² must be finite."
+            }
+          ]
+        },
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; X must have non-zero variation; slope, intercept and R² must be finite."
+        }
+      },
+      "locales": {
+        "hi": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ar": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ur": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "zh-CN": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ja": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ru": {
+          "status": "not-started",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "id": "confidence-interval",
+      "source": {
+        "title": "Confidence Interval Calculator",
+        "category": "Math & Statistics",
+        "subcategory": "Statistics & Probability",
+        "file": "advanced-math-tools.js",
+        "description": "Estimate a two-sided z-based confidence interval for a sample mean using the supplied standard deviation.",
+        "inputs": [
+          {
+            "key": "mean",
+            "label": "Sample mean",
+            "helpText": "Enter sample mean.",
+            "placeholder": "Sample mean",
+            "validationMessage": "Sample mean must be finite and valid."
+          },
+          {
+            "key": "sd",
+            "label": "Sample standard deviation",
+            "helpText": "Enter sample standard deviation.",
+            "placeholder": "Sample standard deviation",
+            "validationMessage": "Sample standard deviation must be finite and valid."
+          },
+          {
+            "key": "n",
+            "label": "Sample size",
+            "helpText": "Enter sample size.",
+            "placeholder": "Sample size",
+            "validationMessage": "Sample size must be finite and valid.",
+            "type": "integer"
+          },
+          {
+            "key": "level",
+            "label": "Confidence level (%)",
+            "helpText": "Choose confidence level (%).",
+            "placeholder": "Confidence level (%)",
+            "validationMessage": "Choose a valid confidence level (%).",
+            "type": "select",
+            "options": [
+              {
+                "key": "90",
+                "label": "90"
+              },
+              {
+                "key": "95",
+                "label": "95"
+              },
+              {
+                "key": "99",
+                "label": "99"
+              }
+            ]
+          }
+        ],
+        "results": {
+          "heading": "RESULT",
+          "summary": "CONFIDENCE INTERVAL",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Sample mean"
+            },
+            {
+              "key": "metric-2",
+              "label": "Margin of error"
+            },
+            {
+              "key": "metric-3",
+              "label": "Lower bound"
+            },
+            {
+              "key": "metric-4",
+              "label": "Upper bound"
+            },
+            {
+              "key": "metric-5",
+              "label": "Confidence level"
+            },
+            {
+              "key": "metric-6",
+              "label": "Critical z"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Sample mean"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Margin of error"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Lower bound"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Upper bound"
+            },
+            {
+              "key": "breakdown-5",
+              "label": "Confidence level"
+            },
+            {
+              "key": "breakdown-6",
+              "label": "Critical z"
+            }
+          ]
+        },
+        "explanations": {
+          "formula": "CI = x̄ ± z*·s/√n; z* = 1.6448536269514722 (90%), 1.959963984540054 (95%) or 2.5758293035489004 (99%).",
+          "steps": [
+            "Check the sample mean and standard deviation are finite and standard deviation is positive.",
+            "Require sample size n to be a whole number of at least 2.",
+            "Choose 90%, 95% or 99% confidence level.",
+            "Calculate the z-based margin of error and subtract/add it to the sample mean."
+          ],
+          "assumptions": [
+            "This is a two-sided z interval using the supplied standard deviation.",
+            "The confidence level is limited to 90%, 95% or 99%."
+          ],
+          "notes": [
+            "This calculator uses a z critical value, not a t critical value.",
+            "Calculated locally in your browser."
+          ],
+          "disclaimers": [
+            "This calculator is informational and does not replace professional advice."
+          ],
+          "limitations": [
+            "Sample size must be a safe integer of at least 2.",
+            "Standard deviation must be positive.",
+            "Only 90%, 95% and 99% confidence levels are supported.",
+            "Margin and interval bounds must be finite."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-confidence-interval-1",
+            "question": "Is this a t interval?",
+            "answer": "No. This calculator uses a z critical value; a t method may be appropriate when population standard deviation is unknown, especially for small samples."
+          },
+          {
+            "key": "faq-confidence-interval-2",
+            "question": "What does 95% confidence mean?",
+            "answer": "It describes the long-run coverage of the interval procedure under its assumptions; it is not a probability that this fixed interval contains the parameter."
+          }
+        ],
+        "seo": {
+          "title": "Confidence Interval Calculator | FinPulse Hub",
+          "metaDescription": "Estimate a two-sided z-based confidence interval for a sample mean using the supplied standard deviation.",
+          "h1": "Confidence Interval Calculator",
+          "introduction": "Estimate a two-sided z-based confidence interval for a sample mean using the supplied standard deviation.",
+          "faq": [
+            {
+              "key": "faq-confidence-interval-1",
+              "question": "Is this a t interval?",
+              "answer": "No. This calculator uses a z critical value; a t method may be appropriate when population standard deviation is unknown, especially for small samples."
+            },
+            {
+              "key": "faq-confidence-interval-2",
+              "question": "What does 95% confidence mean?",
+              "answer": "It describes the long-run coverage of the interval procedure under its assumptions; it is not a probability that this fixed interval contains the parameter."
+            }
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Sample mean and standard deviation must be finite.",
+            "recoveryHint": "Enter finite values."
+          },
+          {
+            "key": "positive",
+            "message": "Standard deviation must be greater than zero.",
+            "recoveryHint": "Enter a positive standard deviation."
+          },
+          {
+            "key": "integer",
+            "message": "Sample size must be a whole number.",
+            "recoveryHint": "Enter a whole-number sample size."
+          },
+          {
+            "key": "sample-size",
+            "message": "Sample size must be at least 2.",
+            "recoveryHint": "Enter at least two observations."
+          },
+          {
+            "key": "level",
+            "message": "Choose 90%, 95% or 99%.",
+            "recoveryHint": "Select a supported confidence level."
+          },
+          {
+            "key": "overflow",
+            "message": "Confidence interval result exceeds numeric range.",
+            "recoveryHint": "Choose values producing finite bounds."
+          }
+        ],
+        "accessibility": {
+          "pageLabel": "Confidence Interval Calculator",
+          "formLabel": "Confidence Interval Calculator calculator form",
+          "resultAnnouncement": "Calculation result for Confidence Interval Calculator",
+          "chartLabel": "Result visualization for Confidence Interval Calculator",
+          "controlLabels": [
+            {
+              "key": "mean",
+              "label": "Sample mean"
+            },
+            {
+              "key": "sd",
+              "label": "Sample standard deviation"
+            },
+            {
+              "key": "n",
+              "label": "Sample size"
+            },
+            {
+              "key": "level",
+              "label": "Confidence level (%)"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Confidence Interval Calculator Guide",
+          "introduction": "Estimate a two-sided z-based confidence interval for a sample mean using the supplied standard deviation.",
+          "steps": [
+            {
+              "key": "confidence-interval-guide-step-1",
+              "title": "Step 1",
+              "body": "Check the sample mean and standard deviation are finite and standard deviation is positive."
+            },
+            {
+              "key": "confidence-interval-guide-step-2",
+              "title": "Step 2",
+              "body": "Require sample size n to be a whole number of at least 2."
+            },
+            {
+              "key": "confidence-interval-guide-step-3",
+              "title": "Step 3",
+              "body": "Choose 90%, 95% or 99% confidence level."
+            },
+            {
+              "key": "confidence-interval-guide-step-4",
+              "title": "Step 4",
+              "body": "Calculate the z-based margin of error and subtract/add it to the sample mean."
+            }
+          ],
+          "sections": [
+            {
+              "key": "confidence-interval-guide-section-1",
+              "heading": "Calculation formula",
+              "body": "CI = x̄ ± z*·s/√n; z* = 1.6448536269514722 (90%), 1.959963984540054 (95%) or 2.5758293035489004 (99%)."
+            },
+            {
+              "key": "confidence-interval-guide-section-2",
+              "heading": "Constraints and limitations",
+              "body": "Mean must be finite; sd must be finite and positive; n must be a safe integer ≥2; level must be 90, 95 or 99; calculated margin and bounds must be finite."
+            }
+          ]
+        },
+        "numericConstraints": {
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 2
+          },
+          "level": {
+            "type": "enum",
+            "values": [
+              "90",
+              "95",
+              "99"
+            ]
+          },
+          "rule": "Mean must be finite; sd must be finite and positive; n must be a safe integer ≥2; level must be 90, 95 or 99; calculated margin and bounds must be finite."
+        }
+      },
+      "locales": {
+        "hi": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ar": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ur": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "zh-CN": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ja": {
+          "status": "not-started",
+          "fields": {}
+        },
+        "ru": {
+          "status": "not-started",
+          "fields": {}
+        }
+      }
+    }
+  ]
+}
