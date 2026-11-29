@@ -229,50 +229,69 @@
               "label": "A22"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
-          "numericConstraints": {
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "determinant": {
-              "type": "finite-real",
-              "rule": "ad−bc must be non-zero"
-            },
-            "inverseEntries": {
-              "type": "finite-real"
-            },
-            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
           },
-          "stableInputKeys": [
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-matrix-inverse-1",
-            "faq-matrix-inverse-2"
-          ],
-          "guideStepKeys": [
-            "matrix-inverse-guide-step-1",
-            "matrix-inverse-guide-step-2",
-            "matrix-inverse-guide-step-3",
-            "matrix-inverse-guide-step-4"
-          ]
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "matrix-inverse",
@@ -491,50 +510,69 @@
               "label": "A22"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
-          "numericConstraints": {
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "determinant": {
-              "type": "finite-real",
-              "rule": "ad−bc must be non-zero"
-            },
-            "inverseEntries": {
-              "type": "finite-real"
-            },
-            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
           },
-          "stableInputKeys": [
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-matrix-inverse-1",
-            "faq-matrix-inverse-2"
-          ],
-          "guideStepKeys": [
-            "matrix-inverse-guide-step-1",
-            "matrix-inverse-guide-step-2",
-            "matrix-inverse-guide-step-3",
-            "matrix-inverse-guide-step-4"
-          ]
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "matrix-inverse",
@@ -753,50 +791,69 @@
               "label": "A22"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
-          "numericConstraints": {
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "determinant": {
-              "type": "finite-real",
-              "rule": "ad−bc must be non-zero"
-            },
-            "inverseEntries": {
-              "type": "finite-real"
-            },
-            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
           },
-          "stableInputKeys": [
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-matrix-inverse-1",
-            "faq-matrix-inverse-2"
-          ],
-          "guideStepKeys": [
-            "matrix-inverse-guide-step-1",
-            "matrix-inverse-guide-step-2",
-            "matrix-inverse-guide-step-3",
-            "matrix-inverse-guide-step-4"
-          ]
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "matrix-inverse",
@@ -1015,50 +1072,69 @@
               "label": "A22"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
-          "numericConstraints": {
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "determinant": {
-              "type": "finite-real",
-              "rule": "ad−bc must be non-zero"
-            },
-            "inverseEntries": {
-              "type": "finite-real"
-            },
-            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
           },
-          "stableInputKeys": [
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-matrix-inverse-1",
-            "faq-matrix-inverse-2"
-          ],
-          "guideStepKeys": [
-            "matrix-inverse-guide-step-1",
-            "matrix-inverse-guide-step-2",
-            "matrix-inverse-guide-step-3",
-            "matrix-inverse-guide-step-4"
-          ]
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "matrix-inverse",
@@ -1277,50 +1353,69 @@
               "label": "A22"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
-          "numericConstraints": {
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "determinant": {
-              "type": "finite-real",
-              "rule": "ad−bc must be non-zero"
-            },
-            "inverseEntries": {
-              "type": "finite-real"
-            },
-            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
           },
-          "stableInputKeys": [
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-matrix-inverse-1",
-            "faq-matrix-inverse-2"
-          ],
-          "guideStepKeys": [
-            "matrix-inverse-guide-step-1",
-            "matrix-inverse-guide-step-2",
-            "matrix-inverse-guide-step-3",
-            "matrix-inverse-guide-step-4"
-          ]
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "matrix-inverse",
@@ -1539,50 +1634,69 @@
               "label": "A22"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
-          "numericConstraints": {
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "determinant": {
-              "type": "finite-real",
-              "rule": "ad−bc must be non-zero"
-            },
-            "inverseEntries": {
-              "type": "finite-real"
-            },
-            "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
           },
-          "stableInputKeys": [
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-matrix-inverse-1",
-            "faq-matrix-inverse-2"
-          ],
-          "guideStepKeys": [
-            "matrix-inverse-guide-step-1",
-            "matrix-inverse-guide-step-2",
-            "matrix-inverse-guide-step-3",
-            "matrix-inverse-guide-step-4"
-          ]
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "complex-number",
@@ -1833,53 +1947,73 @@
               "label": "दूसरा काल्पनिक भाग"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
-          "numericConstraints": {
-            "operation": {
-              "type": "enum",
-              "values": [
-                "add",
-                "subtract",
-                "multiply",
-                "divide"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
           },
-          "stableInputKeys": [
-            "operation",
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-complex-number-1",
-            "faq-complex-number-2"
-          ],
-          "guideStepKeys": [
-            "complex-number-guide-step-1",
-            "complex-number-guide-step-2",
-            "complex-number-guide-step-3",
-            "complex-number-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "complex-number",
@@ -2130,53 +2264,73 @@
               "label": "الجزء التخيلي الثاني"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
-          "numericConstraints": {
-            "operation": {
-              "type": "enum",
-              "values": [
-                "add",
-                "subtract",
-                "multiply",
-                "divide"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
           },
-          "stableInputKeys": [
-            "operation",
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-complex-number-1",
-            "faq-complex-number-2"
-          ],
-          "guideStepKeys": [
-            "complex-number-guide-step-1",
-            "complex-number-guide-step-2",
-            "complex-number-guide-step-3",
-            "complex-number-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "complex-number",
@@ -2427,53 +2581,73 @@
               "label": "دوسرا خیالی حصہ"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
-          "numericConstraints": {
-            "operation": {
-              "type": "enum",
-              "values": [
-                "add",
-                "subtract",
-                "multiply",
-                "divide"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
           },
-          "stableInputKeys": [
-            "operation",
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-complex-number-1",
-            "faq-complex-number-2"
-          ],
-          "guideStepKeys": [
-            "complex-number-guide-step-1",
-            "complex-number-guide-step-2",
-            "complex-number-guide-step-3",
-            "complex-number-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "complex-number",
@@ -2724,53 +2898,73 @@
               "label": "第二个虚部"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
-          "numericConstraints": {
-            "operation": {
-              "type": "enum",
-              "values": [
-                "add",
-                "subtract",
-                "multiply",
-                "divide"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
           },
-          "stableInputKeys": [
-            "operation",
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-complex-number-1",
-            "faq-complex-number-2"
-          ],
-          "guideStepKeys": [
-            "complex-number-guide-step-1",
-            "complex-number-guide-step-2",
-            "complex-number-guide-step-3",
-            "complex-number-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "complex-number",
@@ -3021,53 +3215,73 @@
               "label": "2つ目の虚部"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
-          "numericConstraints": {
-            "operation": {
-              "type": "enum",
-              "values": [
-                "add",
-                "subtract",
-                "multiply",
-                "divide"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
           },
-          "stableInputKeys": [
-            "operation",
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-complex-number-1",
-            "faq-complex-number-2"
-          ],
-          "guideStepKeys": [
-            "complex-number-guide-step-1",
-            "complex-number-guide-step-2",
-            "complex-number-guide-step-3",
-            "complex-number-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "complex-number",
@@ -3318,53 +3532,73 @@
               "label": "Вторая мнимая часть"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
-          "numericConstraints": {
-            "operation": {
-              "type": "enum",
-              "values": [
-                "add",
-                "subtract",
-                "multiply",
-                "divide"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "b": {
-              "type": "finite-real"
-            },
-            "c": {
-              "type": "finite-real"
-            },
-            "d": {
-              "type": "finite-real"
-            },
-            "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
           },
-          "stableInputKeys": [
-            "operation",
-            "a",
-            "b",
-            "c",
-            "d"
-          ],
-          "faqKeys": [
-            "faq-complex-number-1",
-            "faq-complex-number-2"
-          ],
-          "guideStepKeys": [
-            "complex-number-guide-step-1",
-            "complex-number-guide-step-2",
-            "complex-number-guide-step-3",
-            "complex-number-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "sequence-calculator",
@@ -3616,49 +3850,71 @@
               "label": "पद संख्या"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
-          "numericConstraints": {
-            "kind": {
-              "type": "enum",
-              "values": [
-                "arithmetic",
-                "geometric"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "r": {
-              "type": "finite-real"
-            },
-            "n": {
-              "type": "safe-integer",
-              "min": 1,
-              "max": 100000
-            },
-            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
           },
-          "stableInputKeys": [
-            "kind",
-            "a",
-            "r",
-            "n"
-          ],
-          "faqKeys": [
-            "faq-sequence-calculator-1",
-            "faq-sequence-calculator-2"
-          ],
-          "guideStepKeys": [
-            "sequence-calculator-guide-step-1",
-            "sequence-calculator-guide-step-2",
-            "sequence-calculator-guide-step-3",
-            "sequence-calculator-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "sequence-calculator",
@@ -3910,49 +4166,71 @@
               "label": "رقم الحد"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
-          "numericConstraints": {
-            "kind": {
-              "type": "enum",
-              "values": [
-                "arithmetic",
-                "geometric"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "r": {
-              "type": "finite-real"
-            },
-            "n": {
-              "type": "safe-integer",
-              "min": 1,
-              "max": 100000
-            },
-            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
           },
-          "stableInputKeys": [
-            "kind",
-            "a",
-            "r",
-            "n"
-          ],
-          "faqKeys": [
-            "faq-sequence-calculator-1",
-            "faq-sequence-calculator-2"
-          ],
-          "guideStepKeys": [
-            "sequence-calculator-guide-step-1",
-            "sequence-calculator-guide-step-2",
-            "sequence-calculator-guide-step-3",
-            "sequence-calculator-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "sequence-calculator",
@@ -4204,49 +4482,71 @@
               "label": "حد کا نمبر"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
-          "numericConstraints": {
-            "kind": {
-              "type": "enum",
-              "values": [
-                "arithmetic",
-                "geometric"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "r": {
-              "type": "finite-real"
-            },
-            "n": {
-              "type": "safe-integer",
-              "min": 1,
-              "max": 100000
-            },
-            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
           },
-          "stableInputKeys": [
-            "kind",
-            "a",
-            "r",
-            "n"
-          ],
-          "faqKeys": [
-            "faq-sequence-calculator-1",
-            "faq-sequence-calculator-2"
-          ],
-          "guideStepKeys": [
-            "sequence-calculator-guide-step-1",
-            "sequence-calculator-guide-step-2",
-            "sequence-calculator-guide-step-3",
-            "sequence-calculator-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "sequence-calculator",
@@ -4498,49 +4798,71 @@
               "label": "项数"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
-          "numericConstraints": {
-            "kind": {
-              "type": "enum",
-              "values": [
-                "arithmetic",
-                "geometric"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "r": {
-              "type": "finite-real"
-            },
-            "n": {
-              "type": "safe-integer",
-              "min": 1,
-              "max": 100000
-            },
-            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
           },
-          "stableInputKeys": [
-            "kind",
-            "a",
-            "r",
-            "n"
-          ],
-          "faqKeys": [
-            "faq-sequence-calculator-1",
-            "faq-sequence-calculator-2"
-          ],
-          "guideStepKeys": [
-            "sequence-calculator-guide-step-1",
-            "sequence-calculator-guide-step-2",
-            "sequence-calculator-guide-step-3",
-            "sequence-calculator-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "sequence-calculator",
@@ -4792,49 +5114,71 @@
               "label": "項番号"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
-          "numericConstraints": {
-            "kind": {
-              "type": "enum",
-              "values": [
-                "arithmetic",
-                "geometric"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "r": {
-              "type": "finite-real"
-            },
-            "n": {
-              "type": "safe-integer",
-              "min": 1,
-              "max": 100000
-            },
-            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
           },
-          "stableInputKeys": [
-            "kind",
-            "a",
-            "r",
-            "n"
-          ],
-          "faqKeys": [
-            "faq-sequence-calculator-1",
-            "faq-sequence-calculator-2"
-          ],
-          "guideStepKeys": [
-            "sequence-calculator-guide-step-1",
-            "sequence-calculator-guide-step-2",
-            "sequence-calculator-guide-step-3",
-            "sequence-calculator-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     },
     {
       "toolId": "sequence-calculator",
@@ -5086,49 +5430,71 @@
               "label": "Номер члена"
             }
           ]
-        },
-        "sourceIntegrity": {
-          "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
-          "numericConstraints": {
-            "kind": {
-              "type": "enum",
-              "values": [
-                "arithmetic",
-                "geometric"
-              ]
-            },
-            "a": {
-              "type": "finite-real"
-            },
-            "r": {
-              "type": "finite-real"
-            },
-            "n": {
-              "type": "safe-integer",
-              "min": 1,
-              "max": 100000
-            },
-            "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
           },
-          "stableInputKeys": [
-            "kind",
-            "a",
-            "r",
-            "n"
-          ],
-          "faqKeys": [
-            "faq-sequence-calculator-1",
-            "faq-sequence-calculator-2"
-          ],
-          "guideStepKeys": [
-            "sequence-calculator-guide-step-1",
-            "sequence-calculator-guide-step-2",
-            "sequence-calculator-guide-step-3",
-            "sequence-calculator-guide-step-4"
-          ]
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
         },
-        "translationCoverage": "complete-draft-native-review-required"
-      }
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
     }
   ],
   "notice": "These are partial editorial drafts only. They are deliberately outside the runtime catalogue and must not be activated. Full field translation, placeholder and locale-specific QA remain required."
