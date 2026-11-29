@@ -363,3 +363,13 @@ The prior root-level `PROJECT_UPGRADE_STATE.md` from PR #78 was reviewed and its
 - Candidate Lighthouse/CLS run [46251068212](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46251068212): success. Math Batch 71–77 mobile Lighthouse run [46251068221](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46251068221): success.
 - The final-head CI run closes the previous revalidation note. Since the final commit changes only the tracker, no runtime or localization Draft files changed after the tested code head.
 - PR #73 remains **Open / Draft / unmerged**. Native-speaker linguistic and subject-domain review remains pending for the 60 L4 records; release remains **HOLD**. No locale activation, publication, merge, or deployment.
+
+
+## Preliminary linguistic and statistics-domain review — L4 #81–90 — 2026-11-29
+
+- Added review ledger: [`docs/reviews/L4-81-90-linguistic-domain-review.md`](https://github.com/apex-global-labs/FinPulse-Hub/blob/feat/seven-language-translation-engine-phase-1/docs/reviews/L4-81-90-linguistic-domain-review.md).
+- This is an AI-assisted preliminary screening, **not** native-speaker certification or statistical expert approval.
+- Findings logged: (1) #85 `mean-median-mode` has an English-only guide formula explanation in all six locale records; (2) #84 probability AND/OR/neither prose and FAQ terminology is inconsistent/untranslated; (3) #83 Urdu Combination title needs a mathematics reviewer; (4) finite-number terminology in Hindi/Urdu/Arabic needs mathematical-register confirmation; (5) #90 confidence-interval source method and assumptions require statistics-domain approval; (6) standard nomenclature across #85–90 needs locale review.
+- No locale Draft, formula, numeric constraint, runtime file or activation state was changed during this review pass.
+- Required next action: six native-language reviewers plus a statistics-domain reviewer resolve the ledger findings; then rerun the 1,560-check integrity gate and 253-test browser suite after any Draft edits.
+- All 60 L4 records remain `draft`; PR #73 remains Open/Draft/unmerged. Release remains **HOLD**; no locale approval, activation, publication or deployment.
