@@ -15,7 +15,7 @@
     "expectedRecords": 60,
     "completedRecords": 60,
     "remainingRecords": 0,
-    "scope": "partial draft; continue #88-90 before acceptance",
+    "scope": "All 60 L4 locale drafts complete; combined source-integrity gate and automated browser/accessibility regression passed; native-language/domain review pending; no locale activation or publication.",
     "totalRecords": 60,
     "percentage": 100,
     "completedTools": 10,
