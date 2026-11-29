@@ -13,12 +13,12 @@
   ],
   "completion": {
     "expectedRecords": 60,
-    "completedRecords": 48,
-    "remainingRecords": 12,
+    "completedRecords": 54,
+    "remainingRecords": 6,
     "scope": "partial draft; continue #88-90 before acceptance",
     "totalRecords": 60,
-    "percentage": 80,
-    "completedTools": 8,
+    "percentage": 90,
+    "completedTools": 9,
     "totalTools": 10
   },
   "records": [
@@ -13908,6 +13908,2082 @@
         "guideSectionKeys": [
           "correlation-guide-section-1",
           "correlation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-regression",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "रैखिक प्रतिगमन कैलकुलेटर",
+          "description": "पाँच युग्मित प्रेक्षणों पर न्यूनतम वर्गों की रेखा फिट करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "सांख्यिकी और प्रायिकता"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "सभी युग्मित मान सीमित होने चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "सर्वोत्तम फिट रेखा",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "ढाल"
+            },
+            {
+              "key": "metric-2",
+              "label": "अवरोध"
+            },
+            {
+              "key": "metric-3",
+              "label": "R²"
+            },
+            {
+              "key": "metric-4",
+              "label": "प्रेक्षण"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "ढाल"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "अवरोध"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "R²"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "प्रेक्षण"
+            }
+          ],
+          "chart": {
+            "title": "युग्मित प्रेक्षण",
+            "series": [
+              {
+                "key": "series",
+                "label": "गणना किए गए मान"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+          "steps": [
+            "कम-से-कम दो मेल खाते सीमित प्रेक्षण आवश्यक हैं।",
+            "X और Y के माध्य तथा केंद्रित मान निकालें।",
+            "यदि सभी X मान समान हैं, तो फिट अस्वीकार करें।",
+            "न्यूनतम वर्ग विधि से ढाल और अवरोध निकालें, फिर अवशेष और कुल परिवर्तन से R² की गणना करें।"
+          ],
+          "assumptions": [
+            "मॉडल अवरोध सहित सरल रैखिक प्रतिगमन है।",
+            "प्रत्येक X प्रेक्षण उसी क्रम के Y प्रेक्षण से युग्मित है।",
+            "R² दर्ज किए गए डेटा पर फिट को दर्शाता है और कारणता स्थापित नहीं करता।"
+          ],
+          "notes": [
+            "चार्ट पूर्वावलोकन प्रेक्षित युग्मों और फिट की गई रेखा को दिखाता है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "सभी मान सीमित होने चाहिए और X में शून्य से अधिक परिवर्तन होना चाहिए।",
+            "कम-से-कम दो मेल खाते युग्म आवश्यक हैं; यह टूल पाँच युग्म लेता है।",
+            "फिट किया गया संबंध वर्णनात्मक है और कारणता सिद्ध नहीं करता।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "सभी युग्मित मान सीमित होने चाहिए।",
+            "recoveryHint": "सीमित X और Y मान दर्ज करें।"
+          },
+          {
+            "key": "no-variation",
+            "message": "डेटा में पर्याप्त परिवर्तन नहीं है।",
+            "recoveryHint": "मान बदलें ताकि आवश्यक चर में परिवर्तन हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-regression-1",
+            "question": "R-squared क्या दर्शाता है?",
+            "answer": "यह इस डेटा सेट में फिट की गई रेखा द्वारा समझाए गए Y के प्रेक्षित परिवर्तन का अनुपात है।"
+          },
+          {
+            "key": "faq-linear-regression-2",
+            "question": "क्या सभी X मान समान हो सकते हैं?",
+            "answer": "नहीं। X में परिवर्तन न होने पर ढाल की गणना नहीं की जा सकती।"
+          }
+        ],
+        "guide": {
+          "title": "रैखिक प्रतिगमन कैलकुलेटर मार्गदर्शिका",
+          "introduction": "पाँच युग्मित प्रेक्षणों पर न्यूनतम वर्गों की रेखा फिट करें।",
+          "steps": [
+            {
+              "key": "linear-regression-guide-step-1",
+              "title": "चरण 1",
+              "body": "कम-से-कम दो मेल खाते सीमित प्रेक्षण आवश्यक हैं।"
+            },
+            {
+              "key": "linear-regression-guide-step-2",
+              "title": "चरण 2",
+              "body": "X और Y के माध्य तथा केंद्रित मान निकालें।"
+            },
+            {
+              "key": "linear-regression-guide-step-3",
+              "title": "चरण 3",
+              "body": "यदि सभी X मान समान हैं, तो फिट अस्वीकार करें।"
+            },
+            {
+              "key": "linear-regression-guide-step-4",
+              "title": "चरण 4",
+              "body": "न्यूनतम वर्ग विधि से ढाल और अवरोध निकालें, फिर अवशेष और कुल परिवर्तन से R² की गणना करें।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-regression-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄"
+            },
+            {
+              "key": "linear-regression-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "पाँच मेल खाते X/Y युग्म आवश्यक हैं; सभी मान सीमित होने चाहिए; X में शून्य से अधिक परिवर्तन होना चाहिए; ढाल, अवरोध और R² सीमित होने चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "रैखिक प्रतिगमन कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "पाँच युग्मित प्रेक्षणों पर न्यूनतम वर्गों की रेखा फिट करें।",
+          "h1": "रैखिक प्रतिगमन कैलकुलेटर",
+          "introduction": "पाँच युग्मित प्रेक्षणों पर न्यूनतम वर्गों की रेखा फिट करें।",
+          "faq": [
+            {
+              "key": "faq-linear-regression-1",
+              "question": "R-squared क्या दर्शाता है?",
+              "answer": "यह इस डेटा सेट में फिट की गई रेखा द्वारा समझाए गए Y के प्रेक्षित परिवर्तन का अनुपात है।"
+            },
+            {
+              "key": "faq-linear-regression-2",
+              "question": "क्या सभी X मान समान हो सकते हैं?",
+              "answer": "नहीं। X में परिवर्तन न होने पर ढाल की गणना नहीं की जा सकती।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "रैखिक प्रतिगमन कैलकुलेटर",
+          "formLabel": "रैखिक प्रतिगमन कैलकुलेटर",
+          "resultAnnouncement": "रैखिक प्रतिगमन कैलकुलेटर",
+          "chartLabel": "रैखिक प्रतिगमन कैलकुलेटर",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; X must have non-zero variation; slope, intercept and R² must be finite."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-linear-regression-1",
+          "faq-linear-regression-2"
+        ],
+        "guideStepKeys": [
+          "linear-regression-guide-step-1",
+          "linear-regression-guide-step-2",
+          "linear-regression-guide-step-3",
+          "linear-regression-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-regression-guide-section-1",
+          "linear-regression-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-regression",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة الانحدار الخطي",
+          "description": "قم بملاءمة خط المربعات الصغرى لخمس ملاحظات مزدوجة.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الإحصاء والاحتمالات"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "يجب أن تكون جميع القيم المزدوجة منتهية."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "إعادة الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "خط أفضل ملاءمة",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "الميل"
+            },
+            {
+              "key": "metric-2",
+              "label": "الجزء المقطوع"
+            },
+            {
+              "key": "metric-3",
+              "label": "R²"
+            },
+            {
+              "key": "metric-4",
+              "label": "الملاحظات"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "الميل"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الجزء المقطوع"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "R²"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "الملاحظات"
+            }
+          ],
+          "chart": {
+            "title": "الملاحظات المزدوجة",
+            "series": [
+              {
+                "key": "series",
+                "label": "القيم المحسوبة"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "صيغة الحساب",
+          "formulaDescription": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+          "steps": [
+            "يلزم وجود ملاحظتين متطابقتين على الأقل بقيم منتهية.",
+            "احسب متوسطي X وY والقيم المتمركزة حول المتوسط.",
+            "ارفض الملاءمة إذا كانت جميع قيم X متساوية.",
+            "احسب الميل والجزء المقطوع بطريقة المربعات الصغرى، ثم احسب R² من البواقي والتباين الكلي."
+          ],
+          "assumptions": [
+            "النموذج هو انحدار خطي بسيط مع جزء مقطوع.",
+            "ترتبط كل ملاحظة X بملاحظة Y في الموضع نفسه.",
+            "يصف R² جودة الملاءمة للبيانات المدخلة ولا يثبت السببية."
+          ],
+          "notes": [
+            "تعرض معاينة الرسم الملاحظات المرصودة والخط الملائم."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض معلوماتية ولا تغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن تكون جميع القيم منتهية وأن يكون لـ X تباين غير صفري.",
+            "يلزم وجود زوجين متطابقين على الأقل؛ وتجمع هذه الأداة خمسة أزواج.",
+            "العلاقة الملائمة وصفية ولا تثبت السببية."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون جميع القيم المزدوجة منتهية.",
+            "recoveryHint": "أدخل قيم X وY منتهية."
+          },
+          {
+            "key": "no-variation",
+            "message": "لا تتضمن البيانات تباينًا كافيًا.",
+            "recoveryHint": "غيّر القيم بحيث يتغير المتغير المطلوب."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-regression-1",
+            "question": "ماذا يوضح R-squared؟",
+            "answer": "يمثل نسبة التباين الملحوظ في Y التي يفسرها الخط الملائم لهذه البيانات."
+          },
+          {
+            "key": "faq-linear-regression-2",
+            "question": "هل يمكن أن تكون جميع قيم X متساوية؟",
+            "answer": "لا. لا يمكن حساب الميل عندما لا يوجد تباين في X."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة الانحدار الخطي",
+          "introduction": "قم بملاءمة خط المربعات الصغرى لخمس ملاحظات مزدوجة.",
+          "steps": [
+            {
+              "key": "linear-regression-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "يلزم وجود ملاحظتين متطابقتين على الأقل بقيم منتهية."
+            },
+            {
+              "key": "linear-regression-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "احسب متوسطي X وY والقيم المتمركزة حول المتوسط."
+            },
+            {
+              "key": "linear-regression-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "ارفض الملاءمة إذا كانت جميع قيم X متساوية."
+            },
+            {
+              "key": "linear-regression-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "احسب الميل والجزء المقطوع بطريقة المربعات الصغرى، ثم احسب R² من البواقي والتباين الكلي."
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-regression-guide-section-1",
+              "heading": "صيغة الحساب",
+              "body": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄"
+            },
+            {
+              "key": "linear-regression-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يلزم وجود خمسة أزواج X/Y متطابقة؛ يجب أن تكون جميع القيم منتهية؛ يجب أن يكون لـ X تباين غير صفري؛ ويجب أن يكون الميل والجزء المقطوع وR² منتهية."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة الانحدار الخطي | FinPulse Hub",
+          "metaDescription": "قم بملاءمة خط المربعات الصغرى لخمس ملاحظات مزدوجة.",
+          "h1": "حاسبة الانحدار الخطي",
+          "introduction": "قم بملاءمة خط المربعات الصغرى لخمس ملاحظات مزدوجة.",
+          "faq": [
+            {
+              "key": "faq-linear-regression-1",
+              "question": "ماذا يوضح R-squared؟",
+              "answer": "يمثل نسبة التباين الملحوظ في Y التي يفسرها الخط الملائم لهذه البيانات."
+            },
+            {
+              "key": "faq-linear-regression-2",
+              "question": "هل يمكن أن تكون جميع قيم X متساوية؟",
+              "answer": "لا. لا يمكن حساب الميل عندما لا يوجد تباين في X."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة الانحدار الخطي",
+          "formLabel": "حاسبة الانحدار الخطي",
+          "resultAnnouncement": "حاسبة الانحدار الخطي",
+          "chartLabel": "حاسبة الانحدار الخطي",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; X must have non-zero variation; slope, intercept and R² must be finite."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-linear-regression-1",
+          "faq-linear-regression-2"
+        ],
+        "guideStepKeys": [
+          "linear-regression-guide-step-1",
+          "linear-regression-guide-step-2",
+          "linear-regression-guide-step-3",
+          "linear-regression-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-regression-guide-section-1",
+          "linear-regression-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-regression",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "خطی رجعت کیلکولیٹر",
+          "description": "پانچ جوڑی دار مشاہدات پر کم ترین مربعات کی خط فٹ کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "شماریات اور احتمال"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ",
+          "copy": "کاپی",
+          "download": "ڈاؤن لوڈ",
+          "print": "پرنٹ"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "بہترین فٹ لائن",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "ڈھلوان"
+            },
+            {
+              "key": "metric-2",
+              "label": "انٹرسیپٹ"
+            },
+            {
+              "key": "metric-3",
+              "label": "R²"
+            },
+            {
+              "key": "metric-4",
+              "label": "مشاہدات"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "ڈھلوان"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "انٹرسیپٹ"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "R²"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "مشاہدات"
+            }
+          ],
+          "chart": {
+            "title": "جوڑی دار مشاہدات",
+            "series": [
+              {
+                "key": "series",
+                "label": "حساب شدہ قدریں"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "حساب کا فارمولا",
+          "formulaDescription": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+          "steps": [
+            "کم از کم دو مماثل محدود مشاہدات درکار ہیں۔",
+            "X اور Y کے اوسط اور مرکز شدہ قدریں نکالیں۔",
+            "اگر تمام X قدریں برابر ہوں تو فٹ مسترد کریں۔",
+            "کم ترین مربعات کے طریقے سے ڈھلوان اور انٹرسیپٹ نکالیں، پھر باقیات اور کل تغیر سے R² حساب کریں۔"
+          ],
+          "assumptions": [
+            "ماڈل انٹرسیپٹ کے ساتھ سادہ خطی رجعت ہے۔",
+            "ہر X مشاہدہ اسی ترتیب کے Y مشاہدے کے ساتھ جوڑا جاتا ہے۔",
+            "R² درج کردہ ڈیٹا کے لیے فٹ کو بیان کرتا ہے، سببیت ثابت نہیں کرتا۔"
+          ],
+          "notes": [
+            "چارٹ کا پیش منظر مشاہدہ شدہ جوڑوں اور فٹ لائن کو دکھاتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلوماتی مقاصد کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "تمام قدریں محدود ہوں اور X میں غیر صفر تغیر ہو۔",
+            "کم از کم دو مماثل جوڑے درکار ہیں؛ یہ ٹول پانچ جوڑے لیتا ہے۔",
+            "فٹ کیا گیا تعلق وضاحتی ہے اور سببیت ثابت نہیں کرتا۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "تمام جوڑی دار قدریں محدود ہونی چاہئیں۔",
+            "recoveryHint": "محدود X اور Y قدریں درج کریں۔"
+          },
+          {
+            "key": "no-variation",
+            "message": "ڈیٹا میں کافی تغیر موجود نہیں۔",
+            "recoveryHint": "قدریں تبدیل کریں تاکہ مطلوبہ متغیر میں تغیر ہو۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-regression-1",
+            "question": "R-squared کیا ظاہر کرتا ہے؟",
+            "answer": "یہ اس ڈیٹا سیٹ میں فٹ کی گئی لکیر کے ذریعے واضح ہونے والے Y کے مشاہدہ شدہ تغیر کا تناسب ہے۔"
+          },
+          {
+            "key": "faq-linear-regression-2",
+            "question": "کیا تمام X قدریں برابر ہو سکتی ہیں؟",
+            "answer": "نہیں۔ X میں تغیر نہ ہو تو ڈھلوان حساب نہیں کی جا سکتی۔"
+          }
+        ],
+        "guide": {
+          "title": "خطی رجعت کیلکولیٹر رہنما",
+          "introduction": "پانچ جوڑی دار مشاہدات پر کم ترین مربعات کی خط فٹ کریں۔",
+          "steps": [
+            {
+              "key": "linear-regression-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "کم از کم دو مماثل محدود مشاہدات درکار ہیں۔"
+            },
+            {
+              "key": "linear-regression-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "X اور Y کے اوسط اور مرکز شدہ قدریں نکالیں۔"
+            },
+            {
+              "key": "linear-regression-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "اگر تمام X قدریں برابر ہوں تو فٹ مسترد کریں۔"
+            },
+            {
+              "key": "linear-regression-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "کم ترین مربعات کے طریقے سے ڈھلوان اور انٹرسیپٹ نکالیں، پھر باقیات اور کل تغیر سے R² حساب کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-regression-guide-section-1",
+              "heading": "حساب کا فارمولا",
+              "body": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄"
+            },
+            {
+              "key": "linear-regression-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "پانچ مماثل X/Y جوڑے درکار ہیں؛ تمام قدریں محدود ہوں؛ X میں غیر صفر تغیر ہو؛ ڈھلوان، انٹرسیپٹ اور R² محدود ہوں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "خطی رجعت کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "پانچ جوڑی دار مشاہدات پر کم ترین مربعات کی خط فٹ کریں۔",
+          "h1": "خطی رجعت کیلکولیٹر",
+          "introduction": "پانچ جوڑی دار مشاہدات پر کم ترین مربعات کی خط فٹ کریں۔",
+          "faq": [
+            {
+              "key": "faq-linear-regression-1",
+              "question": "R-squared کیا ظاہر کرتا ہے؟",
+              "answer": "یہ اس ڈیٹا سیٹ میں فٹ کی گئی لکیر کے ذریعے واضح ہونے والے Y کے مشاہدہ شدہ تغیر کا تناسب ہے۔"
+            },
+            {
+              "key": "faq-linear-regression-2",
+              "question": "کیا تمام X قدریں برابر ہو سکتی ہیں؟",
+              "answer": "نہیں۔ X میں تغیر نہ ہو تو ڈھلوان حساب نہیں کی جا سکتی۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "خطی رجعت کیلکولیٹر",
+          "formLabel": "خطی رجعت کیلکولیٹر",
+          "resultAnnouncement": "خطی رجعت کیلکولیٹر",
+          "chartLabel": "خطی رجعت کیلکولیٹر",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; X must have non-zero variation; slope, intercept and R² must be finite."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-linear-regression-1",
+          "faq-linear-regression-2"
+        ],
+        "guideStepKeys": [
+          "linear-regression-guide-step-1",
+          "linear-regression-guide-step-2",
+          "linear-regression-guide-step-3",
+          "linear-regression-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-regression-guide-section-1",
+          "linear-regression-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-regression",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "线性回归计算器",
+          "description": "根据五组配对观测值拟合最小二乘直线。",
+          "category": "数学与统计",
+          "subcategory": "统计与概率"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "所有配对值都必须是有限数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "最佳拟合直线",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "斜率"
+            },
+            {
+              "key": "metric-2",
+              "label": "截距"
+            },
+            {
+              "key": "metric-3",
+              "label": "R²"
+            },
+            {
+              "key": "metric-4",
+              "label": "观测值"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "斜率"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "截距"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "R²"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "观测值"
+            }
+          ],
+          "chart": {
+            "title": "配对观测值",
+            "series": [
+              {
+                "key": "series",
+                "label": "计算值"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "计算公式",
+          "formulaDescription": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+          "steps": [
+            "至少需要两组匹配且有限的观测值。",
+            "计算 X 和 Y 的均值及中心化数值。",
+            "如果所有 X 值都相同，则拒绝拟合。",
+            "使用最小二乘法计算斜率和截距，再根据残差与总变异计算 R²。"
+          ],
+          "assumptions": [
+            "模型为带截距的简单线性回归。",
+            "每个 X 观测值都与相同位置的 Y 观测值配对。",
+            "R² 描述拟合对输入数据的解释程度，并不能证明因果关系。"
+          ],
+          "notes": [
+            "图表预览显示观测数据点和拟合直线。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "所有数值必须有限，且 X 必须具有非零变化。",
+            "至少需要两组匹配数据；此工具收集五组数据。",
+            "拟合关系仅用于描述，不能证明因果关系。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "所有配对值都必须是有限数值。",
+            "recoveryHint": "请输入有限的 X 和 Y 数值。"
+          },
+          {
+            "key": "no-variation",
+            "message": "数据的变化程度不足。",
+            "recoveryHint": "请更改数值，使所需变量具有变化。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-regression-1",
+            "question": "R-squared 表示什么？",
+            "answer": "它表示在该数据集中，拟合直线所解释的 Y 观测变异比例。"
+          },
+          {
+            "key": "faq-linear-regression-2",
+            "question": "所有 X 值都可以相同吗？",
+            "answer": "不可以。X 没有变化时无法计算斜率。"
+          }
+        ],
+        "guide": {
+          "title": "线性回归计算器指南",
+          "introduction": "根据五组配对观测值拟合最小二乘直线。",
+          "steps": [
+            {
+              "key": "linear-regression-guide-step-1",
+              "title": "步骤 1",
+              "body": "至少需要两组匹配且有限的观测值。"
+            },
+            {
+              "key": "linear-regression-guide-step-2",
+              "title": "步骤 2",
+              "body": "计算 X 和 Y 的均值及中心化数值。"
+            },
+            {
+              "key": "linear-regression-guide-step-3",
+              "title": "步骤 3",
+              "body": "如果所有 X 值都相同，则拒绝拟合。"
+            },
+            {
+              "key": "linear-regression-guide-step-4",
+              "title": "步骤 4",
+              "body": "使用最小二乘法计算斜率和截距，再根据残差与总变异计算 R²。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-regression-guide-section-1",
+              "heading": "计算公式",
+              "body": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄"
+            },
+            {
+              "key": "linear-regression-guide-section-2",
+              "heading": "约束与限制",
+              "body": "需要五组匹配的 X/Y 数据；所有数值必须有限；X 必须具有非零变化；斜率、截距和 R² 必须为有限值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "线性回归计算器 | FinPulse Hub",
+          "metaDescription": "根据五组配对观测值拟合最小二乘直线。",
+          "h1": "线性回归计算器",
+          "introduction": "根据五组配对观测值拟合最小二乘直线。",
+          "faq": [
+            {
+              "key": "faq-linear-regression-1",
+              "question": "R-squared 表示什么？",
+              "answer": "它表示在该数据集中，拟合直线所解释的 Y 观测变异比例。"
+            },
+            {
+              "key": "faq-linear-regression-2",
+              "question": "所有 X 值都可以相同吗？",
+              "answer": "不可以。X 没有变化时无法计算斜率。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "线性回归计算器",
+          "formLabel": "线性回归计算器",
+          "resultAnnouncement": "线性回归计算器",
+          "chartLabel": "线性回归计算器",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; X must have non-zero variation; slope, intercept and R² must be finite."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-linear-regression-1",
+          "faq-linear-regression-2"
+        ],
+        "guideStepKeys": [
+          "linear-regression-guide-step-1",
+          "linear-regression-guide-step-2",
+          "linear-regression-guide-step-3",
+          "linear-regression-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-regression-guide-section-1",
+          "linear-regression-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-regression",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "線形回帰計算機",
+          "description": "5組の対応する観測値に最小二乗直線を当てはめます。",
+          "category": "数学・統計",
+          "subcategory": "統計・確率"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "対応するすべての値は有限である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "最適な近似直線",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "傾き"
+            },
+            {
+              "key": "metric-2",
+              "label": "切片"
+            },
+            {
+              "key": "metric-3",
+              "label": "R²"
+            },
+            {
+              "key": "metric-4",
+              "label": "観測値"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "傾き"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "切片"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "R²"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "観測値"
+            }
+          ],
+          "chart": {
+            "title": "対応する観測値",
+            "series": [
+              {
+                "key": "series",
+                "label": "計算値"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "計算式",
+          "formulaDescription": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+          "steps": [
+            "少なくとも2組の対応する有限な観測値が必要です。",
+            "XとYの平均および平均との差を計算します。",
+            "すべてのX値が等しい場合は、回帰を行いません。",
+            "最小二乗法で傾きと切片を求め、残差と全変動からR²を計算します。"
+          ],
+          "assumptions": [
+            "モデルは切片を含む単回帰です。",
+            "各X観測値は同じ位置のY観測値と対応しています。",
+            "R²は入力データへの適合度を示すもので、因果関係を立証しません。"
+          ],
+          "notes": [
+            "グラフのプレビューには観測された点と回帰直線が表示されます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供のみを目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "すべての値は有限で、Xにはゼロでない変動が必要です。",
+            "少なくとも2組の対応データが必要です。このツールでは5組を入力します。",
+            "回帰関係は記述的なもので、因果関係を証明しません。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "対応するすべての値は有限である必要があります。",
+            "recoveryHint": "有限なX値とY値を入力してください。"
+          },
+          {
+            "key": "no-variation",
+            "message": "データに十分な変動がありません。",
+            "recoveryHint": "必要な変数に変動が生じるよう値を変更してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-regression-1",
+            "question": "R-squaredは何を示しますか？",
+            "answer": "このデータセットで、当てはめた直線が説明するYの観測変動の割合です。"
+          },
+          {
+            "key": "faq-linear-regression-2",
+            "question": "すべてのX値が同じでもよいですか？",
+            "answer": "いいえ。Xに変動がない場合、傾きは計算できません。"
+          }
+        ],
+        "guide": {
+          "title": "線形回帰計算機ガイド",
+          "introduction": "5組の対応する観測値に最小二乗直線を当てはめます。",
+          "steps": [
+            {
+              "key": "linear-regression-guide-step-1",
+              "title": "ステップ 1",
+              "body": "少なくとも2組の対応する有限な観測値が必要です。"
+            },
+            {
+              "key": "linear-regression-guide-step-2",
+              "title": "ステップ 2",
+              "body": "XとYの平均および平均との差を計算します。"
+            },
+            {
+              "key": "linear-regression-guide-step-3",
+              "title": "ステップ 3",
+              "body": "すべてのX値が等しい場合は、回帰を行いません。"
+            },
+            {
+              "key": "linear-regression-guide-step-4",
+              "title": "ステップ 4",
+              "body": "最小二乗法で傾きと切片を求め、残差と全変動からR²を計算します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-regression-guide-section-1",
+              "heading": "計算式",
+              "body": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄"
+            },
+            {
+              "key": "linear-regression-guide-section-2",
+              "heading": "制約と制限",
+              "body": "5組の対応するX/Y値が必要です。すべて有限で、Xにはゼロでない変動が必要です。傾き、切片、R²も有限である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "線形回帰計算機 | FinPulse Hub",
+          "metaDescription": "5組の対応する観測値に最小二乗直線を当てはめます。",
+          "h1": "線形回帰計算機",
+          "introduction": "5組の対応する観測値に最小二乗直線を当てはめます。",
+          "faq": [
+            {
+              "key": "faq-linear-regression-1",
+              "question": "R-squaredは何を示しますか？",
+              "answer": "このデータセットで、当てはめた直線が説明するYの観測変動の割合です。"
+            },
+            {
+              "key": "faq-linear-regression-2",
+              "question": "すべてのX値が同じでもよいですか？",
+              "answer": "いいえ。Xに変動がない場合、傾きは計算できません。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "線形回帰計算機",
+          "formLabel": "線形回帰計算機",
+          "resultAnnouncement": "線形回帰計算機",
+          "chartLabel": "線形回帰計算機",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; X must have non-zero variation; slope, intercept and R² must be finite."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-linear-regression-1",
+          "faq-linear-regression-2"
+        ],
+        "guideStepKeys": [
+          "linear-regression-guide-step-1",
+          "linear-regression-guide-step-2",
+          "linear-regression-guide-step-3",
+          "linear-regression-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-regression-guide-section-1",
+          "linear-regression-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "linear-regression",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор линейной регрессии",
+          "description": "Постройте линию наименьших квадратов по пяти парам наблюдений.",
+          "category": "Математика и статистика",
+          "subcategory": "Статистика и вероятность"
+        },
+        "inputs": [
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1",
+            "placeholder": "X1",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2",
+            "placeholder": "X2",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3",
+            "placeholder": "X3",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4",
+            "placeholder": "X4",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5",
+            "placeholder": "X5",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "y1",
+            "label": "Y1",
+            "helpText": "Y1",
+            "placeholder": "Y1",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "y2",
+            "label": "Y2",
+            "helpText": "Y2",
+            "placeholder": "Y2",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "y3",
+            "label": "Y3",
+            "helpText": "Y3",
+            "placeholder": "Y3",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "y4",
+            "label": "Y4",
+            "helpText": "Y4",
+            "placeholder": "Y4",
+            "validationMessage": "Все парные значения должны быть конечными."
+          },
+          {
+            "key": "y5",
+            "label": "Y5",
+            "helpText": "Y5",
+            "placeholder": "Y5",
+            "validationMessage": "Все парные значения должны быть конечными."
+          }
+        ],
+        "actions": {
+          "calculate": "Рассчитать",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "РЕЗУЛЬТАТ",
+          "summary": "Линия наилучшего соответствия",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Наклон"
+            },
+            {
+              "key": "metric-2",
+              "label": "Свободный член"
+            },
+            {
+              "key": "metric-3",
+              "label": "R²"
+            },
+            {
+              "key": "metric-4",
+              "label": "Наблюдения"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Наклон"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Свободный член"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "R²"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Наблюдения"
+            }
+          ],
+          "chart": {
+            "title": "Парные наблюдения",
+            "series": [
+              {
+                "key": "series",
+                "label": "Расчётные значения"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула расчёта",
+          "formulaDescription": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+          "steps": [
+            "Требуются как минимум две согласованные пары конечных наблюдений.",
+            "Вычислите средние X и Y и центрированные значения.",
+            "Отклоните модель, если все значения X одинаковы.",
+            "Вычислите наклон и свободный член методом наименьших квадратов, затем найдите R² по остаткам и общей вариации."
+          ],
+          "assumptions": [
+            "Используется простая линейная регрессия со свободным членом.",
+            "Каждому наблюдению X соответствует наблюдение Y с тем же индексом.",
+            "R² описывает качество подгонки к введённым данным и не устанавливает причинность."
+          ],
+          "notes": [
+            "Предварительный график показывает наблюдаемые пары и подобранную прямую."
+          ],
+          "disclaimers": [
+            "Калькулятор предназначен только для информации и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Все значения должны быть конечными, а X должен иметь ненулевую вариацию.",
+            "Требуются как минимум две согласованные пары; инструмент принимает пять пар.",
+            "Подобранная зависимость носит описательный характер и не доказывает причинность."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Все парные значения должны быть конечными.",
+            "recoveryHint": "Введите конечные значения X и Y."
+          },
+          {
+            "key": "no-variation",
+            "message": "В данных недостаточно вариации.",
+            "recoveryHint": "Измените значения так, чтобы необходимые переменные менялись."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-linear-regression-1",
+            "question": "Что показывает R-квадрат?",
+            "answer": "Это доля наблюдаемой вариации Y, объясняемая подобранной прямой для данного набора данных."
+          },
+          {
+            "key": "faq-linear-regression-2",
+            "question": "Могут ли все значения X быть одинаковыми?",
+            "answer": "Нет. Если X не изменяется, наклон вычислить нельзя."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору линейной регрессии",
+          "introduction": "Постройте линию наименьших квадратов по пяти парам наблюдений.",
+          "steps": [
+            {
+              "key": "linear-regression-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Требуются как минимум две согласованные пары конечных наблюдений."
+            },
+            {
+              "key": "linear-regression-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Вычислите средние X и Y и центрированные значения."
+            },
+            {
+              "key": "linear-regression-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Отклоните модель, если все значения X одинаковы."
+            },
+            {
+              "key": "linear-regression-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Вычислите наклон и свободный член методом наименьших квадратов, затем найдите R² по остаткам и общей вариации."
+            }
+          ],
+          "sections": [
+            {
+              "key": "linear-regression-guide-section-1",
+              "heading": "Формула расчёта",
+              "body": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄"
+            },
+            {
+              "key": "linear-regression-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "Требуются пять согласованных пар X/Y; все значения должны быть конечными; X должен иметь ненулевую вариацию; наклон, свободный член и R² должны быть конечными."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор линейной регрессии | FinPulse Hub",
+          "metaDescription": "Постройте линию наименьших квадратов по пяти парам наблюдений.",
+          "h1": "Калькулятор линейной регрессии",
+          "introduction": "Постройте линию наименьших квадратов по пяти парам наблюдений.",
+          "faq": [
+            {
+              "key": "faq-linear-regression-1",
+              "question": "Что показывает R-квадрат?",
+              "answer": "Это доля наблюдаемой вариации Y, объясняемая подобранной прямой для данного набора данных."
+            },
+            {
+              "key": "faq-linear-regression-2",
+              "question": "Могут ли все значения X быть одинаковыми?",
+              "answer": "Нет. Если X не изменяется, наклон вычислить нельзя."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор линейной регрессии",
+          "formLabel": "Калькулятор линейной регрессии",
+          "resultAnnouncement": "Калькулятор линейной регрессии",
+          "chartLabel": "Калькулятор линейной регрессии",
+          "controlLabels": [
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            },
+            {
+              "key": "y1",
+              "label": "Y1"
+            },
+            {
+              "key": "y2",
+              "label": "Y2"
+            },
+            {
+              "key": "y3",
+              "label": "Y3"
+            },
+            {
+              "key": "y4",
+              "label": "Y4"
+            },
+            {
+              "key": "y5",
+              "label": "Y5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "ŷ = b₀ + b₁x; b₁ = Σ[(x−x̄)(y−ȳ)]/Σ(x−x̄)²; b₀ = ȳ−b₁x̄",
+        "numericConstraints": {
+          "rule": "Five matched X/Y pairs are required; all values must be finite; X must have non-zero variation; slope, intercept and R² must be finite."
+        },
+        "stableInputKeys": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "no-variation"
+        ],
+        "faqKeys": [
+          "faq-linear-regression-1",
+          "faq-linear-regression-2"
+        ],
+        "guideStepKeys": [
+          "linear-regression-guide-step-1",
+          "linear-regression-guide-step-2",
+          "linear-regression-guide-step-3",
+          "linear-regression-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "linear-regression-guide-section-1",
+          "linear-regression-guide-section-2"
         ]
       },
       "translationCoverage": "full-field-draft-native-review-required"
