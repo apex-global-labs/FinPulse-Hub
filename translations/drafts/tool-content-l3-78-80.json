@@ -19,7 +19,216 @@
       "fields": {
         "metadata": {
           "title": "मैट्रिक्स व्युत्क्रम कैलकुलेटर",
-          "description": "एक गैर-एकवचन 2×2 मैट्रिक्स का व्युत्क्रम ज्ञात करें।"
+          "description": "एक गैर-एकवचन 2×2 मैट्रिक्स का व्युत्क्रम ज्ञात करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "बीजगणित और रैखिक बीजगणित"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "मैट्रिक्स प्रविष्टि A11",
+            "placeholder": "A11",
+            "validationMessage": "A11 सीमित और मान्य संख्या होनी चाहिए。"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "मैट्रिक्स प्रविष्टि A12",
+            "placeholder": "A12",
+            "validationMessage": "A12 सीमित और मान्य संख्या होनी चाहिए。"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "मैट्रिक्स प्रविष्टि A21",
+            "placeholder": "A21",
+            "validationMessage": "A21 सीमित और मान्य संख्या होनी चाहिए。"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "मैट्रिक्स प्रविष्टि A22",
+            "placeholder": "A22",
+            "validationMessage": "A22 सीमित और मान्य संख्या होनी चाहिए。"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "फिर से गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "व्युत्क्रम मैट्रिक्स",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "निर्धारक"
+            },
+            {
+              "key": "metric-2",
+              "label": "पंक्ति 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "पंक्ति 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "निर्धारक"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "पंक्ति 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "पंक्ति 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "पहले ad − bc निर्धारक की गणना करें।",
+            "यदि निर्धारक शून्य है, तो मैट्रिक्स एकवचन है और उसका व्युत्क्रम नहीं होता।",
+            "विकर्ण प्रविष्टियों को बदलें और अन्य प्रविष्टियों के चिह्न बदलें।",
+            "एडजुगेट की प्रत्येक प्रविष्टि को निर्धारक से विभाजित करें और सीमित परिणामों की पुष्टि करें।"
+          ],
+          "assumptions": [
+            "इनपुट एक वास्तविक 2×2 मैट्रिक्स है।",
+            "व्युत्क्रम तभी मौजूद होता है जब निर्धारक शून्य न हो।"
+          ],
+          "notes": [
+            "गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर जानकारी के लिए है, पेशेवर सलाह का विकल्प नहीं।"
+          ],
+          "limitations": [
+            "केवल 2×2 मैट्रिक्स समर्थित हैं।",
+            "एकवचन मैट्रिक्स का व्युत्क्रम नहीं होता।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} सीमित होना चाहिए।",
+            "recoveryHint": "हर प्रविष्टि के लिए सीमित वास्तविक संख्या दर्ज करें।"
+          },
+          {
+            "key": "singular-matrix",
+            "message": "मैट्रिक्स एकवचन है और उसका व्युत्क्रम नहीं है।",
+            "recoveryHint": "निर्धारक को शून्येतर करने के लिए कोई प्रविष्टि बदलें।"
+          },
+          {
+            "key": "range",
+            "message": "व्युत्क्रम की प्रविष्टि संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसी संख्याएँ दें जिनसे व्युत्क्रम की सभी प्रविष्टियाँ सीमित हों।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "व्युत्क्रम कब मौजूद नहीं होता?",
+            "answer": "जब निर्धारक शून्य होता है; मैट्रिक्स एकवचन होता है।"
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "सूत्र क्या है?",
+            "answer": "[[d,−b],[−c,a]] को ad−bc से विभाजित करें।"
+          }
+        ],
+        "guide": {
+          "title": "मैट्रिक्स व्युत्क्रम कैलकुलेटर मार्गदर्शिका",
+          "introduction": "वास्तविक 2×2 मैट्रिक्स का व्युत्क्रम निकालें।",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "चरण 1",
+              "body": "निर्धारक ad − bc की गणना करें।"
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "चरण 2",
+              "body": "शून्य निर्धारक होने पर मैट्रिक्स एकवचन होता है और उसका व्युत्क्रम नहीं होता।"
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "चरण 3",
+              "body": "विकर्ण प्रविष्टियाँ बदलें और अन्य प्रविष्टियों के चिह्न बदलें।"
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "चरण 4",
+              "body": "एडजुगेट की प्रत्येक प्रविष्टि को निर्धारक से विभाजित करें और सीमित परिणाम जाँचें।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "व्युत्क्रम का सूत्र",
+              "body": "निर्धारक शून्येतर और सभी व्युत्क्रम प्रविष्टियाँ सीमित होनी चाहिए।"
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध"
+            }
+          ]
+        },
+        "seo": {
+          "title": "मैट्रिक्स व्युत्क्रम कैलकुलेटर ",
+          "metaDescription": " FinPulse Hub",
+          "h1": "गैर-एकवचन 2×2 मैट्रिक्स का व्युत्क्रम निकालें।",
+          "introduction": "मैट्रिक्स व्युत्क्रम कैलकुलेटर",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "व्युत्क्रम कब मौजूद नहीं होता?",
+              "answer": "जब निर्धारक शून्य होता है; मैट्रिक्स एकवचन होता है।"
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "सूत्र क्या है?",
+              "answer": "[[d,−b],[−c,a]] को ad−bc से विभाजित करें।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "मैट्रिक्स व्युत्क्रम कैलकुलेटर",
+          "formLabel": "मैट्रिक्स व्युत्क्रम कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "मैट्रिक्स व्युत्क्रम की गणना का परिणाम",
+          "chartLabel": "व्युत्क्रम मैट्रिक्स का परिणाम",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
@@ -62,7 +271,7 @@
             "matrix-inverse-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -72,7 +281,216 @@
       "fields": {
         "metadata": {
           "title": "حاسبة معكوس المصفوفة",
-          "description": "أوجد معكوس مصفوفة 2×2 غير منفردة."
+          "description": "أوجد معكوس مصفوفة 2×2 غير منفردة.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الجبر والجبر الخطي"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "أدخل عنصر المصفوفة A11",
+            "placeholder": "A11",
+            "validationMessage": "A11 must be finite and valid."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "أدخل عنصر المصفوفة A12",
+            "placeholder": "A12",
+            "validationMessage": "A12 must be finite and valid."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "أدخل عنصر المصفوفة A21",
+            "placeholder": "A21",
+            "validationMessage": "A21 must be finite and valid."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "أدخل عنصر المصفوفة A22",
+            "placeholder": "A22",
+            "validationMessage": "A22 must be finite and valid."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "المصفوفة العكسية",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "المحدد"
+            },
+            {
+              "key": "metric-2",
+              "label": "الصف 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "الصف 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "المحدد"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الصف 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "الصف 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "احسب المحدد ad − bc أولًا.",
+            "إذا كان المحدد صفرًا، فالمصفوفة منفردة ولا يوجد لها معكوس.",
+            "بدّل عنصري القطر وغيّر إشارة العنصرين خارج القطر.",
+            "اقسم كل عنصر في المصفوفة المرافقة على المحدد وتحقق من أن النتائج محدودة."
+          ],
+          "assumptions": [
+            "المدخلات مصفوفة حقيقية 2×2.",
+            "يوجد المعكوس فقط عندما لا يكون المحدد صفرًا."
+          ],
+          "notes": [
+            "تُجرى الحسابات محليًا في متصفحك."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة للمعلومات ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "تُدعم مصفوفات 2×2 فقط.",
+            "المصفوفة المنفردة ليس لها معكوس."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون {field} قيمة محدودة.",
+            "recoveryHint": "أدخل عددًا حقيقيًا محدودًا لكل عنصر."
+          },
+          {
+            "key": "singular-matrix",
+            "message": "المصفوفة منفردة وليس لها معكوس.",
+            "recoveryHint": "غيّر عنصرًا واحدًا على الأقل ليصبح المحدد غير صفري."
+          },
+          {
+            "key": "range",
+            "message": "عنصر المعكوس خارج النطاق العددي المدعوم.",
+            "recoveryHint": "استخدم قيمًا تنتج عناصر معكوس محدودة."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "متى لا يوجد معكوس؟",
+            "answer": "عندما يكون المحدد صفرًا؛ تكون المصفوفة منفردة."
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "ما الصيغة؟",
+            "answer": "اقسم [[d,−b],[−c,a]] على ad−bc."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة معكوس المصفوفة",
+          "introduction": "احسب معكوس مصفوفة حقيقية 2×2.",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "احسب المحدد ad − bc."
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "إذا كان المحدد صفرًا، فالمصفوفة منفردة ولا يوجد لها معكوس."
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "بدّل عنصري القطر وغيّر إشارة العنصرين خارج القطر."
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "اقسم عناصر المصفوفة المرافقة على المحدد وتحقق من محدودية النتائج."
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "صيغة المعكوس",
+              "body": "يجب أن يكون المحدد غير صفري وجميع عناصر المعكوس محدودة."
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "القيود والحدود"
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة معكوس المصفوفة ",
+          "metaDescription": " FinPulse Hub",
+          "h1": "احسب معكوس مصفوفة 2×2 غير منفردة.",
+          "introduction": "حاسبة معكوس المصفوفة",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "متى لا يوجد معكوس؟",
+              "answer": "عندما يكون المحدد صفرًا؛ تكون المصفوفة منفردة."
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "ما الصيغة؟",
+              "answer": "اقسم [[d,−b],[−c,a]] على ad−bc."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة معكوس المصفوفة",
+          "formLabel": "نموذج حاسبة معكوس المصفوفة",
+          "resultAnnouncement": "نتيجة حساب معكوس المصفوفة",
+          "chartLabel": "نتيجة المصفوفة العكسية",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
@@ -115,7 +533,7 @@
             "matrix-inverse-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -124,8 +542,217 @@
       "status": "draft",
       "fields": {
         "metadata": {
-          "title": "میٹرکس معکوس کیلکولیٹر",
-          "description": "ایک غیر منفرد 2×2 میٹرکس کا معکوس معلوم کریں۔"
+          "title": "میٹرکس اِنورس کیلکولیٹر",
+          "description": "ایک غیر سنگولر 2×2 میٹرکس کا اِنورس معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "الجبر اور خطی الجبر"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "میٹرکس کا اندراج A11",
+            "placeholder": "A11",
+            "validationMessage": "A11 must be finite and valid."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "میٹرکس کا اندراج A12",
+            "placeholder": "A12",
+            "validationMessage": "A12 must be finite and valid."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "میٹرکس کا اندراج A21",
+            "placeholder": "A21",
+            "validationMessage": "A21 must be finite and valid."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "میٹرکس کا اندراج A22",
+            "placeholder": "A22",
+            "validationMessage": "A22 must be finite and valid."
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "اِنورس میٹرکس",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "ڈیٹرمننٹ"
+            },
+            {
+              "key": "metric-2",
+              "label": "قطار 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "قطار 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "ڈیٹرمننٹ"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "قطار 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "قطار 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "پہلے ڈیٹرمننٹ ad − bc معلوم کریں۔",
+            "اگر ڈیٹرمننٹ صفر ہو تو میٹرکس سنگولر ہے اور اس کا اِنورس موجود نہیں۔",
+            "قطری عناصر بدلیں اور غیر قطری عناصر کے نشان تبدیل کریں۔",
+            "ایڈجوائنٹ کے ہر عنصر کو ڈیٹرمننٹ سے تقسیم کریں اور محدود نتائج کی تصدیق کریں۔"
+          ],
+          "assumptions": [
+            "ان پٹ ایک حقیقی 2×2 میٹرکس ہے۔",
+            "اِنورس صرف اسی وقت موجود ہوتا ہے جب ڈیٹرمننٹ صفر نہ ہو۔"
+          ],
+          "notes": [
+            "حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلومات کے لیے ہے، پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "صرف 2×2 میٹرکس معاون ہیں۔",
+            "سنگولر میٹرکس کا اِنورس نہیں ہوتا۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} محدود ہونا چاہیے۔",
+            "recoveryHint": "ہر اندراج کے لیے محدود حقیقی عدد درج کریں۔"
+          },
+          {
+            "key": "singular-matrix",
+            "message": "میٹرکس سنگولر ہے اور اس کا اِنورس موجود نہیں۔",
+            "recoveryHint": "ڈیٹرمننٹ کو غیر صفر بنانے کے لیے ایک اندراج تبدیل کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "اِنورس کا عنصر عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی قدریں استعمال کریں جن سے اِنورس کے تمام عناصر محدود رہیں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "اِنورس کب موجود نہیں ہوتا؟",
+            "answer": "جب ڈیٹرمننٹ صفر ہو؛ میٹرکس سنگولر ہوتا ہے۔"
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "فارمولا کیا ہے؟",
+            "answer": "[[d,−b],[−c,a]] کو ad−bc سے تقسیم کریں۔"
+          }
+        ],
+        "guide": {
+          "title": "میٹرکس اِنورس کیلکولیٹر رہنما",
+          "introduction": "حقیقی 2×2 میٹرکس کا اِنورس معلوم کریں۔",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "ڈیٹرمننٹ ad − bc معلوم کریں۔"
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "ڈیٹرمننٹ صفر ہو تو میٹرکس سنگولر ہے اور اس کا اِنورس نہیں۔"
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "قطری عناصر بدلیں اور غیر قطری عناصر کے نشان تبدیل کریں۔"
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "ایڈجوائنٹ کے ہر عنصر کو ڈیٹرمننٹ سے تقسیم کریں اور محدود نتائج چیک کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "اِنورس کا فارمولا",
+              "body": "ڈیٹرمننٹ غیر صفر اور اِنورس کے تمام عناصر محدود ہونے چاہییں۔"
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "حدود اور پابندیاں"
+            }
+          ]
+        },
+        "seo": {
+          "title": "میٹرکس اِنورس کیلکولیٹر ",
+          "metaDescription": " FinPulse Hub",
+          "h1": "غیر سنگولر 2×2 میٹرکس کا اِنورس معلوم کریں۔",
+          "introduction": "میٹرکس اِنورس کیلکولیٹر",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "اِنورس کب موجود نہیں ہوتا؟",
+              "answer": "جب ڈیٹرمننٹ صفر ہو؛ میٹرکس سنگولر ہوتا ہے۔"
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "فارمولا کیا ہے؟",
+              "answer": "[[d,−b],[−c,a]] کو ad−bc سے تقسیم کریں۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "میٹرکس اِنورس کیلکولیٹر",
+          "formLabel": "میٹرکس اِنورس کیلکولیٹر فارم",
+          "resultAnnouncement": "میٹرکس اِنورس کے حساب کا نتیجہ",
+          "chartLabel": "اِنورس میٹرکس کا نتیجہ",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
@@ -168,7 +795,7 @@
             "matrix-inverse-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -177,8 +804,217 @@
       "status": "draft",
       "fields": {
         "metadata": {
-          "title": "矩阵逆计算器",
-          "description": "求一个非奇异 2×2 矩阵的逆矩阵。"
+          "title": "矩阵逆矩阵计算器",
+          "description": "求一个非奇异 2×2 矩阵的逆矩阵。",
+          "category": "数学与统计",
+          "subcategory": "代数与线性代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "请输入矩阵元素 A11",
+            "placeholder": "A11",
+            "validationMessage": "A11 must be finite and valid."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "请输入矩阵元素 A12",
+            "placeholder": "A12",
+            "validationMessage": "A12 must be finite and valid."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "请输入矩阵元素 A21",
+            "placeholder": "A21",
+            "validationMessage": "A21 must be finite and valid."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "请输入矩阵元素 A22",
+            "placeholder": "A22",
+            "validationMessage": "A22 must be finite and valid."
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "逆矩阵",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "行列式"
+            },
+            {
+              "key": "metric-2",
+              "label": "第 1 行"
+            },
+            {
+              "key": "metric-3",
+              "label": "第 2 行"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "行列式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "第 1 行"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "第 2 行"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "首先计算行列式 ad − bc。",
+            "如果行列式为零，则矩阵是奇异矩阵，不存在逆矩阵。",
+            "交换对角元素，并将非对角元素变号。",
+            "将伴随矩阵的每个元素除以行列式，并确认结果均为有限值。"
+          ],
+          "assumptions": [
+            "输入为实数 2×2 矩阵。",
+            "只有行列式非零时，逆矩阵才存在。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "仅支持 2×2 矩阵。",
+            "奇异矩阵不存在逆矩阵。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} 必须是有限值。",
+            "recoveryHint": "请为每个矩阵元素输入有限实数。"
+          },
+          {
+            "key": "singular-matrix",
+            "message": "矩阵是奇异矩阵，不存在逆矩阵。",
+            "recoveryHint": "至少更改一个元素，使行列式不为零。"
+          },
+          {
+            "key": "range",
+            "message": "逆矩阵元素超出支持的数值范围。",
+            "recoveryHint": "请输入能够产生有限逆矩阵元素的数值。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "什么时候不存在逆矩阵？",
+            "answer": "当行列式为零时，矩阵是奇异矩阵。"
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "公式是什么？",
+            "answer": "将 [[d,−b],[−c,a]] 除以 ad−bc。"
+          }
+        ],
+        "guide": {
+          "title": "矩阵逆矩阵计算器指南",
+          "introduction": "计算实数 2×2 矩阵的逆矩阵。",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "步骤 1",
+              "body": "计算行列式 ad − bc。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "步骤 2",
+              "body": "如果行列式为零，则矩阵是奇异矩阵，不存在逆矩阵。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "步骤 3",
+              "body": "交换对角元素，并将非对角元素变号。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "步骤 4",
+              "body": "将伴随矩阵的每个元素除以行列式，并确认结果有限。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "逆矩阵公式",
+              "body": "行列式必须非零，且所有逆矩阵元素都必须是有限值。"
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "约束与限制"
+            }
+          ]
+        },
+        "seo": {
+          "title": "矩阵逆矩阵计算器 ",
+          "metaDescription": " FinPulse Hub",
+          "h1": "计算非奇异 2×2 矩阵的逆矩阵。",
+          "introduction": "矩阵逆矩阵计算器",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "什么时候不存在逆矩阵？",
+              "answer": "当行列式为零时，矩阵是奇异矩阵。"
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "公式是什么？",
+              "answer": "将 [[d,−b],[−c,a]] 除以 ad−bc。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "矩阵逆矩阵计算器",
+          "formLabel": "矩阵逆矩阵计算器表单",
+          "resultAnnouncement": "矩阵逆矩阵计算结果",
+          "chartLabel": "逆矩阵结果",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
@@ -221,7 +1057,7 @@
             "matrix-inverse-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -231,7 +1067,216 @@
       "fields": {
         "metadata": {
           "title": "逆行列計算機",
-          "description": "正則な2×2行列の逆行列を求めます。"
+          "description": "正則な2×2行列の逆行列を求めます。",
+          "category": "数学・統計",
+          "subcategory": "代数・線形代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "行列の要素A11",
+            "placeholder": "A11",
+            "validationMessage": "A11 must be finite and valid."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "行列の要素A12",
+            "placeholder": "A12",
+            "validationMessage": "A12 must be finite and valid."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "行列の要素A21",
+            "placeholder": "A21",
+            "validationMessage": "A21 must be finite and valid."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "行列の要素A22",
+            "placeholder": "A22",
+            "validationMessage": "A22 must be finite and valid."
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "逆行列",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "行列式"
+            },
+            {
+              "key": "metric-2",
+              "label": "第1行"
+            },
+            {
+              "key": "metric-3",
+              "label": "第2行"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "行列式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "第1行"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "第2行"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "まず行列式 ad − bc を計算します。",
+            "行列式がゼロの場合、行列は特異行列であり、逆行列は存在しません。",
+            "対角要素を入れ替え、非対角要素の符号を反転します。",
+            "余因子行列の各要素を行列式で割り、結果が有限値であることを確認します。"
+          ],
+          "assumptions": [
+            "入力は実数の2×2行列です。",
+            "行列式がゼロでない場合に限り、逆行列が存在します。"
+          ],
+          "notes": [
+            "計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "対応するのは2×2行列のみです。",
+            "特異行列に逆行列はありません。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field}は有限値である必要があります。",
+            "recoveryHint": "各行列要素に有限の実数を入力してください。"
+          },
+          {
+            "key": "singular-matrix",
+            "message": "行列は特異行列のため、逆行列は存在しません。",
+            "recoveryHint": "行列式がゼロ以外になるよう、少なくとも1つの要素を変更してください。"
+          },
+          {
+            "key": "range",
+            "message": "逆行列の要素が対応する数値範囲を超えています。",
+            "recoveryHint": "逆行列のすべての要素が有限値になる入力を使用してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "逆行列が存在しないのはいつですか？",
+            "answer": "行列式がゼロのとき、行列は特異行列です。"
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "公式は何ですか？",
+            "answer": "[[d,−b],[−c,a]]をad−bcで割ります。"
+          }
+        ],
+        "guide": {
+          "title": "逆行列計算機ガイド",
+          "introduction": "実数の2×2行列の逆行列を計算します。",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "ステップ 1",
+              "body": "行列式 ad − bc を計算します。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "ステップ 2",
+              "body": "行列式がゼロの場合、行列は特異行列であり、逆行列は存在しません。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "ステップ 3",
+              "body": "対角要素を入れ替え、非対角要素の符号を反転します。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "ステップ 4",
+              "body": "余因子行列の各要素を行列式で割り、結果が有限値であることを確認します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "逆行列の公式",
+              "body": "行列式はゼロ以外であり、すべての逆行列要素は有限値である必要があります。"
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "制約と制限"
+            }
+          ]
+        },
+        "seo": {
+          "title": "逆行列計算機 ",
+          "metaDescription": " FinPulse Hub",
+          "h1": "正則な2×2行列の逆行列を計算します。",
+          "introduction": "逆行列計算機",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "逆行列が存在しないのはいつですか？",
+              "answer": "行列式がゼロのとき、行列は特異行列です。"
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "公式は何ですか？",
+              "answer": "[[d,−b],[−c,a]]をad−bcで割ります。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "逆行列計算機",
+          "formLabel": "逆行列計算機フォーム",
+          "resultAnnouncement": "逆行列の計算結果",
+          "chartLabel": "逆行列の結果",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
@@ -274,7 +1319,7 @@
             "matrix-inverse-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -284,7 +1329,216 @@
       "fields": {
         "metadata": {
           "title": "Калькулятор обратной матрицы",
-          "description": "Найдите обратную матрицу для невырожденной матрицы 2×2。"
+          "description": "Найдите обратную матрицу невырожденной матрицы 2×2.",
+          "category": "Математика и статистика",
+          "subcategory": "Алгебра и линейная алгебра"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "Введите элемент матрицы A11",
+            "placeholder": "A11",
+            "validationMessage": "A11 must be finite and valid."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "Введите элемент матрицы A12",
+            "placeholder": "A12",
+            "validationMessage": "A12 must be finite and valid."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "Введите элемент матрицы A21",
+            "placeholder": "A21",
+            "validationMessage": "A21 must be finite and valid."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "Введите элемент матрицы A22",
+            "placeholder": "A22",
+            "validationMessage": "A22 must be finite and valid."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Обратная матрица",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Определитель"
+            },
+            {
+              "key": "metric-2",
+              "label": "Строка 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "Строка 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Определитель"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Строка 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Строка 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "Сначала вычислите определитель ad − bc.",
+            "Если определитель равен нулю, матрица вырождена и обратной матрицы не существует.",
+            "Поменяйте местами диагональные элементы и измените знаки внедиагональных элементов.",
+            "Разделите каждый элемент присоединённой матрицы на определитель и проверьте конечность результатов."
+          ],
+          "assumptions": [
+            "На вход подаётся вещественная матрица 2×2.",
+            "Обратная матрица существует только при ненулевом определителе."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен только для информации и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Поддерживаются только матрицы 2×2.",
+            "У вырожденной матрицы нет обратной."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Значение {field} должно быть конечным.",
+            "recoveryHint": "Введите конечное действительное число для каждого элемента матрицы."
+          },
+          {
+            "key": "singular-matrix",
+            "message": "Матрица вырождена, обратной матрицы не существует.",
+            "recoveryHint": "Измените хотя бы один элемент, чтобы определитель не был равен нулю."
+          },
+          {
+            "key": "range",
+            "message": "Элемент обратной матрицы выходит за поддерживаемый числовой диапазон.",
+            "recoveryHint": "Используйте конечные элементы, при которых все элементы обратной матрицы конечны."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "Когда обратная матрица не существует?",
+            "answer": "Когда определитель равен нулю; матрица вырождена."
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "Какова формула?",
+            "answer": "Разделите [[d,−b],[−c,a]] на ad−bc."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору обратной матрицы",
+          "introduction": "Вычислите обратную матрицу вещественной матрицы 2×2.",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Вычислите определитель ad − bc."
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Если определитель равен нулю, матрица вырождена и обратной матрицы не существует."
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Поменяйте местами диагональные элементы и измените знаки внедиагональных элементов."
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Разделите каждый элемент присоединённой матрицы на определитель и проверьте конечность результата."
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "Формула обратной матрицы",
+              "body": "Определитель должен быть ненулевым, а все элементы обратной матрицы — конечными."
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "Ограничения и условия"
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор обратной матрицы ",
+          "metaDescription": " FinPulse Hub",
+          "h1": "Вычислите обратную матрицу невырожденной матрицы 2×2.",
+          "introduction": "Калькулятор обратной матрицы",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "Когда обратная матрица не существует?",
+              "answer": "Когда определитель равен нулю; матрица вырождена."
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "Какова формула?",
+              "answer": "Разделите [[d,−b],[−c,a]] на ad−bc."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор обратной матрицы",
+          "formLabel": "Форма калькулятора обратной матрицы",
+          "resultAnnouncement": "Результат вычисления обратной матрицы",
+          "chartLabel": "Результат обратной матрицы",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
@@ -327,7 +1581,7 @@
             "matrix-inverse-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
