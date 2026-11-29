@@ -370,3 +370,21 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 3. After each change, re-fetch the exact branch head, run focused tests plus full CI, record pass/fail counts from logs, and update this tracker. Keep PRs Draft and stop before merge/deployment.
 
 **Resume point:** L4 #81–90 Draft editorial corrections and human-review ledger; parallel country pilot begins with the shared auto/manual state-machine contract. The 60 L4 records must not be recreated.
+
+
+## Resumed work — Draft correction and country state-machine pilot — 2026-11-29 10:52 UTC
+
+### L4 #81–90 Draft correction
+- Re-fetched the 60-record L4 file before editing. Corrected the untranslated mean/median/mode explanation for all six locales in both `explanations.formulaDescription` and `guide.sections[0].body` (12 exact replacements). Mathematical symbols and meaning are retained; all records remain Draft.
+- Updated `docs/reviews/L4-81-90-linguistic-domain-review.md` with the correction log. L4-REV-001 is corrected in Draft data but still requires native-speaker confirmation. L4-REV-002–006 remain open; no human reviewer certification is claimed.
+- First exact-head Finance CI on the content-only correction failed **541 passed / 6 failed of 547** because the integrity test incorrectly required translated formula explanations to equal the English sentence. The failure was limited to the six #85 locale cases; `npm run check` passed. Test assertion was corrected to require non-empty localized explanation and independently compare `record.sourceIntegrity.formula` plus exact numericConstraints to the English source.
+- Latest PR #73 head after the test correction: `2af7e6629bb95362a6c52ef7306ffda7cf9b77c7`. New Finance CI `46254297225`, Candidate Lighthouse/CLS `46254297209`, and Math Batch 71–77 Mobile Lighthouse `46254297205` were in progress at this tracker update. Do not claim these runs passed until checked.
+
+### Country auto/manual state-machine pilot
+- Extended the existing `country-data-runtime.js` on `feat/country-data-auto-manual-fallback-phase-1` with reusable field state transitions: create state, begin auto request, apply auto result/failure, manual override lock, country-change reset, explicit Reset to Auto, and country-scoped persist/restore helpers.
+- Added six focused tests for manual override blocking in-flight auto responses, country change/stale response rejection, auto-failure/manual fallback, Reset to Auto, persistence for matching country/field, and refusal to restore automatic values as manual overrides.
+- Created Draft PR **#79**: https://github.com/apex-global-labs/FinPulse-Hub/pull/79. Head `dfcc3a68696a8e724e766638aa36d91b6fd7b877`, base `main` at `240256f65f6cd69a154f1f81330d8f1002ef01d7`; mergeable at initial inspection. Finance CI `46254313172` was queued and Candidate Lighthouse/CLS `46254313093` in progress at tracker update.
+- This is a shared state-machine foundation only. It is not yet wired into all 51 relevant calculators, and no API fetching, country-specific interest/tax rate invention, or production behavior is claimed. Existing currency/tax/holiday sources still need source-by-source validation and UI integration.
+- PR #73, #78, #79 remain Draft. No merge, approval, locale activation, publication or deployment.
+
+**Exact resume point:** check latest-head Finance CI and browser/Lighthouse runs for PR #73 head `2af7e6629bb95362a6c52ef7306ffda7cf9b77c7`; check PR #79 test/CI results on `dfcc3a68696a8e724e766638aa36d91b6fd7b877`; fix any failures before further batch work. Then continue L4-REV-002–006 with human/domain review boundaries intact and integrate the country state machine into one pilot calculator before expanding.
