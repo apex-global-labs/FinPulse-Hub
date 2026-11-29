@@ -1591,7 +1591,248 @@
       "fields": {
         "metadata": {
           "title": "सम्मिश्र संख्या कैलकुलेटर",
-          "description": "दो सम्मिश्र संख्याओं को जोड़ें, घटाएँ, गुणा करें या भाग दें।"
+          "description": "दो सम्मिश्र संख्याओं को जोड़ें, घटाएँ, गुणा करें या भाग दें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "संक्रिया",
+            "helpText": "सम्मिश्र अंकगणित की संक्रिया चुनें।",
+            "placeholder": "संक्रिया",
+            "validationMessage": "कोई संक्रिया चुनें।",
+            "options": [
+              {
+                "key": "add",
+                "label": "जोड़ें"
+              },
+              {
+                "key": "subtract",
+                "label": "घटाएँ"
+              },
+              {
+                "key": "multiply",
+                "label": "गुणा करें"
+              },
+              {
+                "key": "divide",
+                "label": "भाग दें"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "पहला वास्तविक भाग",
+            "helpText": "पहली सम्मिश्र संख्या का वास्तविक भाग दर्ज करें।",
+            "placeholder": "पहला वास्तविक भाग",
+            "validationMessage": "पहला वास्तविक भाग: {field} सीमित होना चाहिए।"
+          },
+          {
+            "key": "b",
+            "label": "पहला काल्पनिक भाग",
+            "helpText": "पहली सम्मिश्र संख्या का काल्पनिक भाग दर्ज करें।",
+            "placeholder": "पहला काल्पनिक भाग",
+            "validationMessage": "पहला काल्पनिक भाग: {field} सीमित होना चाहिए।"
+          },
+          {
+            "key": "c",
+            "label": "दूसरा वास्तविक भाग",
+            "helpText": "दूसरी सम्मिश्र संख्या का वास्तविक भाग दर्ज करें।",
+            "placeholder": "दूसरा वास्तविक भाग",
+            "validationMessage": "दूसरा वास्तविक भाग: {field} सीमित होना चाहिए।"
+          },
+          {
+            "key": "d",
+            "label": "दूसरा काल्पनिक भाग",
+            "helpText": "दूसरी सम्मिश्र संख्या का काल्पनिक भाग दर्ज करें।",
+            "placeholder": "दूसरा काल्पनिक भाग",
+            "validationMessage": "दूसरा काल्पनिक भाग: {field} सीमित होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "सम्मिश्र परिणाम",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "वास्तविक भाग"
+            },
+            {
+              "key": "metric-2",
+              "label": "काल्पनिक भाग"
+            },
+            {
+              "key": "metric-3",
+              "label": "संक्रिया"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "वास्तविक भाग"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "काल्पनिक भाग"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "संक्रिया"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "प्रत्येक सम्मिश्र इनपुट को वास्तविक और काल्पनिक भागों में बाँटें।",
+            "चुने गए जोड़, घटाव, गुणा या भाग के नियम का उपयोग करें।",
+            "भाग के लिए शून्य हर को अस्वीकार करें और स्केल किए गए संयुग्म अंकगणित का उपयोग करें।",
+            "जाँचें कि वास्तविक और काल्पनिक दोनों परिणाम सीमित हैं।"
+          ],
+          "assumptions": [
+            "दोनों इनपुट सम्मिश्र संख्याएँ हैं जिनके वास्तविक और काल्पनिक घटक सीमित हैं।",
+            "भाग तभी परिभाषित है जब दूसरी सम्मिश्र संख्या शून्य न हो।"
+          ],
+          "notes": [
+            "काल्पनिक इकाई i के लिए i² = −1 है।",
+            "गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "0+0i से भाग देना अस्वीकार किया जाता है।",
+            "समर्थित संख्यात्मक सीमा से बाहर के परिणाम अस्वीकार किए जाते हैं।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} सीमित होना चाहिए।",
+            "recoveryHint": "वास्तविक और काल्पनिक घटकों के लिए सीमित मान दर्ज करें।"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "कोई संक्रिया चुनें।",
+            "recoveryHint": "जोड़, घटाव, गुणा या भाग चुनें।"
+          },
+          {
+            "key": "zero-divisor",
+            "message": "शून्य सम्मिश्र संख्या से भाग नहीं दिया जा सकता।",
+            "recoveryHint": "ऐसी दूसरी सम्मिश्र संख्या दर्ज करें जिसका वास्तविक या काल्पनिक घटक शून्येतर हो।"
+          },
+          {
+            "key": "range",
+            "message": "सम्मिश्र परिणाम समर्थित संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे मान चुनें जिनसे वास्तविक और काल्पनिक परिणाम सीमित रहें।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "i क्या है?",
+            "answer": "काल्पनिक इकाई, जहाँ i² = −1।"
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "क्या शून्य से भाग दे सकते हैं?",
+            "answer": "नहीं। 0+0i से भाग देना अस्वीकार किया जाता है।"
+          }
+        ],
+        "guide": {
+          "title": "सम्मिश्र संख्या कैलकुलेटर मार्गदर्शिका",
+          "introduction": "दो सम्मिश्र संख्याओं पर अंकगणित करें।",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "चरण 1",
+              "body": "प्रत्येक सम्मिश्र इनपुट को वास्तविक और काल्पनिक भागों में बाँटें।"
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "चरण 2",
+              "body": "चुने गए जोड़, घटाव, गुणा या भाग के नियम का उपयोग करें।"
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "चरण 3",
+              "body": "भाग के लिए शून्य हर को अस्वीकार करें और स्केल किए गए संयुग्म अंकगणित का उपयोग करें।"
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "चरण 4",
+              "body": "जाँचें कि वास्तविक और काल्पनिक दोनों परिणाम सीमित हैं।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "सम्मिश्र अंकगणित",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "सभी घटक और परिणाम सीमित होने चाहिए; शून्य सम्मिश्र संख्या से भाग की अनुमति नहीं है।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "सम्मिश्र संख्या कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "दो सम्मिश्र संख्याओं को जोड़ें, घटाएँ, गुणा करें और भाग दें।",
+          "h1": "सम्मिश्र संख्या कैलकुलेटर",
+          "introduction": "दो सम्मिश्र संख्याओं की गणना करें और वास्तविक तथा काल्पनिक भाग देखें।",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "i क्या है?",
+              "answer": "काल्पनिक इकाई, जहाँ i² = −1।"
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "क्या शून्य से भाग दे सकते हैं?",
+              "answer": "नहीं। 0+0i से भाग देना अस्वीकार किया जाता है।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "सम्मिश्र संख्या कैलकुलेटर",
+          "formLabel": "सम्मिश्र संख्या कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "सम्मिश्र संख्या गणना का परिणाम",
+          "chartLabel": "सम्मिश्र संख्या का परिणाम",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "संक्रिया"
+            },
+            {
+              "key": "a",
+              "label": "पहला वास्तविक भाग"
+            },
+            {
+              "key": "b",
+              "label": "पहला काल्पनिक भाग"
+            },
+            {
+              "key": "c",
+              "label": "दूसरा वास्तविक भाग"
+            },
+            {
+              "key": "d",
+              "label": "दूसरा काल्पनिक भाग"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
@@ -1637,7 +1878,7 @@
             "complex-number-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -1647,7 +1888,248 @@
       "fields": {
         "metadata": {
           "title": "حاسبة الأعداد المركبة",
-          "description": "اجمع عددين مركبين أو اطرحهما أو اضربهما أو اقسمهما."
+          "description": "اجمع عددين مركبين أو اطرحهما أو اضربهما أو اقسمهما.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الرياضيات المتقدمة ونظرية الأعداد"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "العملية",
+            "helpText": "اختر عملية حسابية للأعداد المركبة.",
+            "placeholder": "العملية",
+            "validationMessage": "اختر عملية.",
+            "options": [
+              {
+                "key": "add",
+                "label": "جمع"
+              },
+              {
+                "key": "subtract",
+                "label": "طرح"
+              },
+              {
+                "key": "multiply",
+                "label": "ضرب"
+              },
+              {
+                "key": "divide",
+                "label": "قسمة"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "الجزء الحقيقي الأول",
+            "helpText": "أدخل الجزء الحقيقي للعدد المركب الأول.",
+            "placeholder": "الجزء الحقيقي الأول",
+            "validationMessage": "الجزء الحقيقي الأول: يجب أن تكون {field} قيمة محدودة."
+          },
+          {
+            "key": "b",
+            "label": "الجزء التخيلي الأول",
+            "helpText": "أدخل الجزء التخيلي للعدد المركب الأول.",
+            "placeholder": "الجزء التخيلي الأول",
+            "validationMessage": "الجزء التخيلي الأول: يجب أن تكون {field} قيمة محدودة."
+          },
+          {
+            "key": "c",
+            "label": "الجزء الحقيقي الثاني",
+            "helpText": "أدخل الجزء الحقيقي للعدد المركب الثاني.",
+            "placeholder": "الجزء الحقيقي الثاني",
+            "validationMessage": "الجزء الحقيقي الثاني: يجب أن تكون {field} قيمة محدودة."
+          },
+          {
+            "key": "d",
+            "label": "الجزء التخيلي الثاني",
+            "helpText": "أدخل الجزء التخيلي للعدد المركب الثاني.",
+            "placeholder": "الجزء التخيلي الثاني",
+            "validationMessage": "الجزء التخيلي الثاني: يجب أن تكون {field} قيمة محدودة."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "الناتج المركب",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "الجزء الحقيقي"
+            },
+            {
+              "key": "metric-2",
+              "label": "الجزء التخيلي"
+            },
+            {
+              "key": "metric-3",
+              "label": "العملية"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "الجزء الحقيقي"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الجزء التخيلي"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "العملية"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "افصل كل عدد مركب إلى جزء حقيقي وآخر تخيلي.",
+            "طبّق قاعدة الجمع أو الطرح أو الضرب أو القسمة المحددة.",
+            "في القسمة، ارفض المقام المركب الصفري واستخدم حساب المرافق بطريقة مستقرة.",
+            "تحقق من أن الجزأين الحقيقي والتخيلي في الناتج محدودان."
+          ],
+          "assumptions": [
+            "كلا المدخلين عددان مركبان ومكوناهما الحقيقي والتخيلي محدودان.",
+            "لا تُعرّف القسمة إلا إذا كان العدد المركب الثاني غير صفري."
+          ],
+          "notes": [
+            "الوحدة التخيلية i تحقق i² = −1.",
+            "تُجرى الحسابات محليًا في متصفحك."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة للمعلومات ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يُرفض القسمة على 0+0i.",
+            "تُرفض النتائج التي تتجاوز النطاق العددي المحدود."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون {field} قيمة محدودة.",
+            "recoveryHint": "أدخل قيمًا محدودة للمكونين الحقيقي والتخيلي."
+          },
+          {
+            "key": "invalid-operation",
+            "message": "اختر عملية.",
+            "recoveryHint": "اختر الجمع أو الطرح أو الضرب أو القسمة."
+          },
+          {
+            "key": "zero-divisor",
+            "message": "لا يمكن القسمة على عدد مركب صفري.",
+            "recoveryHint": "أدخل عددًا مركبًا ثانيًا له جزء حقيقي أو تخيلي غير صفري."
+          },
+          {
+            "key": "range",
+            "message": "الناتج المركب خارج النطاق العددي المدعوم.",
+            "recoveryHint": "استخدم قيمًا تنتج جزأين حقيقيًا وتخيليًا محدودين."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "ما هي i؟",
+            "answer": "الوحدة التخيلية حيث i² = −1."
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "هل يمكنني القسمة على صفر؟",
+            "answer": "لا. تُرفض القسمة على 0+0i."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة الأعداد المركبة",
+          "introduction": "أجرِ العمليات الحسابية على عددين مركبين.",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "افصل كل عدد مركب إلى جزء حقيقي وآخر تخيلي."
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "طبّق قاعدة الجمع أو الطرح أو الضرب أو القسمة المحددة."
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "في القسمة، ارفض المقام المركب الصفري واستخدم حساب المرافق بطريقة مستقرة."
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "تحقق من أن الجزأين الحقيقي والتخيلي في الناتج محدودان."
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "الحساب بالأعداد المركبة",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن تكون جميع المكونات والنتائج محدودة؛ ولا يُسمح بالقسمة على عدد مركب صفري."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة الأعداد المركبة | FinPulse Hub",
+          "metaDescription": "اجمع عددين مركبين أو اطرحهما أو اضربهما أو اقسمهما.",
+          "h1": "حاسبة الأعداد المركبة",
+          "introduction": "احسب العمليات على عددين مركبين واعرض الجزأين الحقيقي والتخيلي.",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "ما هي i؟",
+              "answer": "الوحدة التخيلية حيث i² = −1."
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "هل يمكنني القسمة على صفر؟",
+              "answer": "لا. تُرفض القسمة على 0+0i."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة الأعداد المركبة",
+          "formLabel": "نموذج حاسبة الأعداد المركبة",
+          "resultAnnouncement": "نتيجة حساب الأعداد المركبة",
+          "chartLabel": "نتيجة العدد المركب",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "العملية"
+            },
+            {
+              "key": "a",
+              "label": "الجزء الحقيقي الأول"
+            },
+            {
+              "key": "b",
+              "label": "الجزء التخيلي الأول"
+            },
+            {
+              "key": "c",
+              "label": "الجزء الحقيقي الثاني"
+            },
+            {
+              "key": "d",
+              "label": "الجزء التخيلي الثاني"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
@@ -1693,7 +2175,7 @@
             "complex-number-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -1702,8 +2184,249 @@
       "status": "draft",
       "fields": {
         "metadata": {
-          "title": "مختلط عدد کیلکولیٹر",
-          "description": "دو مختلط اعداد کو جمع، تفریق، ضرب یا تقسیم کریں۔"
+          "title": "مختلط اعداد کیلکولیٹر",
+          "description": "دو مختلط اعداد کو جمع، تفریق، ضرب یا تقسیم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "اعلیٰ ریاضی اور نظریۂ اعداد"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "عمل",
+            "helpText": "مختلط اعداد کا حسابی عمل منتخب کریں۔",
+            "placeholder": "عمل",
+            "validationMessage": "کوئی عمل منتخب کریں۔",
+            "options": [
+              {
+                "key": "add",
+                "label": "جمع"
+              },
+              {
+                "key": "subtract",
+                "label": "تفریق"
+              },
+              {
+                "key": "multiply",
+                "label": "ضرب"
+              },
+              {
+                "key": "divide",
+                "label": "تقسیم"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "پہلا حقیقی حصہ",
+            "helpText": "پہلے مختلط عدد کا حقیقی حصہ درج کریں۔",
+            "placeholder": "پہلا حقیقی حصہ",
+            "validationMessage": "پہلا حقیقی حصہ: {field} محدود ہونا چاہیے۔"
+          },
+          {
+            "key": "b",
+            "label": "پہلا خیالی حصہ",
+            "helpText": "پہلے مختلط عدد کا خیالی حصہ درج کریں۔",
+            "placeholder": "پہلا خیالی حصہ",
+            "validationMessage": "پہلا خیالی حصہ: {field} محدود ہونا چاہیے۔"
+          },
+          {
+            "key": "c",
+            "label": "دوسرا حقیقی حصہ",
+            "helpText": "دوسرے مختلط عدد کا حقیقی حصہ درج کریں۔",
+            "placeholder": "دوسرا حقیقی حصہ",
+            "validationMessage": "دوسرا حقیقی حصہ: {field} محدود ہونا چاہیے۔"
+          },
+          {
+            "key": "d",
+            "label": "دوسرا خیالی حصہ",
+            "helpText": "دوسرے مختلط عدد کا خیالی حصہ درج کریں۔",
+            "placeholder": "دوسرا خیالی حصہ",
+            "validationMessage": "دوسرا خیالی حصہ: {field} محدود ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "مختلط نتیجہ",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "حقیقی حصہ"
+            },
+            {
+              "key": "metric-2",
+              "label": "خیالی حصہ"
+            },
+            {
+              "key": "metric-3",
+              "label": "عمل"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "حقیقی حصہ"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "خیالی حصہ"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "عمل"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "ہر مختلط عدد کو حقیقی اور خیالی حصوں میں تقسیم کریں۔",
+            "منتخب جمع، تفریق، ضرب یا تقسیم کا اصول لاگو کریں۔",
+            "تقسیم میں صفر مخرج مسترد کریں اور مستحکم مزدوجی حساب استعمال کریں۔",
+            "تصدیق کریں کہ حقیقی اور خیالی دونوں نتائج محدود ہیں۔"
+          ],
+          "assumptions": [
+            "دونوں ان پٹ مختلط اعداد ہیں جن کے حقیقی اور خیالی اجزا محدود ہیں۔",
+            "تقسیم صرف اس وقت ممکن ہے جب دوسرا مختلط عدد صفر نہ ہو۔"
+          ],
+          "notes": [
+            "خیالی اکائی i کے لیے i² = −1 ہے۔",
+            "حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلوماتی ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "0+0i سے تقسیم مسترد کی جاتی ہے۔",
+            "محدود عددی حد سے باہر نتائج مسترد کیے جاتے ہیں۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} محدود ہونا چاہیے۔",
+            "recoveryHint": "حقیقی اور خیالی اجزا کے لیے محدود اعداد درج کریں۔"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "کوئی عمل منتخب کریں۔",
+            "recoveryHint": "جمع، تفریق، ضرب یا تقسیم منتخب کریں۔"
+          },
+          {
+            "key": "zero-divisor",
+            "message": "صفر مختلط عدد سے تقسیم نہیں ہو سکتی۔",
+            "recoveryHint": "ایسا دوسرا مختلط عدد درج کریں جس کا حقیقی یا خیالی حصہ صفر نہ ہو۔"
+          },
+          {
+            "key": "range",
+            "message": "مختلط نتیجہ معاون عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی قدریں استعمال کریں جن سے دونوں نتائج محدود رہیں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "i کیا ہے؟",
+            "answer": "خیالی اکائی، جہاں i² = −1۔"
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "کیا صفر سے تقسیم کر سکتے ہیں؟",
+            "answer": "نہیں۔ 0+0i سے تقسیم مسترد کی جاتی ہے۔"
+          }
+        ],
+        "guide": {
+          "title": "مختلط اعداد کیلکولیٹر رہنما",
+          "introduction": "دو مختلط اعداد پر حسابی عمل کریں۔",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "ہر مختلط عدد کو حقیقی اور خیالی حصوں میں تقسیم کریں۔"
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "منتخب جمع، تفریق، ضرب یا تقسیم کا اصول لاگو کریں۔"
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "تقسیم میں صفر مخرج مسترد کریں اور مستحکم مزدوجی حساب استعمال کریں۔"
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "تصدیق کریں کہ حقیقی اور خیالی دونوں نتائج محدود ہیں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "مختلط حساب",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "تمام اجزا اور نتائج محدود ہونے چاہییں؛ صفر مختلط عدد سے تقسیم کی اجازت نہیں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "مختلط اعداد کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "دو مختلط اعداد کو جمع، تفریق، ضرب اور تقسیم کریں۔",
+          "h1": "مختلط اعداد کیلکولیٹر",
+          "introduction": "دو مختلط اعداد کا حساب کریں اور حقیقی و خیالی حصے دیکھیں۔",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "i کیا ہے؟",
+              "answer": "خیالی اکائی، جہاں i² = −1۔"
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "کیا صفر سے تقسیم کر سکتے ہیں؟",
+              "answer": "نہیں۔ 0+0i سے تقسیم مسترد کی جاتی ہے۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "مختلط اعداد کیلکولیٹر",
+          "formLabel": "مختلط اعداد کیلکولیٹر فارم",
+          "resultAnnouncement": "مختلط اعداد کے حساب کا نتیجہ",
+          "chartLabel": "مختلط عدد کا نتیجہ",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "عمل"
+            },
+            {
+              "key": "a",
+              "label": "پہلا حقیقی حصہ"
+            },
+            {
+              "key": "b",
+              "label": "پہلا خیالی حصہ"
+            },
+            {
+              "key": "c",
+              "label": "دوسرا حقیقی حصہ"
+            },
+            {
+              "key": "d",
+              "label": "دوسرا خیالی حصہ"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
@@ -1749,7 +2472,7 @@
             "complex-number-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -1759,7 +2482,248 @@
       "fields": {
         "metadata": {
           "title": "复数计算器",
-          "description": "对两个复数进行加、减、乘或除运算。"
+          "description": "对两个复数进行加、减、乘或除运算。",
+          "category": "数学与统计",
+          "subcategory": "高等数学与数论"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "运算",
+            "helpText": "选择一种复数运算。",
+            "placeholder": "运算",
+            "validationMessage": "请选择一种运算。",
+            "options": [
+              {
+                "key": "add",
+                "label": "加法"
+              },
+              {
+                "key": "subtract",
+                "label": "减法"
+              },
+              {
+                "key": "multiply",
+                "label": "乘法"
+              },
+              {
+                "key": "divide",
+                "label": "除法"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "第一个实部",
+            "helpText": "输入第一个复数的实部。",
+            "placeholder": "第一个实部",
+            "validationMessage": "第一个实部: {field} 必须为有限值。"
+          },
+          {
+            "key": "b",
+            "label": "第一个虚部",
+            "helpText": "输入第一个复数的虚部。",
+            "placeholder": "第一个虚部",
+            "validationMessage": "第一个虚部: {field} 必须为有限值。"
+          },
+          {
+            "key": "c",
+            "label": "第二个实部",
+            "helpText": "输入第二个复数的实部。",
+            "placeholder": "第二个实部",
+            "validationMessage": "第二个实部: {field} 必须为有限值。"
+          },
+          {
+            "key": "d",
+            "label": "第二个虚部",
+            "helpText": "输入第二个复数的虚部。",
+            "placeholder": "第二个虚部",
+            "validationMessage": "第二个虚部: {field} 必须为有限值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "复数结果",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "实部"
+            },
+            {
+              "key": "metric-2",
+              "label": "虚部"
+            },
+            {
+              "key": "metric-3",
+              "label": "运算"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "实部"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "虚部"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "运算"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "将每个复数输入拆分为实部和虚部。",
+            "应用所选的加、减、乘或除法规则。",
+            "进行除法时拒绝零复数分母，并使用经过缩放的共轭数运算。",
+            "检查实部和虚部结果是否均为有限值。"
+          ],
+          "assumptions": [
+            "两个输入均为复数，其实部和虚部均为有限实数。",
+            "只有第二个复数不为零时，除法才有定义。"
+          ],
+          "notes": [
+            "虚数单位 i 满足 i² = −1。",
+            "计算在浏览器本地完成。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "不允许除以 0+0i。",
+            "超出有限数值范围的结果将被拒绝。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} 必须为有限值。",
+            "recoveryHint": "请输入有限的实部和虚部数值。"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "请选择一种运算。",
+            "recoveryHint": "请选择加、减、乘或除。"
+          },
+          {
+            "key": "zero-divisor",
+            "message": "不能除以零复数。",
+            "recoveryHint": "请输入实部或虚部至少有一个非零的第二个复数。"
+          },
+          {
+            "key": "range",
+            "message": "复数结果超出支持的数值范围。",
+            "recoveryHint": "请使用能产生有限实部和虚部结果的数值。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "i 是什么？",
+            "answer": "虚数单位，其中 i² = −1。"
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "可以除以零吗？",
+            "answer": "不可以。系统会拒绝除以 0+0i。"
+          }
+        ],
+        "guide": {
+          "title": "复数计算器指南",
+          "introduction": "对两个复数执行算术运算。",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "步骤 1",
+              "body": "将每个复数输入拆分为实部和虚部。"
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "步骤 2",
+              "body": "应用所选的加、减、乘或除法规则。"
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "步骤 3",
+              "body": "进行除法时拒绝零复数分母，并使用经过缩放的共轭数运算。"
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "步骤 4",
+              "body": "检查实部和虚部结果是否均为有限值。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "复数运算",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "约束与限制",
+              "body": "所有分量和结果都必须为有限值；不允许除以零复数。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "复数计算器 | FinPulse Hub",
+          "metaDescription": "对两个复数进行加、减、乘和除运算。",
+          "h1": "复数计算器",
+          "introduction": "计算两个复数并查看实部和虚部。",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "i 是什么？",
+              "answer": "虚数单位，其中 i² = −1。"
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "可以除以零吗？",
+              "answer": "不可以。系统会拒绝除以 0+0i。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "复数计算器",
+          "formLabel": "复数计算器表单",
+          "resultAnnouncement": "复数计算结果",
+          "chartLabel": "复数结果",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "运算"
+            },
+            {
+              "key": "a",
+              "label": "第一个实部"
+            },
+            {
+              "key": "b",
+              "label": "第一个虚部"
+            },
+            {
+              "key": "c",
+              "label": "第二个实部"
+            },
+            {
+              "key": "d",
+              "label": "第二个虚部"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
@@ -1805,7 +2769,7 @@
             "complex-number-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -1815,7 +2779,248 @@
       "fields": {
         "metadata": {
           "title": "複素数計算機",
-          "description": "2つの複素数の加算、減算、乗算、除算を行います。"
+          "description": "2つの複素数の加算、減算、乗算、除算を行います。",
+          "category": "数学・統計",
+          "subcategory": "高度な数学と数論"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "演算",
+            "helpText": "複素数の演算を選択します。",
+            "placeholder": "演算",
+            "validationMessage": "演算を選択してください。",
+            "options": [
+              {
+                "key": "add",
+                "label": "加算"
+              },
+              {
+                "key": "subtract",
+                "label": "減算"
+              },
+              {
+                "key": "multiply",
+                "label": "乗算"
+              },
+              {
+                "key": "divide",
+                "label": "除算"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "1つ目の実部",
+            "helpText": "1つ目の複素数の実部を入力します。",
+            "placeholder": "1つ目の実部",
+            "validationMessage": "1つ目の実部: {field} は有限値である必要があります。"
+          },
+          {
+            "key": "b",
+            "label": "1つ目の虚部",
+            "helpText": "1つ目の複素数の虚部を入力します。",
+            "placeholder": "1つ目の虚部",
+            "validationMessage": "1つ目の虚部: {field} は有限値である必要があります。"
+          },
+          {
+            "key": "c",
+            "label": "2つ目の実部",
+            "helpText": "2つ目の複素数の実部を入力します。",
+            "placeholder": "2つ目の実部",
+            "validationMessage": "2つ目の実部: {field} は有限値である必要があります。"
+          },
+          {
+            "key": "d",
+            "label": "2つ目の虚部",
+            "helpText": "2つ目の複素数の虚部を入力します。",
+            "placeholder": "2つ目の虚部",
+            "validationMessage": "2つ目の虚部: {field} は有限値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "複素数の結果",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "実部"
+            },
+            {
+              "key": "metric-2",
+              "label": "虚部"
+            },
+            {
+              "key": "metric-3",
+              "label": "演算"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "実部"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "虚部"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "演算"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "各複素数を実部と虚部に分けます。",
+            "選択した加算、減算、乗算、除算の規則を適用します。",
+            "除算ではゼロの複素数を分母として拒否し、スケーリングした共役数演算を使用します。",
+            "実部と虚部の両方の結果が有限であることを確認します。"
+          ],
+          "assumptions": [
+            "両方の入力は、実部と虚部が有限の複素数です。",
+            "2つ目の複素数がゼロでない場合にのみ除算できます。"
+          ],
+          "notes": [
+            "虚数単位 i は i² = −1 を満たします。",
+            "計算はブラウザー内でローカルに行われます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門家の助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "0+0i による除算は拒否されます。",
+            "有限範囲を超える結果は拒否されます。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} は有限値である必要があります。",
+            "recoveryHint": "実部と虚部に有限の数値を入力してください。"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "演算を選択してください。",
+            "recoveryHint": "加算、減算、乗算、除算から選択してください。"
+          },
+          {
+            "key": "zero-divisor",
+            "message": "ゼロの複素数では除算できません。",
+            "recoveryHint": "実部または虚部がゼロでない2つ目の複素数を入力してください。"
+          },
+          {
+            "key": "range",
+            "message": "複素数の結果が対応する数値範囲を超えています。",
+            "recoveryHint": "実部と虚部の結果が有限になる値を使用してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "i とは何ですか？",
+            "answer": "i² = −1 となる虚数単位です。"
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "ゼロで割ることはできますか？",
+            "answer": "いいえ。0+0i による除算は拒否されます。"
+          }
+        ],
+        "guide": {
+          "title": "複素数計算機ガイド",
+          "introduction": "2つの複素数で四則演算を行います。",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "手順 1",
+              "body": "各複素数を実部と虚部に分けます。"
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "手順 2",
+              "body": "選択した加算、減算、乗算、除算の規則を適用します。"
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "手順 3",
+              "body": "除算ではゼロの複素数を分母として拒否し、スケーリングした共役数演算を使用します。"
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "手順 4",
+              "body": "実部と虚部の両方の結果が有限であることを確認します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "複素数の演算",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "制約と制限",
+              "body": "すべての成分と結果は有限である必要があり、ゼロの複素数による除算はできません。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "複素数計算機 | FinPulse Hub",
+          "metaDescription": "2つの複素数の加算、減算、乗算、除算を行います。",
+          "h1": "複素数計算機",
+          "introduction": "2つの複素数を計算し、実部と虚部を確認できます。",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "i とは何ですか？",
+              "answer": "i² = −1 となる虚数単位です。"
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "ゼロで割ることはできますか？",
+              "answer": "いいえ。0+0i による除算は拒否されます。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "複素数計算機",
+          "formLabel": "複素数計算機フォーム",
+          "resultAnnouncement": "複素数の計算結果",
+          "chartLabel": "複素数の結果",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "演算"
+            },
+            {
+              "key": "a",
+              "label": "1つ目の実部"
+            },
+            {
+              "key": "b",
+              "label": "1つ目の虚部"
+            },
+            {
+              "key": "c",
+              "label": "2つ目の実部"
+            },
+            {
+              "key": "d",
+              "label": "2つ目の虚部"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
@@ -1861,7 +3066,7 @@
             "complex-number-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
@@ -1871,7 +3076,248 @@
       "fields": {
         "metadata": {
           "title": "Калькулятор комплексных чисел",
-          "description": "Складывайте, вычитайте, умножайте или делите два комплексных числа。"
+          "description": "Складывайте, вычитайте, умножайте или делите два комплексных числа.",
+          "category": "Математика и статистика",
+          "subcategory": "Продвинутая математика и теория чисел"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "Операция",
+            "helpText": "Выберите арифметическую операцию над комплексными числами。",
+            "placeholder": "Операция",
+            "validationMessage": "Выберите операцию.",
+            "options": [
+              {
+                "key": "add",
+                "label": "Сложение"
+              },
+              {
+                "key": "subtract",
+                "label": "Вычитание"
+              },
+              {
+                "key": "multiply",
+                "label": "Умножение"
+              },
+              {
+                "key": "divide",
+                "label": "Деление"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "Первая действительная часть",
+            "helpText": "Введите действительную часть первого комплексного числа.",
+            "placeholder": "Первая действительная часть",
+            "validationMessage": "Первая действительная часть: Значение {field} должно быть конечным."
+          },
+          {
+            "key": "b",
+            "label": "Первая мнимая часть",
+            "helpText": "Введите мнимую часть первого комплексного числа.",
+            "placeholder": "Первая мнимая часть",
+            "validationMessage": "Первая мнимая часть: Значение {field} должно быть конечным."
+          },
+          {
+            "key": "c",
+            "label": "Вторая действительная часть",
+            "helpText": "Введите действительную часть второго комплексного числа.",
+            "placeholder": "Вторая действительная часть",
+            "validationMessage": "Вторая действительная часть: Значение {field} должно быть конечным."
+          },
+          {
+            "key": "d",
+            "label": "Вторая мнимая часть",
+            "helpText": "Введите мнимую часть второго комплексного числа.",
+            "placeholder": "Вторая мнимая часть",
+            "validationMessage": "Вторая мнимая часть: Значение {field} должно быть конечным."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Комплексный результат",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Действительная часть"
+            },
+            {
+              "key": "metric-2",
+              "label": "Мнимая часть"
+            },
+            {
+              "key": "metric-3",
+              "label": "Операция"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Действительная часть"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Мнимая часть"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Операция"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "Разделите каждое комплексное число на действительную и мнимую части.",
+            "Примените правило выбранного сложения, вычитания, умножения или деления.",
+            "При делении отклоните нулевой комплексный знаменатель и используйте устойчивые вычисления через сопряжённое число.",
+            "Проверьте, что действительная и мнимая части результата конечны."
+          ],
+          "assumptions": [
+            "Оба входных значения — комплексные числа с конечными действительными и мнимыми компонентами.",
+            "Деление определено только тогда, когда второе комплексное число не равно нулю."
+          ],
+          "notes": [
+            "Мнимая единица i удовлетворяет равенству i² = −1.",
+            "Вычисления выполняются локально в браузере."
+          ],
+          "disclaimers": [
+            "Калькулятор предназначен для справки и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Деление на 0+0i отклоняется.",
+            "Результаты за пределами конечного числового диапазона отклоняются."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Значение {field} должно быть конечным.",
+            "recoveryHint": "Введите конечные значения действительной и мнимой частей."
+          },
+          {
+            "key": "invalid-operation",
+            "message": "Выберите операцию.",
+            "recoveryHint": "Выберите сложение, вычитание, умножение или деление."
+          },
+          {
+            "key": "zero-divisor",
+            "message": "Деление на нулевое комплексное число невозможно.",
+            "recoveryHint": "Введите второе комплексное число, у которого действительная или мнимая часть не равна нулю."
+          },
+          {
+            "key": "range",
+            "message": "Комплексный результат выходит за поддерживаемый числовой диапазон.",
+            "recoveryHint": "Используйте значения, дающие конечные действительную и мнимую части результата."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "Что такое i?",
+            "answer": "Мнимая единица, для которой i² = −1."
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "Можно ли делить на ноль?",
+            "answer": "Нет. Деление на 0+0i отклоняется."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору комплексных чисел",
+          "introduction": "Выполняйте арифметические операции над двумя комплексными числами.",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Разделите каждое комплексное число на действительную и мнимую части."
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Примените правило выбранного сложения, вычитания, умножения или деления."
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "Шаг 3",
+              "body": "При делении отклоните нулевой комплексный знаменатель и используйте устойчивые вычисления через сопряжённое число."
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Проверьте, что действительная и мнимая части результата конечны."
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "Арифметика комплексных чисел",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "Ограничения",
+              "body": "Все компоненты и результаты должны быть конечными; деление на нулевое комплексное число запрещено."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор комплексных чисел | FinPulse Hub",
+          "metaDescription": "Складывайте, вычитайте, умножайте и делите два комплексных числа.",
+          "h1": "Калькулятор комплексных чисел",
+          "introduction": "Вычисляйте операции над двумя комплексными числами и просматривайте действительную и мнимую части.",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "Что такое i?",
+              "answer": "Мнимая единица, для которой i² = −1."
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "Можно ли делить на ноль?",
+              "answer": "Нет. Деление на 0+0i отклоняется."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор комплексных чисел",
+          "formLabel": "Форма калькулятора комплексных чисел",
+          "resultAnnouncement": "Результат вычисления комплексного числа",
+          "chartLabel": "Результат комплексного числа",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "Операция"
+            },
+            {
+              "key": "a",
+              "label": "Первая действительная часть"
+            },
+            {
+              "key": "b",
+              "label": "Первая мнимая часть"
+            },
+            {
+              "key": "c",
+              "label": "Вторая действительная часть"
+            },
+            {
+              "key": "d",
+              "label": "Вторая мнимая часть"
+            }
+          ]
         },
         "sourceIntegrity": {
           "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
@@ -1917,7 +3363,7 @@
             "complex-number-guide-step-4"
           ]
         },
-        "translationCoverage": "partial-draft-native-review-required"
+        "translationCoverage": "complete-draft-native-review-required"
       }
     },
     {
