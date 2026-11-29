@@ -1,7 +1,7 @@
 const test=require("node:test");
 const assert=require("node:assert/strict");
 const catalogue=require("../translations/tool-catalogue.json");
-const content=require("../translations/tool-content.json");
+const content=require("../translations/load-tool-content.cjs");
 const schema=require("../translations/content-schema.json");
 const mapping=require("../tool-category-mapping.json");
 const locales=["hi","ar","ur","zh-CN","ja","ru"];
