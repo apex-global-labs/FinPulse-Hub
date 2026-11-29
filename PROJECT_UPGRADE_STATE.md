@@ -232,3 +232,14 @@ Independent parse of the current PR #73 catalogue at corrected source head `44c3
 - Candidate Lighthouse/CLS run `46175428623`: success. Math Batch 71–77 Mobile Lighthouse run `46175290791`: success.
 - Do not generate L3 locale drafts until the final Finance CI/browser job completes successfully. Then proceed with 60 Draft records, stable-key/formula/placeholder/numeric integrity, seven-locale browser, RTL/LTR, accessibility and regression checks.
 - Draft-only remains in force. No merge, activation, approval or deployment.
+
+
+## User approval and resumed audit — 2026-11-29
+
+- User explicitly approved updating the existing tracker and starting Batch 1. No merge, activation, publication or deployment is authorized.
+- Reused existing tracker PR #78; no duplicate tracker created.
+- Revalidated PR #73 (Localization), #76 (coverage audit), #77 (country integration) and #78 (tracker): all remain open Draft candidates; do not treat candidate work as production.
+- Localization L3 source extraction for #78–80 was already present in PR #73. Avoid repeating it. The corrected source/parity work was committed at `c44a059123cdee19f8b74bd73905b3de4e2656f3`.
+- Latest checked Finance CI run #73, `46175290506`, completed successfully on head `c44a059123cdee19f8b74bd73905b3de4e2656f3`; latest tracker CI `46175428646` and Lighthouse/CLS `46175428623` also completed successfully for the previously recorded tracker candidate. These are run-level success confirmations; detailed job-level totals were not independently re-extracted in this update.
+- Resume sequence: inspect/confirm the ten-tool #71–80 source integrity gate and candidate catalogue status on the exact PR head; then prepare the 60 locale Draft records only if the gate is intact. No duplicate records or production activation.
+- Exact resume point: PR #73, `translations/tool-content.json`, tools #71–80; source parity audit/test `tests/advanced-math-batch-71-77-source-parity.test.cjs`. Preserve formula text, numeric constraints, keys, placeholders and source steps. Tracker update is documentation-only.
