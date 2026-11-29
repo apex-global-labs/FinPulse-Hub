@@ -388,3 +388,10 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - PR #73, #78, #79 remain Draft. No merge, approval, locale activation, publication or deployment.
 
 **Exact resume point:** check latest-head Finance CI and browser/Lighthouse runs for PR #73 head `2af7e6629bb95362a6c52ef7306ffda7cf9b77c7`; check PR #79 test/CI results on `dfcc3a68696a8e724e766638aa36d91b6fd7b877`; fix any failures before further batch work. Then continue L4-REV-002–006 with human/domain review boundaries intact and integrate the country state machine into one pilot calculator before expanding.
+
+
+## CI progress check — 2026-11-29 10:53 UTC
+
+- PR #73 exact head `2af7e6629bb95362a6c52ef7306ffda7cf9b77c7`: Finance CI `46254297225` has `npm run check`, `npm test`, and Frankfurter API steps marked **success**. Desktop/mobile browser step was still running at the last job inspection. Candidate Lighthouse/CLS `46254297209` and Math Batch 71–77 Mobile Lighthouse `46254297205` were also still running. The preceding run `46254164030` is **not** a passing run: 541/547 tests passed and the six failures were the expected English-only formula-description assertions on #85 after translation. The latest test update separates localized prose from the exact source-integrity formula and numeric constraints.
+- PR #79 exact head `dfcc3a68696a8e724e766638aa36d91b6fd7b877`: Finance CI `46254313172` has `npm run check`, `npm test`, and Frankfurter API steps marked **success**; desktop/mobile browser step was still running. Candidate Lighthouse/CLS `46254313093` was still running. Exact test totals and final workflow conclusions have not yet been retrieved.
+- Do not mark either workstream CI-complete until the browser steps and all required candidate audits finish successfully on these exact heads.
