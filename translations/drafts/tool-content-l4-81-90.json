@@ -13,12 +13,12 @@
   ],
   "completion": {
     "expectedRecords": 60,
-    "completedRecords": 24,
-    "remainingRecords": 36,
+    "completedRecords": 30,
+    "remainingRecords": 30,
     "scope": "partial draft; continue #84-90 before acceptance",
     "totalRecords": 60,
-    "percentage": 40,
-    "completedTools": 4,
+    "percentage": 50,
+    "completedTools": 5,
     "totalTools": 10
   },
   "records": [
@@ -6468,6 +6468,1920 @@
         "guideSectionKeys": [
           "mean-median-mode-guide-section-1",
           "mean-median-mode-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "variance-standard-deviation",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "विचरण और मानक विचलन कैलकुलेटर",
+          "description": "जनसंख्या या नमूने का विचरण और मानक विचलन निकालें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "सांख्यिकी और प्रायिकता"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "डेटा का प्रकार",
+            "helpText": "डेटा का प्रकार चुनें।",
+            "placeholder": "डेटा का प्रकार",
+            "validationMessage": "मान्य डेटा प्रकार चुनें।",
+            "options": [
+              {
+                "key": "population",
+                "label": "जनसंख्या"
+              },
+              {
+                "key": "sample",
+                "label": "नमूना"
+              }
+            ]
+          },
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1 दर्ज करें।",
+            "placeholder": "X1",
+            "validationMessage": "X1 सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2 दर्ज करें।",
+            "placeholder": "X2",
+            "validationMessage": "X2 सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3 दर्ज करें।",
+            "placeholder": "X3",
+            "validationMessage": "X3 सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4 दर्ज करें।",
+            "placeholder": "X4",
+            "validationMessage": "X4 सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5 दर्ज करें।",
+            "placeholder": "X5",
+            "validationMessage": "X5 सीमित और मान्य होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "मानक विचलन",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "विचरण"
+            },
+            {
+              "key": "metric-2",
+              "label": "माध्य"
+            },
+            {
+              "key": "metric-3",
+              "label": "मानक विचलन"
+            },
+            {
+              "key": "metric-4",
+              "label": "डेटा का प्रकार"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "विचरण"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "माध्य"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "मानक विचलन"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "डेटा का प्रकार"
+            }
+          ],
+          "chart": {
+            "title": "दर्ज किए गए मान",
+            "series": [
+              {
+                "key": "series",
+                "label": "गणना किए गए मान"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+          "steps": [
+            "जनसंख्या या नमूना मोड चुनें।",
+            "अंकगणितीय माध्य की गणना करें।",
+            "प्रत्येक मान के माध्य से वर्गित विचलन निकालें और उनका योग करें।",
+            "जनसंख्या के लिए n से या नमूने के लिए n−1 से भाग दें; नमूना मोड में कम से कम दो प्रेक्षण आवश्यक हैं।"
+          ],
+          "assumptions": [
+            "जनसंख्या मोड दर्ज किए गए प्रेक्षणों को पूरी जनसंख्या मानता है।",
+            "नमूना मोड दर्ज किए गए प्रेक्षणों को नमूना मानता है और n−1 स्वतंत्रता-डिग्री का उपयोग करता है।"
+          ],
+          "notes": [
+            "कैलकुलेटर दर्ज किए गए पाँच प्रेक्षणों का उपयोग करता है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "सभी प्रेक्षण सीमित होने चाहिए।",
+            "नमूना विचरण के लिए कम से कम दो प्रेक्षण आवश्यक हैं।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "सभी इनपुट मान सीमित होने चाहिए।",
+            "recoveryHint": "सीमित संख्यात्मक मान दर्ज करें।"
+          },
+          {
+            "key": "mode",
+            "message": "मान्य गणना मोड चुनें।",
+            "recoveryHint": "उपलब्ध मोड में से एक चुनें।"
+          },
+          {
+            "key": "range",
+            "message": "इनपुट समर्थित सीमा से बाहर हैं।",
+            "recoveryHint": "दस्तावेज़ीकृत इनपुट सीमाएँ जाँचें।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-variance-standard-deviation-1",
+            "question": "कौन-सा भाजक उपयोग किया जाता है?",
+            "answer": "जनसंख्या विचरण में n से और नमूना विचरण में n−1 से भाग दिया जाता है।"
+          },
+          {
+            "key": "faq-variance-standard-deviation-2",
+            "question": "नमूना मोड में दो मान क्यों आवश्यक हैं?",
+            "answer": "नमूना विचरण का भाजक n−1 होता है, इसलिए कम से कम दो प्रेक्षण आवश्यक हैं।"
+          }
+        ],
+        "guide": {
+          "title": "विचरण और मानक विचलन कैलकुलेटर मार्गदर्शिका",
+          "introduction": "जनसंख्या या नमूने का विचरण और मानक विचलन निकालें।",
+          "steps": [
+            {
+              "key": "variance-standard-deviation-guide-step-1",
+              "title": "चरण 1",
+              "body": "जनसंख्या या नमूना मोड चुनें।"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-2",
+              "title": "चरण 2",
+              "body": "अंकगणितीय माध्य की गणना करें।"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-3",
+              "title": "चरण 3",
+              "body": "प्रत्येक मान के माध्य से वर्गित विचलन निकालें और उनका योग करें।"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-4",
+              "title": "चरण 4",
+              "body": "जनसंख्या के लिए n से या नमूने के लिए n−1 से भाग दें; नमूना मोड में कम से कम दो प्रेक्षण आवश्यक हैं।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "variance-standard-deviation-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance"
+            },
+            {
+              "key": "variance-standard-deviation-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "सभी प्रेक्षण सीमित होने चाहिए। नमूना विचरण के लिए कम से कम दो प्रेक्षण आवश्यक हैं।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "विचरण और मानक विचलन कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "जनसंख्या या नमूने का विचरण और मानक विचलन निकालें।",
+          "h1": "विचरण और मानक विचलन कैलकुलेटर",
+          "introduction": "जनसंख्या या नमूने का विचरण और मानक विचलन निकालें।",
+          "faq": [
+            {
+              "key": "faq-variance-standard-deviation-1",
+              "question": "कौन-सा भाजक उपयोग किया जाता है?",
+              "answer": "जनसंख्या विचरण में n से और नमूना विचरण में n−1 से भाग दिया जाता है।"
+            },
+            {
+              "key": "faq-variance-standard-deviation-2",
+              "question": "नमूना मोड में दो मान क्यों आवश्यक हैं?",
+              "answer": "नमूना विचरण का भाजक n−1 होता है, इसलिए कम से कम दो प्रेक्षण आवश्यक हैं।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "विचरण और मानक विचलन कैलकुलेटर",
+          "formLabel": "विचरण और मानक विचलन कैलकुलेटर गणना फ़ॉर्म",
+          "resultAnnouncement": "विचरण और मानक विचलन कैलकुलेटर का गणना परिणाम",
+          "chartLabel": "विचरण और मानक विचलन कैलकुलेटर परिणाम चार्ट",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "डेटा का प्रकार"
+            },
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "population",
+              "sample"
+            ]
+          },
+          "rule": "All five values must be finite; kind must be population or sample; sample mode requires at least two values."
+        },
+        "stableInputKeys": [
+          "kind",
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-variance-standard-deviation-1",
+          "faq-variance-standard-deviation-2"
+        ],
+        "guideStepKeys": [
+          "variance-standard-deviation-guide-step-1",
+          "variance-standard-deviation-guide-step-2",
+          "variance-standard-deviation-guide-step-3",
+          "variance-standard-deviation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "variance-standard-deviation-guide-section-1",
+          "variance-standard-deviation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "variance-standard-deviation",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة التباين والانحراف المعياري",
+          "description": "احسب التباين والانحراف المعياري للمجتمع أو للعينة.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الإحصاء والاحتمالات"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "نوع البيانات",
+            "helpText": "اختر نوع البيانات.",
+            "placeholder": "نوع البيانات",
+            "validationMessage": "اختر نوع بيانات صالحاً.",
+            "options": [
+              {
+                "key": "population",
+                "label": "المجتمع"
+              },
+              {
+                "key": "sample",
+                "label": "العينة"
+              }
+            ]
+          },
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "أدخل X1.",
+            "placeholder": "X1",
+            "validationMessage": "يجب أن تكون X1 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "أدخل X2.",
+            "placeholder": "X2",
+            "validationMessage": "يجب أن تكون X2 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "أدخل X3.",
+            "placeholder": "X3",
+            "validationMessage": "يجب أن تكون X3 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "أدخل X4.",
+            "placeholder": "X4",
+            "validationMessage": "يجب أن تكون X4 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "أدخل X5.",
+            "placeholder": "X5",
+            "validationMessage": "يجب أن تكون X5 قيمة محدودة وصالحة."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "إعادة الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "الانحراف المعياري",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "التباين"
+            },
+            {
+              "key": "metric-2",
+              "label": "المتوسط"
+            },
+            {
+              "key": "metric-3",
+              "label": "الانحراف المعياري"
+            },
+            {
+              "key": "metric-4",
+              "label": "نوع البيانات"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "التباين"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "المتوسط"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "الانحراف المعياري"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "نوع البيانات"
+            }
+          ],
+          "chart": {
+            "title": "القيم المُدخلة",
+            "series": [
+              {
+                "key": "series",
+                "label": "القيم المحسوبة"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "صيغة الحساب",
+          "formulaDescription": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+          "steps": [
+            "اختر وضع المجتمع أو العينة.",
+            "احسب المتوسط الحسابي.",
+            "احسب مربع انحراف كل قيمة عن المتوسط واجمع الانحرافات.",
+            "اقسم على n للمجتمع أو على n−1 للعينة؛ ويتطلب وضع العينة مشاهدتين على الأقل."
+          ],
+          "assumptions": [
+            "يتعامل وضع المجتمع مع المشاهدات المُدخلة على أنها المجتمع الكامل.",
+            "يتعامل وضع العينة مع المشاهدات على أنها عينة ويستخدم درجات حرية n−1."
+          ],
+          "notes": [
+            "تستخدم الحاسبة المشاهدات الخمس المُدخلة."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض المعلومات فقط ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن تكون جميع المشاهدات محدودة.",
+            "يتطلب تباين العينة مشاهدتين على الأقل."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون جميع قيم الإدخال محدودة.",
+            "recoveryHint": "أدخل قيماً رقمية محدودة."
+          },
+          {
+            "key": "mode",
+            "message": "اختر وضع حساب صالحاً.",
+            "recoveryHint": "حدد أحد أوضاع الحساب المتاحة."
+          },
+          {
+            "key": "range",
+            "message": "المدخلات خارج النطاق المدعوم.",
+            "recoveryHint": "تحقق من قيود الإدخال الموثقة."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-variance-standard-deviation-1",
+            "question": "ما المقام المستخدم؟",
+            "answer": "يقسم تباين المجتمع على n، بينما يقسم تباين العينة على n−1."
+          },
+          {
+            "key": "faq-variance-standard-deviation-2",
+            "question": "لماذا يتطلب وضع العينة قيمتين؟",
+            "answer": "مقام تباين العينة هو n−1، لذا يلزم وجود مشاهدتين على الأقل."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة التباين والانحراف المعياري",
+          "introduction": "احسب التباين والانحراف المعياري للمجتمع أو للعينة.",
+          "steps": [
+            {
+              "key": "variance-standard-deviation-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "اختر وضع المجتمع أو العينة."
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "احسب المتوسط الحسابي."
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "احسب مربع انحراف كل قيمة عن المتوسط واجمع الانحرافات."
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "اقسم على n للمجتمع أو على n−1 للعينة؛ ويتطلب وضع العينة مشاهدتين على الأقل."
+            }
+          ],
+          "sections": [
+            {
+              "key": "variance-standard-deviation-guide-section-1",
+              "heading": "صيغة الحساب",
+              "body": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance"
+            },
+            {
+              "key": "variance-standard-deviation-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن تكون جميع المشاهدات محدودة. يتطلب تباين العينة مشاهدتين على الأقل."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة التباين والانحراف المعياري | FinPulse Hub",
+          "metaDescription": "احسب التباين والانحراف المعياري للمجتمع أو للعينة.",
+          "h1": "حاسبة التباين والانحراف المعياري",
+          "introduction": "احسب التباين والانحراف المعياري للمجتمع أو للعينة.",
+          "faq": [
+            {
+              "key": "faq-variance-standard-deviation-1",
+              "question": "ما المقام المستخدم؟",
+              "answer": "يقسم تباين المجتمع على n، بينما يقسم تباين العينة على n−1."
+            },
+            {
+              "key": "faq-variance-standard-deviation-2",
+              "question": "لماذا يتطلب وضع العينة قيمتين؟",
+              "answer": "مقام تباين العينة هو n−1، لذا يلزم وجود مشاهدتين على الأقل."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة التباين والانحراف المعياري",
+          "formLabel": "حاسبة التباين والانحراف المعياري نموذج الحاسبة",
+          "resultAnnouncement": "حاسبة التباين والانحراف المعياري  — نتيجة الحساب",
+          "chartLabel": "حاسبة التباين والانحراف المعياري  — مخطط النتيجة",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "نوع البيانات"
+            },
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "population",
+              "sample"
+            ]
+          },
+          "rule": "All five values must be finite; kind must be population or sample; sample mode requires at least two values."
+        },
+        "stableInputKeys": [
+          "kind",
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-variance-standard-deviation-1",
+          "faq-variance-standard-deviation-2"
+        ],
+        "guideStepKeys": [
+          "variance-standard-deviation-guide-step-1",
+          "variance-standard-deviation-guide-step-2",
+          "variance-standard-deviation-guide-step-3",
+          "variance-standard-deviation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "variance-standard-deviation-guide-section-1",
+          "variance-standard-deviation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "variance-standard-deviation",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "واریئنس اور معیاری انحراف کیلکولیٹر",
+          "description": "آبادی یا نمونے کا واریئنس اور معیاری انحراف معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "شماریات اور احتمال"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "ڈیٹا کی قسم",
+            "helpText": "ڈیٹا کی قسم منتخب کریں۔",
+            "placeholder": "ڈیٹا کی قسم",
+            "validationMessage": "درست ڈیٹا کی قسم منتخب کریں۔",
+            "options": [
+              {
+                "key": "population",
+                "label": "آبادی"
+              },
+              {
+                "key": "sample",
+                "label": "نمونہ"
+              }
+            ]
+          },
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1 درج کریں۔",
+            "placeholder": "X1",
+            "validationMessage": "X1 محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2 درج کریں۔",
+            "placeholder": "X2",
+            "validationMessage": "X2 محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3 درج کریں۔",
+            "placeholder": "X3",
+            "validationMessage": "X3 محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4 درج کریں۔",
+            "placeholder": "X4",
+            "validationMessage": "X4 محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5 درج کریں۔",
+            "placeholder": "X5",
+            "validationMessage": "X5 محدود اور درست ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "معیاری انحراف",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "واریئنس"
+            },
+            {
+              "key": "metric-2",
+              "label": "اوسط"
+            },
+            {
+              "key": "metric-3",
+              "label": "معیاری انحراف"
+            },
+            {
+              "key": "metric-4",
+              "label": "ڈیٹا کی قسم"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "واریئنس"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "اوسط"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "معیاری انحراف"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "ڈیٹا کی قسم"
+            }
+          ],
+          "chart": {
+            "title": "درج کردہ اقدار",
+            "series": [
+              {
+                "key": "series",
+                "label": "حساب شدہ اقدار"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "حساب کا فارمولا",
+          "formulaDescription": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+          "steps": [
+            "آبادی یا نمونے کا موڈ منتخب کریں۔",
+            "حسابی اوسط معلوم کریں۔",
+            "ہر قدر کا اوسط سے مربع انحراف نکالیں اور ان انحرافات کو جمع کریں۔",
+            "آبادی کے لیے n یا نمونے کے لیے n−1 سے تقسیم کریں؛ نمونے کے موڈ میں کم از کم دو مشاہدات ضروری ہیں۔"
+          ],
+          "assumptions": [
+            "آبادی موڈ درج کردہ مشاہدات کو مکمل آبادی تصور کرتا ہے۔",
+            "نمونہ موڈ درج کردہ مشاہدات کو نمونہ تصور کرتا ہے اور n−1 آزادی کے درجات استعمال کرتا ہے۔"
+          ],
+          "notes": [
+            "کیلکولیٹر درج کردہ پانچ مشاہدات استعمال کرتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر صرف معلومات کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "تمام مشاہدات محدود ہونے چاہئیں۔",
+            "نمونے کے واریئنس کے لیے کم از کم دو مشاہدات ضروری ہیں۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "تمام ان پٹ اقدار محدود ہونی چاہئیں۔",
+            "recoveryHint": "محدود عددی اقدار درج کریں۔"
+          },
+          {
+            "key": "mode",
+            "message": "درست حسابی موڈ منتخب کریں۔",
+            "recoveryHint": "دستیاب موڈز میں سے ایک منتخب کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "ان پٹس معاون حد سے باہر ہیں۔",
+            "recoveryHint": "دستاویزی ان پٹ پابندیاں چیک کریں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-variance-standard-deviation-1",
+            "question": "کون سا مقسوم علیہ استعمال ہوتا ہے؟",
+            "answer": "آبادی کے واریئنس کو n اور نمونے کے واریئنس کو n−1 سے تقسیم کیا جاتا ہے۔"
+          },
+          {
+            "key": "faq-variance-standard-deviation-2",
+            "question": "نمونہ موڈ میں دو اقدار کیوں ضروری ہیں؟",
+            "answer": "نمونے کے واریئنس کا مقسوم علیہ n−1 ہے، اس لیے کم از کم دو مشاہدات درکار ہیں۔"
+          }
+        ],
+        "guide": {
+          "title": "واریئنس اور معیاری انحراف کیلکولیٹر گائیڈ",
+          "introduction": "آبادی یا نمونے کا واریئنس اور معیاری انحراف معلوم کریں۔",
+          "steps": [
+            {
+              "key": "variance-standard-deviation-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "آبادی یا نمونے کا موڈ منتخب کریں۔"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "حسابی اوسط معلوم کریں۔"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "ہر قدر کا اوسط سے مربع انحراف نکالیں اور ان انحرافات کو جمع کریں۔"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "آبادی کے لیے n یا نمونے کے لیے n−1 سے تقسیم کریں؛ نمونے کے موڈ میں کم از کم دو مشاہدات ضروری ہیں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "variance-standard-deviation-guide-section-1",
+              "heading": "حساب کا فارمولا",
+              "body": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance"
+            },
+            {
+              "key": "variance-standard-deviation-guide-section-2",
+              "heading": "پابندیاں اور حدود",
+              "body": "تمام مشاہدات محدود ہونے چاہئیں۔ نمونے کے واریئنس کے لیے کم از کم دو مشاہدات ضروری ہیں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "واریئنس اور معیاری انحراف کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "آبادی یا نمونے کا واریئنس اور معیاری انحراف معلوم کریں۔",
+          "h1": "واریئنس اور معیاری انحراف کیلکولیٹر",
+          "introduction": "آبادی یا نمونے کا واریئنس اور معیاری انحراف معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-variance-standard-deviation-1",
+              "question": "کون سا مقسوم علیہ استعمال ہوتا ہے؟",
+              "answer": "آبادی کے واریئنس کو n اور نمونے کے واریئنس کو n−1 سے تقسیم کیا جاتا ہے۔"
+            },
+            {
+              "key": "faq-variance-standard-deviation-2",
+              "question": "نمونہ موڈ میں دو اقدار کیوں ضروری ہیں؟",
+              "answer": "نمونے کے واریئنس کا مقسوم علیہ n−1 ہے، اس لیے کم از کم دو مشاہدات درکار ہیں۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "واریئنس اور معیاری انحراف کیلکولیٹر",
+          "formLabel": "واریئنس اور معیاری انحراف کیلکولیٹر کیلکولیٹر فارم",
+          "resultAnnouncement": "واریئنس اور معیاری انحراف کیلکولیٹر  کا حسابی نتیجہ",
+          "chartLabel": "واریئنس اور معیاری انحراف کیلکولیٹر  کے نتیجے کا چارٹ",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "ڈیٹا کی قسم"
+            },
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "population",
+              "sample"
+            ]
+          },
+          "rule": "All five values must be finite; kind must be population or sample; sample mode requires at least two values."
+        },
+        "stableInputKeys": [
+          "kind",
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-variance-standard-deviation-1",
+          "faq-variance-standard-deviation-2"
+        ],
+        "guideStepKeys": [
+          "variance-standard-deviation-guide-step-1",
+          "variance-standard-deviation-guide-step-2",
+          "variance-standard-deviation-guide-step-3",
+          "variance-standard-deviation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "variance-standard-deviation-guide-section-1",
+          "variance-standard-deviation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "variance-standard-deviation",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "方差与标准差计算器",
+          "description": "计算总体或样本的方差和标准差。",
+          "category": "数学与统计",
+          "subcategory": "统计与概率"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "数据类型",
+            "helpText": "请选择数据类型。",
+            "placeholder": "数据类型",
+            "validationMessage": "请选择有效的数据类型。",
+            "options": [
+              {
+                "key": "population",
+                "label": "总体"
+              },
+              {
+                "key": "sample",
+                "label": "样本"
+              }
+            ]
+          },
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "请输入 X1。",
+            "placeholder": "X1",
+            "validationMessage": "X1 必须是有限且有效的数值。"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "请输入 X2。",
+            "placeholder": "X2",
+            "validationMessage": "X2 必须是有限且有效的数值。"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "请输入 X3。",
+            "placeholder": "X3",
+            "validationMessage": "X3 必须是有限且有效的数值。"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "请输入 X4。",
+            "placeholder": "X4",
+            "validationMessage": "X4 必须是有限且有效的数值。"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "请输入 X5。",
+            "placeholder": "X5",
+            "validationMessage": "X5 必须是有限且有效的数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "标准差",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "方差"
+            },
+            {
+              "key": "metric-2",
+              "label": "平均数"
+            },
+            {
+              "key": "metric-3",
+              "label": "标准差"
+            },
+            {
+              "key": "metric-4",
+              "label": "数据类型"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "方差"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "平均数"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "标准差"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "数据类型"
+            }
+          ],
+          "chart": {
+            "title": "输入的数值",
+            "series": [
+              {
+                "key": "series",
+                "label": "计算结果"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "计算公式",
+          "formulaDescription": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+          "steps": [
+            "选择总体或样本模式。",
+            "计算算术平均数。",
+            "求出每个数值与平均数之差的平方，并将这些偏差相加。",
+            "总体模式除以 n，样本模式除以 n−1；样本模式至少需要两个观测值。"
+          ],
+          "assumptions": [
+            "总体模式将输入的观测值视为完整总体。",
+            "样本模式将输入的观测值视为样本，并使用 n−1 个自由度。"
+          ],
+          "notes": [
+            "计算器使用输入的五个观测值。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "所有观测值都必须是有限数值。",
+            "样本方差至少需要两个观测值。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "所有输入值都必须是有限数值。",
+            "recoveryHint": "请输入有限数值。"
+          },
+          {
+            "key": "mode",
+            "message": "请选择有效的计算模式。",
+            "recoveryHint": "请选择一个可用的计算模式。"
+          },
+          {
+            "key": "range",
+            "message": "输入值超出支持范围。",
+            "recoveryHint": "请检查文档说明的输入限制。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-variance-standard-deviation-1",
+            "question": "使用哪个分母？",
+            "answer": "总体方差除以 n；样本方差除以 n−1。"
+          },
+          {
+            "key": "faq-variance-standard-deviation-2",
+            "question": "为什么样本模式至少需要两个数值？",
+            "answer": "样本方差的分母是 n−1，因此至少需要两个观测值。"
+          }
+        ],
+        "guide": {
+          "title": "方差与标准差计算器指南",
+          "introduction": "计算总体或样本的方差和标准差。",
+          "steps": [
+            {
+              "key": "variance-standard-deviation-guide-step-1",
+              "title": "步骤 1",
+              "body": "选择总体或样本模式。"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-2",
+              "title": "步骤 2",
+              "body": "计算算术平均数。"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-3",
+              "title": "步骤 3",
+              "body": "求出每个数值与平均数之差的平方，并将这些偏差相加。"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-4",
+              "title": "步骤 4",
+              "body": "总体模式除以 n，样本模式除以 n−1；样本模式至少需要两个观测值。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "variance-standard-deviation-guide-section-1",
+              "heading": "计算公式",
+              "body": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance"
+            },
+            {
+              "key": "variance-standard-deviation-guide-section-2",
+              "heading": "约束与限制",
+              "body": "所有观测值都必须是有限数值。 样本方差至少需要两个观测值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "方差与标准差计算器 | FinPulse Hub",
+          "metaDescription": "计算总体或样本的方差和标准差。",
+          "h1": "方差与标准差计算器",
+          "introduction": "计算总体或样本的方差和标准差。",
+          "faq": [
+            {
+              "key": "faq-variance-standard-deviation-1",
+              "question": "使用哪个分母？",
+              "answer": "总体方差除以 n；样本方差除以 n−1。"
+            },
+            {
+              "key": "faq-variance-standard-deviation-2",
+              "question": "为什么样本模式至少需要两个数值？",
+              "answer": "样本方差的分母是 n−1，因此至少需要两个观测值。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "方差与标准差计算器",
+          "formLabel": "方差与标准差计算器 计算表单",
+          "resultAnnouncement": "方差与标准差计算器 的计算结果",
+          "chartLabel": "方差与标准差计算器 结果图表",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "数据类型"
+            },
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "population",
+              "sample"
+            ]
+          },
+          "rule": "All five values must be finite; kind must be population or sample; sample mode requires at least two values."
+        },
+        "stableInputKeys": [
+          "kind",
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-variance-standard-deviation-1",
+          "faq-variance-standard-deviation-2"
+        ],
+        "guideStepKeys": [
+          "variance-standard-deviation-guide-step-1",
+          "variance-standard-deviation-guide-step-2",
+          "variance-standard-deviation-guide-step-3",
+          "variance-standard-deviation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "variance-standard-deviation-guide-section-1",
+          "variance-standard-deviation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "variance-standard-deviation",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "分散・標準偏差計算機",
+          "description": "母集団または標本の分散と標準偏差を計算します。",
+          "category": "数学・統計",
+          "subcategory": "統計・確率"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "データの種類",
+            "helpText": "データの種類を選択してください。",
+            "placeholder": "データの種類",
+            "validationMessage": "有効なデータの種類を選択してください。",
+            "options": [
+              {
+                "key": "population",
+                "label": "母集団"
+              },
+              {
+                "key": "sample",
+                "label": "標本"
+              }
+            ]
+          },
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "X1 を入力してください。",
+            "placeholder": "X1",
+            "validationMessage": "X1 は有限で有効な値である必要があります。"
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "X2 を入力してください。",
+            "placeholder": "X2",
+            "validationMessage": "X2 は有限で有効な値である必要があります。"
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "X3 を入力してください。",
+            "placeholder": "X3",
+            "validationMessage": "X3 は有限で有効な値である必要があります。"
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "X4 を入力してください。",
+            "placeholder": "X4",
+            "validationMessage": "X4 は有限で有効な値である必要があります。"
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "X5 を入力してください。",
+            "placeholder": "X5",
+            "validationMessage": "X5 は有限で有効な値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "標準偏差",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "分散"
+            },
+            {
+              "key": "metric-2",
+              "label": "平均値"
+            },
+            {
+              "key": "metric-3",
+              "label": "標準偏差"
+            },
+            {
+              "key": "metric-4",
+              "label": "データの種類"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "分散"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "平均値"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "標準偏差"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "データの種類"
+            }
+          ],
+          "chart": {
+            "title": "入力値",
+            "series": [
+              {
+                "key": "series",
+                "label": "計算値"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "計算式",
+          "formulaDescription": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+          "steps": [
+            "母集団または標本モードを選択します。",
+            "算術平均を計算します。",
+            "各値と平均値との差の二乗を求め、その合計を計算します。",
+            "母集団では n、標本では n−1 で割ります。標本モードには少なくとも2つの観測値が必要です。"
+          ],
+          "assumptions": [
+            "母集団モードでは、入力された観測値を母集団全体として扱います。",
+            "標本モードでは、入力された観測値を標本として扱い、自由度 n−1 を使用します。"
+          ],
+          "notes": [
+            "この計算機は入力された5つの観測値を使用します。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供のみを目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "すべての観測値は有限でなければなりません。",
+            "標本分散には少なくとも2つの観測値が必要です。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "すべての入力値は有限でなければなりません。",
+            "recoveryHint": "有限の数値を入力してください。"
+          },
+          {
+            "key": "mode",
+            "message": "有効な計算モードを選択してください。",
+            "recoveryHint": "利用可能なモードから1つ選択してください。"
+          },
+          {
+            "key": "range",
+            "message": "入力値が対応範囲外です。",
+            "recoveryHint": "文書に記載された入力制約を確認してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-variance-standard-deviation-1",
+            "question": "使用される分母は何ですか？",
+            "answer": "母集団分散は n、標本分散は n−1 で割ります。"
+          },
+          {
+            "key": "faq-variance-standard-deviation-2",
+            "question": "標本モードで2つの値が必要なのはなぜですか？",
+            "answer": "標本分散の分母は n−1 であるため、少なくとも2つの観測値が必要です。"
+          }
+        ],
+        "guide": {
+          "title": "分散・標準偏差計算機ガイド",
+          "introduction": "母集団または標本の分散と標準偏差を計算します。",
+          "steps": [
+            {
+              "key": "variance-standard-deviation-guide-step-1",
+              "title": "ステップ 1",
+              "body": "母集団または標本モードを選択します。"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-2",
+              "title": "ステップ 2",
+              "body": "算術平均を計算します。"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-3",
+              "title": "ステップ 3",
+              "body": "各値と平均値との差の二乗を求め、その合計を計算します。"
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-4",
+              "title": "ステップ 4",
+              "body": "母集団では n、標本では n−1 で割ります。標本モードには少なくとも2つの観測値が必要です。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "variance-standard-deviation-guide-section-1",
+              "heading": "計算式",
+              "body": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance"
+            },
+            {
+              "key": "variance-standard-deviation-guide-section-2",
+              "heading": "制約と制限",
+              "body": "すべての観測値は有限でなければなりません。 標本分散には少なくとも2つの観測値が必要です。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "分散・標準偏差計算機 | FinPulse Hub",
+          "metaDescription": "母集団または標本の分散と標準偏差を計算します。",
+          "h1": "分散・標準偏差計算機",
+          "introduction": "母集団または標本の分散と標準偏差を計算します。",
+          "faq": [
+            {
+              "key": "faq-variance-standard-deviation-1",
+              "question": "使用される分母は何ですか？",
+              "answer": "母集団分散は n、標本分散は n−1 で割ります。"
+            },
+            {
+              "key": "faq-variance-standard-deviation-2",
+              "question": "標本モードで2つの値が必要なのはなぜですか？",
+              "answer": "標本分散の分母は n−1 であるため、少なくとも2つの観測値が必要です。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "分散・標準偏差計算機",
+          "formLabel": "分散・標準偏差計算機 入力フォーム",
+          "resultAnnouncement": "分散・標準偏差計算機 の計算結果",
+          "chartLabel": "分散・標準偏差計算機 の結果グラフ",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "データの種類"
+            },
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "population",
+              "sample"
+            ]
+          },
+          "rule": "All five values must be finite; kind must be population or sample; sample mode requires at least two values."
+        },
+        "stableInputKeys": [
+          "kind",
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-variance-standard-deviation-1",
+          "faq-variance-standard-deviation-2"
+        ],
+        "guideStepKeys": [
+          "variance-standard-deviation-guide-step-1",
+          "variance-standard-deviation-guide-step-2",
+          "variance-standard-deviation-guide-step-3",
+          "variance-standard-deviation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "variance-standard-deviation-guide-section-1",
+          "variance-standard-deviation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "variance-standard-deviation",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор дисперсии и стандартного отклонения",
+          "description": "Рассчитайте дисперсию и стандартное отклонение генеральной совокупности или выборки.",
+          "category": "Математика и статистика",
+          "subcategory": "Статистика и теория вероятностей"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "Тип данных",
+            "helpText": "Выберите тип данных.",
+            "placeholder": "Тип данных",
+            "validationMessage": "Выберите допустимый тип данных.",
+            "options": [
+              {
+                "key": "population",
+                "label": "Генеральная совокупность"
+              },
+              {
+                "key": "sample",
+                "label": "Выборка"
+              }
+            ]
+          },
+          {
+            "key": "x1",
+            "label": "X1",
+            "helpText": "Введите X1.",
+            "placeholder": "X1",
+            "validationMessage": "X1 должно быть конечным и допустимым числом."
+          },
+          {
+            "key": "x2",
+            "label": "X2",
+            "helpText": "Введите X2.",
+            "placeholder": "X2",
+            "validationMessage": "X2 должно быть конечным и допустимым числом."
+          },
+          {
+            "key": "x3",
+            "label": "X3",
+            "helpText": "Введите X3.",
+            "placeholder": "X3",
+            "validationMessage": "X3 должно быть конечным и допустимым числом."
+          },
+          {
+            "key": "x4",
+            "label": "X4",
+            "helpText": "Введите X4.",
+            "placeholder": "X4",
+            "validationMessage": "X4 должно быть конечным и допустимым числом."
+          },
+          {
+            "key": "x5",
+            "label": "X5",
+            "helpText": "Введите X5.",
+            "placeholder": "X5",
+            "validationMessage": "X5 должно быть конечным и допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Стандартное отклонение",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Дисперсия"
+            },
+            {
+              "key": "metric-2",
+              "label": "Среднее"
+            },
+            {
+              "key": "metric-3",
+              "label": "Стандартное отклонение"
+            },
+            {
+              "key": "metric-4",
+              "label": "Тип данных"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Дисперсия"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Среднее"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Стандартное отклонение"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Тип данных"
+            }
+          ],
+          "chart": {
+            "title": "Введённые значения",
+            "series": [
+              {
+                "key": "series",
+                "label": "Вычисленные значения"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула расчёта",
+          "formulaDescription": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+          "steps": [
+            "Выберите режим генеральной совокупности или выборки.",
+            "Вычислите арифметическое среднее.",
+            "Найдите квадрат отклонения каждого значения от среднего и сложите отклонения.",
+            "Разделите сумму на n для генеральной совокупности или на n−1 для выборки; для выборочного режима нужны как минимум два наблюдения."
+          ],
+          "assumptions": [
+            "В режиме генеральной совокупности введённые наблюдения считаются полной совокупностью.",
+            "В выборочном режиме введённые наблюдения считаются выборкой, используется n−1 степеней свободы."
+          ],
+          "notes": [
+            "Калькулятор использует пять введённых наблюдений."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен только для ознакомления и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Все наблюдения должны быть конечными числами.",
+            "Для выборочной дисперсии требуются как минимум два наблюдения."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Все входные значения должны быть конечными.",
+            "recoveryHint": "Введите конечные числовые значения."
+          },
+          {
+            "key": "mode",
+            "message": "Выберите допустимый режим вычисления.",
+            "recoveryHint": "Выберите один из доступных режимов."
+          },
+          {
+            "key": "range",
+            "message": "Входные данные выходят за поддерживаемый диапазон.",
+            "recoveryHint": "Проверьте документированные ограничения ввода."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-variance-standard-deviation-1",
+            "question": "Какой знаменатель используется?",
+            "answer": "Дисперсия генеральной совокупности делится на n, а выборочная дисперсия — на n−1."
+          },
+          {
+            "key": "faq-variance-standard-deviation-2",
+            "question": "Почему в выборочном режиме нужны два значения?",
+            "answer": "Знаменатель выборочной дисперсии равен n−1, поэтому требуется как минимум два наблюдения."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору дисперсии и стандартного отклонения",
+          "introduction": "Рассчитайте дисперсию и стандартное отклонение генеральной совокупности или выборки.",
+          "steps": [
+            {
+              "key": "variance-standard-deviation-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Выберите режим генеральной совокупности или выборки."
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Вычислите арифметическое среднее."
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Найдите квадрат отклонения каждого значения от среднего и сложите отклонения."
+            },
+            {
+              "key": "variance-standard-deviation-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Разделите сумму на n для генеральной совокупности или на n−1 для выборки; для выборочного режима нужны как минимум два наблюдения."
+            }
+          ],
+          "sections": [
+            {
+              "key": "variance-standard-deviation-guide-section-1",
+              "heading": "Формула расчёта",
+              "body": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance"
+            },
+            {
+              "key": "variance-standard-deviation-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "Все наблюдения должны быть конечными числами. Для выборочной дисперсии требуются как минимум два наблюдения."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор дисперсии и стандартного отклонения | FinPulse Hub",
+          "metaDescription": "Рассчитайте дисперсию и стандартное отклонение генеральной совокупности или выборки.",
+          "h1": "Калькулятор дисперсии и стандартного отклонения",
+          "introduction": "Рассчитайте дисперсию и стандартное отклонение генеральной совокупности или выборки.",
+          "faq": [
+            {
+              "key": "faq-variance-standard-deviation-1",
+              "question": "Какой знаменатель используется?",
+              "answer": "Дисперсия генеральной совокупности делится на n, а выборочная дисперсия — на n−1."
+            },
+            {
+              "key": "faq-variance-standard-deviation-2",
+              "question": "Почему в выборочном режиме нужны два значения?",
+              "answer": "Знаменатель выборочной дисперсии равен n−1, поэтому требуется как минимум два наблюдения."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор дисперсии и стандартного отклонения",
+          "formLabel": "Калькулятор дисперсии и стандартного отклонения форма калькулятора",
+          "resultAnnouncement": "Калькулятор дисперсии и стандартного отклонения — результат вычисления",
+          "chartLabel": "Калькулятор дисперсии и стандартного отклонения — визуализация результата",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "Тип данных"
+            },
+            {
+              "key": "x1",
+              "label": "X1"
+            },
+            {
+              "key": "x2",
+              "label": "X2"
+            },
+            {
+              "key": "x3",
+              "label": "X3"
+            },
+            {
+              "key": "x4",
+              "label": "X4"
+            },
+            {
+              "key": "x5",
+              "label": "X5"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Population variance = Σ(x−μ)²/n; sample variance = Σ(x−x̄)²/(n−1); SD = √variance",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "population",
+              "sample"
+            ]
+          },
+          "rule": "All five values must be finite; kind must be population or sample; sample mode requires at least two values."
+        },
+        "stableInputKeys": [
+          "kind",
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "mode",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-variance-standard-deviation-1",
+          "faq-variance-standard-deviation-2"
+        ],
+        "guideStepKeys": [
+          "variance-standard-deviation-guide-step-1",
+          "variance-standard-deviation-guide-step-2",
+          "variance-standard-deviation-guide-step-3",
+          "variance-standard-deviation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "variance-standard-deviation-guide-section-1",
+          "variance-standard-deviation-guide-section-2"
         ]
       },
       "translationCoverage": "full-field-draft-native-review-required"
