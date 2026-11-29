@@ -138,7 +138,7 @@ test("Localization L3 #71-80: seven-locale desktop/mobile rendering, RTL/LTR, ac
     if (!draftFiles.has(file)) draftFiles.set(file, JSON.parse(await readFile(join(process.cwd(), "translations/drafts", file), "utf8")));
   }
   const records = new Map();
-  for (const [, file] of TARGETS) {
+  for (const file of new Set(TARGETS.map(([, file]) => file))) {
     for (const record of draftFiles.get(file).records) {
       const key = record.toolId + "|" + record.locale;
       assert.ok(!records.has(key), "no duplicate draft slot: " + key);
