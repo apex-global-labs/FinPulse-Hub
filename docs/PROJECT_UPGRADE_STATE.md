@@ -77,6 +77,6 @@ The following runs are tied to exact candidate head `d26b84b7db7c0db2ec3d0853081
 | RTL/LTR regression for #71–80 translations | PENDING |
 | #71–80 accessibility regression | PENDING |
 | #71–80 locale calculation regression | PENDING |
-| PR #73 audit update | PENDING |
+| PR #73 audit update | DONE — comment #7250931994 added; tracker committed as `8e33e6e0f80faeafabcac233466874529ad3f64c` |
 
 **Release decision:** HOLD. PR #73 remains Draft/open/unmerged. No translation activation, production merge, or deployment is authorized by this audit.
