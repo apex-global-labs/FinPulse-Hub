@@ -319,3 +319,15 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - **Status:** L4 source registry 10/10 verified; translation Draft 18/60; full batch gate not yet run; native-language review pending; no merge, activation or deployment.
 
 - Final L4 draft artifact after #83 key correction: `translations/drafts/tool-content-l4-81-90.json`, blob SHA `a0c148aa541f58c7b2b0d21aa9d2b5533661c498`, 148,930 characters, **18/60** records.
+
+
+## L4 micro-batch #84 — 2026-11-29 09:24 UTC
+
+- Continued only from the current PR #73 L4 draft file; re-fetched the #81–90 English source registry and existing draft before editing. No duplicate source extraction, runtime changes, formula/code changes, or new translation registry.
+- Completed #84 `mean-median-mode` in six target locales (hi, ar, ur, zh-CN, ja, ru). Each record contains all ten required field groups: metadata, inputs, actions, results, explanations, errors, FAQs, guide, SEO and accessibility. Formula text, five finite-real input rule, metric/breakdown keys, errors, FAQ/SEO FAQ keys, guide keys and accessibility control keys are preserved. All six records remain `draft`; native-language review is required.
+- Draft file now contains **24/60** records: #81–84 × six locales; 24 unique tool/locale slots; six records per locale; **36 remaining** (#85–90). Completion metadata corrected to 24 completed / 36 remaining / 40%.
+- Re-fetched source and draft after commit and ran the combined structural gate over all 24 records: **24/24 PASS**, 0 failed. Verified all ten required groups, stable input/metric/breakdown/error/FAQ/SEO FAQ/guide-step/guide-section/accessibility keys, source-integrity formula metadata and numeric rule, locale-script presence, unique tool/locale slots, non-empty required fields and Draft-only status. The earlier #81 localized formula descriptor is intentionally translated while its mathematical expressions remain unchanged; #82–84 formula strings match their source exactly.
+- Latest PR #73 branch commit after this batch and counter correction: `0c4c4b026e17ee801076e305d4d6b00a8b12c4f5`. New exact-head workflows: Finance Calculator CI [46247410130](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46247410130), Candidate Lighthouse/CLS [46247410085](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46247410085), Math Batch 71–77 Mobile Lighthouse [46247410055](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46247410055). All were in progress at tracker update; no post-#84 CI pass is claimed.
+- PR #73 and PR #78 remain open Drafts; no merge, activation, publishing or deployment.
+- **Exact next resume point:** #85 `variance-standard-deviation` — six full-field locales. Then #86–90, 60/60 combined integrity, seven-locale browser/RTL-LTR/accessibility regression, exact latest-head CI verification, and final tracker update.
+- **Release status:** L4 Draft progress 24/60; batch acceptance HOLD pending remaining translations, full combined gates, native-language review and latest-head CI.
