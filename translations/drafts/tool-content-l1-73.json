@@ -248,7 +248,8 @@
             },
             {
               "key": "simultaneous-equations-guide-section-2",
-              "body": "D=a*e-d*b शून्येतर होना चाहिए; D, x और y सीमित होने चाहिए।"
+              "body": "D=a*e-d*b शून्येतर होना चाहिए; D, x और y सीमित होने चाहिए।",
+              "heading": "सीमाएँ और प्रतिबंध"
             }
           ]
         }
@@ -551,7 +552,8 @@
             },
             {
               "key": "simultaneous-equations-guide-section-2",
-              "body": "يجب أن تكون D=a*e-d*b غير صفرية، وأن تكون D وx وy قيمًا محدودة."
+              "body": "يجب أن تكون D=a*e-d*b غير صفرية، وأن تكون D وx وy قيمًا محدودة.",
+              "heading": "القيود والحدود"
             }
           ]
         }
@@ -854,7 +856,8 @@
             },
             {
               "key": "simultaneous-equations-guide-section-2",
-              "body": "D=a*e-d*b صفر سے مختلف ہونا چاہیے؛ D، x اور y محدود ہونے چاہییں۔"
+              "body": "D=a*e-d*b صفر سے مختلف ہونا چاہیے؛ D، x اور y محدود ہونے چاہییں۔",
+              "heading": "حدود اور پابندیاں"
             }
           ]
         }
@@ -1157,7 +1160,8 @@
             },
             {
               "key": "simultaneous-equations-guide-section-2",
-              "body": "D=a*e-d*b 必须非零；D、x 和 y 都必须是有限值。"
+              "body": "D=a*e-d*b 必须非零；D、x 和 y 都必须是有限值。",
+              "heading": "约束与限制"
             }
           ]
         }
@@ -1460,7 +1464,8 @@
             },
             {
               "key": "simultaneous-equations-guide-section-2",
-              "body": "D=a*e-d*b は 0 以外である必要があり、D、x、y は有限値でなければなりません。"
+              "body": "D=a*e-d*b は 0 以外である必要があり、D、x、y は有限値でなければなりません。",
+              "heading": "制約と制限"
             }
           ]
         }
@@ -1763,7 +1768,8 @@
             },
             {
               "key": "simultaneous-equations-guide-section-2",
-              "body": "D=a*e-d*b должно быть ненулевым; D, x и y должны быть конечными."
+              "body": "D=a*e-d*b должно быть ненулевым; D, x и y должны быть конечными.",
+              "heading": "Ограничения и условия"
             }
           ]
         }
