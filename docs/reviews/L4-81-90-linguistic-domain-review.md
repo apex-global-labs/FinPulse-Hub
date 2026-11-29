@@ -73,3 +73,16 @@ This document records a preliminary AI-assisted editorial/domain screening pass.
 5. Keep all records Draft until linguistic and domain reviews are both complete; only then seek separate release authorization.
 
 **Decision:** HOLD. All 60 records remain `draft`; no locale approval, activation, publication, merge or deployment.
+
+
+## Draft-only correction log — 2026-11-29
+
+### L4-REV-001 — corrected in the Draft data; human review still required
+- **Status:** AI-assisted Draft correction applied; not native-speaker approved.
+- **Tool:** #85 `mean-median-mode`; locales: hi, ar, ur, zh-CN, ja, ru.
+- **Change:** Replaced the untranslated English explanatory sentence in both `explanations.formulaDescription` and `guide.sections[0].body` with locale-specific explanatory text.
+- **Preserved:** `Σx/n` and the mean/median/mode mathematical meaning; no formula implementation, numeric constraint, stable key, enum, placeholder or runtime code was changed.
+- **Validation:** Exact-string replacement count was 12 (two fields × six locales); all six locale records were present. A fresh full-file re-fetch and exact-head CI are still required before treating the correction as technically validated.
+- **Remaining:** Native reviewers must confirm terminology, mathematical naturalness and the median wording for odd/even observation counts. L4-REV-002 through L4-REV-006 remain open for human/domain adjudication.
+
+**Release decision remains HOLD.** This correction does not approve any locale or replace native-speaker/statistics review.
