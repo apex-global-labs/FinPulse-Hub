@@ -13,9 +13,9 @@
   ],
   "completion": {
     "expectedRecords": 60,
-    "completedRecords": 6,
-    "remainingRecords": 54,
-    "scope": "partial draft; continue #82-90 before acceptance"
+    "completedRecords": 12,
+    "remainingRecords": 48,
+    "scope": "partial draft; continue #83-90 before acceptance"
   },
   "records": [
     {
@@ -1832,6 +1832,1452 @@
         "guideSectionKeys": [
           "series-sum-guide-section-1",
           "series-sum-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "permutation",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "क्रमचय कैलकुलेटर",
+          "description": "n में से चुनी गई r वस्तुओं की क्रमबद्ध व्यवस्थाओं की गणना करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "कुल वस्तुएँ (n)",
+            "helpText": "कुल वस्तुओं की संख्या (n) दर्ज करें।",
+            "placeholder": "कुल वस्तुएँ (n)",
+            "validationMessage": "कुल वस्तुओं की संख्या (n) सीमित और मान्य होनी चाहिए।"
+          },
+          {
+            "key": "r",
+            "label": "चुनी गई वस्तुएँ (r)",
+            "helpText": "चुनी गई वस्तुओं की संख्या (r) दर्ज करें।",
+            "placeholder": "चुनी गई वस्तुएँ (r)",
+            "validationMessage": "चुनी गई वस्तुओं की संख्या (r) सीमित और मान्य होनी चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "क्रमचय",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+          "steps": [
+            "0 ≤ r ≤ n ≤ 170 के साथ सुरक्षित पूर्ण संख्याएँ आवश्यक हैं।",
+            "क्रमचय में क्रम महत्वपूर्ण होता है।",
+            "n से शुरू करके r घटते हुए गुणकों को गुणा करें।",
+            "रिक्त चयन r = 0 की केवल एक व्यवस्था होती है।"
+          ],
+          "assumptions": [
+            "वस्तुएँ अलग-अलग हैं और उनका क्रम महत्वपूर्ण है।",
+            "परिणाम समर्थित फैक्टोरियल इनपुट सीमा के भीतर एक सटीक पूर्णांक है।"
+          ],
+          "notes": [
+            "गणना आपके ब्राउज़र में स्थानीय रूप से की जाती है।",
+            "बड़े फैक्टोरियल परिणाम JavaScript Number परिशुद्धता में दर्शाए जाते हैं; बहुत बड़े पूर्णांक गोल हो सकते हैं।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "n और r दोनों सुरक्षित पूर्णांक होने चाहिए।",
+            "0 ≤ r ≤ n ≤ 170 आवश्यक है।",
+            "JavaScript Number प्रारूप बहुत बड़े मानों पर प्रत्येक पूर्णांक को सटीक रूप से सुरक्षित नहीं रखता।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "पूर्ण संख्या दर्ज करें।",
+            "recoveryHint": "n और r के लिए पूर्ण संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "range",
+            "message": "0 ≤ r ≤ n ≤ 170 आवश्यक है।",
+            "recoveryHint": "जाँचें कि r, n से अधिक न हो और n, 170 से अधिक न हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-permutation-1",
+            "question": "क्या क्रमचय में क्रम महत्वपूर्ण है?",
+            "answer": "हाँ। समान चुनी गई वस्तुओं की अलग-अलग व्यवस्थाएँ अलग गिनी जाती हैं।"
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "इनपुट की सीमाएँ क्या हैं?",
+            "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+          }
+        ],
+        "guide": {
+          "title": "क्रमचय कैलकुलेटर मार्गदर्शिका",
+          "introduction": "n में से चुनी गई r वस्तुओं की क्रमबद्ध व्यवस्थाओं की गणना करें।",
+          "steps": [
+            {
+              "key": "permutation-guide-step-1",
+              "title": "चरण 1",
+              "body": "0 ≤ r ≤ n ≤ 170 के साथ सुरक्षित पूर्ण संख्याएँ आवश्यक हैं।"
+            },
+            {
+              "key": "permutation-guide-step-2",
+              "title": "चरण 2",
+              "body": "क्रमचय में क्रम महत्वपूर्ण होता है।"
+            },
+            {
+              "key": "permutation-guide-step-3",
+              "title": "चरण 3",
+              "body": "n से शुरू करके r घटते हुए गुणकों को गुणा करें।"
+            },
+            {
+              "key": "permutation-guide-step-4",
+              "title": "चरण 4",
+              "body": "रिक्त चयन r = 0 की केवल एक व्यवस्था होती है।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "n और r सुरक्षित पूर्णांक होने चाहिए तथा 0 ≤ r ≤ n ≤ 170 होना चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "क्रमचय कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "n में से चुनी गई r वस्तुओं की क्रमबद्ध व्यवस्थाओं की गणना करें।",
+          "h1": "क्रमचय कैलकुलेटर",
+          "introduction": "n में से चुनी गई r वस्तुओं की क्रमबद्ध व्यवस्थाओं की गणना करें।",
+          "faq": [
+            {
+              "key": "faq-permutation-1",
+              "question": "क्या क्रमचय में क्रम महत्वपूर्ण है?",
+              "answer": "हाँ। समान चुनी गई वस्तुओं की अलग-अलग व्यवस्थाएँ अलग गिनी जाती हैं।"
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "इनपुट की सीमाएँ क्या हैं?",
+              "answer": "इनपुट को 0 ≤ r ≤ n ≤ 170 की शर्त पूरी करनी चाहिए।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "क्रमचय कैलकुलेटर",
+          "formLabel": "क्रमचय कैलकुलेटर का गणना फ़ॉर्म",
+          "resultAnnouncement": "क्रमचय कैलकुलेटर का परिणाम",
+          "chartLabel": "परिणाम का दृश्यांकन",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "कुल वस्तुएँ (n)"
+            },
+            {
+              "key": "r",
+              "label": "चुनी गई वस्तुएँ (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-permutation-1",
+          "faq-permutation-2"
+        ],
+        "guideStepKeys": [
+          "permutation-guide-step-1",
+          "permutation-guide-step-2",
+          "permutation-guide-step-3",
+          "permutation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "permutation-guide-section-1",
+          "permutation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "permutation",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة التباديل",
+          "description": "احسب الترتيبات المرتبة لاختيار r عنصرًا من n عناصر.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الرياضيات المتقدمة ونظرية الأعداد"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "إجمالي العناصر (n)",
+            "helpText": "أدخل إجمالي عدد العناصر (n).",
+            "placeholder": "إجمالي العناصر (n)",
+            "validationMessage": "يجب أن يكون إجمالي عدد العناصر (n) عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "r",
+            "label": "العناصر المختارة (r)",
+            "helpText": "أدخل عدد العناصر المختارة (r).",
+            "placeholder": "العناصر المختارة (r)",
+            "validationMessage": "يجب أن يكون عدد العناصر المختارة (r) عددًا محدودًا وصالحًا."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "التباديل",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "الصيغة"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "الصيغة"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "صيغة الحساب",
+          "formulaDescription": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+          "steps": [
+            "يجب استخدام أعداد صحيحة آمنة تحقق 0 ≤ r ≤ n ≤ 170.",
+            "الترتيب مهم في التباديل.",
+            "اضرب العوامل المتناقصة وعددها r بدءًا من n.",
+            "للاختيار الفارغ r = 0 ترتيب واحد."
+          ],
+          "assumptions": [
+            "العناصر متميزة والترتيب مهم.",
+            "الناتج عدد صحيح دقيق ضمن حد المدخلات المسموح به للمضروب."
+          ],
+          "notes": [
+            "يتم الحساب محليًا في متصفحك.",
+            "تُمثّل قيم المضروب الكبيرة بدقة JavaScript Number؛ وقد تُقرّب الأعداد الصحيحة الكبيرة جدًا."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض المعلومات ولا تغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن يكون كل من n وr عددًا صحيحًا آمنًا.",
+            "يجب أن يتحقق الشرط 0 ≤ r ≤ n ≤ 170.",
+            "لا يحافظ تمثيل JavaScript Number على دقة كل عدد صحيح عند القيم الكبيرة جدًا."
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "أدخل عددًا صحيحًا.",
+            "recoveryHint": "استخدم قيمًا صحيحة لكل من n وr."
+          },
+          {
+            "key": "range",
+            "message": "يجب أن يتحقق الشرط 0 ≤ r ≤ n ≤ 170.",
+            "recoveryHint": "تحقق من أن r لا يتجاوز n وأن n لا يتجاوز 170."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-permutation-1",
+            "question": "هل الترتيب مهم في التباديل؟",
+            "answer": "نعم. تُحسب الترتيبات المختلفة للعناصر المختارة نفسها بشكل منفصل."
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "ما حدود الإدخال؟",
+            "answer": "يجب أن تحقق المدخلات الشرط 0 ≤ r ≤ n ≤ 170."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة التباديل",
+          "introduction": "احسب الترتيبات المرتبة لاختيار r عنصرًا من n عناصر.",
+          "steps": [
+            {
+              "key": "permutation-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "يجب استخدام أعداد صحيحة آمنة تحقق 0 ≤ r ≤ n ≤ 170."
+            },
+            {
+              "key": "permutation-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "الترتيب مهم في التباديل."
+            },
+            {
+              "key": "permutation-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "اضرب العوامل المتناقصة وعددها r بدءًا من n."
+            },
+            {
+              "key": "permutation-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "للاختيار الفارغ r = 0 ترتيب واحد."
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "صيغة الحساب",
+              "body": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن يكون n وr عددين صحيحين آمنين يحققان 0 ≤ r ≤ n ≤ 170."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة التباديل | FinPulse Hub",
+          "metaDescription": "احسب الترتيبات المرتبة لاختيار r عنصرًا من n عناصر.",
+          "h1": "حاسبة التباديل",
+          "introduction": "احسب الترتيبات المرتبة لاختيار r عنصرًا من n عناصر.",
+          "faq": [
+            {
+              "key": "faq-permutation-1",
+              "question": "هل الترتيب مهم في التباديل؟",
+              "answer": "نعم. تُحسب الترتيبات المختلفة للعناصر المختارة نفسها بشكل منفصل."
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "ما حدود الإدخال؟",
+              "answer": "يجب أن تحقق المدخلات الشرط 0 ≤ r ≤ n ≤ 170."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة التباديل",
+          "formLabel": "نموذج حاسبة التباديل",
+          "resultAnnouncement": "نتيجة حاسبة التباديل",
+          "chartLabel": "تصوير النتيجة",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "إجمالي العناصر (n)"
+            },
+            {
+              "key": "r",
+              "label": "العناصر المختارة (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-permutation-1",
+          "faq-permutation-2"
+        ],
+        "guideStepKeys": [
+          "permutation-guide-step-1",
+          "permutation-guide-step-2",
+          "permutation-guide-step-3",
+          "permutation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "permutation-guide-section-1",
+          "permutation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "permutation",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "ترتیبوں کا کیلکولیٹر",
+          "description": "n میں سے منتخب کردہ r اشیا کی ترتیب وار صورتیں شمار کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "اعلیٰ ریاضی اور نظریۂ اعداد"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "کل اشیا (n)",
+            "helpText": "کل اشیا کی تعداد (n) درج کریں۔",
+            "placeholder": "کل اشیا (n)",
+            "validationMessage": "کل اشیا کی تعداد (n) محدود اور درست ہونی چاہیے۔"
+          },
+          {
+            "key": "r",
+            "label": "منتخب اشیا (r)",
+            "helpText": "منتخب اشیا کی تعداد (r) درج کریں۔",
+            "placeholder": "منتخب اشیا (r)",
+            "validationMessage": "منتخب اشیا کی تعداد (r) محدود اور درست ہونی چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "ترتیبیں",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "فارمولا"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "فارمولا"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "حساب کا فارمولا",
+          "formulaDescription": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+          "steps": [
+            "0 ≤ r ≤ n ≤ 170 کی شرط کے ساتھ محفوظ مکمل اعداد درکار ہیں۔",
+            "ترتیبوں میں ترتیب اہم ہوتی ہے۔",
+            "n سے شروع کرتے ہوئے r گھٹتے ہوئے عوامل کو ضرب دیں۔",
+            "خالی انتخاب r = 0 کی صرف ایک ترتیب ہوتی ہے۔"
+          ],
+          "assumptions": [
+            "اشیا الگ الگ ہیں اور ان کی ترتیب اہم ہے۔",
+            "نتیجہ فیکٹوریل کی مقررہ ان پٹ حد کے اندر ایک درست مکمل عدد ہے۔"
+          ],
+          "notes": [
+            "حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔",
+            "بڑے فیکٹوریل نتائج JavaScript Number کی درستگی میں دکھائے جاتے ہیں؛ بہت بڑے مکمل اعداد گول ہو سکتے ہیں۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلومات کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "n اور r دونوں محفوظ مکمل اعداد ہونے چاہئیں۔",
+            "0 ≤ r ≤ n ≤ 170 کی شرط ضروری ہے۔",
+            "JavaScript Number کی نمائندگی بہت بڑی قدروں پر ہر مکمل عدد کو درست محفوظ نہیں رکھتی۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "مکمل عدد درج کریں۔",
+            "recoveryHint": "n اور r کے لیے مکمل اعداد استعمال کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "0 ≤ r ≤ n ≤ 170 کی شرط ضروری ہے۔",
+            "recoveryHint": "یقینی بنائیں کہ r، n سے زیادہ نہ ہو اور n، 170 سے زیادہ نہ ہو۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-permutation-1",
+            "question": "کیا ترتیبوں میں ترتیب اہم ہے؟",
+            "answer": "جی ہاں۔ ایک ہی منتخب اشیا کی مختلف ترتیبیں الگ الگ شمار ہوتی ہیں۔"
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "ان پٹ کی حدود کیا ہیں؟",
+            "answer": "ان پٹ کے لیے 0 ≤ r ≤ n ≤ 170 کی شرط پوری ہونا ضروری ہے۔"
+          }
+        ],
+        "guide": {
+          "title": "ترتیبوں کے کیلکولیٹر کی رہنمائی",
+          "introduction": "n میں سے منتخب کردہ r اشیا کی ترتیب وار صورتیں شمار کریں۔",
+          "steps": [
+            {
+              "key": "permutation-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "0 ≤ r ≤ n ≤ 170 کی شرط کے ساتھ محفوظ مکمل اعداد درکار ہیں۔"
+            },
+            {
+              "key": "permutation-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "ترتیبوں میں ترتیب اہم ہوتی ہے۔"
+            },
+            {
+              "key": "permutation-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "n سے شروع کرتے ہوئے r گھٹتے ہوئے عوامل کو ضرب دیں۔"
+            },
+            {
+              "key": "permutation-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "خالی انتخاب r = 0 کی صرف ایک ترتیب ہوتی ہے۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "حساب کا فارمولا",
+              "body": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "پابندیاں اور حدود",
+              "body": "n اور r محفوظ مکمل اعداد ہونے چاہئیں اور 0 ≤ r ≤ n ≤ 170 کی شرط پوری کریں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "ترتیبوں کا کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "n میں سے منتخب کردہ r اشیا کی ترتیب وار صورتیں شمار کریں۔",
+          "h1": "ترتیبوں کا کیلکولیٹر",
+          "introduction": "n میں سے منتخب کردہ r اشیا کی ترتیب وار صورتیں شمار کریں۔",
+          "faq": [
+            {
+              "key": "faq-permutation-1",
+              "question": "کیا ترتیبوں میں ترتیب اہم ہے؟",
+              "answer": "جی ہاں۔ ایک ہی منتخب اشیا کی مختلف ترتیبیں الگ الگ شمار ہوتی ہیں۔"
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "ان پٹ کی حدود کیا ہیں؟",
+              "answer": "ان پٹ کے لیے 0 ≤ r ≤ n ≤ 170 کی شرط پوری ہونا ضروری ہے۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "ترتیبوں کا کیلکولیٹر",
+          "formLabel": "ترتیبوں کے کیلکولیٹر کا فارم",
+          "resultAnnouncement": "ترتیبوں کے کیلکولیٹر کا نتیجہ",
+          "chartLabel": "نتیجے کی بصری نمائش",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "کل اشیا (n)"
+            },
+            {
+              "key": "r",
+              "label": "منتخب اشیا (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-permutation-1",
+          "faq-permutation-2"
+        ],
+        "guideStepKeys": [
+          "permutation-guide-step-1",
+          "permutation-guide-step-2",
+          "permutation-guide-step-3",
+          "permutation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "permutation-guide-section-1",
+          "permutation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "permutation",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "排列计算器",
+          "description": "计算从 n 个对象中选取 r 个对象的有序排列数。",
+          "category": "数学与统计",
+          "subcategory": "高等数学与数论"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "对象总数 (n)",
+            "helpText": "请输入对象总数 (n)。",
+            "placeholder": "对象总数 (n)",
+            "validationMessage": "对象总数 (n) 必须是有限且有效的数值。"
+          },
+          {
+            "key": "r",
+            "label": "选取对象数 (r)",
+            "helpText": "请输入选取对象数 (r)。",
+            "placeholder": "选取对象数 (r)",
+            "validationMessage": "选取对象数 (r) 必须是有限且有效的数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "排列数",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "公式"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "公式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "计算公式",
+          "formulaDescription": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+          "steps": [
+            "必须使用满足 0 ≤ r ≤ n ≤ 170 的安全整数。",
+            "排列中顺序很重要。",
+            "从 n 开始，将连续 r 个递减因子相乘。",
+            "空选取 r = 0 只有一种排列。"
+          ],
+          "assumptions": [
+            "对象彼此不同，并且顺序很重要。",
+            "结果是在支持的阶乘输入范围内的精确整数。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成。",
+            "较大的阶乘结果使用 JavaScript Number 精度表示；非常大的整数可能会被舍入。"
+          ],
+          "disclaimers": [
+            "本计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "n 和 r 都必须是安全整数。",
+            "必须满足 0 ≤ r ≤ n ≤ 170。",
+            "对于非常大的数值，JavaScript Number 表示无法保证每个整数都精确。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "请输入整数。",
+            "recoveryHint": "n 和 r 都请输入整数。"
+          },
+          {
+            "key": "range",
+            "message": "必须满足 0 ≤ r ≤ n ≤ 170。",
+            "recoveryHint": "请检查 r 不大于 n，且 n 不大于 170。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-permutation-1",
+            "question": "排列中的顺序重要吗？",
+            "answer": "是。同一组选取对象的不同排列会分别计数。"
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "输入范围是多少？",
+            "answer": "输入必须满足 0 ≤ r ≤ n ≤ 170。"
+          }
+        ],
+        "guide": {
+          "title": "排列计算器指南",
+          "introduction": "计算从 n 个对象中选取 r 个对象的有序排列数。",
+          "steps": [
+            {
+              "key": "permutation-guide-step-1",
+              "title": "步骤 1",
+              "body": "必须使用满足 0 ≤ r ≤ n ≤ 170 的安全整数。"
+            },
+            {
+              "key": "permutation-guide-step-2",
+              "title": "步骤 2",
+              "body": "排列中顺序很重要。"
+            },
+            {
+              "key": "permutation-guide-step-3",
+              "title": "步骤 3",
+              "body": "从 n 开始，将连续 r 个递减因子相乘。"
+            },
+            {
+              "key": "permutation-guide-step-4",
+              "title": "步骤 4",
+              "body": "空选取 r = 0 只有一种排列。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "计算公式",
+              "body": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "约束与限制",
+              "body": "n 和 r 必须是满足 0 ≤ r ≤ n ≤ 170 的安全整数。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "排列计算器 | FinPulse Hub",
+          "metaDescription": "计算从 n 个对象中选取 r 个对象的有序排列数。",
+          "h1": "排列计算器",
+          "introduction": "计算从 n 个对象中选取 r 个对象的有序排列数。",
+          "faq": [
+            {
+              "key": "faq-permutation-1",
+              "question": "排列中的顺序重要吗？",
+              "answer": "是。同一组选取对象的不同排列会分别计数。"
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "输入范围是多少？",
+              "answer": "输入必须满足 0 ≤ r ≤ n ≤ 170。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "排列计算器",
+          "formLabel": "排列计算器表单",
+          "resultAnnouncement": "排列计算结果",
+          "chartLabel": "结果可视化",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "对象总数 (n)"
+            },
+            {
+              "key": "r",
+              "label": "选取对象数 (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-permutation-1",
+          "faq-permutation-2"
+        ],
+        "guideStepKeys": [
+          "permutation-guide-step-1",
+          "permutation-guide-step-2",
+          "permutation-guide-step-3",
+          "permutation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "permutation-guide-section-1",
+          "permutation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "permutation",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "順列計算機",
+          "description": "n 個の対象から r 個を選ぶ順序付きの並べ方を計算します。",
+          "category": "数学・統計",
+          "subcategory": "高度な数学と数論"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "対象の合計数 (n)",
+            "helpText": "対象の合計数 (n) を入力してください。",
+            "placeholder": "対象の合計数 (n)",
+            "validationMessage": "対象の合計数 (n) は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "r",
+            "label": "選択する対象数 (r)",
+            "helpText": "選択する対象数 (r) を入力してください。",
+            "placeholder": "選択する対象数 (r)",
+            "validationMessage": "選択する対象数 (r) は有限の有効な数値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "順列",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "公式"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "公式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "計算式",
+          "formulaDescription": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+          "steps": [
+            "0 ≤ r ≤ n ≤ 170 を満たす安全な整数を入力してください。",
+            "順列では並び順が重要です。",
+            "n から始まる r 個の連続した降順の因子を掛け合わせます。",
+            "空の選択 r = 0 の並べ方は 1 通りです。"
+          ],
+          "assumptions": [
+            "対象はそれぞれ異なり、並び順を区別します。",
+            "結果は、対応する階乗入力範囲内の正確な整数です。"
+          ],
+          "notes": [
+            "計算はブラウザー内でローカルに実行されます。",
+            "大きな階乗の値は JavaScript Number の精度で表されるため、非常に大きな整数は丸められる場合があります。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門家の助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "n と r はどちらも安全な整数である必要があります。",
+            "0 ≤ r ≤ n ≤ 170 を満たしてください。",
+            "JavaScript Number の表現では、非常に大きな値のすべての整数を正確に保持できません。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "整数を入力してください。",
+            "recoveryHint": "n と r には整数を使用してください。"
+          },
+          {
+            "key": "range",
+            "message": "0 ≤ r ≤ n ≤ 170 を満たしてください。",
+            "recoveryHint": "r が n を超えず、n が 170 を超えないことを確認してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-permutation-1",
+            "question": "順列では順番が重要ですか？",
+            "answer": "はい。同じ対象の異なる並べ方は、それぞれ別に数えます。"
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "入力範囲はどのくらいですか？",
+            "answer": "入力は 0 ≤ r ≤ n ≤ 170 を満たす必要があります。"
+          }
+        ],
+        "guide": {
+          "title": "順列計算機ガイド",
+          "introduction": "n 個の対象から r 個を選ぶ順序付きの並べ方を計算します。",
+          "steps": [
+            {
+              "key": "permutation-guide-step-1",
+              "title": "ステップ 1",
+              "body": "0 ≤ r ≤ n ≤ 170 を満たす安全な整数を入力してください。"
+            },
+            {
+              "key": "permutation-guide-step-2",
+              "title": "ステップ 2",
+              "body": "順列では並び順が重要です。"
+            },
+            {
+              "key": "permutation-guide-step-3",
+              "title": "ステップ 3",
+              "body": "n から始まる r 個の連続した降順の因子を掛け合わせます。"
+            },
+            {
+              "key": "permutation-guide-step-4",
+              "title": "ステップ 4",
+              "body": "空の選択 r = 0 の並べ方は 1 通りです。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "計算式",
+              "body": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "制約と制限",
+              "body": "n と r は 0 ≤ r ≤ n ≤ 170 を満たす安全な整数である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "順列計算機 | FinPulse Hub",
+          "metaDescription": "n 個の対象から r 個を選ぶ順序付きの並べ方を計算します。",
+          "h1": "順列計算機",
+          "introduction": "n 個の対象から r 個を選ぶ順序付きの並べ方を計算します。",
+          "faq": [
+            {
+              "key": "faq-permutation-1",
+              "question": "順列では順番が重要ですか？",
+              "answer": "はい。同じ対象の異なる並べ方は、それぞれ別に数えます。"
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "入力範囲はどのくらいですか？",
+              "answer": "入力は 0 ≤ r ≤ n ≤ 170 を満たす必要があります。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "順列計算機",
+          "formLabel": "順列計算機の入力フォーム",
+          "resultAnnouncement": "順列計算の結果",
+          "chartLabel": "結果の可視化",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "対象の合計数 (n)"
+            },
+            {
+              "key": "r",
+              "label": "選択する対象数 (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-permutation-1",
+          "faq-permutation-2"
+        ],
+        "guideStepKeys": [
+          "permutation-guide-step-1",
+          "permutation-guide-step-2",
+          "permutation-guide-step-3",
+          "permutation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "permutation-guide-section-1",
+          "permutation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "permutation",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор перестановок",
+          "description": "Рассчитайте количество упорядоченных размещений r объектов, выбранных из n.",
+          "category": "Математика и статистика",
+          "subcategory": "Продвинутая математика и теория чисел"
+        },
+        "inputs": [
+          {
+            "key": "n",
+            "label": "Общее количество объектов (n)",
+            "helpText": "Введите общее количество объектов (n).",
+            "placeholder": "Общее количество объектов (n)",
+            "validationMessage": "Общее количество объектов (n) должно быть конечным допустимым числом."
+          },
+          {
+            "key": "r",
+            "label": "Выбранное количество объектов (r)",
+            "helpText": "Введите количество выбранных объектов (r).",
+            "placeholder": "Выбранное количество объектов (r)",
+            "validationMessage": "Количество выбранных объектов (r) должно быть конечным допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Рассчитать",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сリセット",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "РЕЗУЛЬТАТ",
+          "summary": "ПЕРЕСТАНОВКИ",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Формула"
+            },
+            {
+              "key": "metric-2",
+              "label": "n"
+            },
+            {
+              "key": "metric-3",
+              "label": "r"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Формула"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "n"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "r"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "Формула вычисления",
+          "formulaDescription": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+          "steps": [
+            "Требуются безопасные целые числа, удовлетворяющие условию 0 ≤ r ≤ n ≤ 170.",
+            "В перестановках порядок имеет значение.",
+            "Перемножьте r последовательных убывающих множителей, начиная с n.",
+            "Для пустого выбора r = 0 существует один вариант размещения."
+          ],
+          "assumptions": [
+            "Объекты различны, и порядок имеет значение.",
+            "Результат является точным целым числом в пределах поддерживаемого диапазона входных данных для факториала."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере.",
+            "Большие значения факториалов представляются с точностью JavaScript Number; очень большие целые числа могут округляться."
+          ],
+          "disclaimers": [
+            "Калькулятор предназначен для справки и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "И n, и r должны быть безопасными целыми числами.",
+            "Необходимо условие 0 ≤ r ≤ n ≤ 170.",
+            "Представление JavaScript Number не сохраняет точно каждое целое число при очень больших значениях."
+          ]
+        },
+        "errors": [
+          {
+            "key": "integer",
+            "message": "Введите целое число.",
+            "recoveryHint": "Используйте целые значения для n и r."
+          },
+          {
+            "key": "range",
+            "message": "Необходимо условие 0 ≤ r ≤ n ≤ 170.",
+            "recoveryHint": "Убедитесь, что r не превышает n, а n не превышает 170."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-permutation-1",
+            "question": "Имеет ли значение порядок в перестановках?",
+            "answer": "Да. Разные расположения одного и того же набора выбранных объектов считаются отдельно."
+          },
+          {
+            "key": "faq-permutation-2",
+            "question": "Каковы ограничения входных данных?",
+            "answer": "Входные данные должны удовлетворять условию 0 ≤ r ≤ n ≤ 170."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору перестановок",
+          "introduction": "Рассчитайте количество упорядоченных размещений r объектов, выбранных из n.",
+          "steps": [
+            {
+              "key": "permutation-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Требуются безопасные целые числа, удовлетворяющие условию 0 ≤ r ≤ n ≤ 170."
+            },
+            {
+              "key": "permutation-guide-step-2",
+              "title": "Шаг 2",
+              "body": "В перестановках порядок имеет значение."
+            },
+            {
+              "key": "permutation-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Перемножьте r последовательных убывающих множителей, начиная с n."
+            },
+            {
+              "key": "permutation-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Для пустого выбора r = 0 существует один вариант размещения."
+            }
+          ],
+          "sections": [
+            {
+              "key": "permutation-guide-section-1",
+              "heading": "Формула вычисления",
+              "body": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)"
+            },
+            {
+              "key": "permutation-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "n и r должны быть безопасными целыми числами, удовлетворяющими условию 0 ≤ r ≤ n ≤ 170."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор перестановок | FinPulse Hub",
+          "metaDescription": "Рассчитайте количество упорядоченных размещений r объектов, выбранных из n.",
+          "h1": "Калькулятор перестановок",
+          "introduction": "Рассчитайте количество упорядоченных размещений r объектов, выбранных из n.",
+          "faq": [
+            {
+              "key": "faq-permutation-1",
+              "question": "Имеет ли значение порядок в перестановках?",
+              "answer": "Да. Разные расположения одного и того же набора выбранных объектов считаются отдельно."
+            },
+            {
+              "key": "faq-permutation-2",
+              "question": "Каковы ограничения входных данных?",
+              "answer": "Входные данные должны удовлетворять условию 0 ≤ r ≤ n ≤ 170."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор перестановок",
+          "formLabel": "Форма калькулятора перестановок",
+          "resultAnnouncement": "Результат расчёта перестановок",
+          "chartLabel": "Визуализация результата",
+          "controlLabels": [
+            {
+              "key": "n",
+              "label": "Общее количество объектов (n)"
+            },
+            {
+              "key": "r",
+              "label": "Выбранное количество объектов (r)"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(n,r) = n!/(n−r)! = n(n−1)…(n−r+1)",
+        "numericConstraints": {
+          "n": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "r": {
+            "type": "safe-integer",
+            "min": 0,
+            "max": 170
+          },
+          "rule": "n and r must be safe integers satisfying 0 ≤ r ≤ n ≤ 170."
+        },
+        "stableInputKeys": [
+          "n",
+          "r"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "integer",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-permutation-1",
+          "faq-permutation-2"
+        ],
+        "guideStepKeys": [
+          "permutation-guide-step-1",
+          "permutation-guide-step-2",
+          "permutation-guide-step-3",
+          "permutation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "permutation-guide-section-1",
+          "permutation-guide-section-2"
         ]
       },
       "translationCoverage": "full-field-draft-native-review-required"
