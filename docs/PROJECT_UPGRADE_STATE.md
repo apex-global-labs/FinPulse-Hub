@@ -4,7 +4,7 @@
 **Repository:** https://github.com/apex-global-labs/FinPulse-Hub  
 **Candidate branch:** `feat/seven-language-translation-engine-phase-1`  
 **Pull request:** [#73](https://github.com/apex-global-labs/FinPulse-Hub/pull/73)  
-**Audited branch head:** `d26b84b7db7c0db2ec3d0853081bafe343eae781`
+**Audited branch head:** `6bbeb7283d5ad1a8be81a5f033f80f804b1f83d7`
 
 ## Release policy
 
@@ -53,6 +53,15 @@ The following runs are tied to exact candidate head `d26b84b7db7c0db2ec3d0853081
 - The same CI log reports the pre-existing locale/accessibility suites passed 70 axe WCAG audits for earlier batches. These are **not** evidence of #71–80 translated-route accessibility.
 - [Candidate Lighthouse/CLS #46225761905](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46225761905): completed successfully.
 - [Math Batch 71–77 Mobile Lighthouse #46225761871](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46225761871): completed successfully. The preceding project audit records seven routes below 1.9 s LCP, with CLS within the configured budget.
+
+## Latest workflow re-check — 2026-11-29 04:59 UTC
+
+The audit/tracker-only branch head `6bbeb7283d5ad1a8be81a5f033f80f804b1f83d7` was re-checked:
+
+- [Finance Calculator CI #46226844139](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46226844139): completed successfully. The Browser job reports **61 passed / 0 failed**. This is the existing browser suite and does **not** cover the new #71–80 × six-locale translated routes.
+- [Candidate Lighthouse/CLS #46226844164](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46226844164): completed successfully.
+- [Math Batch 71–77 Mobile Lighthouse #46226844163](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46226844163): completed successfully. This is the existing route performance audit, not translation regression evidence.
+- The 60 full translation records remain **0/60**; the 18 records in the L3 draft file remain partial. No new locale records were authored in this re-check.
 
 ## Remaining acceptance gates
 
