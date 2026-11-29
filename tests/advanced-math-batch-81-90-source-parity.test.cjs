@@ -17,6 +17,10 @@ for(const id of ids)test(id+": source inputs, formula, guide steps and accessibi
  assert.equal(s.guide.sections[0].body,t.formula);
  assert.deepEqual(s.accessibility.controlLabels.map(x=>[x.key,x.label]),t.f.map(x=>[x[0],x[1]]));
  assert.ok(s.numericConstraints.rule.length>15);
+ const defaults=Object.fromEntries(t.f.map(x=>[x[0],x[2]])),result=t.run(defaults);
+ assert.equal(s.results.summary,result.label,"default result summary");
+ assert.deepEqual(s.results.metrics.map(x=>x.label),result.metrics.map(x=>x[0]),"default result metric labels");
+ assert.equal(Boolean(s.results.chart),Boolean(result.series),"chart metadata parity");
 });
 test("series sum formulas and edge constraints",()=>{assert.equal(M.series(2,3,8,"arithmetic").sum,100);assert.equal(M.series(2,1,8,"geometric").sum,16);assert.equal(M.series(2,2,4,"geometric").sum,30);assert.throws(()=>M.series(2,2,0,"arithmetic"));assert.throws(()=>M.series(2,2,100001,"arithmetic"));assert.throws(()=>M.series(2,2,100000,"geometric"));});
 test("permutation and combination values, empty selection and domain",()=>{assert.equal(M.permutation(8,3),336);assert.equal(M.permutation(8,0),1);assert.equal(M.combination(8,3),56);assert.equal(M.combination(8,5),56);assert.equal(M.combination(8,0),1);assert.throws(()=>M.permutation(5,6));assert.throws(()=>M.combination(171,1));});
