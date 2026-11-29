@@ -13,12 +13,12 @@
   ],
   "completion": {
     "expectedRecords": 60,
-    "completedRecords": 30,
-    "remainingRecords": 30,
+    "completedRecords": 36,
+    "remainingRecords": 24,
     "scope": "partial draft; continue #84-90 before acceptance",
     "totalRecords": 60,
-    "percentage": 50,
-    "completedTools": 5,
+    "percentage": 60,
+    "completedTools": 6,
     "totalTools": 10
   },
   "records": [
@@ -8382,6 +8382,1662 @@
         "guideSectionKeys": [
           "variance-standard-deviation-guide-section-1",
           "variance-standard-deviation-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "z-score",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Z-स्कोर कैलकुलेटर",
+          "description": "गणना करें कि कोई मान माध्य से कितने मानक विचलन दूर है।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "सांख्यिकी और प्रायिकता"
+        },
+        "inputs": [
+          {
+            "key": "x",
+            "label": "प्रेक्षित मान",
+            "helpText": "प्रेक्षित मान दर्ज करें।",
+            "placeholder": "प्रेक्षित मान",
+            "validationMessage": "प्रेक्षित मान सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "mean",
+            "label": "माध्य",
+            "helpText": "माध्य दर्ज करें।",
+            "placeholder": "माध्य",
+            "validationMessage": "माध्य सीमित और मान्य होना चाहिए।"
+          },
+          {
+            "key": "sd",
+            "label": "मानक विचलन",
+            "helpText": "मानक विचलन दर्ज करें।",
+            "placeholder": "मानक विचलन",
+            "validationMessage": "मानक विचलन सीमित और मान्य होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "Z-स्कोर",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "प्रेक्षित मान"
+            },
+            {
+              "key": "metric-2",
+              "label": "माध्य"
+            },
+            {
+              "key": "metric-3",
+              "label": "मानक विचलन"
+            },
+            {
+              "key": "metric-4",
+              "label": "स्थिति"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "प्रेक्षित मान"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "माध्य"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "मानक विचलन"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "स्थिति"
+            }
+          ],
+          "chart": {
+            "title": "Z-स्कोर की स्थिति",
+            "series": [
+              {
+                "key": "series",
+                "label": "मानक स्कोर"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "गणना का सूत्र",
+          "formulaDescription": "z = (x − μ)/σ, where σ > 0",
+          "steps": [
+            "जाँचें कि प्रेक्षित मान और माध्य सीमित हैं।",
+            "सुनिश्चित करें कि मानक विचलन शून्य से बड़ा है।",
+            "प्रेक्षित मान में से माध्य घटाएँ।",
+            "अंतर को मानक विचलन से भाग दें; धनात्मक और ऋणात्मक स्कोर क्रमशः माध्य से ऊपर और नीचे की स्थिति बताते हैं।"
+          ],
+          "assumptions": [
+            "दिया गया मानक विचलन धनात्मक है और उपयोग किए जा रहे वितरण का वर्णन करता है।",
+            "सभी इनपुट सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "धनात्मक Z-स्कोर माध्य से ऊपर, ऋणात्मक माध्य से नीचे और शून्य माध्य पर स्थिति दर्शाता है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "मानक विचलन शून्य से बड़ा होना चाहिए।",
+            "परिणाम सीमित संख्या होना चाहिए।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "मान और माध्य सीमित होने चाहिए।",
+            "recoveryHint": "सीमित संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "positive",
+            "message": "मानक विचलन शून्य से बड़ा होना चाहिए।",
+            "recoveryHint": "धनात्मक मानक विचलन दर्ज करें।"
+          },
+          {
+            "key": "overflow",
+            "message": "Z-स्कोर संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे मान चुनें जिनसे सीमित Z-स्कोर प्राप्त हो।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-z-score-1",
+            "question": "धनात्मक Z-स्कोर का क्या अर्थ है?",
+            "answer": "प्रेक्षित मान माध्य से ऊपर है।"
+          },
+          {
+            "key": "faq-z-score-2",
+            "question": "क्या मानक विचलन शून्य हो सकता है?",
+            "answer": "नहीं। Z-स्कोर के लिए मानक विचलन धनात्मक होना चाहिए।"
+          }
+        ],
+        "guide": {
+          "title": "Z-स्कोर कैलकुलेटर मार्गदर्शिका",
+          "introduction": "गणना करें कि कोई मान माध्य से कितने मानक विचलन दूर है।",
+          "steps": [
+            {
+              "key": "z-score-guide-step-1",
+              "title": "चरण 1",
+              "body": "जाँचें कि प्रेक्षित मान और माध्य सीमित हैं।"
+            },
+            {
+              "key": "z-score-guide-step-2",
+              "title": "चरण 2",
+              "body": "सुनिश्चित करें कि मानक विचलन शून्य से बड़ा है।"
+            },
+            {
+              "key": "z-score-guide-step-3",
+              "title": "चरण 3",
+              "body": "प्रेक्षित मान में से माध्य घटाएँ।"
+            },
+            {
+              "key": "z-score-guide-step-4",
+              "title": "चरण 4",
+              "body": "अंतर को मानक विचलन से भाग दें; धनात्मक और ऋणात्मक स्कोर क्रमशः माध्य से ऊपर और नीचे की स्थिति बताते हैं।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "z-score-guide-section-1",
+              "heading": "गणना का सूत्र",
+              "body": "z = (x − μ)/σ, where σ > 0"
+            },
+            {
+              "key": "z-score-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Z-स्कोर कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "गणना करें कि कोई मान माध्य से कितने मानक विचलन दूर है।",
+          "h1": "Z-स्कोर कैलकुलेटर",
+          "introduction": "गणना करें कि कोई मान माध्य से कितने मानक विचलन दूर है।",
+          "faq": [
+            {
+              "key": "faq-z-score-1",
+              "question": "धनात्मक Z-स्कोर का क्या अर्थ है?",
+              "answer": "प्रेक्षित मान माध्य से ऊपर है।"
+            },
+            {
+              "key": "faq-z-score-2",
+              "question": "क्या मानक विचलन शून्य हो सकता है?",
+              "answer": "नहीं। Z-स्कोर के लिए मानक विचलन धनात्मक होना चाहिए।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Z-स्कोर कैलकुलेटर",
+          "formLabel": "Z-स्कोर कैलकुलेटर गणना फ़ॉर्म",
+          "resultAnnouncement": "Z-स्कोर कैलकुलेटर का गणना परिणाम",
+          "chartLabel": "Z-स्कोर कैलकुलेटर परिणाम चार्ट",
+          "controlLabels": [
+            {
+              "key": "x",
+              "label": "प्रेक्षित मान"
+            },
+            {
+              "key": "mean",
+              "label": "माध्य"
+            },
+            {
+              "key": "sd",
+              "label": "मानक विचलन"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "z = (x − μ)/σ, where σ > 0",
+        "numericConstraints": {
+          "x": {
+            "type": "finite-real"
+          },
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "rule": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+        },
+        "stableInputKeys": [
+          "x",
+          "mean",
+          "sd"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-z-score-1",
+          "faq-z-score-2"
+        ],
+        "guideStepKeys": [
+          "z-score-guide-step-1",
+          "z-score-guide-step-2",
+          "z-score-guide-step-3",
+          "z-score-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "z-score-guide-section-1",
+          "z-score-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "z-score",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة الدرجة المعيارية Z",
+          "description": "احسب عدد الانحرافات المعيارية التي تفصل قيمة عن المتوسط.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الإحصاء والاحتمالات"
+        },
+        "inputs": [
+          {
+            "key": "x",
+            "label": "القيمة المرصودة",
+            "helpText": "أدخل القيمة المرصودة.",
+            "placeholder": "القيمة المرصودة",
+            "validationMessage": "يجب أن تكون القيمة المرصودة محدودة وصالحة."
+          },
+          {
+            "key": "mean",
+            "label": "المتوسط",
+            "helpText": "أدخل المتوسط.",
+            "placeholder": "المتوسط",
+            "validationMessage": "يجب أن يكون المتوسط محدوداً وصالحاً."
+          },
+          {
+            "key": "sd",
+            "label": "الانحراف المعياري",
+            "helpText": "أدخل الانحراف المعياري.",
+            "placeholder": "الانحراف المعياري",
+            "validationMessage": "يجب أن يكون الانحراف المعياري محدوداً وصالحاً."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "إعادة الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "الدرجة المعيارية Z",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "القيمة المرصودة"
+            },
+            {
+              "key": "metric-2",
+              "label": "المتوسط"
+            },
+            {
+              "key": "metric-3",
+              "label": "الانحراف المعياري"
+            },
+            {
+              "key": "metric-4",
+              "label": "الموضع"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "القيمة المرصودة"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "المتوسط"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "الانحراف المعياري"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "الموضع"
+            }
+          ],
+          "chart": {
+            "title": "موضع الدرجة المعيارية",
+            "series": [
+              {
+                "key": "series",
+                "label": "الدرجة المعيارية"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "صيغة الحساب",
+          "formulaDescription": "z = (x − μ)/σ, where σ > 0",
+          "steps": [
+            "تحقق من أن القيمة المرصودة والمتوسط عددان محدودان.",
+            "تأكد من أن الانحراف المعياري أكبر من صفر.",
+            "اطرح المتوسط من القيمة المرصودة.",
+            "اقسم الفرق على الانحراف المعياري؛ تشير الدرجة الموجبة والسالبة إلى موضع أعلى من المتوسط وأدنى منه على التوالي."
+          ],
+          "assumptions": [
+            "الانحراف المعياري المُدخل موجب ويصف التوزيع المستخدم.",
+            "جميع المدخلات أعداد حقيقية محدودة."
+          ],
+          "notes": [
+            "تشير الدرجة المعيارية الموجبة إلى قيمة أعلى من المتوسط، والسالبة إلى قيمة أدنى منه، والصفر إلى القيمة عند المتوسط."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض المعلومات فقط ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن يكون الانحراف المعياري أكبر من صفر.",
+            "يجب أن تكون النتيجة عدداً محدوداً."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون القيمة والمتوسط محدودين.",
+            "recoveryHint": "أدخل قيماً محدودة."
+          },
+          {
+            "key": "positive",
+            "message": "يجب أن يكون الانحراف المعياري أكبر من صفر.",
+            "recoveryHint": "أدخل انحرافاً معيارياً موجباً."
+          },
+          {
+            "key": "overflow",
+            "message": "الدرجة المعيارية خارج النطاق العددي.",
+            "recoveryHint": "اختر قيماً تنتج درجة معيارية محدودة."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-z-score-1",
+            "question": "ماذا تعني الدرجة المعيارية الموجبة؟",
+            "answer": "القيمة المرصودة أعلى من المتوسط."
+          },
+          {
+            "key": "faq-z-score-2",
+            "question": "هل يمكن أن يكون الانحراف المعياري صفراً؟",
+            "answer": "لا. تتطلب الدرجة المعيارية انحرافاً معيارياً موجباً."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة الدرجة المعيارية Z",
+          "introduction": "احسب عدد الانحرافات المعيارية التي تفصل قيمة عن المتوسط.",
+          "steps": [
+            {
+              "key": "z-score-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "تحقق من أن القيمة المرصودة والمتوسط عددان محدودان."
+            },
+            {
+              "key": "z-score-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "تأكد من أن الانحراف المعياري أكبر من صفر."
+            },
+            {
+              "key": "z-score-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "اطرح المتوسط من القيمة المرصودة."
+            },
+            {
+              "key": "z-score-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "اقسم الفرق على الانحراف المعياري؛ تشير الدرجة الموجبة والسالبة إلى موضع أعلى من المتوسط وأدنى منه على التوالي."
+            }
+          ],
+          "sections": [
+            {
+              "key": "z-score-guide-section-1",
+              "heading": "صيغة الحساب",
+              "body": "z = (x − μ)/σ, where σ > 0"
+            },
+            {
+              "key": "z-score-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة الدرجة المعيارية Z | FinPulse Hub",
+          "metaDescription": "احسب عدد الانحرافات المعيارية التي تفصل قيمة عن المتوسط.",
+          "h1": "حاسبة الدرجة المعيارية Z",
+          "introduction": "احسب عدد الانحرافات المعيارية التي تفصل قيمة عن المتوسط.",
+          "faq": [
+            {
+              "key": "faq-z-score-1",
+              "question": "ماذا تعني الدرجة المعيارية الموجبة؟",
+              "answer": "القيمة المرصودة أعلى من المتوسط."
+            },
+            {
+              "key": "faq-z-score-2",
+              "question": "هل يمكن أن يكون الانحراف المعياري صفراً؟",
+              "answer": "لا. تتطلب الدرجة المعيارية انحرافاً معيارياً موجباً."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة الدرجة المعيارية Z",
+          "formLabel": "حاسبة الدرجة المعيارية Z نموذج الحاسبة",
+          "resultAnnouncement": "حاسبة الدرجة المعيارية Z  — نتيجة الحساب",
+          "chartLabel": "حاسبة الدرجة المعيارية Z  — مخطط النتيجة",
+          "controlLabels": [
+            {
+              "key": "x",
+              "label": "القيمة المرصودة"
+            },
+            {
+              "key": "mean",
+              "label": "المتوسط"
+            },
+            {
+              "key": "sd",
+              "label": "الانحراف المعياري"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "z = (x − μ)/σ, where σ > 0",
+        "numericConstraints": {
+          "x": {
+            "type": "finite-real"
+          },
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "rule": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+        },
+        "stableInputKeys": [
+          "x",
+          "mean",
+          "sd"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-z-score-1",
+          "faq-z-score-2"
+        ],
+        "guideStepKeys": [
+          "z-score-guide-step-1",
+          "z-score-guide-step-2",
+          "z-score-guide-step-3",
+          "z-score-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "z-score-guide-section-1",
+          "z-score-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "z-score",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "زیڈ اسکور کیلکولیٹر",
+          "description": "معلوم کریں کہ کوئی قدر اوسط سے کتنے معیاری انحراف دور ہے۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "شماریات اور احتمال"
+        },
+        "inputs": [
+          {
+            "key": "x",
+            "label": "مشاہدہ شدہ قدر",
+            "helpText": "مشاہدہ شدہ قدر درج کریں۔",
+            "placeholder": "مشاہدہ شدہ قدر",
+            "validationMessage": "مشاہدہ شدہ قدر محدود اور درست ہونی چاہیے۔"
+          },
+          {
+            "key": "mean",
+            "label": "اوسط",
+            "helpText": "اوسط درج کریں۔",
+            "placeholder": "اوسط",
+            "validationMessage": "اوسط محدود اور درست ہونا چاہیے۔"
+          },
+          {
+            "key": "sd",
+            "label": "معیاری انحراف",
+            "helpText": "معیاری انحراف درج کریں۔",
+            "placeholder": "معیاری انحراف",
+            "validationMessage": "معیاری انحراف محدود اور درست ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "زیڈ اسکور",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "مشاہدہ شدہ قدر"
+            },
+            {
+              "key": "metric-2",
+              "label": "اوسط"
+            },
+            {
+              "key": "metric-3",
+              "label": "معیاری انحراف"
+            },
+            {
+              "key": "metric-4",
+              "label": "مقام"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "مشاہدہ شدہ قدر"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "اوسط"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "معیاری انحراف"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "مقام"
+            }
+          ],
+          "chart": {
+            "title": "زیڈ اسکور کی پوزیشن",
+            "series": [
+              {
+                "key": "series",
+                "label": "معیاری اسکور"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "حساب کا فارمولا",
+          "formulaDescription": "z = (x − μ)/σ, where σ > 0",
+          "steps": [
+            "تصدیق کریں کہ مشاہدہ شدہ قدر اور اوسط محدود اعداد ہیں۔",
+            "یقینی بنائیں کہ معیاری انحراف صفر سے بڑا ہے۔",
+            "مشاہدہ شدہ قدر میں سے اوسط منفی کریں۔",
+            "فرق کو معیاری انحراف سے تقسیم کریں؛ مثبت اور منفی اسکور بالترتیب اوسط سے اوپر اور نیچے کی پوزیشن ظاہر کرتے ہیں۔"
+          ],
+          "assumptions": [
+            "درج کردہ معیاری انحراف مثبت ہے اور زیرِ استعمال تقسیم کو بیان کرتا ہے۔",
+            "تمام ان پٹس محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "مثبت زیڈ اسکور اوسط سے اوپر، منفی اوسط سے نیچے، اور صفر اوسط کے برابر قدر ظاہر کرتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر صرف معلومات کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "معیاری انحراف صفر سے بڑا ہونا چاہیے۔",
+            "نتیجہ ایک محدود عدد ہونا چاہیے۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "قدر اور اوسط محدود ہونے چاہئیں۔",
+            "recoveryHint": "محدود اقدار درج کریں۔"
+          },
+          {
+            "key": "positive",
+            "message": "معیاری انحراف صفر سے بڑا ہونا چاہیے۔",
+            "recoveryHint": "مثبت معیاری انحراف درج کریں۔"
+          },
+          {
+            "key": "overflow",
+            "message": "زیڈ اسکور عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی اقدار منتخب کریں جن سے محدود زیڈ اسکور حاصل ہو۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-z-score-1",
+            "question": "مثبت زیڈ اسکور کا کیا مطلب ہے؟",
+            "answer": "مشاہدہ شدہ قدر اوسط سے زیادہ ہے۔"
+          },
+          {
+            "key": "faq-z-score-2",
+            "question": "کیا معیاری انحراف صفر ہو سکتا ہے؟",
+            "answer": "نہیں۔ زیڈ اسکور کے لیے معیاری انحراف مثبت ہونا ضروری ہے۔"
+          }
+        ],
+        "guide": {
+          "title": "زیڈ اسکور کیلکولیٹر گائیڈ",
+          "introduction": "معلوم کریں کہ کوئی قدر اوسط سے کتنے معیاری انحراف دور ہے۔",
+          "steps": [
+            {
+              "key": "z-score-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "تصدیق کریں کہ مشاہدہ شدہ قدر اور اوسط محدود اعداد ہیں۔"
+            },
+            {
+              "key": "z-score-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "یقینی بنائیں کہ معیاری انحراف صفر سے بڑا ہے۔"
+            },
+            {
+              "key": "z-score-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "مشاہدہ شدہ قدر میں سے اوسط منفی کریں۔"
+            },
+            {
+              "key": "z-score-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "فرق کو معیاری انحراف سے تقسیم کریں؛ مثبت اور منفی اسکور بالترتیب اوسط سے اوپر اور نیچے کی پوزیشن ظاہر کرتے ہیں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "z-score-guide-section-1",
+              "heading": "حساب کا فارمولا",
+              "body": "z = (x − μ)/σ, where σ > 0"
+            },
+            {
+              "key": "z-score-guide-section-2",
+              "heading": "پابندیاں اور حدود",
+              "body": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+            }
+          ]
+        },
+        "seo": {
+          "title": "زیڈ اسکور کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "معلوم کریں کہ کوئی قدر اوسط سے کتنے معیاری انحراف دور ہے۔",
+          "h1": "زیڈ اسکور کیلکولیٹر",
+          "introduction": "معلوم کریں کہ کوئی قدر اوسط سے کتنے معیاری انحراف دور ہے۔",
+          "faq": [
+            {
+              "key": "faq-z-score-1",
+              "question": "مثبت زیڈ اسکور کا کیا مطلب ہے؟",
+              "answer": "مشاہدہ شدہ قدر اوسط سے زیادہ ہے۔"
+            },
+            {
+              "key": "faq-z-score-2",
+              "question": "کیا معیاری انحراف صفر ہو سکتا ہے؟",
+              "answer": "نہیں۔ زیڈ اسکور کے لیے معیاری انحراف مثبت ہونا ضروری ہے۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "زیڈ اسکور کیلکولیٹر",
+          "formLabel": "زیڈ اسکور کیلکولیٹر کیلکولیٹر فارم",
+          "resultAnnouncement": "زیڈ اسکور کیلکولیٹر  کا حسابی نتیجہ",
+          "chartLabel": "زیڈ اسکور کیلکولیٹر  کے نتیجے کا چارٹ",
+          "controlLabels": [
+            {
+              "key": "x",
+              "label": "مشاہدہ شدہ قدر"
+            },
+            {
+              "key": "mean",
+              "label": "اوسط"
+            },
+            {
+              "key": "sd",
+              "label": "معیاری انحراف"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "z = (x − μ)/σ, where σ > 0",
+        "numericConstraints": {
+          "x": {
+            "type": "finite-real"
+          },
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "rule": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+        },
+        "stableInputKeys": [
+          "x",
+          "mean",
+          "sd"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-z-score-1",
+          "faq-z-score-2"
+        ],
+        "guideStepKeys": [
+          "z-score-guide-step-1",
+          "z-score-guide-step-2",
+          "z-score-guide-step-3",
+          "z-score-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "z-score-guide-section-1",
+          "z-score-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "z-score",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Z 分数计算器",
+          "description": "计算某个数值距离平均数有多少个标准差。",
+          "category": "数学与统计",
+          "subcategory": "统计与概率"
+        },
+        "inputs": [
+          {
+            "key": "x",
+            "label": "观测值",
+            "helpText": "请输入观测值。",
+            "placeholder": "观测值",
+            "validationMessage": "观测值必须是有限且有效的数值。"
+          },
+          {
+            "key": "mean",
+            "label": "平均数",
+            "helpText": "请输入平均数。",
+            "placeholder": "平均数",
+            "validationMessage": "平均数必须是有限且有效的数值。"
+          },
+          {
+            "key": "sd",
+            "label": "标准差",
+            "helpText": "请输入标准差。",
+            "placeholder": "标准差",
+            "validationMessage": "标准差必须是有限且有效的数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "Z 分数",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "观测值"
+            },
+            {
+              "key": "metric-2",
+              "label": "平均数"
+            },
+            {
+              "key": "metric-3",
+              "label": "标准差"
+            },
+            {
+              "key": "metric-4",
+              "label": "位置"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "观测值"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "平均数"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "标准差"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "位置"
+            }
+          ],
+          "chart": {
+            "title": "Z 分数位置",
+            "series": [
+              {
+                "key": "series",
+                "label": "标准分数"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "计算公式",
+          "formulaDescription": "z = (x − μ)/σ, where σ > 0",
+          "steps": [
+            "检查观测值和平均数是否均为有限数值。",
+            "确保标准差大于零。",
+            "用观测值减去平均数。",
+            "将差值除以标准差；正分数和负分数分别表示高于和低于平均数。"
+          ],
+          "assumptions": [
+            "提供的标准差为正数，并描述所使用的分布。",
+            "所有输入均为有限实数。"
+          ],
+          "notes": [
+            "正 Z 分数表示高于平均数，负 Z 分数表示低于平均数，零表示等于平均数。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "标准差必须大于零。",
+            "计算结果必须是有限数值。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "观测值和平均数必须是有限数值。",
+            "recoveryHint": "请输入有限数值。"
+          },
+          {
+            "key": "positive",
+            "message": "标准差必须大于零。",
+            "recoveryHint": "请输入正的标准差。"
+          },
+          {
+            "key": "overflow",
+            "message": "Z 分数超出数值范围。",
+            "recoveryHint": "请选择能够产生有限 Z 分数的数值。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-z-score-1",
+            "question": "正 Z 分数表示什么？",
+            "answer": "观测值高于平均数。"
+          },
+          {
+            "key": "faq-z-score-2",
+            "question": "标准差可以为零吗？",
+            "answer": "不可以。计算 Z 分数要求标准差为正数。"
+          }
+        ],
+        "guide": {
+          "title": "Z 分数计算器指南",
+          "introduction": "计算某个数值距离平均数有多少个标准差。",
+          "steps": [
+            {
+              "key": "z-score-guide-step-1",
+              "title": "步骤 1",
+              "body": "检查观测值和平均数是否均为有限数值。"
+            },
+            {
+              "key": "z-score-guide-step-2",
+              "title": "步骤 2",
+              "body": "确保标准差大于零。"
+            },
+            {
+              "key": "z-score-guide-step-3",
+              "title": "步骤 3",
+              "body": "用观测值减去平均数。"
+            },
+            {
+              "key": "z-score-guide-step-4",
+              "title": "步骤 4",
+              "body": "将差值除以标准差；正分数和负分数分别表示高于和低于平均数。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "z-score-guide-section-1",
+              "heading": "计算公式",
+              "body": "z = (x − μ)/σ, where σ > 0"
+            },
+            {
+              "key": "z-score-guide-section-2",
+              "heading": "约束与限制",
+              "body": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Z 分数计算器 | FinPulse Hub",
+          "metaDescription": "计算某个数值距离平均数有多少个标准差。",
+          "h1": "Z 分数计算器",
+          "introduction": "计算某个数值距离平均数有多少个标准差。",
+          "faq": [
+            {
+              "key": "faq-z-score-1",
+              "question": "正 Z 分数表示什么？",
+              "answer": "观测值高于平均数。"
+            },
+            {
+              "key": "faq-z-score-2",
+              "question": "标准差可以为零吗？",
+              "answer": "不可以。计算 Z 分数要求标准差为正数。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Z 分数计算器",
+          "formLabel": "Z 分数计算器 计算表单",
+          "resultAnnouncement": "Z 分数计算器 的计算结果",
+          "chartLabel": "Z 分数计算器 结果图表",
+          "controlLabels": [
+            {
+              "key": "x",
+              "label": "观测值"
+            },
+            {
+              "key": "mean",
+              "label": "平均数"
+            },
+            {
+              "key": "sd",
+              "label": "标准差"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "z = (x − μ)/σ, where σ > 0",
+        "numericConstraints": {
+          "x": {
+            "type": "finite-real"
+          },
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "rule": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+        },
+        "stableInputKeys": [
+          "x",
+          "mean",
+          "sd"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-z-score-1",
+          "faq-z-score-2"
+        ],
+        "guideStepKeys": [
+          "z-score-guide-step-1",
+          "z-score-guide-step-2",
+          "z-score-guide-step-3",
+          "z-score-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "z-score-guide-section-1",
+          "z-score-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "z-score",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Zスコア計算機",
+          "description": "ある値が平均から標準偏差何個分離れているかを計算します。",
+          "category": "数学・統計",
+          "subcategory": "統計・確率"
+        },
+        "inputs": [
+          {
+            "key": "x",
+            "label": "観測値",
+            "helpText": "観測値を入力してください。",
+            "placeholder": "観測値",
+            "validationMessage": "観測値は有限で有効な値である必要があります。"
+          },
+          {
+            "key": "mean",
+            "label": "平均値",
+            "helpText": "平均値を入力してください。",
+            "placeholder": "平均値",
+            "validationMessage": "平均値は有限で有効な値である必要があります。"
+          },
+          {
+            "key": "sd",
+            "label": "標準偏差",
+            "helpText": "標準偏差を入力してください。",
+            "placeholder": "標準偏差",
+            "validationMessage": "標準偏差は有限で有効な値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "Zスコア",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "観測値"
+            },
+            {
+              "key": "metric-2",
+              "label": "平均値"
+            },
+            {
+              "key": "metric-3",
+              "label": "標準偏差"
+            },
+            {
+              "key": "metric-4",
+              "label": "位置"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "観測値"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "平均値"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "標準偏差"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "位置"
+            }
+          ],
+          "chart": {
+            "title": "Zスコアの位置",
+            "series": [
+              {
+                "key": "series",
+                "label": "標準スコア"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "計算式",
+          "formulaDescription": "z = (x − μ)/σ, where σ > 0",
+          "steps": [
+            "観測値と平均値が有限であることを確認します。",
+            "標準偏差が0より大きいことを確認します。",
+            "観測値から平均値を引きます。",
+            "差を標準偏差で割ります。正のスコアと負のスコアは、それぞれ平均より上と下の位置を示します。"
+          ],
+          "assumptions": [
+            "入力された標準偏差は正で、使用する分布を表します。",
+            "すべての入力値は有限の実数です。"
+          ],
+          "notes": [
+            "正のZスコアは平均より上、負のZスコアは平均より下、0は平均と同じ値を示します。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供のみを目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "標準偏差は0より大きくなければなりません。",
+            "結果は有限の数値でなければなりません。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "値と平均値は有限でなければなりません。",
+            "recoveryHint": "有限の数値を入力してください。"
+          },
+          {
+            "key": "positive",
+            "message": "標準偏差は0より大きくなければなりません。",
+            "recoveryHint": "正の標準偏差を入力してください。"
+          },
+          {
+            "key": "overflow",
+            "message": "Zスコアが数値範囲を超えています。",
+            "recoveryHint": "有限のZスコアになる値を選択してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-z-score-1",
+            "question": "正のZスコアは何を意味しますか？",
+            "answer": "観測値が平均より大きいことを意味します。"
+          },
+          {
+            "key": "faq-z-score-2",
+            "question": "標準偏差は0でもよいですか？",
+            "answer": "いいえ。Zスコアには正の標準偏差が必要です。"
+          }
+        ],
+        "guide": {
+          "title": "Zスコア計算機ガイド",
+          "introduction": "ある値が平均から標準偏差何個分離れているかを計算します。",
+          "steps": [
+            {
+              "key": "z-score-guide-step-1",
+              "title": "ステップ 1",
+              "body": "観測値と平均値が有限であることを確認します。"
+            },
+            {
+              "key": "z-score-guide-step-2",
+              "title": "ステップ 2",
+              "body": "標準偏差が0より大きいことを確認します。"
+            },
+            {
+              "key": "z-score-guide-step-3",
+              "title": "ステップ 3",
+              "body": "観測値から平均値を引きます。"
+            },
+            {
+              "key": "z-score-guide-step-4",
+              "title": "ステップ 4",
+              "body": "差を標準偏差で割ります。正のスコアと負のスコアは、それぞれ平均より上と下の位置を示します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "z-score-guide-section-1",
+              "heading": "計算式",
+              "body": "z = (x − μ)/σ, where σ > 0"
+            },
+            {
+              "key": "z-score-guide-section-2",
+              "heading": "制約と制限",
+              "body": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Zスコア計算機 | FinPulse Hub",
+          "metaDescription": "ある値が平均から標準偏差何個分離れているかを計算します。",
+          "h1": "Zスコア計算機",
+          "introduction": "ある値が平均から標準偏差何個分離れているかを計算します。",
+          "faq": [
+            {
+              "key": "faq-z-score-1",
+              "question": "正のZスコアは何を意味しますか？",
+              "answer": "観測値が平均より大きいことを意味します。"
+            },
+            {
+              "key": "faq-z-score-2",
+              "question": "標準偏差は0でもよいですか？",
+              "answer": "いいえ。Zスコアには正の標準偏差が必要です。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Zスコア計算機",
+          "formLabel": "Zスコア計算機 入力フォーム",
+          "resultAnnouncement": "Zスコア計算機 の計算結果",
+          "chartLabel": "Zスコア計算機 の結果グラフ",
+          "controlLabels": [
+            {
+              "key": "x",
+              "label": "観測値"
+            },
+            {
+              "key": "mean",
+              "label": "平均値"
+            },
+            {
+              "key": "sd",
+              "label": "標準偏差"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "z = (x − μ)/σ, where σ > 0",
+        "numericConstraints": {
+          "x": {
+            "type": "finite-real"
+          },
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "rule": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+        },
+        "stableInputKeys": [
+          "x",
+          "mean",
+          "sd"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-z-score-1",
+          "faq-z-score-2"
+        ],
+        "guideStepKeys": [
+          "z-score-guide-step-1",
+          "z-score-guide-step-2",
+          "z-score-guide-step-3",
+          "z-score-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "z-score-guide-section-1",
+          "z-score-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "z-score",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор Z-оценки",
+          "description": "Рассчитайте, на сколько стандартных отклонений значение отличается от среднего.",
+          "category": "Математика и статистика",
+          "subcategory": "Статистика и теория вероятностей"
+        },
+        "inputs": [
+          {
+            "key": "x",
+            "label": "Наблюдаемое значение",
+            "helpText": "Введите наблюдаемое значение.",
+            "placeholder": "Наблюдаемое значение",
+            "validationMessage": "Наблюдаемое значение должно быть конечным и допустимым числом."
+          },
+          {
+            "key": "mean",
+            "label": "Среднее",
+            "helpText": "Введите среднее.",
+            "placeholder": "Среднее",
+            "validationMessage": "Среднее должно быть конечным и допустимым числом."
+          },
+          {
+            "key": "sd",
+            "label": "Стандартное отклонение",
+            "helpText": "Введите стандартное отклонение.",
+            "placeholder": "Стандартное отклонение",
+            "validationMessage": "Стандартное отклонение должно быть конечным и допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Z-оценка",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Наблюдаемое значение"
+            },
+            {
+              "key": "metric-2",
+              "label": "Среднее"
+            },
+            {
+              "key": "metric-3",
+              "label": "Стандартное отклонение"
+            },
+            {
+              "key": "metric-4",
+              "label": "Положение"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Наблюдаемое значение"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Среднее"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Стандартное отклонение"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Положение"
+            }
+          ],
+          "chart": {
+            "title": "Положение Z-оценки",
+            "series": [
+              {
+                "key": "series",
+                "label": "Стандартная оценка"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула расчёта",
+          "formulaDescription": "z = (x − μ)/σ, where σ > 0",
+          "steps": [
+            "Убедитесь, что наблюдаемое значение и среднее являются конечными числами.",
+            "Убедитесь, что стандартное отклонение больше нуля.",
+            "Вычтите среднее из наблюдаемого значения.",
+            "Разделите разность на стандартное отклонение; положительная и отрицательная оценки показывают положение выше и ниже среднего соответственно."
+          ],
+          "assumptions": [
+            "Указанное стандартное отклонение положительно и описывает используемое распределение.",
+            "Все входные данные являются конечными действительными числами."
+          ],
+          "notes": [
+            "Положительная Z-оценка означает значение выше среднего, отрицательная — ниже среднего, а нулевая — равное среднему."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен только для ознакомления и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Стандартное отклонение должно быть больше нуля.",
+            "Результат должен быть конечным числом."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Значение и среднее должны быть конечными числами.",
+            "recoveryHint": "Введите конечные значения."
+          },
+          {
+            "key": "positive",
+            "message": "Стандартное отклонение должно быть больше нуля.",
+            "recoveryHint": "Введите положительное стандартное отклонение."
+          },
+          {
+            "key": "overflow",
+            "message": "Z-оценка выходит за числовой диапазон.",
+            "recoveryHint": "Выберите значения, при которых Z-оценка будет конечной."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-z-score-1",
+            "question": "Что означает положительная Z-оценка?",
+            "answer": "Наблюдаемое значение выше среднего."
+          },
+          {
+            "key": "faq-z-score-2",
+            "question": "Может ли стандартное отклонение быть равно нулю?",
+            "answer": "Нет. Для Z-оценки требуется положительное стандартное отклонение."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору Z-оценки",
+          "introduction": "Рассчитайте, на сколько стандартных отклонений значение отличается от среднего.",
+          "steps": [
+            {
+              "key": "z-score-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Убедитесь, что наблюдаемое значение и среднее являются конечными числами."
+            },
+            {
+              "key": "z-score-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Убедитесь, что стандартное отклонение больше нуля."
+            },
+            {
+              "key": "z-score-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Вычтите среднее из наблюдаемого значения."
+            },
+            {
+              "key": "z-score-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Разделите разность на стандартное отклонение; положительная и отрицательная оценки показывают положение выше и ниже среднего соответственно."
+            }
+          ],
+          "sections": [
+            {
+              "key": "z-score-guide-section-1",
+              "heading": "Формула расчёта",
+              "body": "z = (x − μ)/σ, where σ > 0"
+            },
+            {
+              "key": "z-score-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор Z-оценки | FinPulse Hub",
+          "metaDescription": "Рассчитайте, на сколько стандартных отклонений значение отличается от среднего.",
+          "h1": "Калькулятор Z-оценки",
+          "introduction": "Рассчитайте, на сколько стандартных отклонений значение отличается от среднего.",
+          "faq": [
+            {
+              "key": "faq-z-score-1",
+              "question": "Что означает положительная Z-оценка?",
+              "answer": "Наблюдаемое значение выше среднего."
+            },
+            {
+              "key": "faq-z-score-2",
+              "question": "Может ли стандартное отклонение быть равно нулю?",
+              "answer": "Нет. Для Z-оценки требуется положительное стандартное отклонение."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор Z-оценки",
+          "formLabel": "Калькулятор Z-оценки форма калькулятора",
+          "resultAnnouncement": "Калькулятор Z-оценки — результат вычисления",
+          "chartLabel": "Калькулятор Z-оценки — визуализация результата",
+          "controlLabels": [
+            {
+              "key": "x",
+              "label": "Наблюдаемое значение"
+            },
+            {
+              "key": "mean",
+              "label": "Среднее"
+            },
+            {
+              "key": "sd",
+              "label": "Стандартное отклонение"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "z = (x − μ)/σ, where σ > 0",
+        "numericConstraints": {
+          "x": {
+            "type": "finite-real"
+          },
+          "mean": {
+            "type": "finite-real"
+          },
+          "sd": {
+            "type": "finite-real",
+            "exclusiveMinimum": 0
+          },
+          "rule": "x and mean must be finite; standard deviation must be finite and greater than zero; the calculated z-score must be finite."
+        },
+        "stableInputKeys": [
+          "x",
+          "mean",
+          "sd"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "positive",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-z-score-1",
+          "faq-z-score-2"
+        ],
+        "guideStepKeys": [
+          "z-score-guide-step-1",
+          "z-score-guide-step-2",
+          "z-score-guide-step-3",
+          "z-score-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "z-score-guide-section-1",
+          "z-score-guide-section-2"
         ]
       },
       "translationCoverage": "full-field-draft-native-review-required"
