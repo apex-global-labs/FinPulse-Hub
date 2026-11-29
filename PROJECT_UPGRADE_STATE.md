@@ -350,3 +350,23 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - The last known #85 exact-head CI workflows were still in progress when checked. New #86-head CI status has not yet been verified; do not treat earlier runs as validation of this commit.
 - PR #73 and PR #78 remain the intended Draft-only workstreams; no merge, activation, publishing or deployment was performed.
 - **Exact next resume point:** #87 `t-score` — six full-field locales; then #88–90, 60/60 combined integrity, seven-locale Browser/RTL-LTR/Accessibility regression, latest-head CI verification and final tracker update.
+
+
+## User authorization — resumed execution audit — 2026-11-29 10:50 UTC
+
+- User explicitly authorized continuing the previously proposed work and updating the existing tracker. Keep PRs Draft; no merge, locale activation/publication, or production deployment.
+- Revalidated PR #73: Open / Draft / unmerged; current head `1f9be2e1be6bdf71a08ad99ffe5e2fcfb8688321`, base `main` at `240256f65f6cd69a154f1f81330d8f1002ef01d7`.
+- Re-fetched `translations/drafts/tool-content-l4-81-90.json` from the PR #73 branch and parsed the full JSON: **60/60 records**, 10 unique tools (#81–90), six target locales (hi, ar, ur, zh-CN, ja, ru), 60 unique tool/locale slots, and **60/60 status=draft**. Completion metadata says 100%; none are approved, activated, or published.
+- The L4 review ledger `docs/reviews/L4-81-90-linguistic-domain-review.md` is present and records six preliminary AI-screening findings (two High, four Medium). These are not native-speaker certification. Key blockers: #85 English guide explanation; #84 AND/OR/neither terminology consistency; Urdu #83 combination terminology; finite-number terminology in hi/ur/ar; #90 confidence-interval statistical-method assumption; consistent statistical nomenclature for #85–90.
+- Exact-head PR #73 workflow runs associated with `1f9be2e1be6bdf71a08ad99ffe5e2fcfb8688321`: Finance Calculator CI **46252366490 success**; Candidate Lighthouse/CLS **46252366443 success**; Math Batch 71–77 Mobile Lighthouse **46252366429 success**. The workflow-run metadata confirms success; detailed test totals were not independently extracted in this audit and are therefore not asserted here.
+- Country pilot branch `feat/country-data-auto-manual-fallback-phase-1` exists at `f0baad017547faee301d166196ac24a1f1cdb111`. Its `country-data-runtime.js` is a preliminary pure resolver for country currency/tax availability and manual input. Existing tests cover six basic cases. It does **not** yet implement the complete auto/manual state machine: persistent manual lock, country-change invalidation, explicit Reset to Auto, stale-response/request-identity protection, or UI integration. Do not call this feature complete.
+- PR #77 is a separate Draft country/currency/tax/holiday linkage candidate; its changed files are `app.js`, `date-time-tools.js`, `global-context.js`, `index.html` and tests. It must not be mistaken for the missing auto/manual state-machine implementation.
+- Reused this existing tracker PR #78; no duplicate tracker was created. Tracker PR #78 remains Open / Draft / unmerged. No code or production branch was changed by this audit.
+
+### Current work status and exact next actions
+
+1. **L4 #81–90 — editorial/domain review:** translation Draft creation is complete (60/60), and exact-head CI workflows are green. Release remains HOLD. Correct only clear translation defects in Draft data while preserving source formulas, numeric constraints, stable keys and placeholders; retain all six human/domain findings in the ledger. Native-speaker reviewers for all six locales and a qualified statistics reviewer are still required for final approval; do not represent AI review as human certification.
+2. **Country auto/manual pilot:** continue from `feat/country-data-auto-manual-fallback-phase-1` at `f0baad017547faee301d166196ac24a1f1cdb111`. Implement and test the shared state contract before integrating a calculator: auto success, manual override lock, auto failure/manual fallback, country change reset, explicit Reset to Auto, and stale-response rejection. Keep formulas unchanged and use only verified source data; no inferred rates.
+3. After each change, re-fetch the exact branch head, run focused tests plus full CI, record pass/fail counts from logs, and update this tracker. Keep PRs Draft and stop before merge/deployment.
+
+**Resume point:** L4 #81–90 Draft editorial corrections and human-review ledger; parallel country pilot begins with the shared auto/manual state-machine contract. The 60 L4 records must not be recreated.
