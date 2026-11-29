@@ -3,7 +3,7 @@ const test=require("node:test"),assert=require("node:assert/strict"),fs=require(
 const M=require("../advanced-math-core.js"),old=global.window;
 global.window={FinPulseAdvancedMath:M};require("../advanced-math-tools.js");const runtime=global.window.FinPulseAdvancedMathTools.registry;
 if(old===undefined)delete global.window;else global.window=old;
-const batch=require("../translations/sources/tool-content-l4-81-90.json");
+const ids=["series-sum","permutation","combination","probability","mean-median-mode","variance-standard-deviation","z-score","correlation","linear-regression","confidence-interval"],locales=["hi","ar","ur","zh-CN","ja","ru"];\nconst canonical=require("../translations/load-tool-content.cjs");\nconst batch={records:canonical.tools.filter(x=>ids.includes(x.id))};
 const ids=["series-sum","permutation","combination","probability","mean-median-mode","variance-standard-deviation","z-score","correlation","linear-regression","confidence-interval"],locales=["hi","ar","ur","zh-CN","ja","ru"];
 test("L4 source registry contains ten complete English records and 60 locale slots",()=>{
  assert.equal(batch.records.length,10);
