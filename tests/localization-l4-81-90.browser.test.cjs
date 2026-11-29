@@ -124,6 +124,7 @@ for (const record of draft.records) {
       const page = await browser.newPage({ viewport: { width: viewport.width, height: viewport.height } });
       try {
         await page.setContent(fixture(record), { waitUntil: "domcontentloaded" });
+        await page.addScriptTag({ content: axe.source });
         const direction = RTL.has(record.locale) ? "rtl" : "ltr";
         assert.equal(await page.locator("html").getAttribute("dir"), direction);
         assert.equal(await page.locator("main").evaluate(el => getComputedStyle(el).direction), direction);
