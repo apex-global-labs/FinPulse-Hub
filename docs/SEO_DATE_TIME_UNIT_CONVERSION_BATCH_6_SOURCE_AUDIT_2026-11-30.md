@@ -46,5 +46,10 @@
 - SEO content: 20 page-specific records added to the existing `FINANCE_SEO_CONTENT` map; 20 rendered route assertions added.
 - Source/domain tests: added in `tests/seo-batch-6.test.cjs` and registered in `npm test`.
 - Formula/engine/unit-table changes: none made.
-- Finance Calculator CI, Desktop/Mobile browser regression, 220-tool audit and Candidate Lighthouse/CLS: pending on the latest Batch 6 head.
+- Finance Calculator CI: passed (381/381 unit tests; API verification passed).
+- Desktop/Mobile Browser Regression: passed (96/96 browser tests).
+- Batch 6 rendered SEO metadata: 20/20 routes passed title, description, canonical, visible FAQ and FAQPage JSON-LD parity assertions.
+- 220-tool functional audit: 220/220 tools passed on both desktop and mobile (440/440 executions; zero runtime errors).
+- Candidate Lighthouse/CLS: mobile and desktop audits passed; CLS budget enforced successfully.
 - Merge/deployment: not performed; PR #80 remains Draft-only.
+- Editorial content/intent review remains pending; technical rendered-QA success does not mean editorially Ready.
