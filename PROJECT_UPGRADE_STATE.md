@@ -35,13 +35,19 @@
 - Candidate Lighthouse/CLS [46354571771](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571771): success।
 - 220-tool audit artifact ID `15348600150`: 220 registered tools; 440 representative browser executions (220 desktop + 220 mobile); 220/220 handlers each viewport; zero reported runtime/functional failures. এটি representative handler sweep, exhaustive edge-case/formula certification নয়।
 
-## Holiday Calendar — বর্তমান সিদ্ধান্ত
+## Holiday Calendar — integration audit complete; implementation next
 
-- Pilot scope: **Business Days + Working Days** একসঙ্গে; existing manual holiday inputs এবং `date-time-core.js` calculation core অপরিবর্তিত থাকবে।
-- PR #77-এ Nager.Date v4 loader আছে; কিন্তু holiday interaction-এর dedicated E2E coverage অসম্পূর্ণ এবং loader PR #79-এর shared auto/manual runtime-এর সঙ্গে integrated নয়।
-- পরবর্তী implementation: PR #77 থেকে কেবল প্রয়োজনীয় loader/UI behavior audit করে PR #79-এ reconcile করা; নতুন engine/registry নয়।
-- Dedicated browser coverage এখনো বাকি: country/subdivision selection, manual add/remove ও override retention, country/jurisdiction change, stale response, API failure/empty response, reset, one/two-year boundary এবং unsupported fallback।
-- Provider holidays reference data; dynamic/local/employer-specific closures universal ধরে নেওয়া যাবে না।
+**Audit checked on 2026-11-30 against PR #77 and PR #79 exact heads.**
+
+- PR #79 currently has the shared `country-data-runtime.js` state machine but no Business Days / Working Days holiday loader, holiday UI status, or holiday-specific browser tests.
+- PR #77 contains an existing Nager.Date v4 loader in `app.js`, status UI, country/year cache, national + selected first-level subdivision filtering, manual date entry, and one/two-year range validation. Its old merge logic infers manual dates from the current text field and the previous auto-date list; it does not provide a robust explicit record of user-removed auto dates or a country-scoped manual override lifecycle.
+- PR #77's CSP allows `https://nagerholidays.com`; PR #79's CSP currently allows only Frankfurter. A PR #79 integration must add the holiday provider to `connect-src`.
+- Official Nager.Date v4 docs confirm `GET https://nagerholidays.com/api/v4/Holidays/{countryCode}/{year}`, response fields `date`, `nationalHoliday`, `subdivisionCodes`, `holidayTypes`, and first-level ISO 3166-2 subdivision support. Sources: [v4 REST examples](https://github.com/nager/Nager.Date/blob/main/doc/examples/rest-api.md), [project README / precision limits](https://github.com/nager/Nager.Date).
+- Holiday dates are reference suggestions only. The UI must retain manual additions/removals and must not imply that provider data includes every local, employer, religious, moon-sighting, school, or organization closure.
+- **Integration decision:** implement within PR #79's existing `app.js` + `country-data-runtime.js` lifecycle; do not add a duplicate country registry or a separate holiday engine. Keep `date-time-core.js` calculation formulas unchanged. Track provider dates separately from user edits; use request identity/generation and country + year + jurisdiction checks to reject stale responses; keep country-scoped manual edits; reset explicitly returns to auto mode.
+- **Not yet implemented:** loader/UI integration, CSP update, country-scoped manual date persistence, and dedicated browser tests. PR #77 code has been audited but not copied wholesale.
+
+**Dedicated E2E scenarios required before calling the pilot QA-passed:** national dates; supported first-level subdivision; no-country/manual-only; unsupported/empty response; API/network failure; manual add and remove of dates; manual edit retention across background refresh; country and jurisdiction changes; stale response rejection; reset-to-auto; one-year and two-year boundaries; invalid/out-of-range fallback; desktop and mobile; source labeling and CSP.
 
 ## Active Pull Requests — সর্বশেষ যাচাই
 
@@ -64,7 +70,7 @@
 
 ## পরবর্তী Resume Point
 
-**PR #79-এর Holiday Calendar integration শুরু করা** — প্রথমে PR #77-এর `app.js` holiday loader/UI এবং PR #79-এর `country-data-runtime.js` ও Date & Time event lifecycle পাশাপাশি inspect করে minimal integration plan তৈরি; তারপর implementation ও dedicated browser tests। `date-time-core.js` formulas অপরিবর্তিত রাখতে হবে।
+**PR #79-এ Holiday Calendar implementation শুরু করা** — audit সম্পন্ন। এখন existing `app.js` + `country-data-runtime.js`-এ country-scoped auto/manual holiday state, Nager.Date v4 loader, CSP allowlist, এবং dedicated desktop/mobile E2E tests যোগ করতে হবে। PR #77-এর loader wholesale copy নয়; `date-time-core.js` formulas অপরিবর্তিত।
 
 ## স্থায়ী কাজের নিয়ম
 
