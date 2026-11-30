@@ -49,7 +49,27 @@ const cases = [
   ["permutation", "Free Permutation Calculator: Ordered Arrangements of n and r | FinPulse Hub", "Calculate the number of ordered arrangements when selecting r objects from n. Enter whole numbers and review the permutation formula."],
   ["combination", "Free Combination Calculator: Unordered Selections of n and r | FinPulse Hub", "Calculate the number of unordered selections when choosing r objects from n. Enter whole numbers and review the combination formula."],
   ["probability", "Free Probability Calculator: AND, OR & Neither for Independent Events | FinPulse Hub", "Calculate AND, inclusive OR or neither probabilities for two independent events. Enter each probability from zero to one."]
-
+,
+  ["variance-standard-deviation","Free Variance & Standard Deviation Calculator: Sample and Population | FinPulse Hub","Calculate population or sample variance and standard deviation. Compare the n and n−1 formulas and review the mean and data spread."],
+  ["z-score","Free Z-Score Calculator: Standardize a Value | FinPulse Hub","Calculate a z-score from an observed value, mean and positive standard deviation. See how far the value is from the mean."],
+  ["correlation","Free Pearson Correlation Calculator: Measure Linear Association | FinPulse Hub","Calculate Pearson's r for paired X and Y observations. Review the direction and strength of a linear relationship without implying causation."],
+  ["linear-regression","Free Linear Regression Calculator: Least-Squares Line & R² | FinPulse Hub","Fit a simple least-squares regression line to paired X and Y values. Calculate slope, intercept and R-squared for a linear model."],
+  ["confidence-interval","Free Confidence Interval Calculator: Z-Based Mean Interval | FinPulse Hub","Estimate a two-sided z confidence interval for a sample mean using standard deviation, sample size and a 90%, 95% or 99% level."],
+  ["age-calculator","Free Age Calculator: Years, Months & Days Between Dates | FinPulse Hub","Calculate calendar age in completed years, months and days between a birth date and a reference date, including leap-day anniversaries."],
+  ["date-difference","Free Date Difference Calculator: Days, Weeks & Direction | FinPulse Hub","Find elapsed calendar days and weeks between two dates. See whether the end date is later or earlier without inclusive endpoint counting."],
+  ["add-days","Free Add Days Calculator: Add or Subtract Calendar Days | FinPulse Hub","Add a positive or negative whole-day offset to a Gregorian date. Calculate the resulting date with UTC calendar arithmetic."],
+  ["subtract-days","Free Subtract Days Calculator: Count Back from a Date | FinPulse Hub","Subtract a non-negative whole number of calendar days from a date and find the resulting Gregorian date, including month and year changes."],
+  ["business-days","Free Business Days Calculator: Weekends & Custom Holidays | FinPulse Hub","Count business days between dates with selectable weekend patterns and a manual holiday list. Public holidays are not fetched automatically."],
+  ["working-days","Free Working Days Calculator: Workweek & Holiday Exclusions | FinPulse Hub","Count working days using a selectable workweek and manually entered holidays. Choose Mon–Fri, Sun–Thu, Mon–Sat or Sun–Fri."],
+  ["iso-week","Free ISO Week Number Calculator: Week & Week-Year | FinPulse Hub","Find the ISO-8601 week number and week-based year for a date. Check dates near New Year when the ISO year can differ."],
+  ["day-of-year","Free Day of Year Calculator: Ordinal Date & Days Remaining | FinPulse Hub","Find the ordinal day number for a Gregorian date and see how many days remain in its year, including leap-year handling."],
+  ["days-in-month","Free Days in Month Calculator: Gregorian Month Length | FinPulse Hub","Find the number of days in any Gregorian month and year. February length is calculated with the century-aware leap-year rule."],
+  ["leap-year","Free Leap Year Checker: Gregorian Calendar Rule | FinPulse Hub","Check whether a year is a Gregorian leap year. Apply the divisible-by-4, century and divisible-by-400 rules."],
+  ["calendar-month","Free Calendar Month View: Monday or Sunday Start | FinPulse Hub","Generate a Gregorian month calendar with Monday-first or Sunday-first columns. View the month dates and blank cells outside the month."],
+  ["recurring-date","Free Recurring Date Calculator: Repeat Dates by Interval | FinPulse Hub","List dates recurring every set number of days, weeks, months or years. Review month-end clamping and the 1,000-occurrence limit."],
+  ["term-duration","Free Term Duration Calculator: Inclusive or Elapsed Days | FinPulse Hub","Calculate calendar days and weeks between a term start and end date. Choose whether to count the end date as a full day."],
+  ["time-duration","Free Time Duration Calculator: Elapsed Hours, Minutes & Seconds | FinPulse Hub","Calculate elapsed time between two date-time values. Review total minutes and seconds, local-time interpretation and daylight-saving validation."],
+  ["time-difference","Free Time Difference Calculator: Clock Times & Overnight Mode | FinPulse Hub","Find the difference between two clock times, including overnight intervals. Enable next-day mode when the end time is earlier."]
 ];
 
 test("rendered SEO metadata and FAQPage JSON-LD for the first 30 Math tools", { timeout: 180000 }, async t => {
