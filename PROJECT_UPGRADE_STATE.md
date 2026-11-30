@@ -503,3 +503,38 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 1. Re-inspect the existing registries and calculator data contracts to determine the next applicable country-sensitive tool (e.g. holiday calendars only if a verified source and manual fallback are available); do not assume tax-rate auto-fetch exists.
 2. Prefer existing engines/providers and add a focused pilot only where country-specific data is genuinely supported. Preserve manual override, country-change invalidation, stale-response protection and reset semantics.
 3. Re-run exact-head Finance CI and Candidate Lighthouse/CLS; record evidence before expanding. Keep PRs Draft and stop before merge/deployment.
+
+
+## Registry and Data-Source Audit — Holiday Calendar Pilot Selection — 2026-11-30
+
+### Audit scope and verified baseline
+- Rechecked PR #79 head `5e89cac861be496f98b333898b3cb988620889d3` (Open / Draft / unmerged) and PR #78 tracker head `d892737a7cc7599819c2a5a5d3fba91d153c6666` (Open / Draft / unmerged).
+- Main Date & Time registry remains `date-time-tools.js`; `business-days` and `working-days` both use the existing `date-time-core.js` `businessDays` function.
+- Both tools already accept manual holiday dates. The current main descriptions explicitly say public holidays are not fetched automatically.
+- The shared core validates the date range, weekend pattern and supplied holiday dates; no formula/core change is needed for a holiday-data pilot.
+- Main has no separate holiday registry or bundled holiday dataset. Country context has ISO country codes and optional financial jurisdiction; it is not itself a holiday calendar.
+- The PR #79 branch contains the shared auto/manual state runtime and the already verified Currency Converter and Income Tax pilots, but does not yet integrate holiday fetching into the Date & Time tools.
+
+### Existing prior implementation discovered
+- PR #77 `feat/country-currency-tax-holiday-linkage-2026-11-28` remains Open / Draft / unmerged at `feffe7654ba9020960d6c739cbbdad999d693062`.
+- PR #77 already contains a Nager.Date v4 integration in `app.js` for both `business-days` and `working-days`; it limits lookups to date ranges spanning at most two calendar years (1900–2200), filters Public/Bank/Authorities types, applies subdivision holidays only when a matching jurisdiction is selected, caches year responses, and retains manual-entry fallback.
+- PR #77 also updates the holiday field labels and CSP allowlist. It does not change the Date & Time calculation core.
+- Exact-head workflows for PR #77 were rechecked: Finance Calculator CI #46110910866 and Candidate Lighthouse/CLS #46110910908 both report success. This proves the branch-level workflow state, but does not by itself establish dedicated end-to-end coverage of every holiday interaction.
+- The PR #77 holiday-related test found in `tests/global-currency-integration.test.cjs` is a source-contract assertion; the 15-test browser audit explicitly skips the `holidays` field. Therefore country-change, subdivision, manual edit/override, stale-response, API-failure, reset and date-range boundary behavior still need dedicated browser tests.
+- PR #77's holiday loader is not yet wired to the PR #79 shared auto/manual state machine. Do not copy the old implementation wholesale or create another runtime/registry.
+
+### External data-source validation
+- Nager.Date's official project documentation confirms the Community REST API v4 endpoint shape `/api/v4/Holidays/{countryCode}/{year}`, and the response fields `date`, `nationalHoliday`, `subdivisionCodes` and `holidayTypes`. It documents first-level ISO 3166-2 subdivision coverage; it does not cover lower-level districts/cities. Sources: Nager.Date REST API v4 examples and project README (see source links in the associated audit conversation).
+- This is third-party reference data, not a legal guarantee or a complete employer/organization calendar. Optional, observance, school, local, religious-date announcements and organization-specific closures must not be silently treated as universal non-working days.
+- For Bangladesh and other jurisdictions with dates announced dynamically or dependent on moon-sighting / government notification, provider data must be labelled provisional/reference and manually reviewable.
+
+### Pilot decision
+- **Next candidate: Business Days + Working Days as one shared Holiday Calendar pilot**, because the registry already exposes the manual holiday field and the same core calculation, and PR #77 contains a prior API implementation that can be audited/reconciled rather than duplicated.
+- Rebase/reconcile only the minimal holiday UI/data-loading behavior from PR #77 into the active PR #79 branch, using the existing `country-data-runtime.js` auto/manual state machine for country-scoped manual override persistence, stale-request protection and reset-to-auto. Keep `date-time-core.js` formulas unchanged.
+- Before calling the pilot complete, add dedicated desktop/mobile browser scenarios for: supported country national holidays; supported first-level subdivision; no-country/manual-only; unsupported/empty provider response; API/network failure; manual addition and removal/override retention; country or jurisdiction change; stale response rejection; reset-to-auto; one-year/two-year boundary and out-of-range fallback.
+- Verify CSP, API response shape, cache key scoping (country + year), jurisdiction filtering and that the displayed result clearly distinguishes provider-supplied dates from manual additions. Never infer a subdivision or mark unsupported dates as official.
+- Run exact latest-head Finance CI and Lighthouse/CLS after integration. Update this tracker with actual test counts and run IDs only after those checks pass.
+
+### Release safeguards
+- PR #77, #78 and #79 remain Draft / unmerged. No merge, deployment, activation or publication is authorized by this audit.
+- No new engine, holiday registry, or calculation formula is authorized or required.
