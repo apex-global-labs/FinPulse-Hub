@@ -466,7 +466,7 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Editorial audit checklist: search intent and title specificity; meta-description usefulness/length; visible introduction; formula definition and variable/percentage conventions; worked-example arithmetic; assumptions, limitations and exclusions; FAQ uniqueness, accuracy and consistency with calculator behavior.
 - Preserve the existing `FINANCE_SEO_CONTENT` map/renderer and existing Math content records. No duplicate engine/registry, no new IDs/routes, and no changes to calculation logic, constants, stable IDs or input contracts.
 - Batch 3 is **in progress**; do not mark editorial complete or globally SEO Ready until all 20 page reviews and any necessary source-aligned corrections are completed and verified.
-- Next resume point: complete source/intent audit of IDs 041–060, make only evidence-based editorial corrections, create the Batch 3 audit report, then run the targeted content-integrity and rendered-route tests plus current-head CI/Lighthouse if source changes are made. PR #80 stays Open + Draft + Unmerged; no merge/deployment.
+- Next resume point: optimize direct tool-route rendering so the tool content does not wait for the directory mapping fetch; add a delayed-mapping regression test and rerun current-head CI/Lighthouse. PR #80 stays Open + Draft + Unmerged; no merge/deployment.
 
 
 ## SEO Editorial Cycle 1 — Batches 3 & 4 (2026-11-30)
