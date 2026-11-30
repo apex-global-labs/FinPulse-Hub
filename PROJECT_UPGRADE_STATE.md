@@ -707,3 +707,43 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 1. Review the remaining country-sensitive tool candidates against actual source coverage and existing calculator contracts; do not assume interest/tax rates are available merely because country mapping exists.
 2. Continue only with a verified provider + existing manual fallback and focused desktop/mobile scenarios; reuse the current runtime and do not create another registry/engine.
 3. Re-run exact-head Finance CI and Lighthouse/CLS for every implementation update. Keep all PRs Draft; no merge, deployment, locale activation or publication.
+
+## Exchange Fee & Markup Pilot — final exact-head QA passed — 2026-11-30 07:15 UTC
+
+### Exact revision and PR state
+- PR #79 [shared country auto/manual runtime + Exchange Fee pilot](https://github.com/apex-global-labs/FinPulse-Hub/pull/79) is **Open / Draft / unmerged** at exact head `19304060c27a98cf3b17284a100843689e5f714a`.
+- PR #78 [central upgrade tracker](https://github.com/apex-global-labs/FinPulse-Hub/pull/78) is **Open / Draft / unmerged**. This tracker update is committed only to its existing documentation branch.
+- No merge, production deployment, locale activation, or publication was performed.
+
+### Finance CI and Browser Regression
+- Finance Calculator CI [#46369683816](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46369683816): **Success**; run head SHA exactly matches PR #79 head `19304060c27a98cf3b17284a100843689e5f714a`.
+- `npm run check`, `npm test` (331/331), live Frankfurter reference-rate verification, Playwright Chromium setup, desktop/mobile browser command, and 220-tool audit artifact upload all completed successfully.
+- Browser command TAP summary: **40/40 passed, 0 failed**.
+- All five Exchange Fee-specific browser scenarios passed:
+  1. Country selection suggests source currency and fetches the pair's reference rate.
+  2. Manual rate override is retained after another submit.
+  3. Country change resets the previous country's source and rate overrides.
+  4. A late response from the previous country cannot overwrite the current pair.
+  5. Provider failure leaves manual rate entry available.
+- Functional audit artifact: 220 tools × desktop/mobile = **440/440 executions**, desktop 220/220, mobile 220/220, zero failures and zero runtime errors.
+
+### Lighthouse / CLS
+- Candidate Lighthouse and CLS [#46369683904](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46369683904): **Success** on the same exact PR #79 head.
+- Inspected report artifact: [finpulse-batch-11-lighthouse-reports, artifact #15353274469](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46369683904).
+- Scores are Performance / Accessibility / Best Practices / SEO:
+  - Desktop homepage: 100 / 100 / 96 / 100; CLS 0.000; LCP 0.7 s; FCP 0.2 s; TBT 0 ms.
+  - Desktop tool route: 100 / 100 / 96 / 100; CLS 0.009; LCP 0.7 s; FCP 0.3 s; TBT 0 ms.
+  - Mobile homepage: 98 / 92 / 96 / 100; CLS 0.000; LCP 2.4 s; FCP 0.9 s; TBT 60 ms.
+  - Mobile tool route: 95 / 100 / 93 / 100; CLS 0.030; LCP 2.9 s; FCP 0.9 s; TBT 20 ms.
+
+### Pilot QA decision
+- Exchange Fee & Markup pilot: **QA Passed — exact-head Finance CI, all five targeted scenarios, 40/40 browser command, 440/440 functional audit, and exact-head Lighthouse/CLS all green.**
+- Pilot uses the existing country context, country/currency mapping, shared auto/manual state, and Frankfurter reference-rate runtime. It does not create another currency registry or FX engine.
+- A fetched reference rate is indicative reference data; user-entered rate/fee assumptions remain editable and manual overrides are not silently overwritten.
+
+### Next resume point — transfer-compare reuse assessment
+1. Inspect the existing `transfer-compare` calculator contract, loaded scripts, current rate/fee inputs, and current calculation path.
+2. Map the required FX pair/rate lifecycle to the already-tested shared runtime; identify any differences in transfer-provider fees, fixed charges, percentage charges, delivery assumptions, and user overrides.
+3. Reuse the existing runtime only where the calculator's semantics match; do not invent provider-specific fees or imply the reference rate is a guaranteed transfer quote.
+4. If a minimal integration is justified, add focused desktop/mobile tests for auto-rate, manual override, country/pair changes, stale responses, and provider failure; run exact-head Finance CI and Lighthouse/CLS again.
+5. Keep PR #79 and PR #78 Open / Draft / unmerged. No merge or deployment without explicit approval.
