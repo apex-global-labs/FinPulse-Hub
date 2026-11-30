@@ -140,3 +140,17 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - All Finance titles use a common template with the unique tool name. Meta descriptions use a shared sentence plus tool description and are truncated at 160 characters; all need accuracy/intent/truncation review.
 - Priority: remove generic “Instant & Accurate” claims where they add no value; add source-backed, tool-specific method, examples, assumptions, exclusions and relevant FAQs; do not copy generic FAQs across unrelated tools.
 - This is a source-level audit only. No page has been declared Ready and no production code/content changed.
+
+
+## SEO Phase 1 — Finance 10-Tool Content Batch and CI Verification (2026-11-30)
+
+- PR #80 branch: `feat/seo-organic-growth-phase-1`.
+- Verified PR head: `5db3dd81fbcb97dd209752b2c7263e0722021c05` (`5db3dd8`).
+- Implemented source-backed, tool-specific SEO content for 10 Finance calculators in `app.js`: `mortgage`, `loan`, `emi`, `compound`, `percentage`, `savings`, `simple-interest`, `income-tax`, `sales-tax`, and `vat-gst`.
+- Content includes distinct page title/meta description, introduction, method/formula, worked example, assumptions, exclusions, and four tool-specific FAQs. The page renderer now displays these content fields. Calculator formulas and calculation behavior were not changed.
+- Restored the complete existing Finance FAQ fallback coverage for all 45 Finance tools and retained the `profit-margin` formula alias required by the existing SEO content renderer. Updated VAT/GST title to match its visible heading and browser title assertion.
+- Finance CI [run #46404787151](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46404787151) succeeded on the exact head above: `npm run check`, `npm test`, Frankfurter reference-rate API verification, Desktop and Mobile Browser Regression, and 220-tool functional audit artifact upload.
+- Lighthouse/CLS [run #46404787163](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46404787163) succeeded on the same exact head, including mobile and desktop homepage/final-tool-route audits and CLS budget enforcement.
+- PR #80 remains Open, Draft, and Unmerged. No production deployment or merge was performed.
+- The first 10 content entries are implemented and regression-verified on the candidate branch; this does not mean all 45 Finance tools or all 220 tool pages are SEO Ready. Search demand, Search Console performance, live indexing, and rendered-page validation across the complete portfolio remain outstanding.
+- **Next:** begin the Math & Statistics 45-tool Search Intent and Content Quality Review. Audit all 45 stable IDs against actual calculator behavior, identify query intent and scope/edge cases, then prioritize a small evidence-backed content batch. Keep the PR Draft-only and do not merge/deploy without explicit approval.
