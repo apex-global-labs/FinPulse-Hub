@@ -1655,7 +1655,7 @@ faqs:[
     ]
   },
   "mass-converter": {
-    "title": "Free Mass Converter: Kilograms, Pounds, Ounces & More | FinPulse Hub",
+    "title": "Free Weight / Mass Converter: Kilograms, Pounds, Ounces & More | FinPulse Hub",
     "description": "Convert milligrams, grams, kilograms, tonnes, ounces, pounds and stone through standard kilogram reference factors.",
     "intro": "Convert mass values between metric and common imperial units. Although the tool label may use everyday weight wording, the conversion factors describe mass units.",
     "formula": "Destination mass = input value × source kilogram factor ÷ destination kilogram factor.",
@@ -1709,7 +1709,7 @@ faqs:[
     ]
   },
   "area-converter": {
-    "title": "Free Area Converter: Square Meters, Acres, Hectares & More | FinPulse Hub",
+    "title": "Free Area Unit Converter: Square Meters, Acres, Hectares & More | FinPulse Hub",
     "description": "Convert square millimeters, centimeters, meters, kilometers, hectares, acres, square feet and square yards through m².",
     "intro": "Convert area measurements between metric, land and imperial units. The calculator uses square meters as its reference unit and applies area-specific factors.",
     "formula": "Destination area = input value × source square-meter factor ÷ destination square-meter factor.",
@@ -1736,7 +1736,7 @@ faqs:[
     ]
   },
   "volume-converter": {
-    "title": "Free Volume Converter: Liters, Milliliters, US & Imperial Gallons | FinPulse Hub",
+    "title": "Free Volume Unit Converter: Liters, Milliliters, US & Imperial Gallons | FinPulse Hub",
     "description": "Convert liters, milliliters, cubic meters, US kitchen measures, US gallons and Imperial gallons without mixing systems.",
     "intro": "Convert volume measurements between metric, US customary and Imperial units. US and Imperial liquid measures are kept separate because their gallon sizes differ.",
     "formula": "Destination volume = input value × source cubic-meter factor ÷ destination cubic-meter factor.",
