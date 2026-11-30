@@ -1898,6 +1898,546 @@ faqs:[
     ]
   
 
+  },
+  "angle-converter": {
+    "title": "Free Angle Converter: Degrees, Radians, Gradians & More | FinPulse Hub",
+    "description": "Convert degrees, radians, gradians, turns, arcminutes and arcseconds with a selectable direction and standard angular-unit factors.",
+    "intro": "Convert an angle between common mathematical and surveying units. The converter uses radians as its reference and supports reverse conversion.",
+    "formula": "Destination angle = input value × source radians per unit ÷ destination radians per unit. 180° = π radians.",
+    "example": "Example: 180 degrees equals π radians, and one full turn equals 360 degrees or 2π radians.",
+    "assumptions": "Enter a finite angle and choose from radians, degrees, gradians, turns, arcminutes or arcseconds. Negative angles are allowed.",
+    "exclusions": "This tool converts angle units only. It does not calculate trigonometric functions, bearings from coordinates or physical rotation speed.",
+    "faqs": [
+      [
+        "Which angle units are supported?",
+        "Radians, degrees, gradians, turns, arcminutes and arcseconds are supported."
+      ],
+      [
+        "How many radians are in 180 degrees?",
+        "180 degrees equals π radians."
+      ],
+      [
+        "Can I convert a negative angle?",
+        "Yes. Finite negative angle values are accepted."
+      ],
+      [
+        "What is one full turn?",
+        "One full turn is 360 degrees, 400 gradians or 2π radians."
+      ]
+    ]
+  },
+  "fuel-economy-converter": {
+    "title": "Free Fuel Economy Converter: km/L, MPG & L/100 km | FinPulse Hub",
+    "description": "Convert fuel economy between kilometers per liter, liters per 100 km and US or Imperial miles per gallon using regional factors.",
+    "intro": "Compare fuel economy readings across metric and regional mileage units. The converter accounts for the reciprocal relationship of liters per 100 kilometers and distinguishes US from Imperial gallons.",
+    "formula": "L/100 km = 100 ÷ km/L. US mpg and Imperial mpg use their respective gallon-to-liter factors.",
+    "example": "Example: 10 km/L equals 10 L/100 km; higher km/L means lower fuel use per 100 km.",
+    "assumptions": "Enter a positive finite fuel-economy value and select km/L, L/100 km, US mpg or Imperial mpg. US and Imperial gallon definitions are kept separate.",
+    "exclusions": "This is a unit converter, not a vehicle fuel-consumption test. Actual mileage varies with driving conditions, vehicle condition, load and measurement method.",
+    "faqs": [
+      [
+        "Why is L/100 km reciprocal to km/L?",
+        "L/100 km measures fuel used over a fixed distance, so its value moves in the opposite direction to km/L."
+      ],
+      [
+        "Are US and Imperial mpg the same?",
+        "No. They use different gallon sizes and therefore produce different conversion results."
+      ],
+      [
+        "Does a higher km/L mean better economy?",
+        "Yes. More kilometers per liter indicates less fuel used for the same distance."
+      ],
+      [
+        "Can I enter zero fuel economy?",
+        "No. The conversion requires a positive finite value because reciprocal conversions divide by the input."
+      ]
+    ]
+  },
+  "density-converter": {
+    "title": "Free Density Converter: kg/m³, g/cm³, g/mL & More | FinPulse Hub",
+    "description": "Convert density between kg/m³, g/cm³, g/mL, kg/L and imperial units through a consistent mass-per-volume reference.",
+    "intro": "Convert density measurements between metric and imperial units using kilograms per cubic meter as the reference. Equivalent units such as g/cm³ and g/mL share the same numeric scale.",
+    "formula": "Destination density = input value × source kg/m³ factor ÷ destination kg/m³ factor.",
+    "example": "Example: 1 g/cm³ equals 1,000 kg/m³ and has the same numeric value as 1 g/mL.",
+    "assumptions": "Enter a finite density value and select one of the supported density units. The converter applies fixed unit factors without identifying a substance.",
+    "exclusions": "The result does not identify materials, infer purity or temperature effects, or assess whether a measured density is safe or suitable for an application.",
+    "faqs": [
+      [
+        "What is density?",
+        "Density is mass divided by volume."
+      ],
+      [
+        "Are g/cm³ and g/mL numerically equal?",
+        "Yes. One cubic centimeter equals one milliliter, so these units have the same numeric scale."
+      ],
+      [
+        "Which reference unit is used?",
+        "The converter uses kilograms per cubic meter as its internal reference."
+      ],
+      [
+        "Can this identify a material?",
+        "No. It converts a supplied density value and does not compare it with a material database."
+      ]
+    ]
+  },
+  "cooking-measurement-converter": {
+    "title": "Free Cooking Measurement Converter: Cups, Tbsp, Tsp & mL | FinPulse Hub",
+    "description": "Convert common US and metric kitchen volume measures including cups, tablespoons, teaspoons, fluid ounces, liters and milliliters.",
+    "intro": "Convert recipe volume measurements between US customary and metric kitchen units. The tool converts volume, so it does not assume that different ingredients have the same mass per cup.",
+    "formula": "Destination volume in milliliters = input value × source milliliters per unit ÷ destination milliliters per unit.",
+    "example": "Example: one US cup is approximately 236.588 mL, while one metric cup is 250 mL.",
+    "assumptions": "Choose supported US or metric volume units and enter a finite measurement. US customary and metric cup sizes are treated as distinct units.",
+    "exclusions": "This converter does not convert ingredient weight, account for ingredient density, or replace recipe-specific measurement guidance.",
+    "faqs": [
+      [
+        "Does one cup always weigh the same?",
+        "No. A cup is a volume measure; ingredient mass depends on density and packing."
+      ],
+      [
+        "Are US and metric cups identical?",
+        "No. The supported US cup is approximately 236.588 mL and the metric cup is 250 mL."
+      ],
+      [
+        "Can I convert tablespoons to milliliters?",
+        "Yes. US and metric teaspoons and tablespoons are included."
+      ],
+      [
+        "Does this convert grams to cups?",
+        "No. It converts volume units only and does not infer ingredient-specific density."
+      ]
+    ]
+  },
+  "data-storage-converter": {
+    "title": "Free Data Storage Converter: Bytes, KB, MB, GB, GiB & More | FinPulse Hub",
+    "description": "Convert storage values between decimal SI units and binary IEC units, keeping KB and KiB definitions separate and explicit.",
+    "intro": "Convert digital storage quantities between bytes, decimal SI prefixes and binary IEC prefixes. The calculator keeps the two standards separate to avoid treating GB and GiB as interchangeable.",
+    "formula": "Decimal SI: 1 KB = 1,000 B. Binary IEC: 1 KiB = 1,024 B. Destination = input bytes ÷ destination bytes per unit.",
+    "example": "Example: 1 GB is 1,000,000,000 bytes, while 1 GiB is 1,073,741,824 bytes.",
+    "assumptions": "Enter a finite non-negative value and select supported byte, decimal or binary storage units. SI prefixes use powers of 1,000; IEC prefixes use powers of 1,024.",
+    "exclusions": "This is a unit conversion, not a disk-capacity scanner. It does not measure available storage, file-system overhead or a device's advertised capacity.",
+    "faqs": [
+      [
+        "Are KB and KiB the same?",
+        "No. KB is decimal and equals 1,000 bytes; KiB is binary and equals 1,024 bytes."
+      ],
+      [
+        "How many bytes are in one GB?",
+        "One decimal GB is 1,000,000,000 bytes."
+      ],
+      [
+        "How many bytes are in one GiB?",
+        "One binary GiB is 1,073,741,824 bytes."
+      ],
+      [
+        "Why can a drive show less space than advertised?",
+        "Manufacturers often use decimal units, while some operating systems display binary-based quantities; formatting and system overhead can also affect usable space."
+      ]
+    ]
+  },
+  "data-transfer-speed-converter": {
+    "title": "Free Data Transfer Speed Converter: Mbps, MB/s, Gbps & More | FinPulse Hub",
+    "description": "Convert network throughput between bits per second and bytes per second across kilo, mega and giga decimal prefixes.",
+    "intro": "Convert data-transfer rates across common network and file-transfer units. The calculator distinguishes bits from bytes and applies decimal SI prefixes.",
+    "formula": "Bytes per second = bits per second ÷ 8. Destination rate = input bits per second ÷ destination bits per second factor.",
+    "example": "Example: 100 Mbps equals 12.5 MB/s because one byte contains eight bits.",
+    "assumptions": "Enter a finite non-negative throughput value and choose supported bit/s or byte/s units. Kilo, mega and giga prefixes use decimal multiples of 1,000.",
+    "exclusions": "This converter does not measure an active connection or predict real network throughput, latency, congestion or protocol overhead.",
+    "faqs": [
+      [
+        "What is the difference between Mbps and MB/s?",
+        "Mbps means megabits per second; MB/s means megabytes per second. One byte contains eight bits."
+      ],
+      [
+        "How do I convert Mbps to MB/s?",
+        "Divide the Mbps value by eight when both use the same decimal prefix."
+      ],
+      [
+        "Are network prefixes decimal?",
+        "Yes. The supported Kbps, Mbps and Gbps scales use multiples of 1,000."
+      ],
+      [
+        "Does this test my internet speed?",
+        "No. It converts a value you enter and does not run a network speed test."
+      ]
+    ]
+  },
+  "download-time-estimator": {
+    "title": "Free Download Time Estimator: File Size & Internet Speed | FinPulse Hub",
+    "description": "Estimate ideal download duration from file size and connection speed, with decimal file units, bit and byte rates, and practical limits.",
+    "intro": "Estimate how long a file transfer would take at a stated sustained connection rate. The result is an idealized calculation and real downloads can take longer.",
+    "formula": "Ideal seconds = file size in bytes × 8 ÷ connection speed in bits per second.",
+    "example": "Example: a 1 GB decimal file at 100 Mbps takes about 80 seconds under the idealized constant-speed assumption.",
+    "assumptions": "Enter a positive file size in decimal MB, GB or TB and a positive connection rate in Kbps, Mbps, Gbps or MB/s. The estimate is limited to ten years.",
+    "exclusions": "The estimate does not include protocol overhead, Wi-Fi variation, server limits, congestion, throttling or interruptions; it is not a guarantee of completion time.",
+    "faqs": [
+      [
+        "Is the estimated download time exact?",
+        "No. It assumes a sustained advertised rate and excludes network overhead, congestion and server limitations."
+      ],
+      [
+        "Why does MB/s differ from Mbps?",
+        "MB/s measures bytes per second and Mbps measures bits per second; one byte equals eight bits."
+      ],
+      [
+        "Are file sizes decimal or binary?",
+        "The estimator uses decimal MB, GB and TB definitions based on powers of 1,000."
+      ],
+      [
+        "Does it measure my internet connection?",
+        "No. Enter your own connection speed; the tool calculates an idealized duration without testing the network."
+      ]
+    ]
+  },
+  "number-base-converter": {
+    "title": "Free Number Base Converter: Binary, Octal, Decimal & Hex | FinPulse Hub",
+    "description": "Convert whole integers between binary, octal, decimal and hexadecimal using exact BigInt arithmetic without floating-point rounding.",
+    "intro": "Convert non-negative whole integers between bases 2, 8, 10 and 16. The tool uses exact integer arithmetic so large values are not rounded to JavaScript floating-point precision.",
+    "formula": "Positional integer value = Σ digitᵢ × sourceBaseⁿ⁻ⁱ; the value is then represented using the destination base.",
+    "example": "Example: binary 101101 equals decimal 45 and hexadecimal 2D.",
+    "assumptions": "Enter 1–128 digits valid for the selected source base. Only whole non-negative integers are accepted; hexadecimal input may use upper- or lowercase digits.",
+    "exclusions": "Fractions, negative numbers, prefixes such as 0x and bases other than 2, 8, 10 and 16 are not supported.",
+    "faqs": [
+      [
+        "Which number bases are supported?",
+        "Binary (2), octal (8), decimal (10) and hexadecimal (16) are supported."
+      ],
+      [
+        "Are large integers exact?",
+        "Yes. BigInt arithmetic avoids floating-point precision loss for supported whole integers."
+      ],
+      [
+        "Can I convert decimal fractions?",
+        "No. This converter accepts whole non-negative integers only."
+      ],
+      [
+        "Can I include a 0x prefix?",
+        "No. Enter only digits valid for the selected source base, without a prefix."
+      ]
+    ]
+  },
+  "roman-numeral-converter": {
+    "title": "Free Roman Numeral Converter: Convert Numbers to Roman Numerals | FinPulse Hub",
+    "description": "Encode integers as canonical Roman numerals or decode valid Roman numeral strings within the conventional range from 1 to 3,999.",
+    "intro": "Convert whole numbers to Roman numerals or decode a Roman numeral into a decimal integer. The tool uses conventional subtractive notation and rejects non-canonical strings.",
+    "formula": "Canonical Roman notation combines descending values with subtractive pairs such as IV, IX, XL, XC, CD and CM.",
+    "example": "Example: 2026 is MMXXVI; 1994 is MCMXCIV.",
+    "assumptions": "Choose encode or decode mode. Encoding accepts integers from 1 through 3,999; decoding accepts valid canonical Roman numeral strings in the same range.",
+    "exclusions": "Zero, negative values, fractions, values above 3,999 and non-standard extended Roman notation are not supported.",
+    "faqs": [
+      [
+        "What number range is supported?",
+        "The converter supports conventional Roman numerals from 1 (I) through 3,999 (MMMCMXCIX)."
+      ],
+      [
+        "Does it use subtractive notation?",
+        "Yes. Canonical pairs such as IV, IX, XL, XC, CD and CM are supported."
+      ],
+      [
+        "Is IIII a valid canonical numeral?",
+        "No. Four is represented as IV in the canonical notation used here."
+      ],
+      [
+        "Can Roman numerals represent zero?",
+        "No. The supported conventional notation has no zero symbol."
+      ]
+    ]
+  },
+  "paper-size-converter": {
+    "title": "Free Paper Size Converter: ISO A4, A3, Letter, Legal & More | FinPulse Hub",
+    "description": "Compare ISO A-series and B-series paper dimensions with Letter, Legal, Tabloid and Executive sizes in portrait or landscape orientation.",
+    "intro": "Look up standard paper dimensions and switch between portrait and landscape. The converter includes ISO A and B series plus common North American paper sizes.",
+    "formula": "Landscape width = portrait height; landscape height = portrait width. Inches = millimeters ÷ 25.4; area = width × height.",
+    "example": "Example: ISO A4 portrait measures 210 × 297 mm; landscape measures 297 × 210 mm.",
+    "assumptions": "Select a supported ISO A-series or B-series size, or Letter, Legal, Tabloid or Executive, then choose portrait or landscape.",
+    "exclusions": "The tool reports nominal standard dimensions. It does not select printer margins, bleed, paper weight or regional printer settings.",
+    "faqs": [
+      [
+        "Which ISO sizes are included?",
+        "A0 through A10 and B0 through B10 are supported."
+      ],
+      [
+        "Are US paper sizes included?",
+        "Yes. Letter, Legal, Tabloid and Executive are included."
+      ],
+      [
+        "Can I switch to landscape?",
+        "Yes. Landscape swaps the standard portrait width and height."
+      ],
+      [
+        "How are inches calculated?",
+        "Millimeter dimensions are divided by 25.4 to convert to inches."
+      ]
+    ]
+  },
+  "word-counter": {
+    "title": "Free Word Counter: Count Words, Unique Words & Text | FinPulse Hub",
+    "description": "Count words and unique words in pasted text using Unicode-aware letter and number tokens, with a quick overview of text length.",
+    "intro": "Count words in text that includes letters, numbers and common contractions. The counter uses Unicode letter and number matching and also reports unique words.",
+    "formula": "Word count = number of Unicode letter/number tokens; unique words = distinct tokens after case normalization.",
+    "example": "Example: “Don't stop—keep going; 123 items.” contains five counted tokens.",
+    "assumptions": "Paste non-empty text up to 50,000 characters. Tokens are sequences of Unicode letters or numbers and internal apostrophes are retained.",
+    "exclusions": "The result is a rule-based token count, not a language-specific linguistic analysis. Hyphenated expressions and punctuation may be split into separate tokens.",
+    "faqs": [
+      [
+        "How are words separated?",
+        "The counter identifies sequences of Unicode letters and numbers, retaining common internal apostrophes."
+      ],
+      [
+        "Are repeated words counted?",
+        "Yes. Total words include every occurrence; unique words count each case-normalized token once."
+      ],
+      [
+        "Does it support Bangla text?",
+        "Yes. Unicode letters and numbers in Bangla and other scripts are included."
+      ],
+      [
+        "Is the count always the same as a word processor?",
+        "Not necessarily. Different applications use different rules for hyphens, punctuation and language-specific word boundaries."
+      ]
+    ]
+  },
+  "character-counter": {
+    "title": "Free Character Counter: Characters, Words, UTF-8 Bytes & More | FinPulse Hub",
+    "description": "Count grapheme clusters, Unicode code points, UTF-16 units and UTF-8 bytes to understand text length across scripts and emoji.",
+    "intro": "Measure text length using several definitions. Grapheme clusters approximate user-perceived characters, while code points, UTF-16 units and UTF-8 bytes describe different technical representations.",
+    "formula": "Graphemes = Intl.Segmenter cluster count when available; UTF-8 bytes = TextEncoder byte length.",
+    "example": "Example: the family emoji may display as one grapheme while containing multiple Unicode code points and UTF-16 units.",
+    "assumptions": "Paste non-empty text up to 50,000 characters. Grapheme counting uses Intl.Segmenter where available and falls back to Unicode code points.",
+    "exclusions": "Counts can differ across browsers when grapheme segmentation support differs. This tool does not enforce a platform-specific character limit.",
+    "faqs": [
+      [
+        "What is a grapheme?",
+        "A grapheme is a user-perceived text character, which may contain multiple Unicode code points."
+      ],
+      [
+        "Why are character counts different?",
+        "Graphemes, code points, UTF-16 units and UTF-8 bytes measure different aspects of text."
+      ],
+      [
+        "How are emoji counted?",
+        "A joined emoji sequence may count as one grapheme while containing multiple code points and bytes."
+      ],
+      [
+        "What is a UTF-8 byte count useful for?",
+        "It helps estimate encoded text size for storage, APIs and systems that limit payload bytes."
+      ]
+    ]
+  },
+  "sentence-counter": {
+    "title": "Free Sentence Counter: Count Sentences in Any Text | FinPulse Hub",
+    "description": "Estimate sentence count from common English and Unicode sentence punctuation, alongside word and character totals for the same text.",
+    "intro": "Estimate how many sentence-like segments appear in a text block. The counter recognizes common terminal punctuation, including full stops, question marks and exclamation marks.",
+    "formula": "Sentence count = number of non-empty text segments ending in recognized sentence punctuation or the final text boundary.",
+    "example": "Example: “One. Two! Three?” is counted as three sentence-like segments.",
+    "assumptions": "Paste non-empty text up to 50,000 characters. The tool uses punctuation-based segmentation and reports an estimate rather than a grammatical parse.",
+    "exclusions": "Abbreviations, decimals, ellipses, quotations and language-specific punctuation conventions can affect heuristic counts.",
+    "faqs": [
+      [
+        "Can sentence counts be exact?",
+        "Not for every text. The tool uses punctuation heuristics, so abbreviations and unusual punctuation may affect results."
+      ],
+      [
+        "Which punctuation is recognized?",
+        "Common full stops, question marks and exclamation marks, including several Unicode forms, are recognized."
+      ],
+      [
+        "Does it support Bangla punctuation?",
+        "Yes. The sentence detector includes the Bangla danda character."
+      ],
+      [
+        "Are abbreviations handled linguistically?",
+        "No. The counter does not maintain a language-specific abbreviation dictionary."
+      ]
+    ]
+  },
+  "paragraph-counter": {
+    "title": "Free Paragraph Counter: Count Text Paragraphs & Lines | FinPulse Hub",
+    "description": "Count non-empty text blocks separated by blank lines and review total lines and words in the same input.",
+    "intro": "Count paragraphs using blank-line separation. Consecutive blank lines are treated as one separator, and whitespace-only blocks are ignored.",
+    "formula": "Paragraph count = number of non-empty blocks after splitting on one or more blank lines.",
+    "example": "Example: “First paragraph.\\n\\nSecond paragraph.” contains two paragraphs.",
+    "assumptions": "Paste non-empty text up to 50,000 characters. Lines may use Windows or Unix line endings; blank lines separate paragraph blocks.",
+    "exclusions": "A single line break does not start a new paragraph unless a blank line separates the blocks. Formatting metadata from word processors is not interpreted.",
+    "faqs": [
+      [
+        "How are paragraphs detected?",
+        "A paragraph is a non-empty block separated from the next block by one or more blank lines."
+      ],
+      [
+        "Do multiple blank lines count as multiple paragraphs?",
+        "No. Consecutive blank lines form one separator and do not create empty paragraphs."
+      ],
+      [
+        "Does a line break always start a new paragraph?",
+        "No. A blank line is required between paragraph blocks."
+      ],
+      [
+        "Are word and line totals included?",
+        "Yes. The result also reports line and word totals for the input."
+      ]
+    ]
+  },
+  "reading-time-calculator": {
+    "title": "Free Reading Time Calculator: Estimate Minutes from Word Count | FinPulse Hub",
+    "description": "Estimate reading duration from a text's word count and a user-selected reading speed between 30 and 1,500 words per minute.",
+    "intro": "Estimate how long the supplied text may take to read by dividing its word count by the reading speed you enter. The tool reports a rounded minute estimate and the calculated seconds.",
+    "formula": "Estimated seconds = ceil(word count ÷ words per minute × 60); displayed minutes = max(1, ceil(word count ÷ words per minute)).",
+    "example": "Example: six words at 200 words per minute produce a calculated duration of about two seconds and a displayed estimate of one minute.",
+    "assumptions": "Paste non-empty text up to 50,000 characters and choose a reading speed from 30 to 1,500 words per minute. The default is 200 wpm.",
+    "exclusions": "This is an estimate, not a measured reading session. Reading speed varies with familiarity, language, complexity, accessibility needs and interruptions.",
+    "faqs": [
+      [
+        "Is the duration guaranteed?",
+        "No. It is a mathematical estimate based on the word count and selected reading speed."
+      ],
+      [
+        "What reading speed can I enter?",
+        "The supported range is 30 to 1,500 words per minute."
+      ],
+      [
+        "What is the default speed?",
+        "The default reading speed is 200 words per minute, and you can change it."
+      ],
+      [
+        "Does the calculator track my reading?",
+        "No. It estimates duration from text and does not monitor reading activity."
+      ]
+    ]
+  },
+  "case-converter": {
+    "title": "Free Case Converter: Uppercase, Lowercase, Title & camelCase | FinPulse Hub",
+    "description": "Convert text to uppercase, lowercase, title case, sentence case, camelCase, snake_case or kebab-case with Unicode-aware handling.",
+    "intro": "Transform pasted text into common writing and identifier styles. Choose a case mode and review the result without changing the original input.",
+    "formula": "Output is produced by locale-aware case mapping; identifier modes extract Unicode letter/number tokens and join them using the selected convention.",
+    "example": "Example: “FinPulse Hub Tools” becomes “finpulseHubTools” in camelCase or “finpulse_hub_tools” in snake_case.",
+    "assumptions": "Paste non-empty text up to 50,000 characters and select one of seven supported output modes.",
+    "exclusions": "Identifier modes omit punctuation and spacing. Case mapping can vary by locale and is not a substitute for language-specific editorial capitalization.",
+    "faqs": [
+      [
+        "Which case modes are available?",
+        "Uppercase, lowercase, title, sentence, camelCase, snake_case and kebab-case are supported."
+      ],
+      [
+        "What happens to punctuation in camelCase?",
+        "Identifier modes extract letter and number tokens and omit punctuation and separators."
+      ],
+      [
+        "Does it support Unicode text?",
+        "Yes. Case mapping and token matching use browser Unicode and locale-aware string functions."
+      ],
+      [
+        "Will title case follow every style guide?",
+        "No. It applies a simple word-initial capitalization rule rather than a publication-specific style guide."
+      ]
+    ]
+  },
+  "text-reverser": {
+    "title": "Free Text Reverser: Reverse Characters or Word Order | FinPulse Hub",
+    "description": "Reverse text by grapheme clusters or reverse the order of whitespace-separated words while preserving each word's spelling.",
+    "intro": "Reverse the sequence of characters or the order of words in a text block. Character mode uses grapheme segmentation where supported so joined emoji are less likely to split.",
+    "formula": "Character mode reverses grapheme clusters; word mode splits on whitespace, reverses the tokens and joins them with single spaces.",
+    "example": "Example: “Hello world” becomes “dlrow olleH” in character mode or “world Hello” in word mode.",
+    "assumptions": "Paste non-empty text up to 50,000 characters and choose character or word mode.",
+    "exclusions": "Word mode normalizes whitespace between words. The tool does not reverse sentences, preserve rich-text formatting or perform language-aware reading-order transformations.",
+    "faqs": [
+      [
+        "Will emoji remain intact?",
+        "Character mode reverses grapheme clusters when Intl.Segmenter is available; older fallback behavior may count code points."
+      ],
+      [
+        "Can I reverse word order only?",
+        "Yes. Choose word mode to reverse whitespace-separated tokens while leaving each token unchanged."
+      ],
+      [
+        "Does word mode preserve multiple spaces?",
+        "No. It joins reversed words with single spaces."
+      ],
+      [
+        "Does this change the original input?",
+        "No. The tool produces a separate reversed output from the text you enter."
+      ]
+    ]
+  },
+  "duplicate-line-remover": {
+    "title": "Free Duplicate Line Remover: Remove Repeated Text Lines | FinPulse Hub",
+    "description": "Remove duplicate lines while keeping the first occurrence, with exact, case-insensitive or trimmed comparison modes.",
+    "intro": "Clean repeated lines from a text block while preserving the order of first occurrences. Choose whether lines should match exactly, ignore letter case or be compared after trimming surrounding spaces.",
+    "formula": "Keep the first line for each comparison key; later lines with an already-seen key are omitted.",
+    "example": "Example: exact mode keeps “Apple” and “apple” as separate lines, while case-insensitive mode treats them as duplicates.",
+    "assumptions": "Paste non-empty text up to 50,000 characters and select exact, case-insensitive or trimmed comparison.",
+    "exclusions": "The tool does not sort lines, merge similar phrases or remove duplicates based on semantic meaning. In trimmed mode the original retained line text is preserved.",
+    "faqs": [
+      [
+        "Which duplicate rule is used?",
+        "You choose exact, case-insensitive or trimmed comparison."
+      ],
+      [
+        "Does it keep the first occurrence?",
+        "Yes. The first line for each comparison key is retained in its original position."
+      ],
+      [
+        "Does case-insensitive mode change letter case?",
+        "No. It compares using lowercase keys but preserves the original text of the first retained line."
+      ],
+      [
+        "Can it find similar but not identical sentences?",
+        "No. It removes repeated lines according to the selected comparison rule, not semantic similarity."
+      ]
+    ]
+  },
+  "text-compare-diff": {
+    "title": "Free Text Compare & Diff Tool: Find Added and Removed Lines | FinPulse Hub",
+    "description": "Compare two text blocks and identify unchanged, added and removed lines using a bounded line-based longest common subsequence diff.",
+    "intro": "Compare an original text block with an updated version to see which lines were added, removed or left unchanged. The tool uses a line-based longest common subsequence algorithm.",
+    "formula": "The diff uses dynamic programming to find a longest common subsequence, with O(n × m) time and a maximum of 200 lines per input.",
+    "example": "Example: comparing “Line one\\nLine two” with “Line one\\nLine three” reports one removed line and one added line.",
+    "assumptions": "Enter non-empty original and updated text, with no more than 200 lines in either input. Comparison is line-based and preserves line order.",
+    "exclusions": "This is not a character-level or syntax-aware diff. Very large files and more than 200 lines per input are outside the supported scope.",
+    "faqs": [
+      [
+        "How are changes identified?",
+        "A longest common subsequence algorithm matches unchanged lines and marks remaining lines as added or removed."
+      ],
+      [
+        "Does it compare individual characters?",
+        "No. The comparison is line-based; changed lines appear as removed and added lines."
+      ],
+      [
+        "How large can each input be?",
+        "Each text block is limited to 200 lines."
+      ],
+      [
+        "Can it compare source code?",
+        "Yes, as plain text lines, but it does not parse programming languages or understand syntax."
+      ]
+    ]
+  },
+  "whitespace-cleaner": {
+    "title": "Free Whitespace Cleaner: Trim Spaces, Blank Lines & Line Endings | FinPulse Hub",
+    "description": "Clean pasted text by trimming each line, collapsing repeated spaces, removing blank lines, normalizing line endings or trimming all edges.",
+    "intro": "Apply one targeted whitespace transformation to pasted text. Select the cleanup mode to control whether leading/trailing spaces, repeated spaces, blank lines or line-ending differences are changed.",
+    "formula": "Output = selected transformation applied to the input text; only the chosen whitespace rule is applied.",
+    "example": "Example: trim-lines converts “  alpha  ” and “  beta  ” into “alpha” and “beta” on separate lines.",
+    "assumptions": "Paste non-empty text up to 50,000 characters and select one of five cleanup modes.",
+    "exclusions": "The tool does not rewrite wording, normalize Unicode characters or infer paragraph structure beyond the selected whitespace operation.",
+    "faqs": [
+      [
+        "Does cleaning alter words?",
+        "No. The selected operation changes whitespace only; it does not rewrite text content."
+      ],
+      [
+        "Which cleanup modes are available?",
+        "Trim lines, collapse repeated spaces, remove blank lines, normalize line endings and trim all outer whitespace."
+      ],
+      [
+        "Can I preserve line breaks?",
+        "Yes. Choose a mode that targets spaces only, or normalize line endings to retain separate lines."
+      ],
+      [
+        "Does it remove every blank line?",
+        "Only remove-blank-lines mode removes empty or whitespace-only lines. Other modes leave line breaks according to their rules."
+      ]
+    ]
   }
 
 };
