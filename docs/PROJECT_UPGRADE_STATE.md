@@ -62,3 +62,17 @@
 - `Core.salesTax` calculation formula was not changed. Existing Smart UI presets/runtime were reused; no duplicate Country Engine or preset registry introduced.
 - QA status for this verified head: **PASS**. This does not constitute merge or deployment approval. PR #79 remains Draft/Open/Unmerged.
 - Follow-up required: after this tracker commit creates a new PR head, rerun/verify CI on that exact head before treating the tracker commit itself as fully verified.
+
+## PR #79 — Final Latest-Head Verification (2026-11-30)
+
+This section supersedes earlier “in progress/pending” notes above for the exact head recorded here.
+
+- Verified PR head: `b80af5b7e4151447665a68b93ce546a5f43235c0`.
+- PR #79 state at verification: **Open / Draft / Unmerged**; mergeable. No merge or deployment performed.
+- Finance Calculator CI run `46394530701`: **PASS**. All job steps passed, including `npm run check`, `npm test` (331/331; 0 failures), Frankfurter API verification (1/1), Playwright Desktop/Mobile browser suite (70/70; 0 failures), and 220-tool audit artifact upload.
+- Sales Tax country-context pilot browser tests are included in that 70-test browser run; the eight pilot scenarios remain: BD/GB preset loading, US manual-only fallback, Canada region requirement and selection, unsupported-country fallback, manual override persistence, country-switch isolation, and reset to automatic preset.
+- 220-tool functional audit summary: **440/440** executions passed (220 desktop + 220 mobile), with **zero failures** and **zero runtime errors**.
+- Candidate Lighthouse/CLS run `46394530786`: **PASS**. Mobile and desktop homepage/final-tool-route audits, CLS budget enforcement, and report upload all passed.
+- No failing jobs or failed steps were reported in either workflow.
+- `Core.salesTax` calculation formula remains unchanged; existing Global Context, country-data runtime, and SmartUI presets are reused. No duplicate Country Engine or preset registry was introduced.
+- Final QA for head `b80af5b`: **PASS**. This tracker update creates a new commit/head, so CI must be rechecked once more against that resulting head. Draft-only policy remains in force.
