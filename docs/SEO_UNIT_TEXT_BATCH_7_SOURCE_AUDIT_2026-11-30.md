@@ -41,6 +41,7 @@
 - Source audit: complete for all 20 stable IDs.
 - SEO records: 20 added to existing `FINANCE_SEO_CONTENT`.
 - Rendered browser assertions: 20 added for title, description, canonical, visible FAQs and FAQPage parity.
-- Dedicated content integrity test and npm registration: being added.
-- CI, Desktop/Mobile regression, 220-tool audit and Lighthouse/CLS: pending.
+- Dedicated content integrity test: `tests/seo-batch-7.test.cjs` is present and validates all 20 stable IDs, required content fields, description length and four unique FAQs.
+- `npm test` registration: confirmed in `package.json`; no duplicate registration or extra script change is needed.
+- CI, Desktop/Mobile regression, 220-tool audit and Lighthouse/CLS: pending fresh verification on the current Batch 7 head. Earlier successful runs belong to prior batch heads and are not treated as Batch 7 sign-off.
 - Merge/deployment: not performed; PR #80 remains Draft-only.
