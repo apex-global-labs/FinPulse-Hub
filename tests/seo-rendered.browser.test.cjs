@@ -22,7 +22,7 @@ const cases = [
 test("rendered SEO metadata and FAQPage JSON-LD for the first 10 Math tools", { timeout: 180000 }, async t => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
-    const path = pathname.replace(/^\\/+/, "") || "index.html";
+    const path = pathname.replace(/^\/+/, "") || "index.html";
     try {
       const data = await readFile(join(process.cwd(), path));
       const type = path.endsWith(".css") ? "text/css"
