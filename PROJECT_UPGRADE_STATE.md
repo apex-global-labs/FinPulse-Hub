@@ -476,3 +476,30 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 2. Produce a narrow candidate map with source availability, existing provider, manual fallback, and test requirements. Prefer reusing existing sources and runtime; do not create another engine or invent rates.
 3. Integrate only the next justified calculator after its data source and behavior are verified; add focused browser coverage for automatic selection/fetch, manual override, country change, stale response, and reset where applicable.
 4. Re-run exact-head Finance CI and Candidate Lighthouse/CLS; keep PRs Draft and stop before merge/deployment.
+
+
+## Country Pilot — Income Tax integration and exact-head CI verified — 2026-11-30 04:43 UTC
+
+### Income Tax profile integration (PR #79)
+- Extended the existing Income Tax Calculator to reuse `global-context.js`, `tax-data.js`, `tax-state-data.js`, and the existing tax-profile engine. No new tax engine or rate source was created.
+- Country selection filters the existing supported profiles. Bangladesh presents its four bundled AY 2026–27 profiles; US, UK, and Canada expose only their existing country/region profiles. The UI does not guess taxpayer category, filing status, or province when multiple profiles apply; the user must select one explicitly.
+- Where no country-specific bundled profile exists, the calculator requires a manual selection from the existing profile list and labels this as fallback rather than automatic country data. A selected profile is stored as a country-scoped manual override, restored only for the same country, cleared on country change, and cleared by Reset. Calculation requires an explicit profile.
+- Added six Income Tax browser scenarios covering Bangladesh filtering/no inferred category, manual selection and calculation, country change to US, unsupported-country manual fallback, reset behavior, and same-country-only restoration after reload.
+
+### Exact-head verification
+- PR #79 exact head: `5e89cac861be496f98b333898b3cb988620889d3`; PR remains Open / Draft / unmerged.
+- Finance Calculator CI [#46354571763](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571763): **success** on the exact head. `npm run check`, `npm test` (323 tests, 323 passed, 0 failed), Frankfurter API verification, Playwright Chromium installation, desktop/mobile browser tests, and audit artifact upload all passed.
+- Browser suite: **26 passed / 0 failed**. The six new Income Tax scenarios individually passed: tests 9–14 (country-filtered Bangladesh profiles; manual Bangladesh profile selection and calculation; country change and US profile filtering; unsupported-country manual fallback; reset; same-country-only profile restoration after reload).
+- 220-tool functional audit artifact `220-tool-functional-audit`, ID `15348600150`, uploaded successfully. Functional summary: 220 registered tools; 440 browser executions (220 desktop + 220 mobile); desktop 220/220 and mobile 220/220; zero reported functional failures and zero runtime errors. This is representative handler coverage, not exhaustive proof of every edge case or 220 independent formula suites.
+- Candidate Lighthouse/CLS [#46354571771](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571771): **success** on the same exact head.
+- Earlier Finance CI [#46353975126](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46353975126) failed one reload-status assertion because the expected wording did not match the actual status message. The test assertion was corrected to match the actual “manually selected tax profile … retained” copy; no calculator logic change was needed for this correction. The new exact-head run passed all 26 browser tests.
+
+### Scope boundary and next step
+- Currency Converter pilot: country→mapped destination currency, existing Frankfurter reference-rate lookup, manual destination/rate override, country-change invalidation, stale-response protection and reset-to-auto.
+- Income Tax pilot: country-filtered suggestions from existing bundled profiles and explicit country-scoped manual profile selection/persistence. **This is not a live tax-rate API integration** and does not claim that tax rates/brackets auto-fetch for all countries.
+- The six new Income Tax browser scenarios and exact-head CI/Lighthouse gates are green. Tracker PR #78 remains Open / Draft / unmerged. No merge, deployment, locale activation or publication was performed.
+
+### Exact next resume point
+1. Re-inspect the existing registries and calculator data contracts to determine the next applicable country-sensitive tool (e.g. holiday calendars only if a verified source and manual fallback are available); do not assume tax-rate auto-fetch exists.
+2. Prefer existing engines/providers and add a focused pilot only where country-specific data is genuinely supported. Preserve manual override, country-change invalidation, stale-response protection and reset semantics.
+3. Re-run exact-head Finance CI and Candidate Lighthouse/CLS; record evidence before expanding. Keep PRs Draft and stop before merge/deployment.
