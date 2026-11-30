@@ -108,3 +108,53 @@ test("shared renderer supports math formula guides and accessible scatter plots"
  assert.match(app,/role="img" aria-label="Scatter plot of paired observations and fitted line"/);
  assert.match(app,/graph\(r\.series,r\.chartUnit\|\|chartUnit,r\.chartLabels,r\.chartType,r\.fitSeries,r\.geometry,r\.calendar\)/);
 });
+
+
+test("first ten Math SEO worked examples match the calculation engines",()=>{
+ assert.deepEqual(M.fraction(18,24),{numerator:3,denominator:4,value:.75});
+ assert.deepEqual(M.decimalFraction(.625,1000),{numerator:5,denominator:8,value:.625});
+ assert.deepEqual(M.ratio(24,36),{first:2,second:3});
+ near(M.average([10,20,30]),20);
+ near(M.percentageChange(80,100),25);
+ near(M.significant(12345.678,4),12350);
+ near(M.nthRoot(144,2),12);
+ assert.equal(M.factorial(5),120);
+ const roots=A.quadratic(1,-5,6);
+ assert.equal(roots.kind,"real");near(roots.x1,2);near(roots.x2,3);
+ const stats=A.stats([1,2,2,4,6]);
+ near(stats.mean,3);near(stats.median,2);assert.deepEqual(stats.modes,[2]);
+});
+
+test("first ten Math SEO examples preserve documented domain boundaries",()=>{
+ assert.throws(()=>M.fraction(1,0));
+ assert.throws(()=>M.decimalFraction(.5,1000001));
+ assert.throws(()=>M.ratio(0,0));
+ assert.throws(()=>M.percentageChange(0,10));
+ assert.throws(()=>M.significant(10,16));
+ assert.throws(()=>M.nthRoot(-1,2));
+ assert.throws(()=>M.factorial(171));
+ assert.equal(A.quadratic(1,2,5).kind,"complex");
+ assert.equal(A.quadratic(0,2,-8).kind,"linear");
+ assert.throws(()=>A.quadratic(0,0,0));
+});
+
+test("first ten Math SEO content records are complete, tool-specific and structurally unique",()=>{
+ const app=fs.readFileSync("app.js","utf8");
+ const match=app.match(/const FINANCE_SEO_CONTENT=(\{[\s\S]*?\n\});\nfunction buildToolMetadata/);
+ assert.ok(match,"SEO content map can be located");
+ const content=Function("return ("+match[1]+")")();
+ const expected=["fraction","decimal-fraction","ratio","average","percentage-change","significant-figures","square-root","factorial","quadratic-equation","mean-median-mode"];
+ assert.equal(expected.filter(id=>content[id]).length,10);
+ for(const id of expected){
+  const item=content[id];
+  for(const key of ["title","description","intro","formula","example","assumptions","exclusions","faqs"])assert.ok(item[key],id+" missing "+key);
+  assert.ok(item.title.startsWith("Free "),id+" title should identify a free calculator");
+  assert.ok(item.description.length>=70&&item.description.length<=170,id+" meta description length");
+  assert.equal(item.faqs.length,4,id+" should have four FAQs");
+  const questions=item.faqs.map(f=>f[0].trim().toLowerCase());
+  assert.equal(new Set(questions).size,4,id+" FAQ questions must be unique");
+  assert.ok(item.faqs.every(f=>f.length===2&&f[0].length>12&&f[1].length>20),id+" FAQ answers must be useful");
+ }
+ assert.match(app,/function buildToolMetadata\(d\)\{const seo=FINANCE_SEO_CONTENT\[d\.id\]/);
+ assert.match(app,/function seoMarkup\(d\)\{const content=FINANCE_SEO_CONTENT\[d\.id\]/);
+});
