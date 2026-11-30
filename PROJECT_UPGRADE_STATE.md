@@ -774,12 +774,12 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 ## transfer-compare Shared FX Runtime Integration — 2026-11-30 07:28 UTC
 
 ### Implementation added to PR #79
-- Latest PR #79 head at this checkpoint: `5775a8434891e2be89148f7c76344e7880b99125`.
+- Latest PR #79 head at this checkpoint: `99c0b4738f78d07aa1fff25bc2f5a8c1b50f6e02`.
 - Added `country-transfer-compare-pilot.js`, loaded after `app.js`, using the existing `FinPulseCountryData` runtime and Frankfurter v2 pair endpoint. A follow-up correctness fix triggers recalculation after an automatic rate load, so displayed Provider A/B results refresh when the pair/country rate changes.
 - Country suggests source currency; destination currency remains user-selectable. The selected source → destination pair controls the single shared reference rate used by both hypothetical provider calculations.
 - Provider A/B fixed fees, percentage fees, and markups remain separate user-entered assumptions. `Core.internationalTransferCompare` and `finance-core.js` are unchanged.
 - Manual source currency and manual rate overrides persist by country / selected pair. Pair changes reload only the pair-specific saved rate or request a fresh reference rate. Country changes reset old-country overrides. Request version and pair checks prevent stale responses from changing the active pair. Same-currency pairs use rate 1 without an external request. Provider failures retain manual entry.
-- Added `tests/country-transfer-compare-pilot.browser.test.cjs` with 9 targeted scenarios: country/source mapping + auto-fetch, manual rate retention after submit, destination pair change, country reset, stale response, provider failure, same-currency behavior, manual-rate persistence, and manual-source persistence.
+- Added `tests/country-transfer-compare-pilot.browser.test.cjs` with 10 targeted scenarios: country/source mapping + auto-fetch, manual rate retention after submit, destination pair change, country reset, stale response, provider failure, same-currency behavior, manual-rate persistence, manual-source persistence, and automatic result recalculation after rate refresh.
 - Registered the adapter in `index.html`, `package.json` syntax/browser test commands, and Pages artifact copy list in `.github/workflows/deploy.yml`.
 - Updated `.github/workflows/lighthouse-candidate.yml` to audit the actual `?tool=transfer-compare` route rather than an unrelated tool route.
 
