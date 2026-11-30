@@ -839,3 +839,32 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - Add focused browser coverage for BD, GB, every supported Canadian subdivision, US manual-only, unsupported country, manual rate override persistence, jurisdiction changes, and reset-to-manual/automatic behavior.
 - Run exact-head Finance CI, full desktop/mobile regression and Lighthouse/CLS; update this tracker with exact commit, run IDs, artifacts and measured results.
 - Keep all relevant PRs Open / Draft / unmerged. No merge, deployment or production activation without explicit approval.
+
+
+## VAT / GST Country Preset Integration — implementation and QA checkpoint — 2026-11-30
+
+### Implementation on PR #79 branch
+- PR #79 branch: `feat/country-data-auto-manual-fallback-phase-1`.
+- Added country/jurisdiction-aware preset selection in the existing `app.js` UI path for `vat-gst`; reused the 15 existing `smart-ui.js` presets and the existing `FinPulseCountryData` field-state persistence helpers.
+- Bangladesh maps to the existing BD standard VAT starting preset; United Kingdom maps to the existing GB standard VAT starting preset.
+- Canada requires an explicit `financialJurisdiction` selected in the calculator's province/territory control. Supported keys: `CA-AB`, `CA-BC`, `CA-MB`, `CA-NB`, `CA-NL`, `CA-NS`, `CA-ON`, `CA-PE`, `CA-QC`, `CA-SK`, `CA-NT`, `CA-NU`, `CA-YT`; the three territories map to the existing `CA-TERR` preset.
+- US stays manual-only: its existing zero placeholder is not applied as a numeric tax rate. Other unsupported countries and Canada without an explicit supported jurisdiction stay custom/manual.
+- Manual rate values persist per country/jurisdiction using existing country-data runtime state helpers; a country/region change loads that scope's own state, and Reset removes the saved override and reapplies the available starting preset.
+- Empty manual rates are blocked from calculation; a blank rate is not interpreted as a zero-tax result.
+- No new tax API, registry or engine. `Core.vatGst` and the VAT/GST formula are unchanged.
+- Added `tests/country-vat-gst-pilot.browser.test.cjs` with 10 targeted cases (BD, GB, Canada no-region, Ontario, territory, US, unsupported country, manual persistence/reload, Canadian jurisdiction switch, reset). Registered in `npm run test:browser`.
+- Updated candidate Lighthouse route from `transfer-compare` to `vat-gst`.
+
+### QA checkpoint
+- Exact PR #79 head at this checkpoint: `3c77e63465835b8ebbd2e9ac79ef204cc964c8b3`.
+- `npm run check`: passed.
+- `npm test`: passed.
+- Live Frankfurter API verification: passed.
+- Browser regression run #46381126574 failed only because the newly added browser test server path regex had an escaping syntax error; the test file was corrected in commit `3c77e634...`. Do not count this earlier run as passing.
+- Current exact-head Finance Calculator CI run #1330: `46381983017`, browser regression still running at this tracker update.
+- Current exact-head Candidate Lighthouse/CLS run #975: `46381983032`, succeeded; it audits homepage and `?tool=vat-gst`. Artifact `15359420870` (`finpulse-vat-gst-pilot-lighthouse-reports`).
+- Final browser test counts, 220-tool desktop/mobile audit and Lighthouse scores must be added after the exact-head Finance CI finishes. This checkpoint is not final QA sign-off.
+
+### Release controls
+- PR #79 remains Open / Draft / unmerged. PR #78 remains Open / Draft / unmerged.
+- No merge, deployment or production activation. Preserve Draft-only policy.
