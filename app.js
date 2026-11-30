@@ -391,6 +391,147 @@ faqs:[
 ["What if none of the five values repeats?","The calculator reports no repeated mode when every value appears once."],
 ["Does this calculator accept a list of any length?","No. Its interface has five value inputs. It calculates the mean, median and mode for those five values only."]
 ]},
+,"basic-arithmetic":{
+title:"Free Basic Arithmetic Calculator | FinPulse Hub",
+description:"Add, subtract, multiply or divide two numbers and review the selected operation and entered values.",
+intro:"Perform one arithmetic operation on two finite numbers. Choose addition, subtraction, multiplication or division and see the calculated result with both inputs.",
+formula:"Addition: a + b. Subtraction: a − b. Multiplication: a × b. Division: a ÷ b, where b ≠ 0.",
+example:"Example: with a = 12, b = 4 and addition selected, the result is 12 + 4 = 16.",
+assumptions:"Both inputs must be finite numbers and the operation must be one of the four listed choices. Division by zero is rejected.",
+exclusions:"This tool performs one operation on two values. It does not parse a multi-step expression, apply operator precedence or evaluate parentheses.",
+faqs:[
+["Which arithmetic operations are available?","Choose addition, subtraction, multiplication or division for the two entered numbers."],
+["Can I divide by zero?","No. The calculator rejects a zero divisor because division by zero is undefined."],
+["Can I enter negative numbers?","Yes. The inputs accept finite positive, negative and zero values."],
+["Does it solve a full arithmetic expression?","No. It performs one selected operation on two numbers rather than parsing a longer expression."]
+]},
+"mixed-number":{
+title:"Free Mixed Number Calculator: Convert to an Improper Fraction | FinPulse Hub",
+description:"Convert a mixed number into an improper fraction and decimal, with whole-number and denominator validation.",
+intro:"Convert a whole number combined with a proper fraction into an equivalent improper fraction. The calculator also displays the decimal value of that fraction.",
+formula:"For a non-negative whole part: (w × d + n) ÷ d. For a negative whole part: (w × d − n) ÷ d, where 0 ≤ n < d and d > 0.",
+example:"Example: 2 1/3 = (2 × 3 + 1) / 3 = 7/3, which is approximately 2.333333.",
+assumptions:"The whole part and numerator must be safe integers. The numerator must be from zero up to, but not including, the denominator. The denominator must be a positive safe integer. A negative whole part is supported.",
+exclusions:"The calculator does not accept an improper fractional part, a negative numerator or a zero/negative denominator. It does not convert a decimal into a mixed number.",
+faqs:[
+["What is a mixed number?","A mixed number combines a whole-number part with a proper fraction, such as 2 1/3."],
+["How is the improper numerator calculated?","Multiply the whole-number part by the denominator and add the fractional numerator for a positive mixed number."],
+["Can the whole-number part be negative?","Yes. The implementation applies the fractional part with the matching negative sign when the whole-number part is negative."],
+["Can the numerator equal the denominator?","No. The fractional numerator must be non-negative and smaller than the positive denominator."]
+]},
+"proportion":{
+title:"Free Proportion Calculator: Solve for x | FinPulse Hub",
+description:"Solve the proportion a:b = c:x by cross multiplication and find the missing fourth value.",
+intro:"Find the missing fourth value in a proportion written as a:b = c:x. The calculator uses cross multiplication after validating the entered terms.",
+formula:"a / b = c / x. Cross multiplication gives a × x = b × c, so x = (b × c) ÷ a.",
+example:"Example: 2:3 = 8:x gives x = (3 × 8) ÷ 2 = 12.",
+assumptions:"A and B must be positive finite numbers. C must be a non-negative finite number. The calculated result must remain finite.",
+exclusions:"A or B cannot be zero, and negative values are not accepted for these ratio terms. This tool solves only the form a:b = c:x.",
+faqs:[
+["What equation does the calculator solve?","It solves a:b = c:x, equivalent to a/b = c/x."],
+["How is the missing value found?","Cross multiplication gives a × x = b × c, so divide b × c by a."],
+["Can A or B be zero?","No. Both A and B must be greater than zero for the supported proportion form."],
+["Can C be negative?","No. The third term must be zero or positive."]
+]},
+"percent-error":{
+title:"Free Percent Error Calculator: Absolute Percentage Error | FinPulse Hub",
+description:"Compare an observed value with an expected reference and calculate the absolute percent error.",
+intro:"Measure how far an observed value differs from an expected reference value, expressed as a percentage of the expected value. The result is absolute, so it reports magnitude rather than direction.",
+formula:"Absolute percent error = |observed − expected| ÷ |expected| × 100, where expected ≠ 0.",
+example:"Example: an observed value of 48 and an expected value of 50 differ by 2. The absolute percent error is (2 ÷ 50) × 100 = 4%.",
+assumptions:"Both values must be finite numbers and the expected value must not be zero. The denominator uses the absolute expected value.",
+exclusions:"The result does not show whether the observed value is above or below the expected value. It is not the same as signed percentage change or percent difference between two equally weighted values.",
+faqs:[
+["Does percent error show whether a result is too high or too low?","No. This calculator reports absolute percent error, so the result shows the size of the difference without a positive or negative direction."],
+["Which value is used as the percentage baseline?","The expected reference value is the baseline; its absolute value is used in the denominator."],
+["Can the expected value be zero?","No. Percent error is undefined when the expected value is zero."],
+["How is percent error different from percentage change?","Percent error compares an observed value with an expected reference. Percentage change compares a new value with an original starting value and can show direction."]
+]},
+"rounding":{
+title:"Free Rounding Calculator: Decimal Places and Rounding Direction | FinPulse Hub",
+description:"Round a number to a selected decimal precision using nearest, upward or downward rounding.",
+intro:"Round a finite number to a chosen number of decimal places. Select nearest rounding, upward rounding (ceiling) or downward rounding (floor) to control how the value is adjusted.",
+formula:"Scale by 10^p, apply the selected integer rounding operation, then divide by 10^p. Nearest uses Math.round; up uses Math.ceil; down uses Math.floor.",
+example:"Example: 123.4567 rounded to 2 decimal places using nearest rounding is 123.46. At the same precision, downward rounding gives 123.45.",
+assumptions:"The input must be finite. Decimal places must be a whole number from 0 through 12. The method must be nearest, up or down. Up and down mean toward positive and negative infinity, respectively.",
+exclusions:"Binary floating-point representation can affect values close to a rounding boundary. The calculator does not provide arbitrary-precision decimal arithmetic or custom tie-breaking rules.",
+faqs:[
+["How many decimal places can I select?","The supported range is from 0 through 12 decimal places."],
+["What does upward rounding mean?","It uses the ceiling operation on the scaled value, moving toward positive infinity. For negative values, this can move closer to zero."],
+["What does downward rounding mean?","It uses the floor operation on the scaled value, moving toward negative infinity. For negative values, this can move farther from zero."],
+["How does nearest rounding handle an exact half?","It follows JavaScript Math.round behavior, which rounds an exact half toward positive infinity. Floating-point representation can affect values near a tie."]
+]},
+"scientific-notation":{
+title:"Free Scientific Notation Converter: Significant Figures | FinPulse Hub",
+description:"Convert a finite number to normalized scientific notation with a selected number of significant figures.",
+intro:"Express a finite number in scientific notation as a coefficient multiplied by a power of ten. Choose the significant-figure count to control the displayed coefficient precision.",
+formula:"Scientific notation has the form m × 10^e, where 1 ≤ |m| < 10 for non-zero values. The converter formats the value using the selected significant figures.",
+example:"Example: 1,250,000 expressed to 6 significant figures is 1.25000 × 10^6 (displayed as 1.25000e+6).",
+assumptions:"The value must be finite and the significant-figure count must be a whole number from 1 through 15. Positive, negative and zero values are supported.",
+exclusions:"The converter does not determine measurement uncertainty or decide how many significant figures are scientifically appropriate. Numeric display is limited by JavaScript number precision.",
+faqs:[
+["What is scientific notation?","It writes a number as a coefficient multiplied by a power of ten, making very large or very small values easier to read."],
+["How many significant figures are supported?","Choose a whole-number count from 1 through 15."],
+["Can negative numbers be converted?","Yes. The sign is retained in the scientific-notation result."],
+["What happens when the input is zero?","Zero is supported and is formatted in exponential notation using the selected precision."]
+]},
+"exponent":{
+title:"Free Exponent Calculator: Calculate Powers | FinPulse Hub",
+description:"Raise a finite base to a selected exponent and check that the result is within the supported numeric range.",
+intro:"Calculate a power by raising a base number to an exponent. The calculator supports finite numeric inputs and rejects results that cannot be represented as finite JavaScript numbers.",
+formula:"Power = base^exponent.",
+example:"Example: 2^10 = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 1,024.",
+assumptions:"The base and exponent must both be finite numbers. The calculated result must also be finite. Inputs that produce a non-finite result are rejected.",
+exclusions:"The calculator does not provide symbolic algebra, arbitrary-precision exponentiation or complex-number powers. Negative bases with fractional exponents that produce a non-real JavaScript result are rejected.",
+faqs:[
+["What does an exponent represent?","For a positive whole-number exponent, it indicates how many times the base is used as a factor."],
+["Can the exponent be negative or fractional?","Yes, finite negative and fractional exponents are accepted when the resulting JavaScript number is finite."],
+["What happens if the result is too large?","The calculator rejects a result outside JavaScript's finite numeric range."],
+["Can a negative base have a fractional exponent?","Only cases that produce a finite real JavaScript number are supported. Non-real results are rejected."]
+]},
+"cube-root":{
+title:"Free Cube Root Calculator: Positive and Negative Values | FinPulse Hub",
+description:"Find the real cube root of a positive, zero or negative number.",
+intro:"Calculate the real cube root of a finite number. Unlike an even root, a cube root is defined for negative real inputs as well as zero and positive values.",
+formula:"y = ∛x. For negative x, y = −(|x|)^(1/3); for non-negative x, y = x^(1/3).",
+example:"Example: ∛(−125) = −5 because (−5) × (−5) × (−5) = −125.",
+assumptions:"The input must be a finite real number. The cube-root index is fixed at 3, so negative values are valid.",
+exclusions:"This tool calculates only the real cube root. It does not list the other complex cube roots of a number.",
+faqs:[
+["Can the cube root of a negative number be real?","Yes. The cube root is an odd root, so a negative input has a negative real cube root."],
+["What is the cube root of 125?","It is 5 because 5 × 5 × 5 equals 125."],
+["What is the cube root of zero?","The cube root of zero is zero."],
+["Does this calculator show complex cube roots?","No. It returns the real cube root only."]
+]},
+"nth-root":{
+title:"Free Nth Root Calculator: Real Root Solver | FinPulse Hub",
+description:"Calculate a real nth root using an integer root index from 1 to 99, with negative-value validation.",
+intro:"Find a real root for a finite value using a selected positive integer index. Odd roots can accept negative inputs; even roots of negative values are rejected because they are not real.",
+formula:"y^n = x. For x ≥ 0, y = x^(1/n). For x < 0 and odd n, y = −(|x|)^(1/n).",
+example:"Example: the fourth root of 256 is 4 because 4^4 = 256.",
+assumptions:"The value must be finite. The root index must be a whole number from 1 through 99. Negative values are supported only when the index is odd.",
+exclusions:"The calculator returns a real root only. It does not calculate complex roots for negative inputs with even indices or list all roots of unity.",
+faqs:[
+["Which root indices are supported?","The index must be a whole number from 1 through 99."],
+["Can I find an odd root of a negative number?","Yes. For example, the cube root of −125 is −5."],
+["Why is an even root of a negative number rejected?","An even power of a real number cannot be negative, so the calculator does not return a real even root for a negative input."],
+["What does an index of 1 do?","The first root returns the original value unchanged."]
+]},
+"gcd":{
+title:"Free GCD Calculator: Greatest Common Divisor | FinPulse Hub",
+description:"Find the greatest common divisor of two safe integers using the Euclidean algorithm.",
+intro:"Calculate the greatest common divisor (GCD) of two whole-number inputs. The calculator applies the Euclidean algorithm and uses the absolute values of negative inputs.",
+formula:"gcd(a, b) = gcd(b, a mod b), repeated until the remainder is zero. The returned value is non-negative.",
+example:"Example: gcd(48, 18) = gcd(18, 12) = gcd(12, 6) = 6.",
+assumptions:"Both inputs must be safe integers. Negative values are converted to their absolute values before the Euclidean algorithm is applied. The implementation returns 0 for gcd(0, 0).",
+exclusions:"Inputs outside JavaScript's safe-integer range are rejected. This tool calculates GCD only; it does not calculate the least common multiple or factorize the inputs.",
+faqs:[
+["What does GCD mean?","The greatest common divisor is the largest non-negative integer that divides both inputs without a remainder."],
+["Can I enter negative integers?","Yes. The calculator uses the absolute values, so the sign does not change the GCD."],
+["What is the GCD of 48 and 18?","It is 6, the largest positive integer that divides both 48 and 18."],
+["What happens if both inputs are zero?","The current implementation returns 0 for gcd(0, 0), a special case that is not a positive divisor."]
+]}
+
 };
 function buildToolMetadata(d){const seo=FINANCE_SEO_CONTENT[d.id];if(seo)return{title:seo.title,description:seo.description};const title="Free "+d.n+" Online Calculator | FinPulse Hub";const raw=d.desc+" Calculate an estimate online with no sign-up; review the inputs and assumptions before using the result.";let description=raw.trim();if(description.length>160)description=description.slice(0,157).replace(/\s+\S*$/,"").trim()+"...";return{title,description}}
 function syncToolStructuredData(d,url){const faq=[...document.querySelectorAll("#app .seo-content details")].map(el=>({question:el.querySelector("summary")?.textContent?.trim()||"",answer:el.querySelector("p")?.textContent?.trim()||""})).filter(x=>x.question&&x.answer);const graph=[{"@type":"SoftwareApplication","name":d.n,"description":d.desc,"applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":url,"publisher":{"@type":"Organization","name":"FinPulse Hub","url":"https://apex-global-labs.github.io/FinPulse-Hub/"}},{"@type":"FAQPage","mainEntity":faq.map(x=>({"@type":"Question","name":x.question,"acceptedAnswer":{"@type":"Answer","text":x.answer}}))}];let node=document.getElementById("tool-structured-data");if(!node){node=document.createElement("script");node.id="tool-structured-data";node.type="application/ld+json";document.head.appendChild(node)}node.textContent=JSON.stringify({"@context":"https://schema.org","@graph":graph})}
