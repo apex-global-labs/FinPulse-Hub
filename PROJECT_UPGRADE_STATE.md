@@ -619,3 +619,31 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 ### Release safeguards
 - PR #77, #78 and #79 remain Draft / unmerged. No merge, deployment, activation or publication is authorized by this audit.
 - No new engine, holiday registry, or calculation formula is authorized or required.
+
+
+## Holiday Calendar Pilot — Browser, API and Packaging Revalidation — 2026-11-30
+
+### Verified behavior
+- PR #79 added a shared Holiday Calendar UI/runtime for the existing Business Days and Working Days tools. The existing `date-time-core.js` calculation logic remains unchanged.
+- Dedicated browser suite on the pre-packaging-fix head `8ba312ca463f24256ae58d0fb5dfd811ee953ce5`: **35/35 browser tests passed, 0 failed**. The nine Holiday Calendar scenarios were test numbers 16–24: national-holiday suggestions; explicit subdivision selection; manual add/remove retention and reset-to-auto; country-change isolation; stale-response rejection; empty provider response; API failure/manual fallback; no-country manual-only and two-year range boundary; mobile accessible fallback controls. The subdivision UI scenario used a controlled API fixture, not a live API response.
+- Live Nager.Date v4 API response was independently opened for `https://nagerholidays.com/api/v4/Holidays/AT/2026`. The real response includes `date`, `nationalHoliday`, `subdivisionCodes`, and `holidayTypes`; subdivision examples include `AT-2`, `AT-6`, `AT-7`, `AT-8`, `AT-4`, and `AT-5`. The sample also distinguishes School holidays from Public holidays; the app must not silently count School dates as public non-working days.
+- Official API v4 documentation confirms the endpoint pattern and first-level ISO 3166-2 subdivision field. Lower-level districts/cities are not supported.
+- On the first exact-head run at `8ba312c`, Finance CI #46358176664 and Lighthouse/CLS #46358176617 both succeeded. Those results predate the packaging fixes below and are not the final gate for the current head.
+
+### Packaging corrections and regression
+- Found that `holiday-calendar-runtime.js` was loaded twice in `index.html`; removed the duplicate.
+- Found that `.github/workflows/deploy.yml` did not copy `holiday-calendar-runtime.js` into the Pages artifact; added it.
+- An intermediate exact-head CI run on `b58f37068a906ff9ad14b6ec8d9c5ff600e62cc6` failed one existing source-order assertion because the deployment copy list inserted the new runtime between two previously adjacent dependencies. No runtime or calculation defect was indicated. Reordered the copy list to preserve the existing assertion and include the holiday runtime.
+
+### Current exact-head gate — pending
+- PR #79 latest head: `0b4d7f4cf52d39489300e593301c9f9a024e719a` (Open / Draft / unmerged).
+- Finance Calculator CI #46362625788: in progress at last check; `npm run check` and `npm test` passed, live Frankfurter API step passed/in progress as of the run poll, desktop/mobile browser suite was still running.
+- Candidate Lighthouse/CLS #46362625818: in progress at last check.
+- Do **not** mark Holiday Calendar QA Passed until both exact-head runs complete successfully and the final browser test summary is recorded.
+- Direct API endpoint and response shape have been confirmed from a live response, while subdivision selection is covered by a deterministic browser fixture. A full browser-to-live-provider regional holiday run remains a separate optional strengthening step; do not overstate the fixture as a live integration test.
+
+### Next resume point
+1. Recheck exact-head Finance CI #46362625788 and Lighthouse/CLS #46362625818 on `0b4d7f4cf52d39489300e593301c9f9a024e719a`.
+2. If either fails, inspect logs and fix only the failing packaging/runtime issue, then rerun on the new exact head.
+3. If both pass, record the final browser suite count and Lighthouse scores here and mark Holiday Calendar **QA Passed**.
+4. Keep PR #79 and tracker PR #78 Open / Draft / unmerged. No merge, deployment, or publication.
