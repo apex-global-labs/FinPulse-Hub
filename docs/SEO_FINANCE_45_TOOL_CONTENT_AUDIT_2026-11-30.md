@@ -11,7 +11,7 @@
 - The title generator uses one shared pattern for all tools: `Free [Tool Name] Online - Instant & Accurate | FinPulse Hub`. Tool names make titles distinct, but every title still needs intent/accuracy review; the shared “Instant & Accurate” phrase may be generic or overclaim for some tools.
 - 11/45 tools have an inline `seo` object in their registry entry (tool-specific intro/FAQ data).
 - 9/45 tools are additionally supported by `ensureToolSeo()`, which can obtain SEO content from the calculator's own `run()` result.
-- The remaining tools may receive batch-specific FAQs or generic fallback FAQs from `seoMarkup()`. The existence of an FAQ block therefore does not mean the FAQ is unique or sufficiently helpful.
+- The remaining 34/45 tools have no per-tool SEO object; they rely on the `seoMarkup()` batch-specific or generic fallback FAQ path plus their description. The existence of an FAQ block therefore does not mean the FAQ is unique or sufficiently helpful.
 - The meta description is generated from a shared sentence plus the tool description, then truncated to 160 characters. Some important qualifiers may be cut off; each rendered description needs review.
 - Formula/steps and calculator behavior must be checked against the actual core implementation before adding explanatory copy. No content has been rewritten in this audit.
 
