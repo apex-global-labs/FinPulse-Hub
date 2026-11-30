@@ -2386,7 +2386,7 @@ faqs:[
     ]
   },
   "text-compare-diff": {
-    "title": "Free Text Compare & Diff Tool: Find Added and Removed Lines | FinPulse Hub",
+    "title": "Free Text Compare / Diff Tool: Find Added and Removed Lines | FinPulse Hub",
     "description": "Compare two text blocks and identify unchanged, added and removed lines using a bounded line-based longest common subsequence diff.",
     "intro": "Compare an original text block with an updated version to see which lines were added, removed or left unchanged. The tool uses a line-based longest common subsequence algorithm.",
     "formula": "The diff uses dynamic programming to find a longest common subsequence, with O(n × m) time and a maximum of 200 lines per input.",
