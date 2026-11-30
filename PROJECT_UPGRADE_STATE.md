@@ -1,4 +1,79 @@
-# FinPulse Hub — Project Upgrade State
+# Executive Progress Dashboard — 2026-11-30 04:51 UTC
+
+> **এই অংশটি Tracker-এর বর্তমান একক Resume Dashboard।** পুরোনো তারিখের নিচের নোটগুলো historical log; কোনো সংখ্যা বা status নিয়ে দ্বন্দ্ব হলে এই Dashboard এবং সংশ্লিষ্ট exact-head verification-কে অগ্রাধিকার দিতে হবে। প্রতিবার কাজ শুরু করার আগে PR head/CI পুনরায় যাচাই করে এই অংশ আপডেট করতে হবে।
+
+## এক নজরে প্রকল্পের অবস্থা
+
+| Workstream | বর্তমান অবস্থা | কী শেষ / কী বাকি |
+|---|---|---|
+| 220-tool baseline | **আগের audit-এ প্রতিষ্ঠিত** | 220-tool registry/sitemap/homepage baseline; নতুন করে main-এ পরিবর্তন বা deploy করা হয়নি |
+| Localization: 220 × 6 | **অসম্পূর্ণ** | 1,320 locale-record-এর মধ্যে 0 Complete, 384 Partial, 936 Missing |
+| Country automation — Currency Converter | **Pilot QA passed (Draft)** | Country→currency mapping, Frankfurter reference rate, manual override, country-change/stale-response/reset |
+| Country automation — Income Tax | **Pilot QA passed (Draft)** | Existing tax profiles country-filter; explicit profile selection/manual fallback; live tax-rate API নয় |
+| Holiday Calendar — Business Days + Working Days | **পরবর্তী implementation** | Source audit ও pilot selection শেষ; PR #77-এর পুরোনো loader-কে PR #79 shared auto/manual runtime-এ reconcile, dedicated E2E এখনো বাকি |
+| Release | **অনুমোদিত নয়** | সব কাজ Draft; কোনো merge, locale activation/publication বা production deployment নয় |
+
+## Localization-এর পরিমাপযোগ্য অগ্রগতি
+
+- Scope: **220 tools × 6 target locales = 1,320 records** (hi, ar, ur, zh-CN, ja, ru)।
+- **Complete: 0 / 1,320 (0%)**
+- **Partial: 384 / 1,320 (29.1%)** — প্রতি locale-এ 64টি draft/populated record।
+- **Missing: 936 / 1,320 (70.9%)** — প্রতি locale-এ 156টি not-started record।
+- ছয়টি locale-এর কোনো record-ই approved/published নয়। Partial-কে completed translation বলা যাবে না।
+- বিস্তারিত per-tool matrix: `docs/TRANSLATION_220X6_TOOL_LOCALE_MATRIX_2026-11-30.csv` (220 rows)।
+- Matrix source: PR #73-এর exact head `9ee224531ea17b658d1fc387c1dbac51d04ee437`-এর `translations/tool-content.json`; matrix file SHA `a4d710aeb12d7019a5ca6c639ed602a46a72d3f0`।
+
+## Country pilot — যা সত্যিই সম্পন্ন
+
+**Currency Converter (PR #79):**
+- Existing country/currency mapping এবং Frankfurter reference-rate endpoint পুনর্ব্যবহার।
+- Manual destination/rate override, country-change invalidation, stale-response rejection এবং reset-to-auto।
+- **Income Tax (PR #79):** existing bundled tax profiles থেকে country-filtered suggestion; user-এর explicit profile selection; unsupported-country manual fallback। এটি live tax-rate API বা সব দেশের automatic tax calculation নয়।
+
+**Exact-head evidence — PR #79 `5e89cac861be496f98b333898b3cb988620889d3`:**
+- Finance Calculator CI [46354571763](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571763): success; `npm run check`, **323/323 unit tests**, Frankfurter verification, **26/26 desktop/mobile browser tests**।
+- Candidate Lighthouse/CLS [46354571771](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571771): success।
+- 220-tool audit artifact ID `15348600150`: 220 registered tools; 440 representative browser executions (220 desktop + 220 mobile); 220/220 handlers each viewport; zero reported runtime/functional failures. এটি representative handler sweep, exhaustive edge-case/formula certification নয়।
+
+## Holiday Calendar — বর্তমান সিদ্ধান্ত
+
+- Pilot scope: **Business Days + Working Days** একসঙ্গে; existing manual holiday inputs এবং `date-time-core.js` calculation core অপরিবর্তিত থাকবে।
+- PR #77-এ Nager.Date v4 loader আছে; কিন্তু holiday interaction-এর dedicated E2E coverage অসম্পূর্ণ এবং loader PR #79-এর shared auto/manual runtime-এর সঙ্গে integrated নয়।
+- পরবর্তী implementation: PR #77 থেকে কেবল প্রয়োজনীয় loader/UI behavior audit করে PR #79-এ reconcile করা; নতুন engine/registry নয়।
+- Dedicated browser coverage এখনো বাকি: country/subdivision selection, manual add/remove ও override retention, country/jurisdiction change, stale response, API failure/empty response, reset, one/two-year boundary এবং unsupported fallback।
+- Provider holidays reference data; dynamic/local/employer-specific closures universal ধরে নেওয়া যাবে না।
+
+## Active Pull Requests — সর্বশেষ যাচাই
+
+| PR | কাজ | State | Exact head | Exact-head CI |
+|---|---|---|---|---|
+| [#73](https://github.com/apex-global-labs/FinPulse-Hub/pull/73) | 7-language localization | Open · Draft · Unmerged | `9ee224531ea17b658d1fc387c1dbac51d04ee437` | Finance CI [46348707071](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707071) success; Lighthouse [46348707244](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707244) success |
+| [#77](https://github.com/apex-global-labs/FinPulse-Hub/pull/77) | Country/currency/tax/holiday linkage candidate | Open · Draft · Unmerged | `feffe7654ba9020960d6c739cbbdad999d693062` | Finance CI [46110910866](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46110910866) success; Lighthouse [46110910908](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46110910908) success |
+| [#78](https://github.com/apex-global-labs/FinPulse-Hub/pull/78) | This tracker/dashboard | Open · Draft · Unmerged | `7af78737c162b0bc50fa904ea0746a4e1d7b6ba4` | Finance CI [46355418604](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46355418604) success; Lighthouse [46355418538](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46355418538) success |
+| [#79](https://github.com/apex-global-labs/FinPulse-Hub/pull/79) | Shared country auto/manual runtime + pilots | Open · Draft · Unmerged | `5e89cac861be496f98b333898b3cb988620889d3` | Finance CI [46354571763](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571763) success; Lighthouse [46354571771](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571771) success |
+
+**PR audit result:** চারটি PR-ই Open/Draft/Unmerged। এই update-এ কোনো PR merge/close বা deployment করা হয়নি।
+
+## বাকি কাজ — নির্ধারিত ক্রম
+
+1. **Holiday Calendar pilot**: PR #77 implementation-এর minimal diff PR #79 shared runtime-এ reconcile; manual fallback ও source labeling অক্ষুণ্ণ।
+2. **Holiday E2E + regression**: উপরের সব dedicated scenarios desktop/mobile-এ চালানো; exact-head Finance CI ও Lighthouse/CLS পুনরায় green করা।
+3. **Country coverage matrix**: 220 tool-এর মধ্যে country-sensitive এবং genuinely applicable tools চিহ্নিত; source/provider/manual fallback যাচাই করে পরের pilot নির্বাচন। Unsupported rate/data অনুমান নয়।
+4. **Localization**: CSV matrix ধরে Missing → Draft/Partial → integrity/QA; stable keys, tokens, numeric constraints, formulas ও source field structure অপরিবর্তিত রাখা।
+5. **Final QA & release readiness**: latest PR heads, full locale/browser/RTL-LTR/accessibility/regression evidence, documentation এবং user approval। Merge/deploy কেবল স্পষ্ট অনুমোদনের পর।
+
+## পরবর্তী Resume Point
+
+**PR #79-এর Holiday Calendar integration শুরু করা** — প্রথমে PR #77-এর `app.js` holiday loader/UI এবং PR #79-এর `country-data-runtime.js` ও Date & Time event lifecycle পাশাপাশি inspect করে minimal integration plan তৈরি; তারপর implementation ও dedicated browser tests। `date-time-core.js` formulas অপরিবর্তিত রাখতে হবে।
+
+## স্থায়ী কাজের নিয়ম
+
+- প্রতিটি “নেক্সট”-এ এই Dashboard-এর **পরবর্তী Resume Point** থেকে এগোবে; আগের কাজ পুনরায় শুরু বা duplicate engine তৈরি করবে না।
+- প্রতিটি implementation-এর আগে current PR head এবং CI recheck; প্রতিটি completion claim-এর সঙ্গে exact commit SHA/test counts/workflow IDs।
+- **Draft-only**: user-এর আলাদা অনুমতি ছাড়া merge, close, deploy, locale activate/publish নয়।
+
+---
+
 
 **Last updated:** 2026-11-28 05:20 UTC  
 **Repository:** apex-global-labs/FinPulse-Hub  
