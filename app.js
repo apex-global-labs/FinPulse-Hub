@@ -183,7 +183,7 @@ function vatGstStorageKey(scope){return"finpulse:country-pilot:vat-gst:rate:"+sc
 function persistVatGstRateState(){const runtime=window.FinPulseCountryData;if(runtime&&vatGstRateState&&vatGstScopeKey)runtime.persistFieldState(localStorage,vatGstStorageKey(vatGstScopeKey),vatGstRateState)}
 function initVatGstCountryPilot(d,reset=false){
  if(d.id!=="vat-gst")return;
- const context=window.FinPulseGlobalContext?.get()||{},scope=vatGstContextScope(context),runtime=window.FinPulseCountryData;
+ countryPresetNote="";const context=window.FinPulseGlobalContext?.get()||{},scope=vatGstContextScope(context),runtime=window.FinPulseCountryData;
  const regionWrap=$("#vat-gst-jurisdiction-wrap"),regionSelect=$("#vat-gst-jurisdiction");
  if(regionWrap)regionWrap.hidden=context.countryCode!=="CA";
  if(regionSelect)regionSelect.value=context.countryCode==="CA"&&context.financialJurisdiction?.startsWith("CA-")?context.financialJurisdiction:"";
@@ -195,7 +195,7 @@ function initVatGstCountryPilot(d,reset=false){
  if(vatGstRateState?.mode==="manual"&&vatGstRateState.value!==undefined&&vatGstRateState.value!==null){
   vatGstRateInput(vatGstRateState.value);
   const select=$("#country-preset");if(select)select.value="custom";
-  vatGstStatus("Your manual rate override is retained for "+scope.key+". Change country/region or choose Reset to use the suggested preset.");
+  countryPresetNote="Manual VAT/GST rate override retained for "+scope.key+".";vatGstStatus("Your manual rate override is retained for "+scope.key+". Change country/region or choose Reset to use the suggested preset.");
  }else if(scope.preset!=="custom"&&scope.preset!=="US"&&preset&&preset.rate!==null){
   vatGstRateInput(preset.rate);
   vatGstRateState=runtime?.createFieldState("rate",scope.key,String(preset.rate))||null;
@@ -211,6 +211,7 @@ function initVatGstCountryPilot(d,reset=false){
   else vatGstStatus("No supported country preset is available. Enter the applicable local or product-specific rate manually.");
  }
  if(previousScope!==scope.key&&vatGstRateState?.mode!=="manual")persistVatGstRateState();
+ calculate(d);
 }
 function countryPresetMarkup(d){
  const presets=Smart.countryPresets[d.id];
