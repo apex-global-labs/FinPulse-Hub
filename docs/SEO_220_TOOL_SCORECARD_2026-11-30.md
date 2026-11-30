@@ -1,0 +1,293 @@
+# FinPulse Hub — 220-Tool SEO Page-Level Scorecard
+
+- Audit date: 2026-11-30
+- Source baseline: `main` at `240256f65f6cd69a154f1f81330d8f1002ef01d7`
+- Scorecard branch: `feat/seo-organic-growth-phase-1`
+- Scope: exact 220-tool production inventory from `tool-category-mapping.json`
+- Purpose: evidence queue for individual page reviews; this is not a claim that every route is indexed or search-ready.
+
+## How to read this scorecard
+
+- **Tool-specific name/description = Present:** a name and description exist in the source inventory/runtime.
+- **Title = Generated from tool data:** the runtime creates a title using the tool name plus a shared template. The final wording must be reviewed for accuracy, intent and boilerplate.
+- **Canonical = Dynamic; test needed:** runtime sets the selected tool query URL as canonical and removes input-state parameters. This must be checked on rendered pages and against original HTML.
+- **Structured data = Generated; validate rendered output:** SoftwareApplication and FAQPage JSON-LD are created at runtime from page content. The visible content and JSON-LD must match.
+- **Content quality = Pending:** existence of an intro/FAQ does not prove it is sufficiently distinctive, accurate or useful. Each page needs a human content/intent review.
+- No row is marked Ready until actual page output, title/description, canonical, FAQ quality and mobile route have been checked.
+
+## Source-family inventory
+
+| Source file | Tool count |
+|---|---:|
+| `app.js` | 45 |
+| `math-tools.js` | 25 |
+| `advanced-math-tools.js` | 20 |
+| `date-time-tools.js` | 25 |
+| `unit-converter-tools.js` | 20 |
+| `developer-tools.js` | 20 |
+| `education-lifestyle-tools.js` | 20 |
+| `lifestyle-tools.js` | 15 |
+| `health-activity-tools.js` | 15 |
+| `health-wellness-tools.js` | 15 |
+
+## 220 individual page records
+
+| # | Stable ID | Calculator | Category | Name/description | Title | Canonical | Structured data | Content quality |
+|---:|---|---|---|---|---|---|---|---|
+| 001 | `currency` | Currency Converter | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 002 | `mortgage` | Mortgage Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 003 | `loan` | Loan Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 004 | `emi` | EMI Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 005 | `compound` | Compound Interest Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 006 | `percentage` | Percentage Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 007 | `tip` | Tip Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 008 | `car` | Auto / Car Loan Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 009 | `amortization` | Loan Amortization Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 010 | `savings` | Savings Goal Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 011 | `freelance` | Freelance Hourly Rate Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 012 | `margin` | Profit Margin Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 013 | `affordability` | Mortgage Affordability Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 014 | `payoff` | Mortgage Payoff & Extra Payment Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 015 | `refinance` | Mortgage Refinance Comparison | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 016 | `personal-loan` | Personal Loan Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 017 | `student-loan` | Student Loan Repayment Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 018 | `simple-interest` | Simple Interest Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 019 | `retirement` | Retirement Savings Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 020 | `401k` | 401k Contribution Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 021 | `ira` | Roth vs Traditional IRA Comparison | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 022 | `inflation` | Inflation Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 023 | `cd` | CD Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 024 | `apy` | APY Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 025 | `tax` | Tax Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 026 | `income-tax` | Income Tax Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 027 | `sales-tax` | Sales Tax Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 028 | `vat-gst` | VAT / GST Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 029 | `tax-refund` | Tax Refund Estimator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 030 | `salary` | Salary Take-Home Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 031 | `paycheck` | Paycheck Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 032 | `payroll` | Payroll Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 033 | `overtime` | Overtime Pay Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 034 | `discount` | Discount Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 035 | `exchange-fees` | Exchange Fee & Markup Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 036 | `transfer-compare` | International Money Transfer Cost Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 037 | `freelance-project` | Freelance Project Pricing Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 038 | `freelancer-net-income` | Freelancer Net Income After Costs Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 039 | `markup` | Markup Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 040 | `break-even` | Break-even Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 041 | `business-roi` | Business ROI Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 042 | `cash-flow` | Cash Flow Projection Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 043 | `rental-yield` | Rental Yield Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 044 | `emergency-fund` | Emergency Fund Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 045 | `net-worth` | Net Worth Calculator | Finance & Money | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 046 | `basic-arithmetic` | Basic Arithmetic Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 047 | `fraction` | Fraction Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 048 | `mixed-number` | Mixed Number Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 049 | `decimal-fraction` | Decimal to Fraction Converter | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 050 | `ratio` | Ratio Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 051 | `proportion` | Proportion Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 052 | `average` | Average Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 053 | `percentage-change` | Percentage Change Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 054 | `percent-error` | Percent Error Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 055 | `rounding` | Rounding Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 056 | `significant-figures` | Significant Figures Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 057 | `scientific-notation` | Scientific Notation Converter | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 058 | `exponent` | Exponent Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 059 | `square-root` | Square Root Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 060 | `cube-root` | Cube Root Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 061 | `nth-root` | Nth Root Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 062 | `factorial` | Factorial Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 063 | `gcd` | GCD Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 064 | `lcm` | LCM Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 065 | `prime-checker` | Prime Number Checker | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 066 | `prime-factorization` | Prime Factorization Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 067 | `modulo` | Modulo / Remainder Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 068 | `pythagorean` | Pythagorean Theorem Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 069 | `circle` | Circle Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 070 | `triangle-area` | Triangle Area Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 071 | `linear-equation` | Linear Equation Solver | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 072 | `quadratic-equation` | Quadratic Equation Solver | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 073 | `simultaneous-equations` | Simultaneous Equations Solver | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 074 | `polynomial-calculator` | Polynomial Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 075 | `logarithm` | Logarithm Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 076 | `matrix-operations` | Matrix Operations Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 077 | `matrix-determinant` | Matrix Determinant Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 078 | `matrix-inverse` | Matrix Inverse Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 079 | `complex-number` | Complex Number Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 080 | `sequence-calculator` | Arithmetic & Geometric Sequence Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 081 | `series-sum` | Series Sum Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 082 | `permutation` | Permutation Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 083 | `combination` | Combination Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 084 | `probability` | Probability Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 085 | `mean-median-mode` | Mean Median Mode Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 086 | `variance-standard-deviation` | Variance & Standard Deviation Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 087 | `z-score` | Z-Score Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 088 | `correlation` | Correlation Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 089 | `linear-regression` | Linear Regression Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 090 | `confidence-interval` | Confidence Interval Calculator | Math & Statistics | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 091 | `age-calculator` | Age Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 092 | `date-difference` | Date Difference Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 093 | `add-days` | Add Days Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 094 | `subtract-days` | Subtract Days Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 095 | `business-days` | Business Days Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 096 | `working-days` | Working Days Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 097 | `iso-week` | ISO Week Number Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 098 | `day-of-year` | Day of Year Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 099 | `days-in-month` | Days in Month Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 100 | `leap-year` | Leap Year Checker | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 101 | `calendar-month` | Calendar Month View | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 102 | `recurring-date` | Recurring Date Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 103 | `term-duration` | Term Duration Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 104 | `time-duration` | Time Duration Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 105 | `time-difference` | Time Difference Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 106 | `add-time` | Add Time Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 107 | `subtract-time` | Subtract Time Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 108 | `countdown-timer` | Countdown Timer | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 109 | `event-countdown` | Event Date Countdown | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 110 | `date-to-unix` | Date to Unix Timestamp | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 111 | `unix-to-date` | Unix Timestamp to Date | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 112 | `world-clock` | World Clock | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 113 | `timezone-converter` | Time Zone Converter | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 114 | `utc-offset` | UTC Offset Calculator | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 115 | `meeting-time-planner` | Meeting Time Planner | Date & Time | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 116 | `length-converter` | Length Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 117 | `mass-converter` | Weight / Mass Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 118 | `temperature-converter` | Temperature Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 119 | `area-converter` | Area Unit Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 120 | `volume-converter` | Volume Unit Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 121 | `speed-converter` | Speed Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 122 | `pressure-converter` | Pressure Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 123 | `energy-converter` | Energy Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 124 | `power-converter` | Power Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 125 | `frequency-converter` | Frequency Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 126 | `angle-converter` | Angle Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 127 | `fuel-economy-converter` | Fuel Economy Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 128 | `density-converter` | Density Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 129 | `cooking-measurement-converter` | Cooking Measurement Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 130 | `data-storage-converter` | Data Storage Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 131 | `data-transfer-speed-converter` | Data Transfer Speed Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 132 | `download-time-estimator` | Download Time Estimator | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 133 | `number-base-converter` | Number Base Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 134 | `roman-numeral-converter` | Roman Numeral Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 135 | `paper-size-converter` | Paper Size Converter | Unit & Data Conversion | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 136 | `word-counter` | Word Counter | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 137 | `character-counter` | Character Counter | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 138 | `sentence-counter` | Sentence Counter | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 139 | `paragraph-counter` | Paragraph Counter | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 140 | `reading-time-calculator` | Reading Time Calculator | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 141 | `case-converter` | Case Converter | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 142 | `text-reverser` | Text Reverser | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 143 | `duplicate-line-remover` | Duplicate Line Remover | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 144 | `text-compare-diff` | Text Compare / Diff Tool | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 145 | `whitespace-cleaner` | Whitespace Cleaner | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 146 | `line-sorter` | Line Sorter | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 147 | `text-to-slug-generator` | Text-to-Slug Generator | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 148 | `html-entity-encoder-decoder` | HTML Entity Encoder / Decoder | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 149 | `url-encoder-decoder` | URL Encoder / Decoder | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 150 | `base64-encoder-decoder` | Base64 Encoder / Decoder | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 151 | `json-formatter-validator` | JSON Formatter & Validator | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 152 | `html-formatter` | HTML Formatter | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 153 | `css-formatter` | CSS Formatter | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 154 | `javascript-formatter` | JavaScript Formatter | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 155 | `html-css-js-minifier` | HTML/CSS/JS Minifier | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 156 | `uuid-generator` | UUID Generator | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 157 | `regex-tester` | Regex Tester (safe local matching) | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 158 | `color-code-converter` | Color Code Converter (HEX/RGB/HSL) | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 159 | `unix-timestamp-unit-helper` | Unix Timestamp Unit Helper | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 160 | `markdown-previewer` | Markdown Previewer | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 161 | `gpa-calculator` | GPA Calculator | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 162 | `cgpa-calculator` | CGPA Calculator | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 163 | `grade-calculator` | Grade Calculator | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 164 | `exam-percentage-calculator` | Exam Percentage Calculator | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 165 | `marks-required-calculator` | Marks Required Calculator | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 166 | `weighted-grade-calculator` | Weighted Grade Calculator | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 167 | `final-exam-grade-calculator` | Final Exam Grade Calculator | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 168 | `semester-gpa-planner` | Semester GPA Planner | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 169 | `attendance-percentage-calculator` | Attendance Percentage Calculator | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 170 | `study-time-planner` | Study Time Planner | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 171 | `reading-schedule-planner` | Reading Schedule Planner | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 172 | `assignment-grade-tracker` | Assignment Grade Tracker | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 173 | `concrete-volume-calculator` | Concrete Volume Calculator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 174 | `brick-quantity-estimator` | Brick Quantity Estimator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 175 | `cement-sand-aggregate-estimator` | Cement / Sand / Aggregate Estimator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 176 | `paint-quantity-calculator` | Paint Quantity Calculator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 177 | `tile-quantity-calculator` | Tile Quantity Calculator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 178 | `flooring-material-estimator` | Flooring Material Estimator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 179 | `roofing-area-calculator` | Roofing Area Calculator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 180 | `room-area-calculator` | Room Area Calculator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 181 | `wall-area-calculator` | Wall Area Calculator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 182 | `gravel-volume-calculator` | Gravel Volume Calculator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 183 | `fence-material-estimator` | Fence Material Estimator | Home & Construction | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 184 | `fuel-cost-calculator` | Fuel Cost Calculator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 185 | `electricity-bill-estimator` | Electricity Bill Estimator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 186 | `bill-split-calculator` | Bill Split Calculator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 187 | `unit-price-comparator` | Unit Price Comparator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 188 | `sales-commission-calculator` | Sales Commission Calculator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 189 | `study-topic-organizer` | Study Topic Organizer | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 190 | `qr-code-generator` | QR Code Generator | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 191 | `sleep-duration-calculator` | Sleep Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 192 | `bedtime-planner` | Bedtime Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 193 | `wake-up-time-planner` | Wake-up Time Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 194 | `sleep-schedule-consistency-tracker` | Sleep Schedule Consistency Tracker | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 195 | `sleep-log-summary` | Sleep Log Summary | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 196 | `running-pace-calculator` | Running Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 197 | `running-speed-calculator` | Running Speed Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 198 | `distance-time-pace-calculator` | Distance-Time-Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 199 | `race-finish-time-predictor` | Race Finish Time Predictor | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 200 | `race-split-calculator` | Race Split Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 201 | `walking-pace-calculator` | Walking Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 202 | `hiking-time-estimator` | Hiking Time Estimator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 203 | `cycling-speed-calculator` | Cycling Speed Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 204 | `cycling-time-distance-calculator` | Cycling Time & Distance Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 205 | `swimming-pace-calculator` | Swimming Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 206 | `swimming-interval-planner` | Swimming Split Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 207 | `rowing-pace-calculator` | Rowing Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 208 | `exercise-session-duration-calculator` | Session Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 209 | `interval-training-timer` | Interval Schedule Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 210 | `rest-interval-planner` | Gap Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 211 | `workout-session-planner-time-only` | Time Block Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 212 | `weekly-activity-minutes-tracker` | Weekly Time Log Summary | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 213 | `activity-goal-progress-tracker` | User-Defined Progress Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 214 | `step-to-distance-converter` | Step-to-Distance Converter | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 215 | `distance-to-step-estimator` | Distance-to-Step Estimator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 216 | `elevation-gain-rate-calculator` | Elevation Gain Rate Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 217 | `hiking-elevation-pace-calculator` | Hiking Elevation Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 218 | `breathing-exercise-timer` | Pattern Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 219 | `meditation-session-planner` | Meditation Session Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 220 | `hydration-log-tracker` | Hydration Log Tracker | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+
+## Initial portfolio-level findings
+
+1. All 220 tools are represented in the canonical source mapping.
+2. The runtime uses a common title template: `Free [Tool Name] Online - Instant & Accurate | FinPulse Hub`. Google advises concise, descriptive and distinct titles and warns against repetitive boilerplate; every title needs page-specific review.
+3. The runtime builds meta descriptions from a shared template plus the tool description and truncates to 160 characters. Every description needs a check for truncation, duplication and alignment with actual function.
+4. The calculator page body includes the tool name, category, description, calculator controls and an About/FAQ content block. The FAQ may come from tool-specific data, category/batch defaults or generic fallback; confirm each page's FAQ is genuinely useful.
+5. The current client-side renderer updates title, description, canonical and JSON-LD after selecting a tool. Confirm Google can render and index the final content; compare initial response HTML with rendered DOM.
+6. This scorecard is a source inventory and audit queue, not a search-ranking prediction.
+
+## Next review order
+
+1. Finance & Money (high commercial/search intent; check assumptions and financial disclaimers).
+2. Math & Statistics (verify explanations, formulas, examples and edge cases).
+3. Unit & Data Conversion (verify supported units and conversion precision).
+4. Date & Time (verify timezone, daylight-saving and date-boundary assumptions).
+5. Developer & Text Tools (verify browser-local processing claims and privacy accuracy).
+6. Education, Home & Construction, Everyday Life, Health & Activity, Health & Wellness (verify safety/limitations and avoid unsupported claims).
+
+## Per-page acceptance criteria
+
+A page may be marked **Ready** only when all are evidenced:
+- Accurate, unique title and concise meta description matching the actual calculator.
+- Distinct, helpful visible explanation written for the user's task, not keyword-stuffed filler.
+- Correct formula or method, worked example where useful, assumptions, limitations and common errors.
+- FAQ answers are tool-specific, correct and visible; structured data mirrors visible content.
+- Correct canonical, crawlable internal links and no unintended noindex/robots restriction.
+- Rendered route returns successfully and its text is visible to Googlebot.
+- Mobile layout, accessibility and calculator interaction work without console/runtime errors.
+
+## Sources and guidance
+
+Google Search Essentials: https://developers.google.com/search/docs/essentials
+Google JavaScript SEO basics: https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics
+Google title link guidance: https://developers.google.com/search/docs/appearance/title-link
+
+No keyword stuffing, copied content, fabricated reviews/ratings, or guaranteed ranking claims.
