@@ -284,3 +284,5 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - PR #80 remains Draft-only; no merge or production deployment.
 
 - Full browser audit identified one heading/title parity issue on Event Date Countdown; corrected only that SEO title to include the visible H2 and updated the rendered assertion. Re-running CI and Lighthouse on the corrected head before Batch 6 completion.
+
+- Full 220-route title/H2 audit then identified three Unit Converter title mismatches (Weight / Mass, Area Unit, Volume Unit); corrected only those three SEO titles and their rendered expectations. Re-running the complete QA suite on the updated Batch 6 head.
