@@ -249,7 +249,7 @@ faqs:[
 ["How do I remove VAT or GST from a gross price?","Choose Remove mode. The calculator divides the gross amount by one plus the entered rate to recover the net amount, then treats the difference as included tax."],
 ["Does this choose the correct rate for my country?","No. Enter the rate applicable to your product, service and transaction. VAT/GST rules and rates vary by jurisdiction."],
 ["Does it handle exemptions or input-tax credits?","No. The calculation is a simple rate-based illustration and does not model registration, exemptions, reverse charge, input credits or place-of-supply rules."]
-]}
+]},
 
 "fraction":{
 title:"Free Fraction Calculator: Simplify Fractions | FinPulse Hub",
