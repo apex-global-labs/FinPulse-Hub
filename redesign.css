@@ -367,3 +367,13 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
  .home-route .tool-subcategory-group li a{font-size:11px;line-height:1.4}
 }
 @media(prefers-reduced-motion:reduce){.home-route .category-icon{transition:none}}
+
+
+/* WCAG AA: keep category accents readable on the light and dark homepage themes. */
+.home-route .tool-category-group:nth-child(8) h3{color:#647533}
+.home-route .tool-category-group:nth-child(9) h3{color:#247753}
+:root[data-theme="dark"] .home-route .tool-category-group:nth-child(8) h3{color:#a6c46e}
+:root[data-theme="dark"] .home-route .tool-category-group:nth-child(9) h3{color:#78cba0}
+
+/* Keep the homepage quick-calculator disclosure clear of the mobile header controls. */
+@media(max-width:650px){.home-route #quick-calculator{margin-top:34px}}
