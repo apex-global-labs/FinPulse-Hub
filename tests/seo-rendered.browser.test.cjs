@@ -232,7 +232,7 @@ const cases = [
   ["net-worth", "Free Net Worth Calculator: Assets Minus Liabilities | FinPulse Hub", "Estimate net worth by adding cash, investments and property, then subtracting loans and other liabilities.", "Net Worth Calculator"]
 ];
 
-test("rendered SEO metadata and FAQPage JSON-LD for 215 routes across Batches 1–13", { timeout: 180000 }, async t => {
+test("rendered SEO metadata and FAQPage JSON-LD for 220 routes across Batches 1–14", { timeout: 180000 }, async t => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
     const path = pathname.replace(/^\/+/, "") || "index.html";
