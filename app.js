@@ -1355,6 +1355,548 @@ faqs:[
       ]
     ]
   }
+,
+{
+  "add-time": {
+    "title": "Free Add Time Calculator: Add Hours, Minutes & Seconds | FinPulse Hub",
+    "description": "Add hours, minutes and seconds to a clock time. See the wrapped result and how many calendar days the duration crosses.",
+    "intro": "Add a duration to a starting clock time and see the resulting 24-hour clock reading. If the duration crosses midnight, the calculator reports the signed day offset as well.",
+    "formula": "Total seconds = start seconds since midnight + hours × 3,600 + minutes × 60 + seconds. Result clock = total seconds modulo 86,400.",
+    "example": "Example: adding 2 hours and 45 minutes to 09:30 gives 12:15:00 with a day offset of 0. Adding 26 hours to 09:30 wraps to the next day.",
+    "assumptions": "Enter a valid 24-hour time as HH:MM or HH:MM:SS. Duration components must be finite, and the absolute total seconds must remain within the tool's supported limit.",
+    "exclusions": "This is clock arithmetic, not a date-time or time-zone conversion. The result clock wraps at midnight; use the day offset to track crossed calendar days.",
+    "faqs": [
+      [
+        "Can I add more than 24 hours?",
+        "Yes. The displayed clock wraps into a 24-hour day and the day offset reports how many calendar days were crossed."
+      ],
+      [
+        "What time format is accepted?",
+        "Enter a 24-hour clock time as HH:MM or HH:MM:SS."
+      ],
+      [
+        "What does a positive day offset mean?",
+        "It means the added duration moved the result into a later calendar day."
+      ],
+      [
+        "Does the calculator account for daylight saving time?",
+        "No. It adds a duration to a clock reading and does not apply a time zone or daylight-saving rules."
+      ]
+    ]
+  },
+  "subtract-time": {
+    "title": "Free Subtract Time Calculator: Subtract Hours, Minutes & Seconds | FinPulse Hub",
+    "description": "Subtract a duration from a 24-hour clock time. Review the wrapped clock result and previous-day offset when subtraction crosses midnight.",
+    "intro": "Subtract hours, minutes and seconds from a starting clock reading. When the result crosses midnight, the clock wraps to the previous day and the day offset shows that change.",
+    "formula": "Remaining clock seconds = start seconds since midnight − hours × 3,600 − minutes × 60 − seconds; normalize modulo 86,400.",
+    "example": "Example: subtracting 1 hour from 00:30 gives 23:30:00 with a day offset of −1, indicating the previous day.",
+    "assumptions": "The starting time must be valid HH:MM or HH:MM:SS. The duration components must be finite and non-negative.",
+    "exclusions": "This is clock-only subtraction. It does not use calendar dates, time zones or daylight-saving transitions, and it does not skip non-working hours.",
+    "faqs": [
+      [
+        "Can the result be on the previous day?",
+        "Yes. If the subtraction crosses midnight, the clock wraps and the day offset is negative."
+      ],
+      [
+        "Can I subtract zero?",
+        "Yes. A zero duration returns the starting clock time unchanged."
+      ],
+      [
+        "Can I enter a negative duration?",
+        "No. The tool expects non-negative hours, minutes and seconds to subtract."
+      ],
+      [
+        "Does it account for time zones?",
+        "No. It subtracts elapsed clock seconds from a time reading without applying time-zone rules."
+      ]
+    ]
+  },
+  "countdown-timer": {
+    "title": "Free Countdown Timer Calculator: Time Until a Date & Time | FinPulse Hub",
+    "description": "Calculate days, hours, minutes and seconds remaining between a reference date-time and a target. Expired targets show zero remaining.",
+    "intro": "Calculate the time remaining until a selected target date and time from a reference date-time. The result is a snapshot based on the values entered, including an expired status when the target has passed.",
+    "formula": "Remaining time = max(0, target instant − reference instant), split into whole days, hours, minutes and seconds.",
+    "example": "Example: from 2026-11-30 14:20 to 2026-12-31 23:59, the calculated remaining time is 31 days, 9 hours and 39 minutes.",
+    "assumptions": "Both values must be valid ISO date-time inputs. Values without a UTC offset use the device's local time zone; explicit UTC offsets identify the intended instant.",
+    "exclusions": "This is not a continuously running background timer. It recalculates when the reference time or other inputs change; it does not send notifications or alarms.",
+    "faqs": [
+      [
+        "Does the countdown update every second automatically?",
+        "No. It calculates the remaining time from the entered target and reference date-time when the inputs are calculated."
+      ],
+      [
+        "What happens after the target time passes?",
+        "The countdown marks the target as expired and clamps the displayed remaining time to zero."
+      ],
+      [
+        "Can I use a date-time with a UTC offset?",
+        "Yes. Supported ISO date-time inputs can include Z or a numeric UTC offset."
+      ],
+      [
+        "Does the countdown use my local time zone?",
+        "Offset-free date-time values are interpreted in the device's local time zone."
+      ]
+    ]
+  },
+  "event-countdown": {
+    "title": "Free Event Countdown Calculator: Calendar Days Until a Date | FinPulse Hub",
+    "description": "Count calendar days from a reference date to an event. See upcoming, today or past-event status and the signed date difference.",
+    "intro": "Find the number of calendar days between a reference date and an event date. The result identifies whether the event is upcoming, today or in the past.",
+    "formula": "Signed days until event = event date − reference date, measured as UTC calendar days.",
+    "example": "Example: from 2026-11-30 to an event on 2026-12-31 is 31 calendar days. The event date itself is not added as an inclusive extra day.",
+    "assumptions": "Both inputs must be valid Gregorian dates. The headline shows positive days for future events, zero for today and zero for past events while the signed difference remains available.",
+    "exclusions": "This is a calendar-day countdown, not an hours-and-minutes timer. It does not count the event date inclusively or remove weekends and public holidays.",
+    "faqs": [
+      [
+        "Does it count the event date as a full extra day?",
+        "No. It reports the elapsed calendar-day difference from the reference date to the event date."
+      ],
+      [
+        "What happens when the event date has passed?",
+        "The headline displays zero days and the status identifies a past event; the signed difference remains negative."
+      ],
+      [
+        "Can I choose a reference date?",
+        "Yes. The reference date can be changed instead of relying only on the current date."
+      ],
+      [
+        "Does it count business days?",
+        "No. It counts calendar days, including weekends and public holidays."
+      ]
+    ]
+  },
+  "date-to-unix": {
+    "title": "Free Date to Unix Timestamp Converter: Seconds & Milliseconds | FinPulse Hub",
+    "description": "Convert an ISO date-time into Unix seconds or milliseconds since 1970-01-01 UTC. Offset-free inputs use your device time zone.",
+    "intro": "Convert a date and time into a Unix timestamp measured from 1970-01-01T00:00:00Z. Choose seconds or milliseconds and review the normalized UTC instant.",
+    "formula": "Unix milliseconds = epoch milliseconds. Unix seconds = floor(epoch milliseconds ÷ 1,000).",
+    "example": "Example: 1970-01-01T00:00:00Z is Unix timestamp 0 in both seconds and milliseconds. One second after the epoch is 1 second or 1,000 milliseconds.",
+    "assumptions": "Enter a valid supported ISO date-time. If no UTC offset is included, the date-time is interpreted in the device's local time zone; explicit offsets and Z identify an instant.",
+    "exclusions": "The output is a timestamp, not a formatted local calendar appointment. The tool does not guess whether a numeric timestamp should be seconds or milliseconds; choose the unit explicitly.",
+    "faqs": [
+      [
+        "What is a Unix timestamp?",
+        "It is the count of seconds or milliseconds from the Unix epoch, 1970-01-01T00:00:00Z."
+      ],
+      [
+        "What is the difference between seconds and milliseconds?",
+        "A millisecond is one-thousandth of a second, so the millisecond timestamp is 1,000 times the second timestamp."
+      ],
+      [
+        "Does an input without an offset use UTC?",
+        "No. An offset-free date-time is interpreted in the device's local time zone."
+      ],
+      [
+        "Can I enter a UTC offset?",
+        "Yes. The supported ISO date-time format accepts Z or a numeric UTC offset."
+      ]
+    ]
+  },
+  "unix-to-date": {
+    "title": "Free Unix Timestamp to Date Converter: UTC & Local Time | FinPulse Hub",
+    "description": "Convert a Unix timestamp in seconds or milliseconds into ISO UTC, UTC text and browser-local date-time formats.",
+    "intro": "Turn a Unix timestamp into a readable date and time. Select whether the number represents seconds or milliseconds, then compare the UTC result with the browser's local display.",
+    "formula": "For seconds: epoch milliseconds = timestamp × 1,000. For milliseconds: epoch milliseconds = timestamp.",
+    "example": "Example: Unix timestamp 0 seconds converts to 1970-01-01T00:00:00.000Z, the start of the Unix epoch.",
+    "assumptions": "The timestamp must be finite and within JavaScript's supported date range. Select the correct unit; seconds and milliseconds represent different instants when confused.",
+    "exclusions": "The tool does not infer the timestamp unit from the number of digits. The local display depends on the browser's configured time zone and locale.",
+    "faqs": [
+      [
+        "How do I know whether my timestamp is seconds or milliseconds?",
+        "Unix seconds are often around 10 digits and milliseconds around 13 digits, but select the unit based on the source system rather than digit count alone."
+      ],
+      [
+        "What is the UTC ISO output?",
+        "It is a standardized date-time string ending in Z, which represents UTC."
+      ],
+      [
+        "Why does local time differ from UTC?",
+        "The browser formats the same instant using the configured local time zone and its offset."
+      ],
+      [
+        "What happens if the timestamp is outside the supported range?",
+        "The calculator rejects values that cannot be represented as a valid JavaScript date."
+      ]
+    ]
+  },
+  "world-clock": {
+    "title": "Free World Clock: Current Time in an IANA Time Zone | FinPulse Hub",
+    "description": "View the device's current instant in a selected IANA time zone, including its local date, clock time and current UTC offset.",
+    "intro": "Display the current device-clock instant in a selected IANA time zone. The result includes the local date and time plus the zone's UTC offset for that instant.",
+    "formula": "Selected-zone time = format(current UTC instant, selected IANA time zone).",
+    "example": "Example: 2026-01-01T00:00:00Z is 06:00:00 on January 1 in Asia/Dhaka, which uses UTC+06:00.",
+    "assumptions": "Choose a valid IANA time-zone identifier. The tool reads the device clock and uses the browser's time-zone database to apply date-specific offset and daylight-saving rules.",
+    "exclusions": "The result depends on the device clock being accurate. This tool does not compare multiple cities, schedule meetings or refresh continuously in the background.",
+    "faqs": [
+      [
+        "Does the world clock handle daylight saving time?",
+        "Yes. The browser's IANA time-zone database determines the offset for the current instant."
+      ],
+      [
+        "Why should I refresh the page?",
+        "The tool reads the device clock when it calculates. Refreshing or recalculating obtains a newer instant."
+      ],
+      [
+        "What is an IANA time zone?",
+        "It is a named time-zone identifier such as Asia/Dhaka or Europe/London, with regional historical and daylight-saving rules."
+      ],
+      [
+        "Does the clock show a different instant?",
+        "No. It formats the same instant in another time zone; only the local date, clock reading and offset change."
+      ]
+    ]
+  },
+  "timezone-converter": {
+    "title": "Free Time Zone Converter: Convert Date & Time Between Zones | FinPulse Hub",
+    "description": "Convert a local date-time from a selected source IANA zone to a destination zone. Apply date-specific UTC offsets and DST rules.",
+    "intro": "Convert a wall-clock date and time from a selected source IANA time zone into a destination time zone. Both outputs represent the same UTC instant, even when the local date changes.",
+    "formula": "Destination local time = format(source-zone UTC instant, destination IANA time zone).",
+    "example": "Example: 12:00 on January 1, 2026 in Asia/Dhaka corresponds to 06:00 on January 1 in Europe/London.",
+    "assumptions": "Select valid source and destination IANA zones and enter a valid local date-time. The engine resolves the source zone's offset for the chosen date and rejects nonexistent spring-forward local times.",
+    "exclusions": "The tool does not infer participant availability or select a best meeting time. Ambiguous or unusual regional transitions should be checked against the selected zone's official time rules.",
+    "faqs": [
+      [
+        "Does the converter apply daylight saving time?",
+        "Yes. It uses the IANA time-zone rules for the selected date in the source and destination zones."
+      ],
+      [
+        "Can the destination date be different?",
+        "Yes. Converting the same instant can move the local calendar date forward or backward."
+      ],
+      [
+        "Which time zone does the source input use?",
+        "It uses the selected source IANA zone, not automatically the device's local time zone."
+      ],
+      [
+        "Why can a local time be rejected?",
+        "Some local clock readings do not exist during a spring-forward daylight-saving transition; the engine rejects those inputs."
+      ]
+    ]
+  },
+  "utc-offset": {
+    "title": "Free UTC Offset Calculator: Time Zone Offset by Date | FinPulse Hub",
+    "description": "Find the UTC offset for a selected IANA time zone at a specific instant. Review offset hours, minutes and local date-time.",
+    "intro": "Find the UTC offset that applies to a selected IANA time zone for a particular date and time. The offset can vary by date because of daylight-saving and historical time-zone rules.",
+    "formula": "UTC offset minutes = selected-zone wall-clock representation − the same UTC instant.",
+    "example": "Example: Asia/Dhaka uses UTC+06:00 on January 1, 2026, which is an offset of +360 minutes.",
+    "assumptions": "Choose a valid IANA time-zone identifier and a valid date-time. The input date-time is interpreted in the device's local time zone to identify the instant being checked.",
+    "exclusions": "A zone's current offset is not necessarily its offset on another date. This calculator does not provide a full time-zone history or infer the device's location.",
+    "faqs": [
+      [
+        "What does UTC+06:00 mean?",
+        "The selected zone's local clock is six hours ahead of UTC at the specified instant."
+      ],
+      [
+        "Can a time zone's UTC offset change?",
+        "Yes. Some regions change offsets for daylight saving, and historical rules may also differ."
+      ],
+      [
+        "Is the offset the same for every date?",
+        "Not always. Use the date and time that matter because the offset is date-specific."
+      ],
+      [
+        "Does the input date-time use the selected zone?",
+        "The date-time is interpreted in the device's local time zone; the selected IANA zone is the zone whose offset is reported."
+      ]
+    ]
+  },
+  "meeting-time-planner": {
+    "title": "Free Meeting Time Planner: Compare Three Time Zones | FinPulse Hub",
+    "description": "Convert one meeting time across three distinct IANA time zones. Compare local dates, clock times and UTC offsets before inviting attendees.",
+    "intro": "Choose a meeting date and time in a source time zone, then compare that same instant in three different destination time zones. Use the local results to coordinate across regions.",
+    "formula": "Each destination time = format(one source-zone UTC instant, destination IANA time zone).",
+    "example": "Example: a meeting at 12:00 on January 1, 2026 in Asia/Dhaka is 06:00 in Europe/London and 01:00 in America/New_York.",
+    "assumptions": "The source and three destination IANA zones must be valid. The three destination zones must be distinct. All displayed local times represent one identical UTC instant.",
+    "exclusions": "The tool does not infer participant working hours, availability, holidays or the best meeting slot. Review local schedules before sending an invitation.",
+    "faqs": [
+      [
+        "Does the planner find the best meeting time automatically?",
+        "No. It converts one selected meeting instant into three time zones; it does not infer availability or working hours."
+      ],
+      [
+        "Can I compare the same destination zone more than once?",
+        "No. The three destination zones must be distinct."
+      ],
+      [
+        "Does it handle daylight saving time?",
+        "Yes. The IANA time-zone database determines each destination offset for the selected date."
+      ],
+      [
+        "Can the local date differ between participants?",
+        "Yes. The same instant can fall on different local calendar dates in different time zones."
+      ]
+    ]
+  },
+  "length-converter": {
+    "title": "Free Length Converter: Metric, Imperial & Nautical Units | FinPulse Hub",
+    "description": "Convert millimeters, centimeters, meters, kilometers, inches, feet, yards, miles and nautical miles using standard length factors.",
+    "intro": "Convert a length measurement between metric, imperial and nautical units. The calculator uses meters as its reference unit and supports reversing the conversion direction.",
+    "formula": "Destination value = input value × source meter factor ÷ destination meter factor.",
+    "example": "Example: 10 meters equals approximately 32.8084 feet. The same factors support conversions between millimeters, kilometers, inches, yards, miles and nautical miles.",
+    "assumptions": "Enter a finite numeric value and choose supported source and destination units. The displayed value is rounded to a maximum of 10 fraction digits and 12 significant digits.",
+    "exclusions": "This tool converts length only. It does not convert area or volume, and it does not account for measurement uncertainty or instrument calibration.",
+    "faqs": [
+      [
+        "Which length units are supported?",
+        "Supported units include mm, cm, m, km, inches, feet, yards, miles and nautical miles."
+      ],
+      [
+        "How is the conversion calculated?",
+        "The input is converted to meters using the source factor, then divided by the destination unit's meter factor."
+      ],
+      [
+        "Can I reverse the conversion?",
+        "Yes. Use the reverse direction to exchange the source and destination units."
+      ],
+      [
+        "Are results rounded?",
+        "The displayed result is rounded for readability; the conversion uses the defined factors internally."
+      ]
+    ]
+  },
+  "mass-converter": {
+    "title": "Free Mass Converter: Kilograms, Pounds, Ounces & More | FinPulse Hub",
+    "description": "Convert milligrams, grams, kilograms, tonnes, ounces, pounds and stone through standard kilogram reference factors.",
+    "intro": "Convert mass values between metric and common imperial units. Although the tool label may use everyday weight wording, the conversion factors describe mass units.",
+    "formula": "Destination mass = input value × source kilogram factor ÷ destination kilogram factor.",
+    "example": "Example: 1 kilogram is approximately 2.20462262 pounds. A 500-gram mass is approximately 17.637 ounces.",
+    "assumptions": "Enter a finite numeric value and select supported mass units. The calculator converts through kilograms and rounds the displayed result.",
+    "exclusions": "Mass and force are different physical quantities. This converter does not calculate gravitational force or adjust mass for local gravity.",
+    "faqs": [
+      [
+        "Which mass units are included?",
+        "The converter supports milligrams, grams, kilograms, tonnes, ounces, pounds and stone."
+      ],
+      [
+        "Is weight the same as mass?",
+        "In physics, mass and weight are different: mass is measured in kilograms, while weight is a force. This tool converts mass units."
+      ],
+      [
+        "How many pounds are in a kilogram?",
+        "One kilogram is approximately 2.20462262 pounds using the converter's defined factor."
+      ],
+      [
+        "Can I convert pounds back to kilograms?",
+        "Yes. Use reverse direction or choose pounds as the source and kilograms as the destination."
+      ]
+    ]
+  },
+  "temperature-converter": {
+    "title": "Free Temperature Converter: Celsius, Fahrenheit & Kelvin | FinPulse Hub",
+    "description": "Convert Celsius, Fahrenheit and Kelvin using scale offsets and multipliers. Inputs below absolute zero are rejected.",
+    "intro": "Convert a temperature reading between Celsius, Fahrenheit and Kelvin. Unlike simple scale-factor conversions, temperature conversion uses both offsets and multipliers.",
+    "formula": "F = C × 9/5 + 32. K = C + 273.15. Convert the source to Celsius first, then calculate the destination scale.",
+    "example": "Example: 0°C equals 32°F and 273.15 K. Temperatures below absolute zero are invalid, and Kelvin cannot be negative.",
+    "assumptions": "Enter a finite value and choose Celsius, Fahrenheit or Kelvin for both units. The converter validates that the physical temperature is not below absolute zero.",
+    "exclusions": "This tool converts temperature scales only. It does not model heat energy, thermal expansion, sensor accuracy or weather conditions.",
+    "faqs": [
+      [
+        "What is 0°C in Fahrenheit?",
+        "Zero degrees Celsius equals 32 degrees Fahrenheit."
+      ],
+      [
+        "What is absolute zero in Kelvin?",
+        "Absolute zero is 0 K; Kelvin values below zero are rejected."
+      ],
+      [
+        "Can Celsius and Fahrenheit be negative?",
+        "Yes. Negative Celsius or Fahrenheit values can be valid as long as the temperature is not below absolute zero."
+      ],
+      [
+        "Why is temperature conversion not a simple ratio?",
+        "Celsius, Fahrenheit and Kelvin have different zero points, so conversion requires offsets as well as scale factors."
+      ]
+    ]
+  },
+  "area-converter": {
+    "title": "Free Area Converter: Square Meters, Acres, Hectares & More | FinPulse Hub",
+    "description": "Convert square millimeters, centimeters, meters, kilometers, hectares, acres, square feet and square yards through m².",
+    "intro": "Convert area measurements between metric, land and imperial units. The calculator uses square meters as its reference unit and applies area-specific factors.",
+    "formula": "Destination area = input value × source square-meter factor ÷ destination square-meter factor.",
+    "example": "Example: 1 hectare equals 10,000 square meters. One acre is approximately 4,046.8564 square meters.",
+    "assumptions": "Enter a finite numeric value and select supported area units. Conversion factors represent area, so they are squared-length factors rather than linear length factors.",
+    "exclusions": "This tool converts area units only. It does not calculate a property's legal land area, survey boundaries or measurement uncertainty.",
+    "faqs": [
+      [
+        "Which area units are supported?",
+        "The converter includes mm², cm², m², km², hectares, acres, square feet and square yards."
+      ],
+      [
+        "How many square meters are in a hectare?",
+        "One hectare equals exactly 10,000 square meters in the conversion table."
+      ],
+      [
+        "Is an acre the same as a hectare?",
+        "No. One acre is approximately 4,046.8564 square meters, while one hectare is 10,000 square meters."
+      ],
+      [
+        "Can I convert square feet to acres?",
+        "Yes. Select square feet as the source and acres as the destination."
+      ]
+    ]
+  },
+  "volume-converter": {
+    "title": "Free Volume Converter: Liters, Milliliters, US & Imperial Gallons | FinPulse Hub",
+    "description": "Convert liters, milliliters, cubic meters, US kitchen measures, US gallons and Imperial gallons without mixing systems.",
+    "intro": "Convert volume measurements between metric, US customary and Imperial units. US and Imperial liquid measures are kept separate because their gallon sizes differ.",
+    "formula": "Destination volume = input value × source cubic-meter factor ÷ destination cubic-meter factor.",
+    "example": "Example: 1 US gallon equals 3.785411784 liters, while 1 Imperial gallon equals 4.54609 liters.",
+    "assumptions": "Enter a finite numeric value and select supported volume units. The converter uses cubic meters as its reference unit, including the listed US kitchen measures.",
+    "exclusions": "Volume is not mass. The converter does not infer ingredient weight because density varies by material, and it does not convert dry bulk measures beyond the listed units.",
+    "faqs": [
+      [
+        "Are US and Imperial gallons the same?",
+        "No. A US gallon is approximately 3.7854 liters, while an Imperial gallon is approximately 4.5461 liters."
+      ],
+      [
+        "Which metric units are supported?",
+        "The converter includes milliliters, liters and cubic meters."
+      ],
+      [
+        "Are kitchen measures included?",
+        "Yes. Supported US teaspoon, tablespoon, cup, fluid ounce, pint and quart measures are available."
+      ],
+      [
+        "Does one cup have a fixed weight?",
+        "No. This tool converts volume. Ingredient mass depends on the ingredient's density."
+      ]
+    ]
+  },
+  "speed-converter": {
+    "title": "Free Speed Converter: km/h, mph, m/s, ft/s & Knots | FinPulse Hub",
+    "description": "Convert speed between kilometers per hour, miles per hour, meters per second, feet per second and knots.",
+    "intro": "Convert speed readings between common metric, imperial and nautical units. The calculator uses meters per second as its reference unit.",
+    "formula": "Destination speed = input value × source meters-per-second factor ÷ destination meters-per-second factor.",
+    "example": "Example: 100 kilometers per hour equals approximately 27.7778 meters per second or 62.1371 miles per hour.",
+    "assumptions": "Enter a finite numeric value and choose supported speed units. The converter applies fixed unit factors and rounds the displayed result.",
+    "exclusions": "This is a unit conversion, not a travel-time estimator. It does not account for route distance, traffic, acceleration or changing speed.",
+    "faqs": [
+      [
+        "Which speed units are available?",
+        "The converter supports meters per second, kilometers per hour, miles per hour, feet per second and knots."
+      ],
+      [
+        "How many meters per second is 100 km/h?",
+        "100 kilometers per hour is approximately 27.7778 meters per second."
+      ],
+      [
+        "What is a knot?",
+        "A knot is one nautical mile per hour and is commonly used in marine and aviation contexts."
+      ],
+      [
+        "Can I convert mph to km/h?",
+        "Yes. Select miles per hour as the source and kilometers per hour as the destination."
+      ]
+    ]
+  },
+  "pressure-converter": {
+    "title": "Free Pressure Converter: Pa, kPa, bar, atm, psi & mmHg | FinPulse Hub",
+    "description": "Convert pascals, kilopascals, megapascals, bar, atmospheres, psi and millimeters of mercury using pascals as the base unit.",
+    "intro": "Convert pressure measurements between SI, engineering and common reference units. The calculator uses pascals as its reference unit.",
+    "formula": "Destination pressure = input value × source pascal factor ÷ destination pascal factor.",
+    "example": "Example: 1 standard atmosphere equals 101,325 pascals or 101.325 kilopascals.",
+    "assumptions": "Enter a finite numeric value and select supported pressure units. The conversion uses the fixed factors in the existing unit table.",
+    "exclusions": "This tool changes pressure units only. It does not interpret medical readings, assess equipment safety or provide engineering design approval.",
+    "faqs": [
+      [
+        "Which pressure units are supported?",
+        "The converter includes Pa, kPa, MPa, bar, standard atmosphere, psi and mmHg."
+      ],
+      [
+        "How many pascals are in one atmosphere?",
+        "One standard atmosphere equals 101,325 pascals."
+      ],
+      [
+        "Is bar the same as atmosphere?",
+        "No. One bar is 100,000 pascals, while one standard atmosphere is 101,325 pascals."
+      ],
+      [
+        "Does this tool interpret a pressure reading medically?",
+        "No. It converts units and does not provide medical interpretation or diagnosis."
+      ]
+    ]
+  },
+  "energy-converter": {
+    "title": "Free Energy Converter: Joules, Calories, kWh, BTU & More | FinPulse Hub",
+    "description": "Convert joules, kilojoules, megajoules, calories, kilocalories, watt-hours, kilowatt-hours, BTU and electronvolts.",
+    "intro": "Convert energy quantities between SI, thermal, electrical and particle-physics units. The calculator uses joules as its reference unit.",
+    "formula": "Destination energy = input value × source joule factor ÷ destination joule factor.",
+    "example": "Example: 1 kilowatt-hour equals 3,600,000 joules. One kilocalorie equals 4,184 joules using the listed factor.",
+    "assumptions": "Enter a finite numeric value and choose supported energy units. The converter applies the existing joule factors and rounds the displayed result.",
+    "exclusions": "Energy is an amount, while power is a rate of energy transfer. This tool does not calculate electricity cost, efficiency or power demand.",
+    "faqs": [
+      [
+        "How many joules are in a kilowatt-hour?",
+        "One kilowatt-hour equals 3,600,000 joules."
+      ],
+      [
+        "Are calories and kilocalories different?",
+        "Yes. One kilocalorie equals 1,000 small calories; food labels often use the word calorie for a kilocalorie."
+      ],
+      [
+        "Is energy the same as power?",
+        "No. Energy is an amount, while power measures energy transferred per unit time."
+      ],
+      [
+        "Can I convert BTU to joules?",
+        "Yes. Select BTU as the source and joules as the destination."
+      ]
+    ]
+  },
+  "power-converter": {
+    "title": "Free Power Converter: Watts, Kilowatts, Horsepower & BTU/h | FinPulse Hub",
+    "description": "Convert watts, kilowatts, megawatts, mechanical horsepower, metric horsepower and BTU per hour through watts.",
+    "intro": "Convert power ratings between SI units and common mechanical or thermal power units. The calculator uses watts as its reference unit and distinguishes mechanical from metric horsepower.",
+    "formula": "Destination power = input value × source watt factor ÷ destination watt factor.",
+    "example": "Example: 1 mechanical horsepower equals approximately 745.6999 watts. One metric horsepower uses a different factor of approximately 735.49875 watts.",
+    "assumptions": "Enter a finite numeric value and choose supported power units. The conversion uses the existing watt factors, including separate mechanical and metric horsepower definitions.",
+    "exclusions": "Power is not energy. This converter does not calculate energy consumption over time, fuel use or equipment performance.",
+    "faqs": [
+      [
+        "Which power units are supported?",
+        "The converter includes W, kW, MW, mechanical horsepower, metric horsepower and BTU per hour."
+      ],
+      [
+        "Are mechanical and metric horsepower the same?",
+        "No. Mechanical horsepower is approximately 745.7 watts, while metric horsepower is approximately 735.5 watts."
+      ],
+      [
+        "How many watts are in one kilowatt?",
+        "One kilowatt equals 1,000 watts."
+      ],
+      [
+        "Is a kilowatt-hour a power unit?",
+        "No. A kilowatt-hour is a unit of energy; kilowatt is a unit of power."
+      ]
+    ]
+  },
+  "frequency-converter": {
+    "title": "Free Frequency Converter: Hz, kHz, MHz, GHz & RPM | FinPulse Hub",
+    "description": "Convert hertz, kilohertz, megahertz, gigahertz and revolutions per minute using cycles per second as the reference.",
+    "intro": "Convert frequency values across common SI scales and rotational speed. The calculator uses hertz, or cycles per second, as its reference unit.",
+    "formula": "Destination frequency = input value × source hertz factor ÷ destination hertz factor. 1 rpm = 1/60 Hz.",
+    "example": "Example: 60 revolutions per minute equals 1 hertz because one revolution per minute is one-sixtieth of a cycle per second.",
+    "assumptions": "Enter a finite numeric value and choose supported frequency units. The converter includes Hz, kHz, MHz, GHz and rpm.",
+    "exclusions": "This is a frequency conversion, not a measurement of motor speed under load or signal quality. It does not infer the number of poles or cycles in a device.",
+    "faqs": [
+      [
+        "What does hertz measure?",
+        "One hertz means one cycle per second."
+      ],
+      [
+        "How do I convert rpm to hertz?",
+        "Divide revolutions per minute by 60 to obtain cycles per second."
+      ],
+      [
+        "Which frequency scales are supported?",
+        "The converter supports Hz, kHz, MHz, GHz and revolutions per minute."
+      ],
+      [
+        "Is rpm always equal to hertz?",
+        "No. One rpm is 1/60 Hz; 60 rpm equals 1 Hz."
+      ]
+    ]
+  }
 
 
 };
