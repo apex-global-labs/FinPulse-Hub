@@ -904,3 +904,39 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - Manual fallback retained for US, unsupported countries and Canada without an explicitly selected supported subdivision.
 - PR #79 and PR #78 remain Open / Draft / unmerged.
 - No merge, deployment or production activation occurred. The next candidate must be selected from the canonical 220-tool matrix, not the old 45-tool shortlist.
+
+
+## VAT / GST pilot — expanded coverage and final exact-head verification — 2026-11-30
+
+### Final code/test head
+- PR #79 branch: `feat/country-data-auto-manual-fallback-phase-1`
+- Final exact head: `01d75681d817ab6c6c9f03410de28729f3949f35`
+- Additional hardening after the first sign-off: all 13 supported Canadian province/territory keys are now tested; rate changes via the range slider persist; clearing a manual rate removes stale saved override data; the missing-rate-specific validation now runs before generic numeric validation.
+- US manual-only and unsupported-country manual fallback are explicitly tested; blank rate cannot produce a calculated zero-tax result.
+
+### Final Finance Calculator CI — run #1338
+- Run: https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46384070303
+- Conclusion: **Success** on exact head `01d75681...`.
+- `npm run check`: passed.
+- Unit tests: **331/331 passed**.
+- Live Frankfurter reference-rate API verification: passed.
+- Browser regression: **62/62 passed**, including the VAT/GST pilot cases.
+- Canadian coverage: all 10 provinces plus Northwest Territories, Nunavut and Yukon; territories use the existing `CA-TERR` preset only after explicit selection.
+- 220-tool audit: **440/440 desktop/mobile executions passed**, zero failures, zero runtime errors.
+- Functional audit artifact: `15360072547` (`220-tool-functional-audit`).
+
+### Final Lighthouse / CLS — run #983
+- Run: https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46384070232
+- Conclusion: **Success** on exact head `01d75681...`; routes audited: homepage and `?tool=vat-gst`.
+- Artifact: `15359667780` (`finpulse-vat-gst-pilot-lighthouse-reports`).
+- Desktop homepage: Performance 100, Accessibility 100, Best Practices 96, SEO 100; CLS 0.000; LCP 0.67s; FCP 0.25s; TBT 0ms.
+- Desktop VAT/GST: Performance 100, Accessibility 100, Best Practices 96, SEO 100; CLS 0.009; LCP 0.66s; FCP 0.25s; TBT 0ms.
+- Mobile homepage: Performance 96, Accessibility 92, Best Practices 96, SEO 100; CLS 0.000; LCP 2.57s; FCP 0.91s; TBT 97ms.
+- Mobile VAT/GST: Performance 95, Accessibility 100, Best Practices 93, SEO 100; CLS 0.030; LCP 2.88s; FCP 0.91s; TBT 0ms.
+
+### Final release state
+- `vat-gst` country preset integration and its tested fallback behavior are complete for this pilot.
+- Formula/core remains unchanged; existing preset records and `FinPulseCountryData` state helpers are reused.
+- PR #79 remains Open / Draft / unmerged. PR #78 remains Open / Draft / unmerged.
+- No merge, deployment or production activation occurred.
+- Next calculator selection must come from the canonical 220-tool coverage matrix; do not assume the older 45-tool shortlist is canonical.
