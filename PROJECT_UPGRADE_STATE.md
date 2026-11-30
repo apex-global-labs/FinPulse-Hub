@@ -647,3 +647,19 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 2. If either fails, inspect logs and fix only the failing packaging/runtime issue, then rerun on the new exact head.
 3. If both pass, record the final browser suite count and Lighthouse scores here and mark Holiday Calendar **QA Passed**.
 4. Keep PR #79 and tracker PR #78 Open / Draft / unmerged. No merge, deployment, or publication.
+
+
+## Holiday Calendar Pilot — final exact-head CI verified — 2026-11-30 05:57 UTC
+
+- PR #79 remains Open / Draft / unmerged at exact head `0b4d7f4cf52d39489300e593301c9f9a024e719a`. PR #78 tracker branch remains Open / Draft / unmerged.
+- Finance Calculator CI [#46362625788](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46362625788): **success** on the exact PR #79 head. The complete workflow job finished successfully; syntax checks, unit-test command, live Frankfurter verification, Playwright browser suites and 220-tool functional-audit artifact upload all completed without workflow failure.
+- Browser audit log confirms 220 registered tools, 440 desktop/mobile executions, desktop 220/220, mobile 220/220, zero reported failures and zero runtime errors. Artifact `220-tool-functional-audit`, ID `15351506145`, uploaded successfully.
+- Holiday browser tests #16 and #17 explicitly passed in the exact-head log: national public holiday suggestions and subdivision dates only after explicit region selection. The preceding dedicated 35-test run at the immediately prior pre-packaging head passed 35/35; current exact-head workflow passed the full browser command after packaging fixes. Do not claim a new separately enumerated 35/35 total unless a concise final TAP summary is available in the logs.
+- Candidate Lighthouse/CLS [#46362625818](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46362625818): **success** on the same exact head. Inspected reports: desktop homepage 100/100/96/100, CLS 0.000, LCP 0.605 s; desktop tool 100/100/96/100, CLS 0.009, LCP 0.673 s; mobile homepage 88/92/96/100, CLS 0.000, LCP 2.433 s, TBT 387 ms; mobile tool 92/100/93/100, CLS 0.030, LCP 2.949 s, TBT 172 ms (Performance/Accessibility/Best Practices/SEO).
+- Holiday Calendar pilot QA: **Passed — exact-head Finance CI and Lighthouse/CLS gates both green**, with dedicated holiday interaction coverage, live API response-shape validation, and the documented limitation that subdivision browser coverage uses a controlled fixture. Provider data remains reference data, not a guarantee of all local/employer closures.
+- Packaging fixes retained: runtime loaded once; Pages artifact includes `holiday-calendar-runtime.js`; deployment dependency order preserved. Calculation core unchanged.
+
+### Next resume point
+1. Review the remaining country-sensitive tool candidates against actual source coverage and existing calculator contracts; do not assume interest/tax rates are available merely because country mapping exists.
+2. Continue only with a verified provider + existing manual fallback and focused desktop/mobile scenarios; reuse the current runtime and do not create another registry/engine.
+3. Re-run exact-head Finance CI and Lighthouse/CLS for every implementation update. Keep all PRs Draft; no merge, deployment, locale activation or publication.
