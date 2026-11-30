@@ -868,3 +868,39 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 ### Release controls
 - PR #79 remains Open / Draft / unmerged. PR #78 remains Open / Draft / unmerged.
 - No merge, deployment or production activation. Preserve Draft-only policy.
+
+
+## VAT / GST pilot — exact-head QA sign-off — 2026-11-30
+
+### Verified implementation head
+- PR #79 branch `feat/country-data-auto-manual-fallback-phase-1`
+- Exact head: `c6b86d77644520057baa7808f159db9cbe71edaf`
+- PR #79 is Open / Draft / unmerged.
+- The failed pre-final runs were not counted as QA passes: an initial browser-test path-regex syntax error was fixed, then a reset-test timing assertion was corrected to wait for the restored status. The final run below includes both corrections.
+
+### Finance Calculator CI — final exact-head result
+- Run #1332: https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46382612390
+- Conclusion: **Success**
+- `npm run check`: passed.
+- Unit tests: **331/331 passed**.
+- Live Frankfurter reference-rate API verification: passed.
+- Desktop + mobile browser regression: **60/60 passed**, including all 10 new VAT/GST pilot scenarios.
+- 220-tool functional audit: **440/440 executions passed** (220 desktop + 220 mobile), zero failures and zero runtime errors.
+- Functional audit artifact: `153598...` (retrieve artifact ID from run #1332 if required).
+
+### Lighthouse / CLS — final exact-head result
+- Run #977: https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46382612439
+- Conclusion: **Success**; audits homepage and `?tool=vat-gst`.
+- Artifact: `15359821490` (`finpulse-vat-gst-pilot-lighthouse-reports`).
+- Desktop homepage: Performance 100, Accessibility 100, Best Practices 96, SEO 100; CLS 0.000; LCP 0.67s; FCP 0.25s; TBT 0ms.
+- Desktop VAT/GST: Performance 100, Accessibility 100, Best Practices 96, SEO 100; CLS 0.009; LCP 0.69s; FCP 0.25s; TBT 0ms.
+- Mobile homepage: Performance 93, Accessibility 92, Best Practices 96, SEO 100; CLS 0.000; LCP 2.73s; FCP 1.03s; TBT 203ms.
+- Mobile VAT/GST: Performance 95, Accessibility 100, Best Practices 93, SEO 100; CLS 0.030; LCP 2.90s; FCP 0.91s; TBT 7ms.
+- Mobile scores are recorded as measured; do not describe all categories as 100.
+
+### Final status
+- `vat-gst` Country Preset Integration: **implemented and exact-head QA passed**.
+- Formula/core unchanged; existing country-data runtime and presets reused.
+- Manual fallback retained for US, unsupported countries and Canada without an explicitly selected supported subdivision.
+- PR #79 and PR #78 remain Open / Draft / unmerged.
+- No merge, deployment or production activation occurred. The next candidate must be selected from the canonical 220-tool matrix, not the old 45-tool shortlist.
