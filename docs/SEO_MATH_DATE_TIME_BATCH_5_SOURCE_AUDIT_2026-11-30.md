@@ -43,7 +43,11 @@
 ## Status
 
 - Source review: complete for all 20 stable IDs.
-- SEO content and rendered assertions: not yet implemented.
-- Formula/engine changes: none planned or made.
-- CI, browser regression and Lighthouse/CLS: pending implementation.
+- SEO content: implemented for all 20 IDs in the existing `FINANCE_SEO_CONTENT` map; 20 rendered route assertions added.
+- Source/domain tests: added and registered in `npm test`; all passed on code head `748b11a38212f6121432bff0bfdce2724b8a3a1e`.
+- Finance Calculator CI [run #46437799708](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46437799708): SUCCESS; `npm run check`, `npm test`, API verification and Desktop/Mobile Browser Regression passed; 76 browser tests passed, 0 failed.
+- Rendered SEO coverage: 60 route cases across Batches 1–5 passed, including title, description, canonical, visible FAQs and FAQPage JSON-LD parity.
+- 220-tool representative Desktop/Mobile functional audit passed; [artifact](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46437799708/artifacts/15387917112).
+- Candidate Lighthouse/CLS [run #46437799719](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46437799719): SUCCESS; desktop/mobile audits and CLS budget passed; [report artifact](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46437799719/artifacts/15387687401).
+- Formula/engine changes: none made.
 - Merge/deployment: not performed; PR #80 remains Draft-only.
