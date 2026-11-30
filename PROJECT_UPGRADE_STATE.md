@@ -805,3 +805,37 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - **Lighthouse/CLS: Passed** — run #46374540492, attempt 2; artifact #15356031801. Mobile transfer-compare Performance 95, Accessibility 100, Best Practices 93, SEO 100, CLS 0.030. Desktop transfer-compare Performance 100, Accessibility 100, Best Practices 96, SEO 100, CLS 0.009.
 - **Decision: `transfer-compare` shared FX Runtime integration QA Passed** on the exact PR #79 head. No change to `finance-core.js` or Provider A/B fee/markup formula semantics.
 - PR #79 and PR #78 remain **Open / Draft / unmerged**. No merge, deployment, or activation was performed.
+
+
+## Next calculator selection — VAT / GST country-preset pilot assessment — 2026-11-30
+
+### Canonical coverage correction
+- The canonical 220-tool audit is PR #76, head `09f4866a626cb0a146306164f3417d0c8dcbefa0`, file `docs/COUNTRY_AUTOMATION_220_TOOL_COVERAGE_MATRIX_2026-11-28.md`.
+- Its verified classification is **0 Complete / 49 Partial / 2 Missing / 169 Not Applicable** across 220 unique stable IDs. The earlier 45-tool shortlist is not the canonical audit and must not be used as the selection source.
+- PR #79 head `99c0b4738f78d07aa1fff25bc2f5a8c1b50f6e02` includes the `country-transfer-compare-pilot.js` adapter and its browser tests (confirmed in the PR changed-file list); transfer-compare is therefore part of the current candidate implementation branch, not a reason to skip the canonical matrix reconciliation.
+- PR #73, #76, #77, #78 and #79 were verified Open / Draft / unmerged at this checkpoint. No merge or deployment.
+
+### Selected next candidate: `vat-gst` — VAT / GST Calculator
+- Matrix row #28 classifies `vat-gst` as Partial. Existing `smart-ui.js` exposes 15 shared tax presets for both `vat-gst` and `sales-tax`, with source URLs and `checkedOn: 2026-11-18`; a custom/manual rate preset already exists.
+- Existing `app.js` renders a manual Country / region preset selector and applies a selected preset to `#f-rate`. It does not currently map Global Country / Region selection to the VAT/GST preset.
+- Existing Global Context keeps `countryCode` and `financialJurisdiction` separately; subdivision values such as `CA-ON` fit the current jurisdiction contract. Use only an explicitly selected matching subdivision; do not guess a province from country code.
+- Official source spot-check on 2026-11-30:
+  - Bangladesh NBR states the standard VAT rate is 15%, while exemptions and special treatments apply: https://nbr.gov.bd/faq/vat-faq/eng
+  - UK GOV.UK states the standard VAT rate is 20%, with 5% reduced and 0% zero-rated categories: https://www.gov.uk/vat-rates
+  - Canada CRA publishes province/territory-specific GST/HST and PST rates and explicitly says the rate depends on the place of supply and type of supply: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html
+- Safe mapping boundary:
+  - BD → existing Bangladesh standard VAT preset only as a clearly labelled starting point; retain manual override and disclose product/service exceptions.
+  - GB → existing UK standard VAT preset only as a starting point; reduced/zero-rated/exempt supplies remain user-selected/manual.
+  - CA → require an explicit supported province/territory jurisdiction before applying a regional preset; country-only selection remains manual.
+  - US → do not auto-apply a numeric rate; keep the existing local-rate-required/manual preset because no single nationwide general sales-tax rate exists.
+  - All other countries, unsupported subdivisions, ambiguous jurisdictions and source failures → retain current manual/custom rate.
+- Do not create a new tax registry, tax engine, external API dependency, or change `Core.vatGst` / calculation formulas.
+
+### Implementation decision and gates
+- **Decision: `vat-gst` is the next suitable bounded pilot**, because official primary sources support the existing BD, GB and Canada preset families, while the existing UI already provides manual selection and custom-rate fallback.
+- This is an assessment/selection only; no `vat-gst` country auto-selection code or test has been written in this checkpoint.
+- Before implementation, verify each preset's exact jurisdiction key and displayed label against the existing Global Context country/subdivision data. Never auto-select a Canadian rate from country code alone.
+- Implement a small UI adapter in the existing `app.js` / shared preset path, preserving user override after manual edits; country or jurisdiction changes may suggest a new preset only under the explicit reset/change policy.
+- Add focused browser coverage for BD, GB, every supported Canadian subdivision, US manual-only, unsupported country, manual rate override persistence, jurisdiction changes, and reset-to-manual/automatic behavior.
+- Run exact-head Finance CI, full desktop/mobile regression and Lighthouse/CLS; update this tracker with exact commit, run IDs, artifacts and measured results.
+- Keep all relevant PRs Open / Draft / unmerged. No merge, deployment or production activation without explicit approval.
