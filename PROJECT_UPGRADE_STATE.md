@@ -1,4 +1,4 @@
-# Executive Progress Dashboard — 2026-11-30 04:51 UTC
+# Executive Progress Dashboard — 2026-11-30 05:02 UTC
 
 > **এই অংশটি Tracker-এর বর্তমান একক Resume Dashboard।** পুরোনো তারিখের নিচের নোটগুলো historical log; কোনো সংখ্যা বা status নিয়ে দ্বন্দ্ব হলে এই Dashboard এবং সংশ্লিষ্ট exact-head verification-কে অগ্রাধিকার দিতে হবে। প্রতিবার কাজ শুরু করার আগে PR head/CI পুনরায় যাচাই করে এই অংশ আপডেট করতে হবে।
 
@@ -55,7 +55,7 @@
 |---|---|---|---|---|
 | [#73](https://github.com/apex-global-labs/FinPulse-Hub/pull/73) | 7-language localization | Open · Draft · Unmerged | `9ee224531ea17b658d1fc387c1dbac51d04ee437` | Finance CI [46348707071](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707071) success; Lighthouse [46348707244](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707244) success |
 | [#77](https://github.com/apex-global-labs/FinPulse-Hub/pull/77) | Country/currency/tax/holiday linkage candidate | Open · Draft · Unmerged | `feffe7654ba9020960d6c739cbbdad999d693062` | Finance CI [46110910866](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46110910866) success; Lighthouse [46110910908](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46110910908) success |
-| [#78](https://github.com/apex-global-labs/FinPulse-Hub/pull/78) | This tracker/dashboard | Open · Draft · Unmerged | `7af78737c162b0bc50fa904ea0746a4e1d7b6ba4` | Finance CI [46355418604](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46355418604) success; Lighthouse [46355418538](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46355418538) success |
+| [#78](https://github.com/apex-global-labs/FinPulse-Hub/pull/78) | This tracker/dashboard | Open · Draft · Unmerged | `2bcf119c889aeef6d28f87c53a3d642dfbca71a1` | New commit; exact-head workflow runs not yet returned/verified |
 | [#79](https://github.com/apex-global-labs/FinPulse-Hub/pull/79) | Shared country auto/manual runtime + pilots | Open · Draft · Unmerged | `5e89cac861be496f98b333898b3cb988620889d3` | Finance CI [46354571763](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571763) success; Lighthouse [46354571771](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571771) success |
 
 **PR audit result:** চারটি PR-ই Open/Draft/Unmerged। এই update-এ কোনো PR merge/close বা deployment করা হয়নি।
