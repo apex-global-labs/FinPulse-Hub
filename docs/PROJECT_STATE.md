@@ -121,3 +121,13 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - No production code, calculation formulas, routes, sitemap, locale selector, Country Engine or translation content changed in this baseline commit.
 - PR #79 latest head `08a727a26d8c8b64128a94baa88e03b7d231ac11`: Finance CI run `46398275951` SUCCESS; Candidate Lighthouse/CLS run `46398276019` SUCCESS. PR #79 remains Open/Draft/Unmerged.
 - AdSense application is explicitly deferred. No merge or production deployment without explicit owner approval.
+
+
+## SEO Phase 1 — 220-Tool Page-Level Scorecard (2026-11-30)
+
+- Added `docs/SEO_220_TOOL_SCORECARD_2026-11-30.md` with all 220 exact stable IDs from `tool-category-mapping.json`.
+- Source-family distribution: app.js 45; math-tools.js 25; advanced-math-tools.js 20; date-time-tools.js 25; unit-converter-tools.js 20; developer-tools.js 20; education-lifestyle-tools.js 20; lifestyle-tools.js 15; health-activity-tools.js 15; health-wellness-tools.js 15. Total 220.
+- Scorecard records tool name/description presence, shared-template title generation, client-rendered canonical, generated structured data, and page-specific content QA still pending. No page is marked SEO Ready without rendered-page evidence and content review.
+- Google guidance checked: unique and concise titles, helpful people-first content, and JavaScript-rendered content/canonical validation. See the scorecard for official links.
+- Next step: conduct a category-by-category review beginning with Finance & Money, then improve actual per-tool title/description/content based on search intent and source-backed calculator behavior.
+- No production source, calculation logic, sitemap, route, language selector or country integration changed. PR remains Draft; no merge/deploy.
