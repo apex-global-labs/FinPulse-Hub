@@ -672,6 +672,148 @@ faqs:[
 ["Can coefficients be negative or zero?","Yes. Individual coefficients may be negative or zero, but they cannot all be zero because the implementation requires a non-zero polynomial."]
 ]}
 
+,
+"logarithm":{
+title:"Free Logarithm Calculator: Calculate Any Valid Base | FinPulse Hub",
+description:"Calculate a real logarithm for a positive value and positive base other than one. Review the change-of-base formula and domain limits.",
+intro:"Calculate the logarithm of a positive value using a selected positive base. The result answers the question: to what power must the base be raised to produce the entered value?",
+formula:"log_b(x) = ln(x) ÷ ln(b), where x > 0, b > 0 and b ≠ 1.",
+example:"Example: log₂(8) = 3 because 2³ = 8. Likewise, log₁₀(100) = 2 because 10² = 100.",
+assumptions:"The value and base must be finite and positive, and the base cannot equal 1. Results are real logarithms calculated with JavaScript floating-point arithmetic.",
+exclusions:"Zero and negative values or bases are rejected. This tool does not calculate complex logarithms, solve logarithmic equations or simplify symbolic expressions.",
+faqs:[
+["What does a logarithm tell me?","A logarithm gives the exponent needed to raise a base to a chosen positive value. For example, log₂(8) is 3 because 2³ = 8."],
+["Which bases are allowed?","Any positive finite base is allowed except 1. The value must also be positive."],
+["How is a logarithm calculated for a different base?","The calculator uses the change-of-base identity: log_b(x) = ln(x) divided by ln(b)."],
+["Can I calculate the logarithm of zero or a negative number?","No. This calculator returns real logarithms and requires a positive value and a positive base other than 1."]
+]},
+"matrix-operations":{
+title:"Free Matrix Operations Calculator: Add, Subtract & Multiply 2×2 Matrices | FinPulse Hub",
+description:"Add, subtract or multiply two 2×2 matrices. Enter all eight elements and review the resulting matrix and multiplication order.",
+intro:"Perform addition, subtraction or matrix multiplication on two 2×2 matrices. Enter each element of matrices A and B, then choose the operation.",
+formula:"Addition/subtraction are performed element by element. For multiplication, (AB)ᵢⱼ = Σₖ AᵢₖBₖⱼ; the displayed result is A × B.",
+example:"Example: [[1, 2], [3, 4]] × [[5, 6], [7, 8]] = [[19, 22], [43, 50]].",
+assumptions:"All eight matrix entries must be finite numbers. Both matrices are exactly 2×2, and multiplication is performed in the order A × B.",
+exclusions:"This tool does not support matrices larger than 2×2, scalar multiplication, transpose, determinant or inverse operations. Results outside the finite numeric range are rejected.",
+faqs:[
+["Which matrix sizes are supported?","Both inputs must be 2×2 matrices, with four finite numeric entries in each matrix."],
+["How does matrix addition work?","Each entry in the result is the sum of the entries in the same position in matrices A and B."],
+["Does matrix multiplication order matter?","Yes. The calculator multiplies A by B in that order. In general, A × B may differ from B × A."],
+["Can matrix entries be negative or decimal values?","Yes. Each entry may be any finite number, including negative and decimal values."]
+]},
+"matrix-determinant":{
+title:"Free Matrix Determinant Calculator: 2×2 Matrix Determinant | FinPulse Hub",
+description:"Calculate the determinant of a 2×2 matrix using ad − bc. Check whether the matrix is singular and whether an inverse can exist.",
+intro:"Calculate the determinant of a 2×2 matrix. The determinant is a single number that helps identify whether the matrix is singular.",
+formula:"For A = [[a, b], [c, d]], det(A) = ad − bc.",
+example:"Example: for [[1, 2], [3, 4]], det(A) = (1 × 4) − (2 × 3) = −2.",
+assumptions:"All four matrix entries must be finite numbers. The determinant is calculated using standard JavaScript numeric arithmetic.",
+exclusions:"This calculator handles 2×2 matrices only. It does not calculate determinants of larger matrices or perform symbolic algebra.",
+faqs:[
+["What is a matrix determinant?","The determinant is a scalar value associated with a square matrix. For a 2×2 matrix, it is the product of the main diagonal minus the product of the other diagonal."],
+["What is the formula for a 2×2 determinant?","For [[a, b], [c, d]], the determinant is ad − bc."],
+["What does a zero determinant mean?","A zero determinant means the matrix is singular and has no inverse."],
+["Can the determinant be negative?","Yes. A determinant can be positive, negative or zero depending on the matrix entries."]
+]},
+"matrix-inverse":{
+title:"Free Matrix Inverse Calculator: Find the Inverse of a 2×2 Matrix | FinPulse Hub",
+description:"Find the inverse of a non-singular 2×2 matrix. Review its determinant, inverse formula and why a zero determinant prevents inversion.",
+intro:"Find the inverse of a 2×2 matrix when its determinant is non-zero. The inverse matrix multiplied by the original matrix gives the identity matrix, subject to numeric precision.",
+formula:"For A = [[a, b], [c, d]], A⁻¹ = (1 ÷ (ad − bc)) × [[d, −b], [−c, a]], provided ad − bc ≠ 0.",
+example:"Example: the inverse of [[4, 7], [2, 6]] is [[0.6, −0.7], [−0.2, 0.4]], because its determinant is 10.",
+assumptions:"All four entries must be finite, and the determinant must be non-zero. Each inverse entry must remain finite.",
+exclusions:"Only 2×2 matrices are supported. Singular matrices, larger matrices and symbolic inverse calculations are not supported.",
+faqs:[
+["When does a 2×2 matrix have an inverse?","It has an inverse when its determinant ad − bc is not zero."],
+["Why can a matrix be singular?","A matrix is singular when its determinant is zero. In that case, no inverse matrix exists."],
+["What is the inverse formula?","Swap the diagonal entries, negate the off-diagonal entries, then divide every entry by the determinant."],
+["How can I check the inverse?","Multiply the original matrix by the calculated inverse. The product should be the 2×2 identity matrix, allowing for floating-point rounding."]
+]},
+"complex-number":{
+title:"Free Complex Number Calculator: Add, Subtract, Multiply & Divide | FinPulse Hub",
+description:"Perform addition, subtraction, multiplication or division on two complex numbers. Review real and imaginary parts of the result.",
+intro:"Calculate with two complex numbers in the form a + bi. Enter each number's real and imaginary parts, then choose an arithmetic operation.",
+formula:"For z₁ = a + bi and z₂ = c + di: addition and subtraction combine corresponding parts; multiplication uses (ac − bd) + (ad + bc)i.",
+example:"Example: (3 + 2i) × (1 − 4i) = 11 − 10i.",
+assumptions:"All four real and imaginary components must be finite numbers. Division is allowed only when the second complex number is not zero.",
+exclusions:"This tool does not calculate complex roots, powers, logarithms, polar form or symbolic expressions. Results outside the finite numeric range are rejected.",
+faqs:[
+["What is a complex number?","A complex number has a real part and an imaginary part and is written a + bi, where i² = −1."],
+["How do I multiply two complex numbers?","Multiply the terms and use i² = −1. The result is (ac − bd) + (ad + bc)i."],
+["Can I divide by zero?","No. Division by the complex number 0 + 0i is rejected."],
+["Can the real or imaginary part be negative?","Yes. Each component may be any finite positive, negative or zero value."]
+]},
+"sequence-calculator":{
+title:"Free Arithmetic & Geometric Sequence Calculator: Find the nth Term | FinPulse Hub",
+description:"Find a selected term in an arithmetic or geometric sequence. Enter the first term, common difference or ratio, and term number.",
+intro:"Find the nth term of an arithmetic sequence with a constant difference or a geometric sequence with a constant ratio. Select the sequence type and enter its first term and step value.",
+formula:"Arithmetic: aₙ = a₁ + (n − 1)d. Geometric: aₙ = a₁ × rⁿ⁻¹, where n is the term number.",
+example:"Example: an arithmetic sequence starting at 3 with common difference 2 has 21 as its 10th term. A geometric sequence starting at 2 with ratio 3 has 54 as its 4th term.",
+assumptions:"The first term and difference/ratio must be finite. The term number must be a whole number from 1 through 100,000, and the calculated term must remain finite.",
+exclusions:"The calculator finds one selected term, not a closed-form sum or a proof of a pattern from arbitrary data. Results exceeding the numeric range are rejected.",
+faqs:[
+["What is an arithmetic sequence?","An arithmetic sequence changes by the same common difference between consecutive terms."],
+["What is a geometric sequence?","A geometric sequence multiplies each term by the same common ratio to produce the next term."],
+["How do I find the nth arithmetic term?","Add (n − 1) times the common difference to the first term: aₙ = a₁ + (n − 1)d."],
+["What term numbers are supported?","Enter a whole-number term index from 1 through 100,000. The result must also fit within the finite numeric range."]
+]},
+"series-sum":{
+title:"Free Series Sum Calculator: Arithmetic & Geometric Series | FinPulse Hub",
+description:"Sum a finite arithmetic or geometric series. Enter the first term, common difference or ratio, and number of terms.",
+intro:"Calculate the sum of the first n terms in a finite arithmetic or geometric series. Choose the series type and enter its first term, common difference or ratio, and term count.",
+formula:"Arithmetic: Sₙ = n[2a₁ + (n − 1)d] ÷ 2. Geometric: Sₙ = a₁(1 − rⁿ) ÷ (1 − r) when r ≠ 1; if r = 1, Sₙ = na₁.",
+example:"Example: the first four terms of the arithmetic series 2, 5, 8, 11 sum to 26. The first four terms of 2, 4, 8, 16 sum to 30.",
+assumptions:"The first term and difference/ratio must be finite. The term count must be a whole number from 1 through 100,000, and both the sum and last term must remain finite.",
+exclusions:"This calculator sums a finite selected number of terms. It does not test infinite-series convergence or calculate symbolic series.",
+faqs:[
+["What is an arithmetic series?","It is the sum of terms from an arithmetic sequence, where consecutive terms differ by a constant amount."],
+["What is a geometric series?","It is the sum of terms from a geometric sequence, where each term is the previous term multiplied by a constant ratio."],
+["What happens when the geometric ratio is 1?","Every term equals the first term, so the sum is the first term multiplied by the number of terms."],
+["How many terms can I sum?","The calculator accepts a whole-number count from 1 through 100,000, provided the resulting sum and last term remain finite."]
+]},
+"permutation":{
+title:"Free Permutation Calculator: Ordered Arrangements of n and r | FinPulse Hub",
+description:"Calculate the number of ordered arrangements when selecting r objects from n. Enter whole numbers and review the permutation formula.",
+intro:"Count ordered arrangements of r selected objects from n distinct objects. A permutation treats different orders as different outcomes.",
+formula:"P(n, r) = n! ÷ (n − r)!, where 0 ≤ r ≤ n.",
+example:"Example: selecting and arranging 2 objects from 5 gives P(5, 2) = 5 × 4 = 20 arrangements.",
+assumptions:"Both inputs must be safe whole numbers with 0 ≤ r ≤ n ≤ 170. The calculation counts arrangements without replacement.",
+exclusions:"This tool does not model repeated selections, probability weighting or arrangements with indistinguishable objects. Values outside the supported range are rejected.",
+faqs:[
+["What is a permutation?","A permutation is an arrangement in which order matters. Changing the order creates a different arrangement."],
+["What is the permutation formula?","P(n, r) = n! divided by (n − r)!, for whole numbers where 0 ≤ r ≤ n."],
+["How many permutations are there when choosing 2 from 5?","There are 20 ordered arrangements: five choices for the first position and four for the second."],
+["What input range is supported?","Both inputs must be safe whole numbers, r cannot exceed n, and n cannot exceed 170."]
+]},
+"combination":{
+title:"Free Combination Calculator: Unordered Selections of n and r | FinPulse Hub",
+description:"Calculate the number of unordered selections when choosing r objects from n. Enter whole numbers and review the combination formula.",
+intro:"Count ways to select r objects from n distinct objects when order does not matter. Each group is counted once regardless of the order in which its members are chosen.",
+formula:"C(n, r) = n! ÷ [r!(n − r)!], where 0 ≤ r ≤ n.",
+example:"Example: choosing 2 objects from 5 gives C(5, 2) = 10 unique groups.",
+assumptions:"Both inputs must be safe whole numbers with 0 ≤ r ≤ n ≤ 170. The calculation counts selections without replacement and ignores order.",
+exclusions:"This tool does not count ordered arrangements, repeated selections or weighted outcomes. Values outside the supported range are rejected.",
+faqs:[
+["What is a combination?","A combination is a selection where order does not matter. The same group is counted once even if its members are listed in a different order."],
+["What is the combination formula?","C(n, r) = n! divided by r! times (n − r)!, for whole numbers where 0 ≤ r ≤ n."],
+["How many combinations are there when choosing 2 from 5?","There are 10 unique groups of two objects selected from five."],
+["How is a combination different from a permutation?","A permutation counts different orders separately; a combination counts each selected group once, regardless of order."]
+]},
+"probability":{
+title:"Free Probability Calculator: AND, OR & Neither for Independent Events | FinPulse Hub",
+description:"Calculate AND, inclusive OR or neither probabilities for two independent events. Enter each probability from zero to one.",
+intro:"Combine the probabilities of two independent events using AND, inclusive OR or neither mode. Enter each event probability as a decimal between 0 and 1.",
+formula:"For independent events A and B: P(A and B) = P(A)P(B); P(A or B) = P(A) + P(B) − P(A)P(B); P(neither) = [1 − P(A)][1 − P(B)].",
+example:"Example: if P(A) = 0.4 and P(B) = 0.3, P(A and B) = 0.12 and P(A or B) = 0.58.",
+assumptions:"Both inputs must be probabilities from 0 through 1. The AND, inclusive OR and neither formulas assume the two events are independent.",
+exclusions:"This tool does not infer probabilities from data, model dependent events or calculate conditional probability. Entered probabilities are treated as exact inputs for the calculation.",
+faqs:[
+["What does AND probability mean?","For independent events, AND is the probability that both occur: multiply P(A) by P(B)."],
+["Does OR mean one event only?","No. This calculator uses inclusive OR, meaning A, B or both occur. It subtracts the overlap P(A)P(B)."],
+["What does neither probability mean?","It is the probability that neither event occurs: multiply [1 − P(A)] by [1 − P(B)] for independent events."],
+["Do the events have to be independent?","Yes. The formulas used here assume independence. They are not valid for arbitrary dependent events."]
+]}
+
 
 };
 function buildToolMetadata(d){const seo=FINANCE_SEO_CONTENT[d.id];if(seo)return{title:seo.title,description:seo.description};const title="Free "+d.n+" Online Calculator | FinPulse Hub";const raw=d.desc+" Calculate an estimate online with no sign-up; review the inputs and assumptions before using the result.";let description=raw.trim();if(description.length>160)description=description.slice(0,157).replace(/\s+\S*$/,"").trim()+"...";return{title,description}}
