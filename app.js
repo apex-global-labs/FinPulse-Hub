@@ -2439,7 +2439,1087 @@ faqs:[
       ]
     ]
   }
-
+,
+  "line-sorter": {
+    "title": "Free Line Sorter: Alphabetical, Numeric & Unique Lines | FinPulse Hub",
+    "description": "Sort pasted lines alphabetically or numerically with locale-aware ordering, optional de-duplication and preserved line content.",
+    "intro": "Arrange one item per line for alphabetic or numeric review. Choose the sorting mode and whether exact duplicate lines should be removed; the first matching line is retained when de-duplication is enabled.",
+    "formula": "Output = sort(input lines, selected locale-aware or numeric comparator); optional exact de-duplication keeps the first occurrence.",
+    "example": "Example: numeric sorting places 2 before 10, while alphabetical sorting follows locale-aware text order.",
+    "assumptions": "Enter non-empty text within the utility's 50,000-character limit. Each line is treated as one item; blank-line handling follows the selected options.",
+    "exclusions": "Sorting is not semantic ranking. Numeric mode does not parse arbitrary units, dates or mixed natural-language values; de-duplication is based on the configured exact comparison rule.",
+    "faqs": [
+      [
+        "Can I sort numbers correctly?",
+        "Choose numeric sorting for numeric line values; alphabetical sorting compares text according to locale-aware ordering."
+      ],
+      [
+        "Are duplicate lines removed automatically?",
+        "No. De-duplication is optional and uses the selected exact comparison behavior."
+      ],
+      [
+        "Does sorting rewrite each line?",
+        "No. It changes line order; it does not rewrite the text inside a line."
+      ],
+      [
+        "Can I sort mixed text and numbers?",
+        "Yes, but the selected comparator determines ordering; mixed values are not interpreted as a custom data schema."
+      ]
+    ]
+  },
+  "text-to-slug-generator": {
+    "title": "Free Text-to-Slug Generator: Create URL-Friendly Slugs | FinPulse Hub",
+    "description": "Turn titles into lowercase URL-friendly slugs using Unicode normalization, punctuation cleanup and hyphen-separated words.",
+    "intro": "Create a compact slug from a heading or phrase for use in a URL path. The local transformation normalizes Unicode, lowercases text, removes combining marks and joins letter or number groups with hyphens.",
+    "formula": "Slug = lowercase(NFKD(input)); remove combining marks and apostrophes; replace non-letter/number runs with hyphens; trim edge hyphens.",
+    "example": "Example: “Café résumé tools” becomes “cafe-resume-tools” after diacritic normalization.",
+    "assumptions": "Provide non-empty text within the text utility's input limit. Output contains Unicode letters and numbers separated by hyphens where supported by the source algorithm.",
+    "exclusions": "A generated slug is not checked against a website's existing URLs, reserved paths, routing rules or database records; uniqueness is not guaranteed.",
+    "faqs": [
+      [
+        "Does the generator remove accents?",
+        "It applies NFKD normalization and removes combining marks, so many accented Latin characters become their base letters."
+      ],
+      [
+        "Are spaces converted to hyphens?",
+        "Yes. Runs of characters outside Unicode letters and numbers become a single hyphen."
+      ],
+      [
+        "Are generated slugs unique?",
+        "No. The tool transforms text only and does not check an existing site's URL inventory."
+      ],
+      [
+        "Can it create a slug from Bangla text?",
+        "Unicode letters and numbers are retained by the transformation; exact URL support still depends on the destination platform."
+      ]
+    ]
+  },
+  "html-entity-encoder-decoder": {
+    "title": "Free HTML Entity Encoder / Decoder: Convert HTML Characters | FinPulse Hub",
+    "description": "Encode reserved HTML characters or decode supported HTML entities in text, with local processing and no server upload.",
+    "intro": "Convert text between literal characters and supported HTML entity references. Encoding is useful when displaying reserved characters as text; decoding converts recognized references back into characters.",
+    "formula": "Encode maps reserved characters such as &, <, >, quotes and apostrophes to supported entity forms; decode reverses supported entity references.",
+    "example": "Example: “A & B” encodes the ampersand as an HTML entity so it can be displayed as text.",
+    "assumptions": "Paste non-empty text within the utility's size limit and choose encode or decode. Decoding recognizes the entity forms implemented by this utility.",
+    "exclusions": "This is not a complete HTML sanitizer, parser or security boundary. Encoding selected characters does not make arbitrary markup safe in every output context.",
+    "faqs": [
+      [
+        "Which characters are encoded?",
+        "The encoder handles reserved HTML characters including ampersand, angle brackets, quotation marks and apostrophes."
+      ],
+      [
+        "Does decoding support every HTML entity?",
+        "It decodes the supported entity references implemented by the utility; it is not a complete browser entity database."
+      ],
+      [
+        "Does encoding sanitize HTML?",
+        "No. It is a text conversion helper, not a complete HTML sanitizer or security control."
+      ],
+      [
+        "Is my text sent to a server?",
+        "No. The conversion runs locally in your browser."
+      ]
+    ]
+  },
+  "url-encoder-decoder": {
+    "title": "Free URL Encoder / Decoder: Encode URL Components | FinPulse Hub",
+    "description": "Encode or decode URL components with percent-encoding validation, including Unicode text, without changing a full URL structure.",
+    "intro": "Encode a value for use as a URL component or decode a percent-encoded component back into text. The tool uses the browser's component-level URI functions and reports malformed encoding rather than guessing.",
+    "formula": "Encode = encodeURIComponent(input); Decode = decodeURIComponent(input).",
+    "example": "Example: a space in a query value is percent-encoded as %20 by component encoding.",
+    "assumptions": "Enter a non-empty component value within the input limit. Decoding requires valid percent escapes and valid URI component encoding.",
+    "exclusions": "Do not apply component encoding blindly to an entire URL containing separators such as : / ? # &. This tool does not validate destinations, domains or URL safety.",
+    "faqs": [
+      [
+        "Should I encode a whole URL?",
+        "No. Encode individual path or query components; encoding the full URL would also encode structural separators."
+      ],
+      [
+        "Why does decoding show an error?",
+        "Malformed percent escapes or invalid component encoding are rejected instead of being silently repaired."
+      ],
+      [
+        "Does it support Unicode?",
+        "Yes. The browser URI component functions encode and decode Unicode text through UTF-8 percent sequences."
+      ],
+      [
+        "Does encoding make a link safe?",
+        "No. Encoding is not a destination safety check, URL validator or phishing protection."
+      ]
+    ]
+  },
+  "base64-encoder-decoder": {
+    "title": "Free Base64 Encoder / Decoder: Convert UTF-8 Text | FinPulse Hub",
+    "description": "Encode UTF-8 text to Base64 or decode valid padded Base64 back to UTF-8, with strict validation and local processing.",
+    "intro": "Convert text to a Base64 representation or decode Base64 data into UTF-8 text. The encoder first converts text to UTF-8 bytes; the decoder checks Base64 structure and rejects invalid UTF-8 output.",
+    "formula": "Encode: UTF-8 bytes are grouped into 6-bit values and mapped to the Base64 alphabet. Decode reverses the mapping and validates UTF-8.",
+    "example": "Example: “Hello World” encodes to “SGVsbG8gV29ybGQ=”.",
+    "assumptions": "Choose encode or decode and provide non-empty text. Decoding requires correctly padded Base64 and valid UTF-8 bytes; whitespace is ignored by the decoder.",
+    "exclusions": "Base64 is an encoding format, not encryption, hashing or compression. It does not protect confidential information.",
+    "faqs": [
+      [
+        "Does Base64 encrypt my text?",
+        "No. Base64 is a reversible text encoding and provides no confidentiality or access control."
+      ],
+      [
+        "Can it encode Bangla and emoji?",
+        "Yes. The encoder converts Unicode text to UTF-8 bytes before Base64 encoding."
+      ],
+      [
+        "Why is decoded output rejected?",
+        "The decoder requires valid padded Base64 and valid UTF-8 text; malformed input or invalid byte sequences produce an error."
+      ],
+      [
+        "Is data uploaded?",
+        "No. Encoding and decoding are performed locally in the browser."
+      ]
+    ]
+  },
+  "json-formatter-validator": {
+    "title": "Free JSON Formatter & Validator: Pretty Print or Compact JSON | FinPulse Hub",
+    "description": "Validate JSON syntax, format it with indentation or compact it into one line, with clear errors for malformed input.",
+    "intro": "Paste a JSON value to check whether it follows JSON syntax, then choose readable pretty output or compact output. The formatter parses the input before serializing it again.",
+    "formula": "Parsed value = JSON.parse(input); output = JSON.stringify(parsed value, null, indentation) for pretty mode or compact JSON for compact mode.",
+    "example": "Example: a JSON object written on one line can be expanded into indented keys and array items for easier inspection.",
+    "assumptions": "Provide non-empty JSON within the tool's 100,000-character input limit. Input must be valid JSON; choose pretty or compact output.",
+    "exclusions": "This checks JSON syntax, not an application's schema, API contract, business rules or security. JavaScript object literals with comments or trailing commas are not JSON.",
+    "faqs": [
+      [
+        "Does JSON allow comments?",
+        "No. Standard JSON does not include comments; comment syntax causes parsing to fail."
+      ],
+      [
+        "Can it remove whitespace?",
+        "Yes. Compact mode serializes the parsed JSON without optional formatting whitespace."
+      ],
+      [
+        "Does valid JSON mean the data is correct?",
+        "No. Syntax validation does not verify required fields, types or application-specific rules."
+      ],
+      [
+        "How large can the input be?",
+        "The tool accepts JSON text up to 100,000 characters."
+      ]
+    ]
+  },
+  "html-formatter": {
+    "title": "Free HTML Formatter: Format Markup with Readable Line Breaks | FinPulse Hub",
+    "description": "Reformat HTML-like markup by separating adjacent tags onto readable lines, without running or rendering the supplied source.",
+    "intro": "Make compact markup easier to scan by inserting line breaks between adjacent tags. This lightweight formatter changes layout whitespace; it is not a full HTML parser or standards validator.",
+    "formula": "Formatted output = source markup with adjacent tag boundaries separated by line breaks according to the formatter's simple transformation.",
+    "example": "Example: compact “<div><p>Hello</p></div>” markup is split into separate tag lines for easier reading.",
+    "assumptions": "Paste non-empty markup within the input limit. The formatter applies a deterministic tag-spacing transformation to the supplied text.",
+    "exclusions": "It does not build a DOM, repair malformed HTML, validate accessibility, preserve every whitespace-sensitive text-node nuance or guarantee browser-equivalent formatting.",
+    "faqs": [
+      [
+        "Does the formatter validate HTML?",
+        "No. It inserts readable line breaks between markup tags but does not implement full HTML conformance validation."
+      ],
+      [
+        "Will it execute scripts in the input?",
+        "No. The supplied source is processed as text and is not executed."
+      ],
+      [
+        "Can it fix broken tags?",
+        "No. Malformed markup is not repaired by a standards-aware parser."
+      ],
+      [
+        "Will the output always render identically?",
+        "Whitespace can matter in some HTML contexts, so review formatted output before using it in production."
+      ]
+    ]
+  },
+  "css-formatter": {
+    "title": "Free CSS Formatter: Beautify CSS Rules and Declarations | FinPulse Hub",
+    "description": "Format compact CSS with readable rule and declaration spacing after basic delimiter checks, without changing styles intentionally.",
+    "intro": "Improve the readability of compact CSS by placing selectors, braces and declarations on separate lines. The utility performs lightweight formatting and checks balanced delimiters before returning output.",
+    "formula": "Formatted CSS = source text transformed with rule and declaration line breaks after a basic balanced-delimiter check.",
+    "example": "Example: “h1{color:red;font-size:2rem}” is laid out as a selector block with one declaration per line.",
+    "assumptions": "Enter non-empty CSS within the text limit. The formatter checks common delimiter balance and applies simple formatting rules to the source.",
+    "exclusions": "This is not a complete CSS parser, validator, autoprefixer or optimizer. It does not guarantee preservation of every unusual syntax construct or custom property formatting.",
+    "faqs": [
+      [
+        "Does formatting minify CSS?",
+        "No. It adds readable spacing and line breaks; use the minifier for conservative whitespace reduction."
+      ],
+      [
+        "Does it validate all CSS syntax?",
+        "No. It performs basic delimiter checks, not full CSS grammar or browser compatibility validation."
+      ],
+      [
+        "Will formatting change how styles work?",
+        "The tool is designed for formatting, but review output because lightweight transformations are not a formal semantics-preserving compiler."
+      ],
+      [
+        "Is the input executed?",
+        "No. CSS is processed as text in the browser and is not applied as a live stylesheet."
+      ]
+    ]
+  },
+  "javascript-formatter": {
+    "title": "Free JavaScript Formatter: Beautify Source Without Execution | FinPulse Hub",
+    "description": "Add readable line breaks to JavaScript source using conservative formatting and delimiter checks; the supplied code is never executed.",
+    "intro": "Make compact JavaScript easier to inspect with conservative line breaks around common syntax boundaries. The tool checks strings, comments and delimiters at a basic lexical level and never evaluates the supplied code.",
+    "formula": "Formatted output = source text with conservative line breaks after lexical checks for balanced delimiters, strings and block comments.",
+    "example": "Example: a compact function body can be split into readable statements and braces without running the function.",
+    "assumptions": "Paste non-empty JavaScript source within the text limit. The formatter supports common lexical constructs and rejects unclosed strings, comments or delimiters.",
+    "exclusions": "This is not a full ECMAScript parser, transpiler, linter or AST formatter. Complex syntax and formatting edge cases may need a dedicated development tool.",
+    "faqs": [
+      [
+        "Does the formatter execute my JavaScript?",
+        "No. It treats the source as text and does not evaluate or run it."
+      ],
+      [
+        "Does it understand every JavaScript syntax feature?",
+        "No. It uses conservative lexical checks and line-break transformations rather than a complete ECMAScript parser."
+      ],
+      [
+        "Can it detect every syntax error?",
+        "No. Balanced delimiters do not prove that source code is syntactically valid."
+      ],
+      [
+        "Should I review the formatted output?",
+        "Yes. Verify the result with your project's parser, tests and linting tools before using it."
+      ]
+    ]
+  },
+  "html-css-js-minifier": {
+    "title": "Free HTML/CSS/JS Minifier: Reduce Source Whitespace | FinPulse Hub",
+    "description": "Apply conservative whitespace and comment reduction to HTML, CSS or JavaScript source without compiler-level optimization.",
+    "intro": "Create a more compact text version of selected HTML, CSS or JavaScript source. The tool applies conservative comment and whitespace reduction, with language-specific handling and basic delimiter checks where supported.",
+    "formula": "Minified output = source after the selected language's conservative comment and whitespace reduction rules; no AST or compiler optimization is performed.",
+    "example": "Example: indentation and some comments in a small CSS rule may be removed to reduce the source text length.",
+    "assumptions": "Choose HTML, CSS or JavaScript mode and paste non-empty source within the input limit. The utility uses lightweight text transformations, not a complete language compiler.",
+    "exclusions": "It does not guarantee smaller output or full semantic preservation for every edge case. It does not rename variables, optimize expressions, bundle dependencies or transpile code.",
+    "faqs": [
+      [
+        "Does minification always reduce file size?",
+        "No. Short inputs or source with little removable whitespace may not become smaller."
+      ],
+      [
+        "Does it perform compiler optimization?",
+        "No. It only applies conservative text-level comment and whitespace reductions."
+      ],
+      [
+        "Can I use the output without testing?",
+        "No. Review and test the result in your target environment, especially for scripts and whitespace-sensitive markup."
+      ],
+      [
+        "Are scripts executed during minification?",
+        "No. Source is processed as text and is never executed by the tool."
+      ]
+    ]
+  },
+  "uuid-generator": {
+    "title": "Free UUID Generator: Create Random Version 4 Identifiers | FinPulse Hub",
+    "description": "Generate one, five or ten UUID version 4 identifiers locally with the Web Crypto API and selectable lowercase or uppercase output.",
+    "intro": "Generate random UUID version 4 identifiers for test data, local development and non-secret record IDs. The tool uses the browser Web Crypto API to create random bytes and sets the version and variant bits required by UUID v4.",
+    "formula": "UUID v4 uses 128 random bits with the version and variant bit fields set according to the UUID format.",
+    "example": "Example: a generated identifier follows the 8-4-4-4-12 hexadecimal group pattern, such as xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx.",
+    "assumptions": "Choose 1, 5 or 10 identifiers and lowercase or uppercase display. Generation requires browser support for cryptographic random bytes.",
+    "exclusions": "Uniqueness is probabilistic, not mathematically guaranteed. UUIDs are not passwords, authentication tokens or a substitute for a system's security design.",
+    "faqs": [
+      [
+        "Which UUID version is generated?",
+        "The tool generates version 4 UUIDs using the browser Web Crypto API."
+      ],
+      [
+        "Can UUID collisions happen?",
+        "Yes, but collisions are extremely unlikely with correctly generated UUID v4 values."
+      ],
+      [
+        "How many IDs can I generate at once?",
+        "Choose 1, 5 or 10 identifiers."
+      ],
+      [
+        "Are UUIDs suitable as passwords?",
+        "No. Use a dedicated secure credential-generation and storage process for passwords or authentication secrets."
+      ]
+    ]
+  },
+  "regex-tester": {
+    "title": "Free Regex Tester (safe local matching): Test Patterns and Flags | FinPulse Hub",
+    "description": "Test a bounded regular-expression pattern against short local text, with supported flags and conservative rejection of risky constructs.",
+    "intro": "Check how a regular expression matches a short sample of text. Matching runs locally in the browser, with limits on pattern and sample size plus conservative checks that reject several commonly risky constructs.",
+    "formula": "Matches = ECMAScript regular-expression results for the selected flags, subject to input limits and pre-checks.",
+    "example": "Example: the pattern “\\\\d+” finds digit sequences such as “123” in a sample string.",
+    "assumptions": "Use a pattern up to 128 characters and sample text up to 2,000 characters. Choose from the supported g, i and m flag combinations.",
+    "exclusions": "Pattern checks are heuristic and are not a formal ReDoS guarantee. Unsupported constructs, browser regex behavior and catastrophic patterns are not exhaustively analyzed.",
+    "faqs": [
+      [
+        "Does matching happen on a server?",
+        "No. The regular expression is compiled and tested locally in your browser."
+      ],
+      [
+        "Does the tester guarantee protection from ReDoS?",
+        "No. It rejects common risky patterns and limits input size, but cannot prove every pattern safe."
+      ],
+      [
+        "Which flags are available?",
+        "Supported combinations use global, case-insensitive and multiline flags: g, i and m."
+      ],
+      [
+        "Why might a pattern be rejected?",
+        "The utility blocks selected unsupported or potentially expensive constructs and reports invalid regular-expression syntax."
+      ]
+    ]
+  },
+  "color-code-converter": {
+    "title": "Free Color Code Converter (HEX/RGB/HSL): Convert Color Values | FinPulse Hub",
+    "description": "Convert opaque color values between HEX, RGB and HSL notation, with channel and percentage range validation.",
+    "intro": "Convert an opaque color from HEX, RGB or HSL notation and review its equivalent values in the other formats. The converter validates channel ranges and rounds the displayed HSL values.",
+    "formula": "HEX channels map to RGB values from 0–255; RGB is normalized to 0–1 and converted to HSL using hue, saturation and lightness relationships.",
+    "example": "Example: HEX #23805a corresponds to RGB 35, 128, 90 and an approximately equivalent HSL color.",
+    "assumptions": "Enter a valid three- or six-digit HEX value, RGB channels from 0 to 255, or HSL hue 0–360 with saturation and lightness 0–100%.",
+    "exclusions": "Only opaque colors are supported. Alpha transparency, named CSS colors, color profiles, gamut mapping and perceptual color difference are outside the tool's scope.",
+    "faqs": [
+      [
+        "Which color formats are supported?",
+        "The converter accepts HEX, RGB and HSL notation."
+      ],
+      [
+        "Can it convert transparent colors?",
+        "No. The tool handles opaque color values and does not preserve alpha transparency."
+      ],
+      [
+        "Are HSL values exact?",
+        "Displayed HSL values are rounded, so converting back may produce small rounding differences."
+      ],
+      [
+        "Does it support CSS color names?",
+        "No. Enter a supported HEX, RGB or HSL value rather than a named color."
+      ]
+    ]
+  },
+  "unix-timestamp-unit-helper": {
+    "title": "Free Unix Timestamp Unit Helper: Seconds to Milliseconds | FinPulse Hub",
+    "description": "Scale safe-integer Unix timestamp quantities between seconds and milliseconds without converting dates or time zones.",
+    "intro": "Convert a numeric timestamp quantity between seconds and milliseconds when an API or data field uses a different unit. This helper performs unit scaling only; it does not interpret the value as a calendar date.",
+    "formula": "Milliseconds = seconds × 1,000; seconds = milliseconds ÷ 1,000.",
+    "example": "Example: 1,735,689,600 seconds scales to 1,735,689,600,000 milliseconds.",
+    "assumptions": "Enter a non-negative safe integer and select seconds-to-milliseconds or milliseconds-to-seconds. The converted result must remain within the supported safe integer range.",
+    "exclusions": "No calendar date, timezone, daylight-saving adjustment or timestamp validity range is calculated. The tool does not determine whether a source system uses seconds or milliseconds.",
+    "faqs": [
+      [
+        "Does this convert a timestamp into a date?",
+        "No. It only multiplies or divides a numeric quantity by 1,000."
+      ],
+      [
+        "Can I enter decimal values?",
+        "No. Input must be a safe integer."
+      ],
+      [
+        "How do I know which unit my API expects?",
+        "Check the API documentation or data contract; the helper cannot infer the unit reliably."
+      ],
+      [
+        "Can conversion overflow?",
+        "Yes. Values outside the supported safe-integer range are rejected."
+      ]
+    ]
+  },
+  "markdown-previewer": {
+    "title": "Free Markdown Previewer: Preview Safe Markdown Locally | FinPulse Hub",
+    "description": "Preview a supported Markdown subset with headings, paragraphs, lists and horizontal rules; raw HTML is escaped, not executed.",
+    "intro": "Preview simple Markdown content in the browser or switch to plain-text mode. The renderer supports headings, paragraphs, unordered lists and horizontal rules, while escaping raw HTML rather than executing it.",
+    "formula": "Preview HTML = safe local rendering of supported Markdown blocks; raw HTML characters are escaped before display.",
+    "example": "Example: “# Title” becomes a heading, and lines beginning with a hyphen become list items in rendered mode.",
+    "assumptions": "Enter non-empty Markdown within the 12,000-character limit and choose rendered or plain mode. Only the documented subset is formatted.",
+    "exclusions": "Tables, fenced code blocks, nested Markdown, inline emphasis and full CommonMark/GFM compatibility are not guaranteed. Raw HTML is not rendered as active markup.",
+    "faqs": [
+      [
+        "Is raw HTML executed?",
+        "No. Raw HTML is escaped and displayed as text rather than inserted as active markup."
+      ],
+      [
+        "Which Markdown features are supported?",
+        "Headings, paragraphs, unordered lists and horizontal rules are supported by the small local parser."
+      ],
+      [
+        "Does it support GitHub Flavored Markdown tables?",
+        "No. The previewer does not claim full GFM or CommonMark compatibility."
+      ],
+      [
+        "Can I view the original text?",
+        "Yes. Select plain mode to show the source as escaped plain text."
+      ]
+    ]
+  },
+  "gpa-calculator": {
+    "title": "Free GPA Calculator: Calculate Term GPA on 4.0 or 5.0 Scales | FinPulse Hub",
+    "description": "Calculate credit-weighted term GPA from grade rows using illustrative US 4.0 or Bangladesh 5.0 grade-point mappings.",
+    "intro": "Estimate a term GPA by entering one grade and credit value per course. Select the illustrative US 4.0 or Bangladesh 5.0 mapping, then review the weighted grade-point total and credit sum.",
+    "formula": "GPA = Σ(grade points × course credits) ÷ Σ(course credits).",
+    "example": "Example: courses with grades A for 3 credits, B+ for 3 credits and A− for 2 credits are averaged by credit weight, not as three equal grades.",
+    "assumptions": "Enter rows in GRADE,CREDITS format, using supported grade labels and positive credits. Select one grade profile and use it consistently for every course.",
+    "exclusions": "Grade mappings, plus/minus rules, repeat-course treatment, rounding and credit exclusions vary by institution. The built-in profiles are examples, not official determinations.",
+    "faqs": [
+      [
+        "Which GPA scales are included?",
+        "The calculator includes illustrative US 4.0 and Bangladesh 5.0 grade-point mappings."
+      ],
+      [
+        "Are all courses weighted equally?",
+        "No. Each grade-point value is multiplied by its course credits before the total is divided by total credits."
+      ],
+      [
+        "Can I mix 4.0 and 5.0 grades?",
+        "No. Choose one profile and apply it consistently to all rows."
+      ],
+      [
+        "Will this match my university transcript exactly?",
+        "Not necessarily. Confirm your institution's grade points, repeat rules and rounding policy."
+      ]
+    ]
+  },
+  "cgpa-calculator": {
+    "title": "Free CGPA Calculator: Combine Previous and Semester GPA by Credits | FinPulse Hub",
+    "description": "Update cumulative GPA using previous CGPA, completed credits, semester GPA and new credits on the same 4.0 or 5.0 scale.",
+    "intro": "Combine an existing cumulative GPA with a new semester GPA using credit-weighted averaging. Both GPA values must use the same selected maximum scale, and the calculation assumes all credits count equally.",
+    "formula": "New CGPA = (previous CGPA × completed credits + semester GPA × semester credits) ÷ (completed credits + semester credits).",
+    "example": "Example: a previous 3.2 CGPA over 45 credits combined with a 3.7 semester GPA over 15 credits produces a credit-weighted updated CGPA.",
+    "assumptions": "Enter valid previous and semester GPA values within the selected 4.0 or 5.0 scale, plus positive completed and semester credits.",
+    "exclusions": "Institution-specific grade replacement, excluded courses, transfer credits, pass/fail credits and rounding policies are not modeled.",
+    "faqs": [
+      [
+        "Is CGPA a simple average of two GPA values?",
+        "No. Each GPA is weighted by its associated credits before calculating the combined average."
+      ],
+      [
+        "Can I combine a 4.0 GPA with a 5.0 GPA?",
+        "No. Both values must use the same maximum GPA scale."
+      ],
+      [
+        "Are repeated courses handled?",
+        "No. The calculation assumes all entered credits count in the combined credit total."
+      ],
+      [
+        "Why does my official CGPA differ?",
+        "Your institution may apply course exclusions, repeat rules, credit weighting or rounding not represented here."
+      ]
+    ]
+  },
+  "grade-calculator": {
+    "title": "Free Grade Calculator: Convert Marks to a Letter Grade | FinPulse Hub",
+    "description": "Convert earned marks into a percentage and an illustrative US A–F or Bangladesh letter grade profile.",
+    "intro": "Enter marks earned and maximum marks to calculate a percentage, then select an illustrative US or Bangladesh letter-grade profile. The result shows the numeric percentage and the profile's mapped grade.",
+    "formula": "Percentage = earned marks ÷ maximum marks × 100; the selected example profile maps that percentage to a letter grade.",
+    "example": "Example: 76 marks out of 100 equals 76%; the displayed letter grade depends on the selected grading profile.",
+    "assumptions": "Earned marks must be between zero and the positive maximum. The selected profile uses fixed example thresholds and does not apply a curve.",
+    "exclusions": "The thresholds are not universal and may not match a school, examination board, university or course syllabus. No moderation, scaling or weighted components are applied.",
+    "faqs": [
+      [
+        "Are the grade thresholds official?",
+        "No. The US and Bangladesh profiles are illustrative examples; check the applicable institution or examination board."
+      ],
+      [
+        "Can earned marks exceed the maximum?",
+        "No. The calculator rejects earned marks greater than the total marks."
+      ],
+      [
+        "Does it calculate weighted coursework?",
+        "No. It converts one marks total; use a weighted-grade calculation for separate component weights."
+      ],
+      [
+        "Does it apply a grading curve?",
+        "No. The percentage is mapped directly to the selected example thresholds."
+      ]
+    ]
+  },
+  "exam-percentage-calculator": {
+    "title": "Free Exam Percentage Calculator: Marks Obtained as a Percentage | FinPulse Hub",
+    "description": "Calculate exam percentage from marks obtained and total marks, with selectable zero, one or two decimal places.",
+    "intro": "Find the percentage represented by marks obtained in an exam or assessment. Choose the number of decimal places for display; the tool reports a numeric percentage and does not assign a letter grade.",
+    "formula": "Exam percentage = marks obtained ÷ total marks × 100.",
+    "example": "Example: 76 marks out of 100 gives 76%; 63 out of 80 gives 78.75% before display rounding.",
+    "assumptions": "Enter non-negative marks obtained and a positive total. Earned marks cannot exceed the maximum, and display precision is 0, 1 or 2 decimal places.",
+    "exclusions": "No grade threshold, weighting, moderation, penalty, curve or institution-specific policy is applied.",
+    "faqs": [
+      [
+        "Does the calculator assign a letter grade?",
+        "No. It returns a numeric percentage only."
+      ],
+      [
+        "Can I choose decimal places?",
+        "Yes. Choose zero, one or two decimal places for the displayed result."
+      ],
+      [
+        "Can marks obtained exceed total marks?",
+        "No. The calculator rejects that input."
+      ],
+      [
+        "How do I calculate a weighted course grade?",
+        "Use the Weighted Grade Calculator when separate components have different percentage weights."
+      ]
+    ]
+  },
+  "marks-required-calculator": {
+    "title": "Free Marks Required Calculator: Find Marks Needed for a Target | FinPulse Hub",
+    "description": "Calculate additional marks needed on remaining assessments to reach a target overall percentage and check whether it is attainable.",
+    "intro": "Estimate how many marks are needed from the remaining available points to reach a target overall percentage. The tool compares the required points with the remaining maximum and identifies when the target cannot be reached.",
+    "formula": "Required additional marks = target percentage × (earned marks + remaining maximum) − earned marks.",
+    "example": "Example: with 320 marks already earned and 200 marks remaining, a 75% target requires 70 additional marks.",
+    "assumptions": "Enter non-negative marks already earned, a positive remaining maximum and a target from 0% to 100%. All marks are treated as one combined points total.",
+    "exclusions": "The tool does not model weighted assessment categories, grade caps, bonus marks, dropped assignments or different denominators across components.",
+    "faqs": [
+      [
+        "What if the required marks exceed the remaining maximum?",
+        "The result indicates that the target is not attainable from the remaining marks alone."
+      ],
+      [
+        "What if I have already reached the target?",
+        "The additional marks required are zero."
+      ],
+      [
+        "Are assessment weights included?",
+        "No. It assumes one combined points total; separate weights require a weighted grade model."
+      ],
+      [
+        "Does this predict my final grade?",
+        "No. It calculates the marks threshold implied by the entered totals and target percentage."
+      ]
+    ]
+  },
+  "weighted-grade-calculator": {
+    "title": "Free Weighted Grade Calculator: Combine Scores and Course Weights | FinPulse Hub",
+    "description": "Calculate a course percentage from four component scores and weights, validating that all component weights total 100%.",
+    "intro": "Combine up to four assessment component percentages using their course weights. Enter each component score and weight, then review the weighted contribution and overall grade; the weights must total 100%.",
+    "formula": "Weighted grade = Σ(component score × component weight) ÷ 100, with total component weight = 100%.",
+    "example": "Example: a quiz score of 88% weighted at 20% contributes 17.6 percentage points to the final course result.",
+    "assumptions": "Enter four component scores from 0% to 100% and non-negative weights from 0% to 100%. The four weights must total exactly 100% within the tool's validation tolerance.",
+    "exclusions": "The tool does not convert raw marks into percentages, apply grade curves, handle bonus points or infer missing component weights.",
+    "faqs": [
+      [
+        "Why must weights total 100%?",
+        "The calculator expects a complete course weighting plan, so the component weights must add to 100%."
+      ],
+      [
+        "Can I enter raw marks directly?",
+        "Enter each component as a percentage first; raw marks with different maxima are not normalized automatically."
+      ],
+      [
+        "Can a component have zero weight?",
+        "Yes. A zero-weight component contributes nothing, but the four weights must still total 100%."
+      ],
+      [
+        "Does the result include a letter grade?",
+        "No. It calculates the combined weighted percentage."
+      ]
+    ]
+  },
+  "final-exam-grade-calculator": {
+    "title": "Free Final Exam Grade Calculator: Score Needed to Reach a Target | FinPulse Hub",
+    "description": "Estimate the final-exam percentage needed to reach a target overall grade from the current grade and final exam weight.",
+    "intro": "Calculate the score required on a final exam to reach a desired overall percentage. The calculation treats the current grade as the weighted result for completed work and uses the entered final-exam share.",
+    "formula": "Required final score = [target overall grade − current grade × (1 − final exam weight)] ÷ final exam weight.",
+    "example": "Example: a current grade of 84%, a final worth 30% and a target of 90% require a 104% final score, so the target is not attainable through the final alone.",
+    "assumptions": "Enter current grade, target and final weight as percentages from 0% to 100%; final weight must be greater than zero.",
+    "exclusions": "The calculator does not model extra credit, category weighting inside completed work, dropped scores, grade curves or institutional rounding.",
+    "faqs": [
+      [
+        "What does current grade mean?",
+        "Enter the weighted grade for all completed coursework before the final exam."
+      ],
+      [
+        "What if the required final score is over 100%?",
+        "The target is not attainable from the final exam alone under the entered assumptions."
+      ],
+      [
+        "Can final exam weight be zero?",
+        "No. A positive final weight is required to solve for the needed score."
+      ],
+      [
+        "Does it include extra credit?",
+        "No. Extra credit and special grading rules are outside this simplified weighted-average model."
+      ]
+    ]
+  },
+  "semester-gpa-planner": {
+    "title": "Free Semester GPA Planner: GPA Needed for a Target CGPA | FinPulse Hub",
+    "description": "Estimate the GPA required across upcoming credits to reach a target cumulative GPA on a selected 4.0 or 5.0 scale.",
+    "intro": "Plan a future semester or group of credits by solving for the average GPA needed to reach a target cumulative GPA. The calculation uses the current CGPA, completed credits and upcoming credits on one selected scale.",
+    "formula": "Required upcoming GPA = [target CGPA × (completed credits + upcoming credits) − current CGPA × completed credits] ÷ upcoming credits.",
+    "example": "Example: a current 3.2 CGPA over 45 credits with 15 upcoming credits can be used to calculate the average GPA needed for a 3.5 target.",
+    "assumptions": "Enter a current CGPA and target within the selected scale, positive completed credits and positive upcoming credits. All credits are assumed to count equally.",
+    "exclusions": "Course repeats, grade replacement, transfer-credit rules, variable credit weighting and institutional exclusions are not modeled.",
+    "faqs": [
+      [
+        "Can the required GPA be higher than the scale maximum?",
+        "Yes. The output can show that a target requires more than the selected scale allows."
+      ],
+      [
+        "Does the planner assume all credits count?",
+        "Yes. It assumes completed and upcoming credits are included equally in the cumulative average."
+      ],
+      [
+        "Can I mix 4.0 and 5.0 scales?",
+        "No. Current CGPA, target and required GPA must use the same selected scale."
+      ],
+      [
+        "Are course-repeat rules included?",
+        "No. Verify your institution's repeat, replacement and transfer-credit rules separately."
+      ]
+    ]
+  },
+  "attendance-percentage-calculator": {
+    "title": "Free Attendance Percentage Calculator: Current Rate and Classes Needed | FinPulse Hub",
+    "description": "Calculate current class attendance and estimate how many remaining classes must be attended to reach a target percentage.",
+    "intro": "Calculate attendance from classes attended and held, then estimate the number of remaining classes that must be attended to reach a target rate. The model assumes each class has equal weight.",
+    "formula": "Current attendance = attended ÷ held × 100. Future classes needed = ceil(target% × (held + remaining) − attended).",
+    "example": "Example: 32 attended out of 40 held is 80% current attendance; a higher target may require attending additional scheduled classes.",
+    "assumptions": "Enter a positive number of classes held, attended classes no greater than held, remaining classes and a target percentage from 0% to 100%.",
+    "exclusions": "Institutional rules for excused absences, course sessions, late arrivals, weighted labs and minimum attendance exceptions are not represented.",
+    "faqs": [
+      [
+        "Can the target be unattainable?",
+        "Yes. If the required number of future attended classes exceeds the remaining schedule, the target cannot be reached."
+      ],
+      [
+        "Are all classes weighted equally?",
+        "Yes. Each class is treated as one equal attendance unit."
+      ],
+      [
+        "Are excused absences handled specially?",
+        "No. Enter the attendance counts according to the policy that applies to your course."
+      ],
+      [
+        "Does it predict future attendance?",
+        "No. It shows how many remaining classes would need to be attended under the entered schedule."
+      ]
+    ]
+  },
+  "study-time-planner": {
+    "title": "Free Study Time Planner: Divide Study Hours into Daily Sessions | FinPulse Hub",
+    "description": "Divide a total study-time goal across available days and sessions, with break time reported separately from focused study.",
+    "intro": "Turn a total study-hours target into a daily and per-session time allocation. Set the number of available days, sessions per day and optional break minutes to review the planned schedule.",
+    "formula": "Minutes per session = total study hours × 60 ÷ (days × sessions per day). Total break minutes = days × (sessions per day − 1) × break minutes.",
+    "example": "Example: 20 study hours across 5 days and 2 sessions per day gives 120 minutes of focused study per session.",
+    "assumptions": "Enter positive study hours, whole-number days and sessions per day, and a break duration from zero to 60 minutes.",
+    "exclusions": "This is a time-allocation calculator, not a learning-outcome predictor. It does not model subject difficulty, fatigue, spaced repetition or personal schedules.",
+    "faqs": [
+      [
+        "Are breaks included in study hours?",
+        "No. Break time is calculated and displayed separately from focused study time."
+      ],
+      [
+        "Can I plan several sessions per day?",
+        "Yes. Enter the number of sessions per day within the supported range."
+      ],
+      [
+        "Does the plan guarantee better results?",
+        "No. It divides time mathematically and does not measure learning or retention."
+      ],
+      [
+        "Can I use a fractional number of days?",
+        "No. The number of days and sessions per day must be whole numbers."
+      ]
+    ]
+  },
+  "reading-schedule-planner": {
+    "title": "Free Reading Schedule Planner: Daily Pages and Reading Time | FinPulse Hub",
+    "description": "Plan pages per day and estimated reading time from a total page count, available days, reading pace and daily sessions.",
+    "intro": "Create a simple reading plan from a book or document's page count. Enter the days available, estimated pages per hour and sessions per day to calculate daily and per-session page targets and time.",
+    "formula": "Pages per day = total pages ÷ days. Minutes per day = (pages per day ÷ pages per hour) × 60. Pages per session = pages per day ÷ sessions.",
+    "example": "Example: 240 pages across 12 days gives a target of 20 pages per day before splitting that target across sessions.",
+    "assumptions": "Enter a positive page count, whole-number days and sessions per day, and a positive reading speed in pages per hour.",
+    "exclusions": "The estimate assumes a constant average pace and does not account for page density, diagrams, note-taking, comprehension checks or review time.",
+    "faqs": [
+      [
+        "Are all pages assumed to take the same time?",
+        "Yes. The estimate uses one average pages-per-hour pace for the entire reading plan."
+      ],
+      [
+        "Can I divide the daily target into sessions?",
+        "Yes. The daily page target is divided by the selected number of sessions."
+      ],
+      [
+        "Does the plan include revision time?",
+        "No. Review, note-taking and comprehension activities are not included."
+      ],
+      [
+        "What if my actual pace changes?",
+        "Update the pages-per-hour value or available days and recalculate the plan."
+      ]
+    ]
+  },
+  "assignment-grade-tracker": {
+    "title": "Free Assignment Grade Tracker: Combine Earned and Possible Marks | FinPulse Hub",
+    "description": "Track assignment marks from named rows and calculate the pooled percentage from total earned and maximum points.",
+    "intro": "Summarize assignment results by entering one row per task in NAME,EARNED,MAXIMUM format. The tracker checks row values and duplicate names, then pools all earned points against all possible points.",
+    "formula": "Combined percentage = Σ(earned marks) ÷ Σ(maximum marks) × 100.",
+    "example": "Example: an essay scored 85/100 and a quiz scored 18/20 combine to 103/120, or approximately 85.83%.",
+    "assumptions": "Enter up to 50 uniquely named rows. Each row needs a name, earned marks and positive maximum marks; earned marks cannot exceed the row maximum.",
+    "exclusions": "This is a pooled raw-points calculation, not an equal-weight average. It does not apply category weights, dropped assignments, late penalties or bonus-point rules.",
+    "faqs": [
+      [
+        "Are all assignments equally weighted?",
+        "No. Raw points are pooled, so an assignment with a larger maximum score contributes more to the total."
+      ],
+      [
+        "Can assignment names repeat?",
+        "No. Names must be unique after case normalization."
+      ],
+      [
+        "Can I track weighted categories?",
+        "Use the Weighted Grade Calculator for explicit percentage weights across components."
+      ],
+      [
+        "What happens if earned marks exceed the maximum?",
+        "The row is rejected so the combined percentage is not calculated from invalid marks."
+      ]
+    ]
+  },
+  "concrete-volume-calculator": {
+    "title": "Free Concrete Volume Calculator: Slab, Footing and Beam Volume | FinPulse Hub",
+    "description": "Estimate rectangular concrete volume for a slab, footing or beam, with a user-entered waste allowance and metric or imperial dimensions.",
+    "intro": "Estimate the geometric concrete volume for a rectangular slab, footing or beam. Select the dimension unit, enter length, width and thickness or depth, then add an optional waste allowance to the order estimate.",
+    "formula": "Base volume = length × width × thickness. Order estimate = base volume × (1 + waste allowance ÷ 100), converted to cubic metres when dimensions are in feet.",
+    "example": "Example: a 6 m × 4 m slab at 0.15 m thickness has a base volume of 3.6 m³ before any waste allowance.",
+    "assumptions": "Enter positive rectangular dimensions, select metres or feet and choose a waste percentage within the tool's supported range.",
+    "exclusions": "This is a volume estimate only. It does not design reinforcement, structural dimensions, foundations, mix strength, formwork or construction methods.",
+    "faqs": [
+      [
+        "Can I calculate slabs, footings and beams?",
+        "Yes. The project type is a label; the calculation uses the entered rectangular dimensions."
+      ],
+      [
+        "Does it include a waste allowance?",
+        "Yes. Enter a percentage to increase the base geometric volume for an order estimate."
+      ],
+      [
+        "Does it calculate reinforcement steel?",
+        "No. Reinforcement and structural design are outside the calculator's scope."
+      ],
+      [
+        "Should I order the exact calculated volume?",
+        "Verify dimensions, site conditions, supplier rounding and project specifications before ordering."
+      ]
+    ]
+  },
+  "brick-quantity-estimator": {
+    "title": "Free Brick Quantity Estimator: Wall Area, Openings and Mortar Joints | FinPulse Hub",
+    "description": "Estimate brick count from net wall area, brick dimensions, mortar joint thickness and a user-entered waste allowance.",
+    "intro": "Estimate the number of bricks for a uniform rectangular wall. The calculator subtracts openings, includes the entered mortar-joint dimensions in the brick module area and rounds the quantity up after waste.",
+    "formula": "Net wall area = wall length × wall height − openings. Module area = (brick length + joint) × (brick height + joint). Quantity = ceil(net area ÷ module area × (1 + waste%)).",
+    "example": "Example: a 5 m × 3 m wall with 1.5 m² of openings has 13.5 m² net area before calculating the brick module count.",
+    "assumptions": "Enter positive wall and brick dimensions, openings smaller than gross wall area, joint thickness and a waste allowance within supported limits.",
+    "exclusions": "The estimate does not calculate mortar volume, bond pattern, lintels, piers, cuts, breakage by location or structural requirements.",
+    "faqs": [
+      [
+        "Are mortar joints included?",
+        "Yes. The joint thickness is added to brick length and height to form the repeating module area."
+      ],
+      [
+        "Does the calculator estimate mortar quantity?",
+        "No. It estimates brick count only."
+      ],
+      [
+        "Can openings exceed the wall area?",
+        "No. Openings must be smaller than the gross rectangular wall area."
+      ],
+      [
+        "Are brick dimensions standardized?",
+        "No. Enter the actual brick dimensions and joint size for the project."
+      ]
+    ]
+  },
+  "cement-sand-aggregate-estimator": {
+    "title": "Free Cement / Sand / Aggregate Estimator: Mix Material Quantities | FinPulse Hub",
+    "description": "Estimate cement, sand and coarse aggregate quantities from wet volume, a user-entered mix ratio, dry-volume factor and bag mass.",
+    "intro": "Estimate ingredient quantities for a nominal concrete mix by entering wet volume, cement:sand:aggregate parts, dry-volume factor and cement bag mass. The tool allocates dry volume by the selected parts and estimates cement bags.",
+    "formula": "Dry volume = wet volume × dry-volume factor. Each material volume = dry volume × its ratio parts ÷ total parts. Cement mass uses the configured density before rounding bags up.",
+    "example": "Example: a 1:2:4 nominal ratio divides the dry volume into seven total parts: one cement part, two sand parts and four aggregate parts.",
+    "assumptions": "Enter positive wet volume, valid positive mix parts, a dry-volume factor from the supported range and a positive cement bag mass.",
+    "exclusions": "This is a nominal quantity estimate, not a structural mix design or a specification for strength, water-cement ratio, admixtures, grading, moisture correction or site quality control.",
+    "faqs": [
+      [
+        "Does a 1:2:4 ratio suit every project?",
+        "No. Follow the project's engineer-approved mix design and applicable construction standards."
+      ],
+      [
+        "Why is dry volume larger than wet volume?",
+        "Loose ingredients contain voids; the selected dry-volume factor estimates the additional loose material volume."
+      ],
+      [
+        "How are cement bags calculated?",
+        "The estimated cement volume is converted using the tool's assumed cement density and divided by the entered bag mass, then rounded up."
+      ],
+      [
+        "Are sand and aggregate moisture corrections included?",
+        "No. Supplier-specific bulk density, moisture and material grading are not modeled."
+      ]
+    ]
+  },
+  "paint-quantity-calculator": {
+    "title": "Free Paint Quantity Calculator: Litres, Coats and Coverage | FinPulse Hub",
+    "description": "Estimate paint litres from net surface area, manufacturer coverage, number of coats and a user-entered waste allowance.",
+    "intro": "Estimate the paint volume for a surface by combining its net paintable area, coverage per litre and number of coats. Add a waste allowance to account for the chosen purchasing margin.",
+    "formula": "Paint litres = net area × number of coats ÷ coverage per litre × (1 + waste percentage ÷ 100).",
+    "example": "Example: 45 m² at 10 m² per litre with two coats and 10% allowance requires about 9.9 litres.",
+    "assumptions": "Enter positive paintable area and coverage, a positive whole number of coats and a waste percentage within the supported range.",
+    "exclusions": "Coverage varies with paint type, substrate, surface texture, application method and preparation. The estimate does not guarantee finish quality or account for primer unless included in the inputs.",
+    "faqs": [
+      [
+        "How is paint quantity calculated?",
+        "The calculator multiplies area by coats, divides by coverage per litre and adds the selected waste allowance."
+      ],
+      [
+        "Does it account for rough surfaces?",
+        "Only through the coverage value you enter; use the paint manufacturer's guidance for the actual surface."
+      ],
+      [
+        "Are multiple coats included?",
+        "Yes. Enter the number of coats to multiply the required paint volume."
+      ],
+      [
+        "Is the result a guaranteed amount?",
+        "No. It is a purchasing estimate; site conditions and product coverage can change actual usage."
+      ]
+    ]
+  },
+  "tile-quantity-calculator": {
+    "title": "Free Tile Quantity Calculator: Estimate Tiles from Area and Size | FinPulse Hub",
+    "description": "Estimate tile count from the area to cover, tile length and width, plus a cutting and breakage allowance.",
+    "intro": "Estimate the number of tiles needed for a measured floor or wall area. The tool converts tile dimensions from centimetres to square metres, calculates the base count and rounds up after the selected waste allowance.",
+    "formula": "Tile area (m²) = length (cm) ÷ 100 × width (cm) ÷ 100. Tile count = ceil(net area ÷ tile area × (1 + waste% ÷ 100)).",
+    "example": "Example: a 60 cm × 60 cm tile covers 0.36 m² before cutting waste and breakage allowance.",
+    "assumptions": "Enter positive net tiled area and tile dimensions, plus a waste percentage within the supported range.",
+    "exclusions": "The estimate does not plan tile layout, grout joints, pattern offsets, room geometry, pack rounding or supplier-specific spare-tile recommendations.",
+    "faqs": [
+      [
+        "Are tile dimensions entered in centimetres?",
+        "Yes. The tool converts the entered length and width from centimetres to square metres."
+      ],
+      [
+        "Does it include cutting waste?",
+        "Yes. Add a waste percentage for cuts, breakage and layout allowance."
+      ],
+      [
+        "Does it calculate whole packs?",
+        "No. It estimates tile count; check the supplier's pack quantity and round to whole packs separately."
+      ],
+      [
+        "Does tile pattern affect the estimate?",
+        "Yes. Diagonal layouts, room shape and pattern matching can require additional tiles beyond a simple area estimate."
+      ]
+    ]
+  },
+  "flooring-material-estimator": {
+    "title": "Free Flooring Material Estimator: Packs from Floor Area and Coverage | FinPulse Hub",
+    "description": "Estimate flooring packs from net floor area, pack coverage and a waste allowance, with selectable flooring material type.",
+    "intro": "Estimate how many flooring packs are needed for a measured area. Enter the coverage stated on the pack and a waste allowance; the tool rounds up to whole packs and labels the selected material type.",
+    "formula": "Required packs = ceil(net floor area × (1 + waste allowance ÷ 100) ÷ coverage per pack).",
+    "example": "Example: 35 m² of flooring at 2.2 m² per pack with 8% allowance requires 18 packs after rounding up.",
+    "assumptions": "Enter positive floor area and pack coverage, a supported waste allowance and one of the available flooring material labels.",
+    "exclusions": "The estimate does not assess subfloor condition, underlay, adhesives, installation direction, thresholds, stairs, pack color batches or manufacturer installation requirements.",
+    "faqs": [
+      [
+        "How are packs rounded?",
+        "The adjusted area is divided by pack coverage and rounded up to the next whole pack."
+      ],
+      [
+        "Which flooring types can I select?",
+        "The tool includes laminate, vinyl, engineered wood and carpet tile labels."
+      ],
+      [
+        "Does material type change the formula?",
+        "No. The estimate uses area and pack coverage; the type is recorded as a selected material label."
+      ],
+      [
+        "Does it include underlay or adhesive?",
+        "No. Those materials need separate quantities based on product instructions and site conditions."
+      ]
+    ]
+  },
+  "roofing-area-calculator": {
+    "title": "Free Roofing Area Calculator: Roof Pitch, Overhang and Surface Area | FinPulse Hub",
+    "description": "Estimate sloped rectangular roof area from building dimensions, rise and run, overhang and a material allowance.",
+    "intro": "Estimate a simple sloped roof surface from a rectangular building footprint. The tool applies a pitch slope factor to the footprint including overhang, then adds the entered material allowance.",
+    "formula": "Slope factor = √(1 + (rise ÷ run)²). Adjusted roof area = (length + 2 × overhang) × (width + 2 × overhang) × slope factor × (1 + waste% ÷ 100).",
+    "example": "Example: a 12 m × 8 m footprint with a 4:12 pitch has a slope factor of √(1 + (4/12)²), before overhang and waste.",
+    "assumptions": "Enter positive building dimensions, roof rise and horizontal run, non-negative overhang and a supported material allowance.",
+    "exclusions": "The model assumes a simple rectangular roof plane and does not measure hips, valleys, dormers, multiple slopes, penetrations, structural capacity or safe installation requirements.",
+    "faqs": [
+      [
+        "How does roof pitch affect area?",
+        "The rise-to-run ratio determines a slope factor that increases surface area above the horizontal footprint."
+      ],
+      [
+        "Are overhangs included?",
+        "Yes. The entered overhang is added to both sides of each footprint dimension."
+      ],
+      [
+        "Does it handle hip or valley roofs?",
+        "No. Complex roof shapes and multiple planes require separate measurements."
+      ],
+      [
+        "Can I use this for structural design?",
+        "No. It is an area estimate only; use qualified project measurements and specifications for construction decisions."
+      ]
+    ]
+  },
+  "room-area-calculator": {
+    "title": "Free Room Area Calculator: Floor Area and Perimeter | FinPulse Hub",
+    "description": "Calculate rectangular room floor area and perimeter using consistent metre or foot dimensions.",
+    "intro": "Calculate the floor area and perimeter of a rectangular room from its length and width. Select metres or feet and keep both dimensions in the same unit.",
+    "formula": "Area = length × width. Perimeter = 2 × (length + width).",
+    "example": "Example: a 5 m by 4 m rectangular room has 20 m² of floor area and a 18 m perimeter.",
+    "assumptions": "Enter positive room length and width in the same selected unit. The formula assumes a rectangle with perpendicular sides.",
+    "exclusions": "Irregular, L-shaped or angled rooms are not modeled as one rectangle; split them into simpler shapes and add the areas separately.",
+    "faqs": [
+      [
+        "Does it calculate a rectangular room?",
+        "Yes. It multiplies length by width and calculates the perimeter of the rectangle."
+      ],
+      [
+        "Can I use feet instead of metres?",
+        "Yes. Select feet and enter both dimensions in feet."
+      ],
+      [
+        "How do I calculate an L-shaped room?",
+        "Divide the floor plan into non-overlapping rectangles, calculate each area and add them."
+      ],
+      [
+        "Does it include wall thickness?",
+        "No. It calculates the floor dimensions entered and does not add wall thickness or alcoves."
+      ]
+    ]
+  },
+  "wall-area-calculator": {
+    "title": "Free Wall Area Calculator: Gross and Net Wall Surface | FinPulse Hub",
+    "description": "Estimate gross wall area and net paintable or finish area after subtracting measured door and window openings.",
+    "intro": "Estimate the surface area of one or more equivalent wall runs and subtract the combined area of doors and windows. Enter total wall length, height, number of runs and opening area.",
+    "formula": "Gross wall area = combined wall length × wall height × wall runs. Net wall area = gross wall area − total openings.",
+    "example": "Example: 18 m of wall length at 2.8 m height gives 50.4 m² gross area; subtracting 5 m² of openings leaves 45.4 m² net.",
+    "assumptions": "Enter positive combined wall length and height, a positive number of equivalent runs and opening area no greater than gross wall area.",
+    "exclusions": "This is an area calculation, not a material take-off or structural assessment. It does not infer openings, irregular wall shapes, reveals or surface preparation.",
+    "faqs": [
+      [
+        "What is gross wall area?",
+        "It is combined wall length multiplied by height and the number of equivalent wall runs."
+      ],
+      [
+        "How is net wall area calculated?",
+        "The total measured door and window area is subtracted from gross wall area."
+      ],
+      [
+        "Can openings be larger than the wall area?",
+        "No. The input must leave a non-negative net area."
+      ],
+      [
+        "Does it include wall returns or reveals?",
+        "No. Measure and add those surfaces separately if they are relevant to the project."
+      ]
+    ]
+  },
+  "gravel-volume-calculator": {
+    "title": "Free Gravel Volume Calculator: Estimate Layer Volume and Mass | FinPulse Hub",
+    "description": "Estimate gravel volume and approximate mass from length, width, depth, waste allowance and editable bulk density.",
+    "intro": "Estimate the quantity of gravel for a rectangular layer such as a path or base. Convert the entered depth from centimetres to metres, add the selected allowance and estimate mass using the entered bulk density.",
+    "formula": "Volume = length × width × (depth in cm ÷ 100) × (1 + allowance ÷ 100). Mass (tonnes) = volume × bulk density ÷ 1,000.",
+    "example": "Example: an 8 m × 3 m area at 10 cm depth has a 2.4 m³ base volume before allowance.",
+    "assumptions": "Enter positive length, width, depth and bulk density, plus a supported extra allowance. Bulk density is editable and should reflect supplier material.",
+    "exclusions": "The calculator does not design sub-bases, drainage, compaction, retaining structures or load capacity. Bulk density changes with aggregate size, moisture and compaction.",
+    "faqs": [
+      [
+        "How is depth converted?",
+        "Depth is entered in centimetres and divided by 100 to convert it to metres."
+      ],
+      [
+        "How is gravel mass estimated?",
+        "The adjusted volume is multiplied by the entered bulk density and divided by 1,000 to give tonnes."
+      ],
+      [
+        "Is the default bulk density universal?",
+        "No. It is an editable example; ask the supplier for the material's actual bulk density."
+      ],
+      [
+        "Does this specify a safe base design?",
+        "No. It estimates quantity only and does not provide drainage, compaction or structural design."
+      ]
+    ]
+  },
+  "fence-material-estimator": {
+    "title": "Free Fence Material Estimator: Posts, Rails and Pickets | FinPulse Hub",
+    "description": "Estimate fence posts, rail length and picket count from total run, gate openings, post spacing and picket dimensions.",
+    "intro": "Estimate basic material quantities for one straight fence run. Subtract gate openings, calculate sections from the maximum post spacing, then estimate posts, horizontal rails and pickets from the entered dimensions.",
+    "formula": "Fence length = total run − gate openings. Sections = ceil(fence length ÷ post spacing). Posts = sections + 1. Rail length = fence length × rail rows. Pickets = ceil(fence length ÷ (picket width + gap)).",
+    "example": "Example: a 30 m run with 3 m of gate openings leaves 27 m of fence length before post, rail and picket estimates.",
+    "assumptions": "Enter a positive total run, gate width no greater than the run, positive maximum post spacing, rail-row count and picket width and gap.",
+    "exclusions": "The model assumes one straight run and does not design corner bracing, terminal posts, gate hardware, footing depth, wind loading or structural suitability.",
+    "faqs": [
+      [
+        "Are gate openings deducted?",
+        "Yes. Their combined width is removed from the total fence run before estimating fence materials."
+      ],
+      [
+        "How are posts estimated?",
+        "The remaining fence length is divided by maximum spacing, rounded up to sections, then one post is added."
+      ],
+      [
+        "Does it include corners and gate posts?",
+        "No. The simple straight-run estimate may need additional posts for corners, ends, gates and bracing."
+      ],
+      [
+        "Is this a structural fence design?",
+        "No. It is a quantity estimate; site layout, loads and local requirements need separate review."
+      ]
+    ]
+  },
+  "fuel-cost-calculator": {
+    "title": "Free Fuel Cost Calculator: Trip Fuel Use and Cost Estimate | FinPulse Hub",
+    "description": "Estimate trip fuel quantity and cost from distance, fuel economy and a manually entered price using metric or US mpg units.",
+    "intro": "Estimate the fuel needed and its cost for a trip using a distance, vehicle fuel-economy figure and a price you enter. Select compatible distance and economy units; no current fuel price is fetched automatically.",
+    "formula": "L/100 km: litres = distance in km × economy ÷ 100. km/L: litres = distance in km ÷ economy. US mpg: gallons = distance in miles ÷ mpg. Cost = fuel quantity × entered unit price.",
+    "example": "Example: a 250 km trip at 8 L/100 km uses an estimated 20 litres before multiplying by the entered price per litre.",
+    "assumptions": "Enter positive trip distance, fuel economy and price. Use price per litre with L/100 km or km/L, and price per US gallon with US mpg.",
+    "exclusions": "Actual consumption varies with traffic, vehicle condition, load, terrain, weather and driving style. The calculator does not fetch live fuel prices or include tolls and maintenance.",
+    "faqs": [
+      [
+        "Does it fetch current fuel prices?",
+        "No. Enter the price manually from a current local source."
+      ],
+      [
+        "Which fuel economy units are supported?",
+        "The tool supports L/100 km, km/L and US miles per gallon."
+      ],
+      [
+        "Which price unit should I enter?",
+        "Use a price per litre for metric fuel-economy modes and a price per US gallon for US mpg."
+      ],
+      [
+        "Will actual fuel use match the estimate?",
+        "Not necessarily. Driving conditions, load, traffic and vehicle efficiency affect real consumption."
+      ]
+    ]
+  },
+  "electricity-bill-estimator": {
+    "title": "Free Electricity Bill Estimator: kWh, Tariff, Fixed Charge and Tax | FinPulse Hub",
+    "description": "Estimate an electricity bill from entered kWh usage, a manual per-unit tariff, fixed charge and tax or surcharge percentage.",
+    "intro": "Estimate an electricity bill from energy consumption and the tariff values you provide. Enter kWh usage, a manual tariff, any fixed charge and a tax or surcharge percentage; the displayed currency is a formatting choice.",
+    "formula": "Energy charge = kWh × entered tariff. Subtotal = energy charge + fixed charge. Estimated total = subtotal × (1 + tax or surcharge percentage ÷ 100).",
+    "example": "Example: 250 kWh at a manually entered 0.12 per kWh plus a 5 fixed charge and 5% surcharge gives an estimated total of 36.05 currency units.",
+    "assumptions": "Enter non-negative kWh usage, tariff, fixed charge and tax or surcharge values within supported ranges. Use a tariff and currency consistent with your bill.",
+    "exclusions": "The estimate does not fetch official tariffs or model tiered slabs, time-of-use pricing, meter rent, fuel adjustments, subsidies or provider-specific taxes unless included manually.",
+    "faqs": [
+      [
+        "Does the tool fetch my electricity tariff?",
+        "No. Enter the current tariff from your bill or electricity provider; the tool does not assume an official rate."
+      ],
+      [
+        "Are tiered tariffs included?",
+        "No. The formula uses one entered per-kWh tariff and one fixed charge."
+      ],
+      [
+        "Can I use Bangladesh taka?",
+        "Yes. Select BDT as the display currency and enter the tariff and fixed charge in the same currency."
+      ],
+      [
+        "Will the result match my utility bill?",
+        "Not always. Provider rules, slabs, meter rent, taxes and adjustments may differ from this simplified estimate."
+      ]
+    ]
+  }
 };
 function buildToolMetadata(d){const seo=FINANCE_SEO_CONTENT[d.id];if(seo)return{title:seo.title,description:seo.description};const title="Free "+d.n+" Online Calculator | FinPulse Hub";const raw=d.desc+" Calculate an estimate online with no sign-up; review the inputs and assumptions before using the result.";let description=raw.trim();if(description.length>160)description=description.slice(0,157).replace(/\s+\S*$/,"").trim()+"...";return{title,description}}
 function syncToolStructuredData(d,url){const faq=[...document.querySelectorAll("#app .seo-content details")].map(el=>({question:el.querySelector("summary")?.textContent?.trim()||"",answer:el.querySelector("p")?.textContent?.trim()||""})).filter(x=>x.question&&x.answer);const graph=[{"@type":"SoftwareApplication","name":d.n,"description":d.desc,"applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":url,"publisher":{"@type":"Organization","name":"FinPulse Hub","url":"https://apex-global-labs.github.io/FinPulse-Hub/"}},{"@type":"FAQPage","mainEntity":faq.map(x=>({"@type":"Question","name":x.question,"acceptedAnswer":{"@type":"Answer","text":x.answer}}))}];let node=document.getElementById("tool-structured-data");if(!node){node=document.createElement("script");node.id="tool-structured-data";node.type="application/ld+json";document.head.appendChild(node)}node.textContent=JSON.stringify({"@context":"https://schema.org","@graph":graph})}
