@@ -131,3 +131,12 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Google guidance checked: unique and concise titles, helpful people-first content, and JavaScript-rendered content/canonical validation. See the scorecard for official links.
 - Next step: conduct a category-by-category review beginning with Finance & Money, then improve actual per-tool title/description/content based on search intent and source-backed calculator behavior.
 - No production source, calculation logic, sitemap, route, language selector or country integration changed. PR remains Draft; no merge/deploy.
+
+
+## SEO Phase 1 — Finance & Money 45-Tool Content Audit (2026-11-30)
+
+- Added `docs/SEO_FINANCE_45_TOOL_CONTENT_AUDIT_2026-11-30.md` covering all 45 Finance & Money IDs from the canonical tool mapping.
+- Source findings: all 45 have tool names/descriptions; 2 have directly declared per-tool SEO objects; 9 additional tools can derive SEO data from their own calculator run result through `ensureToolSeo()`; the other 34 rely on batch-specific or generic FAQ fallback plus their tool description.
+- All Finance titles use a common template with the unique tool name. Meta descriptions use a shared sentence plus tool description and are truncated at 160 characters; all need accuracy/intent/truncation review.
+- Priority: remove generic “Instant & Accurate” claims where they add no value; add source-backed, tool-specific method, examples, assumptions, exclusions and relevant FAQs; do not copy generic FAQs across unrelated tools.
+- This is a source-level audit only. No page has been declared Ready and no production code/content changed.
