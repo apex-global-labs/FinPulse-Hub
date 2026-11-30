@@ -886,7 +886,7 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - Live Frankfurter reference-rate API verification: passed.
 - Desktop + mobile browser regression: **60/60 passed**, including all 10 new VAT/GST pilot scenarios.
 - 220-tool functional audit: **440/440 executions passed** (220 desktop + 220 mobile), zero failures and zero runtime errors.
-- Functional audit artifact: `153598...` (retrieve artifact ID from run #1332 if required).
+- Functional audit artifact: `15359431843` (`220-tool-functional-audit`).
 
 ### Lighthouse / CLS — final exact-head result
 - Run #977: https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46382612439
