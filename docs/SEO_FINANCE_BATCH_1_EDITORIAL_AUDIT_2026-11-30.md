@@ -56,14 +56,14 @@
 All 20 tools: **Reviewed — first-pass editorial pass with targeted copy corrections applied.** No tool is globally SEO Ready yet.
 
 Remaining evidence gates:
-- Finance CI and rendered SEO/browser regression on correction commit `eca2f2a`.
-- 220-tool desktop/mobile functional audit and candidate Lighthouse/CLS revalidation.
 - Search Console query and indexing evidence after the site is published and verified.
 - Final site-wide editorial consistency review.
+- Do not claim all 220 pages globally SEO Ready from this single-batch editorial review.
 
 ## QA and release safeguards
 
-- Finance CI: run #46473892796 — pending at audit update time.
-- Lighthouse/CLS: run #46473892808 — pending at audit update time.
+- Finance CI #46474278437: SUCCESS — `npm run check`, 387/387 unit tests, Frankfurter 1/1, rendered SEO 220/220 routes and 236/236 browser assertions.
+- 220-tool functional audit artifact #15405406044: 220 desktop + 220 mobile executions = 440/440; zero failures and zero runtime errors. Artifact source is synthetic PR merge commit `1c7d7155f611c2453a6ad75fb6b62601e5ce36a4`, which includes the Batch 1 editorial correction.
+- Lighthouse/CLS #46474278345: SUCCESS — SEO 100 on all four audited routes; CLS all below 0.10. Mobile performance 86/90 and homepage accessibility 92 remain optimization opportunities.
 - PR #80 remains Open + Draft + Unmerged. No merge or production deployment.
 - No AdSense application is part of this batch.
