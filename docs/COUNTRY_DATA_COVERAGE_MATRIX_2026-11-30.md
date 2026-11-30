@@ -17,8 +17,8 @@
 
 | Dimension | Complete | Partial | Missing | N/A |
 |---|---:|---:|---:|---:|
-| Country → currency/context | 3 | 41 | 0 | 1 |
-| Country-specific tax/rate/fee data | 0 | 8 | 36 | 1 |
+| Country → currency/context | 3 | 39 | 0 | 3 |
+| Country-specific tax/rate/fee data | 0 | 10 | 34 | 1 |
 | Manual fallback | 42 | 2 | 0 | 1 |
 
 The first dimension is intentionally conservative: the global country/currency registry provides a primary-currency suggestion, but for most calculators country and currency remain independent settings and applying a suggestion is an explicit user action. This does not silently convert any numeric input.
