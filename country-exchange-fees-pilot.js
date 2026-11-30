@@ -8,7 +8,7 @@ function note(message){const n=$("#exchange-fees-country-status");if(n)n.textCon
 function pairKey(from,to){return String(from||"").toUpperCase()+":"+String(to||"").toUpperCase()}
 function persist(){const r=runtime();if(!r)return;try{if(fromState)r.persistFieldState(localStorage,store.from+(country()||"manual"),fromState);if(rateState)r.persistFieldState(localStorage,store.rate+(country()||"manual")+":"+pairKey($("#f-from")?.value,$("#f-to")?.value),rateState)}catch{}}
 function originalSubmit(){if(typeof form?.onsubmit==="function")form.onsubmit.call(form,{preventDefault(){}})}
-function abort(){requestVersion++;if(controller){controller.abort();controller=null}busy=false}
+function abort(){requestVersion++;if(controller){controller.abort();controller=null}busy=false;const button=$("#form button[type=submit]");if(button)button.disabled=false}
 function setNoteForState(){if(!fromState||!rateState)return;const c=country();if(fromState.mode==="manual")note("Manual source-currency override is active. It remains selected until country change or reset.");else if(!c)note("Choose a country to suggest the source currency, or enter a currency and rate manually. Frankfurter rates are reference data.");else if(rateState.mode==="manual")note("Manual exchange-rate override is active for "+pairKey($("#f-from").value,$("#f-to").value)+". It will not be replaced automatically.");else note("Country "+c+" suggests "+$("#f-from").value+". Submit to fetch a published Frankfurter reference rate; unsupported pairs remain editable.");}
 function rateStorageKey(){return store.rate+(country()||"manual")+":"+pairKey($("#f-from")?.value,$("#f-to")?.value)}
 function init(){
