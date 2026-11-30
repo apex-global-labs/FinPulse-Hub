@@ -328,3 +328,10 @@ No keyword stuffing, copied content, fabricated reviews/ratings, or guaranteed r
 - No calculation engine, formula, unit factor, input contract or route changes.
 - CI, Desktop/Mobile Browser Regression, 220-tool audit and Lighthouse/CLS are pending on the latest Batch 6 head. Do not mark the 20 pages rendered-QA passed until those gates finish.
 - PR #80 remains Open, Draft and Unmerged. No merge or production deployment.
+
+## Batch 7 — Unit & Data Conversion + Developer & Text (IDs 126–145)
+
+- Source-backed SEO content: 20/20 records present in the existing FINANCE_SEO_CONTENT map. The current-head source integrity check confirms all required fields, 80–160 character descriptions and four unique FAQs per record.
+- Rendered route assertions: 20/20 Batch 7 cases are included in the shared 100-route browser suite. Assertions cover title, description, canonical, four visible FAQs, SoftwareApplication JSON-LD and visible-FAQ/FAQPage parity.
+- Execution status: current-head browser execution, Desktop/Mobile regression, 220-tool functional audit and Lighthouse/CLS are still pending. The previous successful CI/Lighthouse runs were on the Batch 6 head, not Batch 7.
+- Content/editorial quality remains pending; none of these 20 pages is marked globally SEO Ready.
