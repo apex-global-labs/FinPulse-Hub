@@ -531,6 +531,147 @@ faqs:[
 ["What is the GCD of 48 and 18?","It is 6, the largest positive integer that divides both 48 and 18."],
 ["What happens if both inputs are zero?","The current implementation returns 0 for gcd(0, 0), a special case that is not a positive divisor."]
 ]}
+,"lcm":{
+title:"Free LCM Calculator: Least Common Multiple of Two Integers | FinPulse Hub",
+description:"Find the least common multiple of two safe integers, including negative inputs and zero. See how the LCM relates to the greatest common divisor.",
+intro:"Find the least common multiple (LCM) of two integers: the smallest non-negative integer that is divisible by both. The calculator accepts negative safe integers and returns zero when either input is zero.",
+formula:"For non-zero integers, lcm(a, b) = |a × b| ÷ gcd(a, b). If either input is zero, lcm(a, b) = 0.",
+example:"Example: gcd(12, 18) = 6, so lcm(12, 18) = |12 × 18| ÷ 6 = 36. Both 12 and 18 divide 36 exactly.",
+assumptions:"Both inputs must be safe integers. The result is non-negative; if either input is zero, the result is zero.",
+exclusions:"Decimal inputs and results outside JavaScript's safe-integer range are rejected. This calculator does not list prime factors or calculate a schedule of repeating events.",
+faqs:[
+["What is the least common multiple?","The LCM is the smallest non-negative integer that is a multiple of each input integer."],
+["How is LCM related to GCD?","For two non-zero integers, their LCM is the absolute product of the inputs divided by their greatest common divisor."],
+["What is the LCM of 12 and 18?","It is 36: both 12 and 18 divide 36 without a remainder."],
+["What happens if one input is zero?","The calculator returns zero when either input is zero, matching the implementation's LCM convention."]
+]},
+"prime-checker":{
+title:"Free Prime Number Checker: Test Integer Primality | FinPulse Hub",
+description:"Check whether an integer is prime using trial division. Review the definition, the treatment of values below two and the supported input limit.",
+intro:"Check whether a whole number is prime. A prime integer is greater than 1 and has exactly two positive divisors: 1 and itself.",
+formula:"An integer n is prime when n > 1 and no integer divisor d from 2 through √n divides n evenly. The implementation checks 2, then odd divisors up to the square root.",
+example:"Example: 97 is prime because no integer from 2 through √97 divides it evenly. The value 1 is not prime because it has only one positive divisor.",
+assumptions:"The input must be a safe integer no greater than 1,000,000,000,000. Integers below 2 are classified as not prime.",
+exclusions:"This is a primality check, not a prime-factorization or prime-list generator. Values above the supported limit are rejected.",
+faqs:[
+["Is 1 a prime number?","No. A prime number must be greater than 1 and have exactly two positive divisors."],
+["Are negative integers prime?","No. Integers below 2, including negative values and zero, are classified as not prime."],
+["How does the checker test a number?","It handles 2 separately, rejects other even numbers, then tests odd divisors up to the square root of the input."],
+["What is the largest supported input?","The implementation supports safe integer inputs up to 1,000,000,000,000 and rejects larger values."]
+]},
+"prime-factorization":{
+title:"Free Prime Factorization Calculator: Prime Factors & Powers | FinPulse Hub",
+description:"Break an integer into prime factors and their exponents. Check the supported range and see how the factors multiply back to the input.",
+intro:"Express an integer as a product of prime numbers. The calculator groups repeated prime factors as powers, making the factorization easier to read.",
+formula:"For an integer n ≥ 2, prime factorization writes n = p₁^e₁ × p₂^e₂ × …, where each p is prime and each exponent counts how many times that prime divides n.",
+example:"Example: 360 = 2 × 2 × 2 × 3 × 3 × 5 = 2³ × 3² × 5. Multiplying the prime powers gives the original integer, 360.",
+assumptions:"The input must be a safe integer from 2 through 1,000,000,000,000. The algorithm tests candidate divisors and records each prime's exponent.",
+exclusions:"Inputs below 2 or above the supported limit are rejected. The calculator does not factor arbitrary-precision integers or provide a proof certificate for very large primes.",
+faqs:[
+["What is prime factorization?","Prime factorization expresses an integer greater than 1 as a product of prime numbers, including repeated factors."],
+["What is the prime factorization of 360?","It is 2³ × 3² × 5, which multiplies to 360."],
+["Why are some factors written with exponents?","An exponent records how many times a prime factor occurs. For example, 2³ means 2 × 2 × 2."],
+["What input range is supported?","The calculator accepts safe integers from 2 through 1,000,000,000,000. Values outside that range are rejected."]
+]},
+"modulo":{
+title:"Free Modulo Calculator: Positive Remainder for Any Sign | FinPulse Hub",
+description:"Calculate the modulo remainder for finite dividends and non-zero divisors. See how negative inputs are normalized to a non-negative remainder.",
+intro:"Calculate the modulo result after division. Unlike a signed remainder in some programming languages, this calculator normalizes the result to a non-negative value using the divisor's absolute value.",
+formula:"r = ((a mod |b|) + |b|) mod |b|, where a is the dividend and b is a non-zero divisor. The result is in the range 0 ≤ r < |b|.",
+example:"Example: 29 modulo 6 is 5. For a negative dividend, −29 modulo 6 is 1 because −29 = (−5 × 6) + 1.",
+assumptions:"The dividend and divisor must be finite numbers, and the divisor cannot be zero. The returned remainder is normalized to a non-negative value.",
+exclusions:"This calculator does not perform integer division or return a quotient. Floating-point inputs follow JavaScript number precision and are not exact decimal arithmetic.",
+faqs:[
+["What does modulo calculate?","Modulo returns the remainder associated with division, normalized here to a value from zero up to but not including the absolute divisor."],
+["Can the dividend be negative?","Yes. For example, −29 modulo 6 returns 1 under this calculator's non-negative remainder convention."],
+["Can the divisor be negative?","Yes. The implementation uses the divisor's absolute value when normalizing the remainder."],
+["What happens if the divisor is zero?","The calculation is rejected because modulo by zero is undefined."]
+]},
+"pythagorean":{
+title:"Free Pythagorean Theorem Calculator: Find the Hypotenuse | FinPulse Hub",
+description:"Find the hypotenuse of a right triangle from its two perpendicular sides. Review the Pythagorean formula and non-negative side-length limits.",
+intro:"Calculate the hypotenuse of a right triangle when the lengths of its two perpendicular sides are known. The result is the straight-line side opposite the right angle.",
+formula:"c = √(a² + b²), where a and b are the perpendicular side lengths and c is the hypotenuse.",
+example:"Example: if the perpendicular sides are 3 and 4 units, c = √(3² + 4²) = √25 = 5 units.",
+assumptions:"Both side lengths must be finite and non-negative, and at least one must be greater than zero. The inputs must describe perpendicular sides of a right triangle.",
+exclusions:"The calculator does not solve for an unknown leg, test whether three supplied lengths form a right triangle, or account for measurement uncertainty.",
+faqs:[
+["What is the Pythagorean theorem formula?","For a right triangle, the square of the hypotenuse equals the sum of the squares of the two perpendicular sides: c² = a² + b²."],
+["Which sides should I enter?","Enter the two sides that meet at the right angle. The calculator returns the hypotenuse opposite that angle."],
+["Can a side length be zero?","Inputs cannot be negative, and the two entered sides cannot both be zero. At least one side must be positive."],
+["Does this work for any triangle?","No. The formula applies to right triangles, where the two entered side lengths are perpendicular."]
+]},
+"circle":{
+title:"Free Circle Calculator: Area, Circumference & Diameter | FinPulse Hub",
+description:"Calculate a circle's area, circumference and diameter from its radius. Review the three formulas and the supported non-negative radius input.",
+intro:"Calculate three common measurements of a circle from its radius: diameter across the centre, circumference around the edge, and area enclosed by the circle.",
+formula:"Diameter = 2r; circumference = 2πr; area = πr², where r is the circle's radius and π is approximately 3.14159.",
+example:"Example: with a radius of 5 units, the diameter is 10 units, circumference is about 31.416 units, and area is about 78.540 square units.",
+assumptions:"The radius must be finite and non-negative. The circle is treated as a perfect Euclidean circle; displayed results use JavaScript floating-point arithmetic.",
+exclusions:"The calculator does not model measurement tolerance, sectors, arcs, rings, or three-dimensional spheres. Extremely large values that produce non-finite measurements are rejected.",
+faqs:[
+["How do I calculate the area of a circle?","Multiply π by the radius squared: A = πr²."],
+["How do I calculate circumference?","Multiply the radius by 2π. Circumference is the distance around the circle."],
+["What is the difference between radius and diameter?","The radius runs from the centre to the edge. The diameter crosses the circle through its centre and equals twice the radius."],
+["Can I enter a zero radius?","Yes. A zero radius produces zero diameter, circumference and area. Negative or non-finite radii are rejected."]
+]},
+"triangle-area":{
+title:"Free Triangle Area Calculator: Base & Perpendicular Height | FinPulse Hub",
+description:"Calculate triangle area from a base and its perpendicular height. Check the area formula and why the height must meet the base at a right angle.",
+intro:"Find the area of a triangle when its base and perpendicular height are known. The height is the shortest perpendicular distance from the selected base to the opposite vertex or its extension.",
+formula:"Area = (base × perpendicular height) ÷ 2.",
+example:"Example: a triangle with a base of 10 units and a perpendicular height of 6 units has area = (10 × 6) ÷ 2 = 30 square units.",
+assumptions:"The base and perpendicular height must be finite and non-negative. Both measurements must use the same linear unit; the resulting area is in that unit squared.",
+exclusions:"This version does not calculate area from three side lengths or two sides and an included angle. It does not infer a perpendicular height from a diagram.",
+faqs:[
+["What is the formula for triangle area?","Multiply the base by its perpendicular height, then divide by two."],
+["Does the height have to be perpendicular?","Yes. Use the distance at a right angle to the selected base, not the length of a sloping side."],
+["Which units should I use?","Use the same linear unit for the base and height. The area is expressed in the corresponding square unit."],
+["Can I enter a zero base or height?","Yes. The formula returns zero area if either input is zero. Negative or non-finite measurements are rejected."]
+]},
+"linear-equation":{
+title:"Free Linear Equation Solver: Solve ax + b = 0 | FinPulse Hub",
+description:"Solve a one-variable linear equation in the form ax + b = 0. Review the solution and how zero coefficients affect whether a unique answer exists.",
+intro:"Solve a linear equation in one variable when it is written as ax + b = 0. The calculator finds x when the coefficient of x is non-zero.",
+formula:"ax + b = 0, therefore x = −b ÷ a when a ≠ 0.",
+example:"Example: for 2x − 8 = 0, x = −(−8) ÷ 2 = 4. Substituting 4 gives 2 × 4 − 8 = 0.",
+assumptions:"Both coefficients must be finite numbers. A unique solution is returned only when the coefficient a is non-zero and the computed solution is finite.",
+exclusions:"This tool solves only one linear equation in one variable. It does not solve inequalities, systems of equations, or symbolic expressions.",
+faqs:[
+["How do I solve ax + b = 0?","Move b to the other side and divide by a: x = −b/a, provided a is not zero."],
+["What if the coefficient a is zero?","If a is zero and b is non-zero, there is no solution. If both are zero, every value satisfies the equation, so there is no unique solution."],
+["Can coefficients be negative or decimal values?","Yes. The engine accepts finite numeric coefficients, including negative and decimal values."],
+["How can I check the answer?","Substitute the returned value for x in the original equation. The left-hand side should evaluate to zero, subject to floating-point precision."]
+]},
+"simultaneous-equations":{
+title:"Free Simultaneous Equations Solver: Two Linear Equations | FinPulse Hub",
+description:"Solve two linear equations with two unknowns using determinants. Review the coefficient matrix, unique-solution condition and worked example.",
+intro:"Find x and y for a pair of simultaneous linear equations in two variables. The calculator uses the determinant of the coefficient matrix and returns a solution only when it is non-zero.",
+formula:"For ax + by = c and dx + ey = g, determinant Δ = ae − bd. When Δ ≠ 0: x = (ce − bg)/Δ and y = (ag − cd)/Δ.",
+example:"Example: solve 2x + y = 5 and x − y = 1. The determinant is −3, giving x = 2 and y = 1; both values satisfy the two equations.",
+assumptions:"All six coefficients and right-hand-side values must be finite. A unique finite solution exists only when the coefficient determinant is non-zero.",
+exclusions:"The calculator does not classify dependent systems as having infinitely many solutions or inconsistent systems as having no solution; both are rejected when the determinant is zero.",
+faqs:[
+["What are simultaneous equations?","They are equations that share unknown variables and must be satisfied by the same values. This tool solves two linear equations in x and y."],
+["How does the calculator solve the pair?","It uses the two-by-two determinant formulas to calculate x and y when the coefficient determinant is non-zero."],
+["What happens when the determinant is zero?","The system has no unique solution. It may be inconsistent or dependent, and this implementation rejects that case rather than classifying it further."],
+["Can I use negative coefficients?","Yes. The inputs may be any finite numbers, including negative coefficients and right-hand-side values."]
+]},
+"polynomial-calculator":{
+title:"Free Polynomial Calculator: Evaluate a Cubic & Derivative | FinPulse Hub",
+description:"Evaluate a polynomial up to degree three and calculate its first derivative at x. See the coefficient form, worked example and scope limits.",
+intro:"Evaluate a polynomial of degree three or lower at a chosen x value, and calculate its first derivative at the same point. The tool reports a value, not polynomial roots.",
+formula:"P(x) = ax³ + bx² + cx + d. Its first derivative is P′(x) = 3ax² + 2bx + c.",
+example:"Example: for P(x) = x³ − 2x² + 3x + 4 at x = 2, P(2) = 10 and P′(2) = 7.",
+assumptions:"The four coefficients and evaluation point must be finite numbers. At least one polynomial coefficient must be non-zero, and both the polynomial value and derivative must remain finite.",
+exclusions:"This calculator evaluates the polynomial and its first derivative only. It does not find roots, factor expressions, integrate, or handle symbolic variables.",
+faqs:[
+["What degree of polynomial is supported?","The calculator supports a polynomial up to degree three: ax³ + bx² + cx + d. Setting the leading coefficients to zero gives a lower-degree polynomial."],
+["Does it calculate polynomial roots?","No. It evaluates the polynomial and its first derivative at the entered x value; it does not solve for roots."],
+["How is the derivative calculated?","For ax³ + bx² + cx + d, the first derivative is 3ax² + 2bx + c."],
+["Can coefficients be negative or zero?","Yes. Individual coefficients may be negative or zero, but they cannot all be zero because the implementation requires a non-zero polynomial."]
+]}
+
 
 };
 function buildToolMetadata(d){const seo=FINANCE_SEO_CONTENT[d.id];if(seo)return{title:seo.title,description:seo.description};const title="Free "+d.n+" Online Calculator | FinPulse Hub";const raw=d.desc+" Calculate an estimate online with no sign-up; review the inputs and assumptions before using the result.";let description=raw.trim();if(description.length>160)description=description.slice(0,157).replace(/\s+\S*$/,"").trim()+"...";return{title,description}}
