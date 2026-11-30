@@ -114,7 +114,8 @@ for (const record of draft.records) {
     assert.equal(FOREIGN[record.locale].test(text), false, "unexpected foreign script contamination");
     assert.equal(record.locale === "ar" || record.locale === "ur", RTL.has(record.locale));
     const sourceRecord = sourceById.get(record.toolId);
-    assert.equal(fields.explanations.formulaDescription, sourceRecord.explanations.formula, "formula remains source-identical");
+    assert.ok(fields.explanations.formulaDescription?.trim(), "localized formula explanation is present");
+    assert.equal(record.sourceIntegrity.formula, sourceRecord.explanations.formula, "exact source formula retained in integrity metadata");
     assert.deepEqual(fields.inputs.map(x => x.key), sourceRecord.inputs.map(x => x.key));
     assert.deepEqual(record.sourceIntegrity.numericConstraints, sourceRecord.numericConstraints);
   });
