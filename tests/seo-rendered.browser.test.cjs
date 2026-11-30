@@ -224,7 +224,12 @@ const cases = [
   ["freelance-project", "Free Freelance Project Pricing Calculator | FinPulse Hub", "Build a project quote from estimated labor hours, hourly rate, expenses, contingency allowance and target gross margin.", "Freelance Project Pricing Calculator"],
   ["freelancer-net-income", "Free Freelancer Net Income After Costs Calculator | FinPulse Hub", "Estimate freelance profit and remaining income after entered business expenses and a user-selected tax reserve percentage.", "Freelancer Net Income After Costs Calculator"],
   ["markup", "Free Markup Calculator | FinPulse Hub", "Calculate a markup amount and selling price from unit cost and markup percentage, and show the equivalent gross margin.", "Markup Calculator"],
-  ["break-even", "Free Break-even Calculator | FinPulse Hub", "Estimate the unit sales and revenue required to cover fixed costs when selling price and variable cost per unit are entered.", "Break-even Calculator"]
+  ["break-even", "Free Break-even Calculator | FinPulse Hub", "Estimate the unit sales and revenue required to cover fixed costs when selling price and variable cost per unit are entered.", "Break-even Calculator"],
+  ["business-roi", "Free Business ROI Calculator: Simple Return on Investment | FinPulse Hub", "Calculate simple ROI, net gain and return multiple by comparing an entered ending value with the initial investment.", "Business ROI Calculator"],
+  ["cash-flow", "Free Cash Flow Projection Calculator: Monthly Balance | FinPulse Hub", "Project monthly cash balances from opening cash, inflows, outflows and optional monthly growth assumptions.", "Cash Flow Projection Calculator"],
+  ["rental-yield", "Free Rental Yield Calculator: Gross & Net Yield | FinPulse Hub", "Estimate gross and net rental yield from property price, monthly rent, vacancy allowance and annual operating costs.", "Rental Yield Calculator"],
+  ["emergency-fund", "Free Emergency Fund Calculator: Savings Target & Gap | FinPulse Hub", "Estimate an emergency fund target from essential monthly expenses, chosen coverage months and current savings.", "Emergency Fund Calculator"],
+  ["net-worth", "Free Net Worth Calculator: Assets Minus Liabilities | FinPulse Hub", "Estimate net worth by adding cash, investments and property, then subtracting loans and other liabilities.", "Net Worth Calculator"]
 ];
 
 test("rendered SEO metadata and FAQPage JSON-LD for 215 routes across Batches 1–13", { timeout: 180000 }, async t => {
