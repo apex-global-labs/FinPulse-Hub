@@ -1,6 +1,6 @@
 (function(root,factory){const api=factory();if(typeof module==="object"&&module.exports)module.exports=api;else root.FinPulseHolidayCalendar=api})(typeof globalThis!=="undefined"?globalThis:this,function(){"use strict";
 const KEY_PREFIX="finpulse:holiday-calendar:v1:";
-const DATE=/^\\d{4}-\\d{2}-\\d{2}$/;
+const DATE=/^\d{4}-\d{2}-\d{2}$/;
 function validDate(value){if(typeof value!=="string"||!DATE.test(value))return false;const d=new Date(value+"T00:00:00Z");return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===value}
 function normalizeCountry(value){return typeof value==="string"&&/^[A-Z]{2}$/.test(value)?value:null}
 function normalizeJurisdiction(value,country){return typeof value==="string"&&new RegExp("^"+country+"-[A-Z0-9]{1,3}$").test(value)?value:null}
