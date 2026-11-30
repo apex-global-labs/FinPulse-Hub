@@ -4,7 +4,7 @@
 **Repository:** apex-global-labs/FinPulse-Hub  
 **Current working branch:** `feat/country-data-auto-manual-fallback-phase-1`  
 **PR:** [#79](https://github.com/apex-global-labs/FinPulse-Hub/pull/79) — Draft / Open / Not merged  
-**Head:** `01d75681d817ab6c6c9f03410de28729f3949f35` (snapshot; tracker commit may advance branch head)  
+**Head:** refreshed after sales-tax integration commits; see latest PR #79 head and CI runs.  
 **Release guard:** Draft only. No merge or deployment without explicit approval.
 
 ## Completed / verified work
@@ -12,6 +12,19 @@
 - `transfer-compare`: integration reported complete in the resume notes.
 - `vat-gst`: country-context pilot integration is present on PR #79's branch. It uses the existing Global Context and SmartUI presets, including Canadian province/territory selection and manual fallback/override handling. The core VAT/GST formula was not changed.
 - VAT/GST browser coverage file is included in the branch's browser-test suite. Finance CI and Lighthouse/CLS workflow runs were previously verified successful for the recorded head.
+
+
+## Sales Tax Country Context Pilot — implementation in progress
+
+- Audit confirmed that `sales-tax` already had a generic SmartUI country-preset selector, but lacked Global Context mapping and country-scoped manual override persistence.
+- Reused the existing `FinPulseCountryData` runtime, Global Context, and `Smart.countryPresets`; no new Country Engine or preset registry was added.
+- Added country-context initialization for BD and GB existing presets, US manual-only fallback (the zero placeholder is not applied), Canada province/territory selection, and blank manual fallback for unsupported countries or Canada without a selected region.
+- Added country/jurisdiction-scoped manual override persistence, country/region switching, preset selection, and Reset-to-preset behavior.
+- `Core.salesTax` and its calculation formula were not changed.
+- Added `tests/country-sales-tax-pilot.browser.test.cjs` and included it in `npm run test:browser`. The suite covers BD/GB, US manual fallback, Canada country-only and province selection, unsupported country, manual persistence, country switching, and reset.
+- Commits in this implementation sequence: `d92e84b` (UI/context integration), `b08b6fc` (manual override/preset behavior), `560d08c` (browser tests), `652dcce` (browser suite registration), `e88cb9d` (duplicate refresh guard).
+- **Validation status:** GitHub Finance CI and Lighthouse/CLS workflows were triggered for head `652dcce978277651a09b939606320e55c9dc9a2a`; both were in progress when checked. They must be rechecked against the latest head after the final fix commit. Do not mark this pilot complete until the latest-head checks and targeted browser assertions pass.
+- Existing preset rates are treated as indicative starting points, not current legal advice; verify jurisdiction and product-specific rules before relying on them.
 
 ## PR #79 verification snapshot
 
