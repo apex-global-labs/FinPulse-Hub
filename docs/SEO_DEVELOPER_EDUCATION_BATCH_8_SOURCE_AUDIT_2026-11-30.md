@@ -44,7 +44,7 @@
 
 - Source/content integrity tests: `tests/seo-batch-8.test.cjs`, registered in `npm test`.
 - Rendered assertions: 20 Batch 8 cases added to `tests/seo-rendered.browser.test.cjs`; title, visible H2 parity, meta description, canonical, four visible FAQs, SoftwareApplication JSON-LD and exact FAQPage/visible-FAQ parity.
-- CI, full Desktop/Mobile regression, 220-tool functional audit and Candidate Lighthouse/CLS are pending on the Batch 8/9 candidate head.
+- At draft time these gates were pending; they subsequently passed on candidate head 7c15d9f566d9554f3078b8700f5d3f341ec3bb67. See the QA results section below for run IDs and artifacts.
 - Editorial content/intent review remains separate from automated technical QA.
 - No merge or production deployment.
 
