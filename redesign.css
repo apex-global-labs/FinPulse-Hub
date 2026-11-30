@@ -376,4 +376,5 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
 :root[data-theme="dark"] .home-route .tool-category-group:nth-child(9) h3{color:#78cba0}
 
 /* Keep the homepage quick-calculator disclosure clear of the mobile header controls. */
-@media(max-width:650px){.home-route #quick-calculator{margin-top:34px}}
+@media(max-width:420px){header{height:auto;min-height:58px;padding:10px 14px}}
+@media(max-width:650px){.home-route #quick-calculator{margin-top:26px}}
