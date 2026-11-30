@@ -69,7 +69,27 @@ const cases = [
   ["recurring-date","Free Recurring Date Calculator: Repeat Dates by Interval | FinPulse Hub","List dates recurring every set number of days, weeks, months or years. Review month-end clamping and the 1,000-occurrence limit."],
   ["term-duration","Free Term Duration Calculator: Inclusive or Elapsed Days | FinPulse Hub","Calculate calendar days and weeks between a term start and end date. Choose whether to count the end date as a full day."],
   ["time-duration","Free Time Duration Calculator: Elapsed Hours, Minutes & Seconds | FinPulse Hub","Calculate elapsed time between two date-time values. Review total minutes and seconds, local-time interpretation and daylight-saving validation."],
-  ["time-difference","Free Time Difference Calculator: Clock Times & Overnight Mode | FinPulse Hub","Find the difference between two clock times, including overnight intervals. Enable next-day mode when the end time is earlier."]
+  ["time-difference","Free Time Difference Calculator: Clock Times & Overnight Mode | FinPulse Hub","Find the difference between two clock times, including overnight intervals. Enable next-day mode when the end time is earlier."],
+  ["add-time","Free Add Time Calculator: Add Hours, Minutes & Seconds | FinPulse Hub","Add hours, minutes and seconds to a clock time. See the wrapped result and how many calendar days the duration crosses."],
+  ["subtract-time","Free Subtract Time Calculator: Subtract Hours, Minutes & Seconds | FinPulse Hub","Subtract a duration from a 24-hour clock time. Review the wrapped clock result and previous-day offset when subtraction crosses midnight."],
+  ["countdown-timer","Free Countdown Timer Calculator: Time Until a Date & Time | FinPulse Hub","Calculate days, hours, minutes and seconds remaining between a reference date-time and a target. Expired targets show zero remaining."],
+  ["event-countdown","Free Event Countdown Calculator: Calendar Days Until a Date | FinPulse Hub","Count calendar days from a reference date to an event. See upcoming, today or past-event status and the signed date difference."],
+  ["date-to-unix","Free Date to Unix Timestamp Converter: Seconds & Milliseconds | FinPulse Hub","Convert an ISO date-time into Unix seconds or milliseconds since 1970-01-01 UTC. Offset-free inputs use your device time zone."],
+  ["unix-to-date","Free Unix Timestamp to Date Converter: UTC & Local Time | FinPulse Hub","Convert a Unix timestamp in seconds or milliseconds into ISO UTC, UTC text and browser-local date-time formats."],
+  ["world-clock","Free World Clock: Current Time in an IANA Time Zone | FinPulse Hub","View the device's current instant in a selected IANA time zone, including its local date, clock time and current UTC offset."],
+  ["timezone-converter","Free Time Zone Converter: Convert Date & Time Between Zones | FinPulse Hub","Convert a local date-time from a selected source IANA zone to a destination zone. Apply date-specific UTC offsets and DST rules."],
+  ["utc-offset","Free UTC Offset Calculator: Time Zone Offset by Date | FinPulse Hub","Find the UTC offset for a selected IANA time zone at a specific instant. Review offset hours, minutes and local date-time."],
+  ["meeting-time-planner","Free Meeting Time Planner: Compare Three Time Zones | FinPulse Hub","Convert one meeting time across three distinct IANA time zones. Compare local dates, clock times and UTC offsets before inviting attendees."],
+  ["length-converter","Free Length Converter: Metric, Imperial & Nautical Units | FinPulse Hub","Convert millimeters, centimeters, meters, kilometers, inches, feet, yards, miles and nautical miles using standard length factors."],
+  ["mass-converter","Free Mass Converter: Kilograms, Pounds, Ounces & More | FinPulse Hub","Convert milligrams, grams, kilograms, tonnes, ounces, pounds and stone through standard kilogram reference factors."],
+  ["temperature-converter","Free Temperature Converter: Celsius, Fahrenheit & Kelvin | FinPulse Hub","Convert Celsius, Fahrenheit and Kelvin using scale offsets and multipliers. Inputs below absolute zero are rejected."],
+  ["area-converter","Free Area Converter: Square Meters, Acres, Hectares & More | FinPulse Hub","Convert square millimeters, centimeters, meters, kilometers, hectares, acres, square feet and square yards through m²."],
+  ["volume-converter","Free Volume Converter: Liters, Milliliters, US & Imperial Gallons | FinPulse Hub","Convert liters, milliliters, cubic meters, US kitchen measures, US gallons and Imperial gallons without mixing systems."],
+  ["speed-converter","Free Speed Converter: km/h, mph, m/s, ft/s & Knots | FinPulse Hub","Convert speed between kilometers per hour, miles per hour, meters per second, feet per second and knots."],
+  ["pressure-converter","Free Pressure Converter: Pa, kPa, bar, atm, psi & mmHg | FinPulse Hub","Convert pascals, kilopascals, megapascals, bar, atmospheres, psi and millimeters of mercury using pascals as the base unit."],
+  ["energy-converter","Free Energy Converter: Joules, Calories, kWh, BTU & More | FinPulse Hub","Convert joules, kilojoules, megajoules, calories, kilocalories, watt-hours, kilowatt-hours, BTU and electronvolts."],
+  ["power-converter","Free Power Converter: Watts, Kilowatts, Horsepower & BTU/h | FinPulse Hub","Convert watts, kilowatts, megawatts, mechanical horsepower, metric horsepower and BTU per hour through watts."],
+  ["frequency-converter","Free Frequency Converter: Hz, kHz, MHz, GHz & RPM | FinPulse Hub","Convert hertz, kilohertz, megahertz, gigahertz and revolutions per minute using cycles per second as the reference."]
 ];
 
 test("rendered SEO metadata and FAQPage JSON-LD for 60 Math and Date & Time routes (Batches 1–5)", { timeout: 180000 }, async t => {
