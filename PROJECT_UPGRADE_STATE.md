@@ -37,16 +37,16 @@
 
 ## Holiday Calendar — implementation in PR #79; QA pending
 
-**Implementation commit chain on PR #79 branch `feat/country-data-auto-manual-fallback-phase-1`; latest head `0f61d6780dafe05a2ec00a0c86db8f7a789a8ed0`.**
+**Implementation commit chain on PR #79 branch `feat/country-data-auto-manual-fallback-phase-1`; latest head `8ba312ca463f24256ae58d0fb5dfd811ee953ce5`.**
 
 - Added `holiday-calendar-runtime.js`: strict Gregorian date validation; country + first-level jurisdiction-scoped state; provider dates separated from manual additions/removals; request identity checks; reset-to-auto; country-scoped localStorage restore/persistence including provider dates and years.
 - Integrated Business Days and Working Days in existing `app.js`: Nager.Date v4 lookup for the one/two calendar years in the selected range; explicit first-level subdivision selector; country and jurisdiction changes; stale request abort/identity protection; public/national holiday filtering; no-country manual-only mode; provider failure fallback; explicit manual date editing and reset button; in-memory country/year response cache (24 hours).
 - Added `https://nagerholidays.com` to `connect-src` in `index.html`; loaded the shared runtime before `app.js`.
-- Added 8 unit tests in `tests/holiday-calendar-runtime.test.cjs` and 8 desktop/mobile browser scenarios in `tests/holiday-calendar-pilot.browser.test.cjs`; included both suites in npm scripts.
+- Added 8 unit tests in `tests/holiday-calendar-runtime.test.cjs` and 9 desktop/mobile browser scenarios in `tests/holiday-calendar-pilot.browser.test.cjs`; included both suites in npm scripts.
 - `date-time-core.js` and `date-time-tools.js` calculation logic were not changed. No new country registry or separate calculator engine was created.
 - Holiday suggestions are reference data only; not a guarantee of all local, employer, religious, school, or organization closures. Subdivision-only dates are excluded unless matching first-level jurisdiction is selected.
 
-**QA status:** not yet passed. An early Finance CI attempt failed because the initial runtime date regex was over-escaped; this was corrected at commit `97d80db`. The subsequent run at head `5c3dafb` reported `npm run check` and `npm test` successful; its browser step was still running at last inspection. The subdivision selector and 24-hour country/year cache were added after that candidate, so latest head `0f61d67` needs its own fresh Finance CI and Lighthouse/CLS verification. Do not call the Holiday Calendar pilot complete until exact-head CI and browser scenarios pass.
+**QA status:** not yet passed. An early Finance CI attempt failed because the initial runtime date regex was over-escaped; this was corrected at commit `97d80db`. The subsequent run at head `5c3dafb` reported `npm run check` and `npm test` successful; its browser step was still running at last inspection. The subdivision selector and 24-hour country/year cache were added after that candidate, so latest head `8ba312c` has its own Finance CI [46358176664](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46358176664) and Lighthouse/CLS [46358176617](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46358176617) currently running. Do not call the Holiday Calendar pilot complete until exact-head CI and browser scenarios pass.
 
 **Still required after CI:** inspect all eight browser scenarios, verify provider response compatibility against live API samples, test selected subdivision behavior against a real supported subdivision, check two-year boundary/empty response, and fix any failures before marking QA passed.
 ## Active Pull Requests — সর্বশেষ যাচাই
@@ -55,8 +55,8 @@
 |---|---|---|---|---|
 | [#73](https://github.com/apex-global-labs/FinPulse-Hub/pull/73) | 7-language localization | Open · Draft · Unmerged | `9ee224531ea17b658d1fc387c1dbac51d04ee437` | Finance CI [46348707071](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707071) success; Lighthouse [46348707244](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707244) success |
 | [#77](https://github.com/apex-global-labs/FinPulse-Hub/pull/77) | Country/currency/tax/holiday linkage candidate | Open · Draft · Unmerged | `feffe7654ba9020960d6c739cbbdad999d693062` | Finance CI [46110910866](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46110910866) success; Lighthouse [46110910908](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46110910908) success |
-| [#78](https://github.com/apex-global-labs/FinPulse-Hub/pull/78) | This tracker/dashboard | Open · Draft · Unmerged | `2bcf119c889aeef6d28f87c53a3d642dfbca71a1` | New commit; exact-head workflow runs not yet returned/verified |
-| [#79](https://github.com/apex-global-labs/FinPulse-Hub/pull/79) | Country pilots + Holiday Calendar implementation | Open · Draft · Unmerged | `0f61d6780dafe05a2ec00a0c86db8f7a789a8ed0` | Latest code needs exact-head Finance CI + Lighthouse/CLS; prior candidate checks are not final evidence |
+| [#78](https://github.com/apex-global-labs/FinPulse-Hub/pull/78) | This tracker/dashboard | Open · Draft · Unmerged | `4d9aae71b4d6e4e2ba1b5e9669e3e4239aad7eb1` (pre-this-edit) | Tracker update commit; exact-head workflow runs not yet verified |
+| [#79](https://github.com/apex-global-labs/FinPulse-Hub/pull/79) | Country pilots + Holiday Calendar implementation | Open · Draft · Unmerged | `8ba312ca463f24256ae58d0fb5dfd811ee953ce5` | Finance CI [46358176664](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46358176664) running; Lighthouse [46358176617](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46358176617) running |
 
 **PR audit result:** চারটি PR-ই Open/Draft/Unmerged। এই update-এ কোনো PR merge/close বা deployment করা হয়নি।
 
@@ -70,7 +70,7 @@
 
 ## পরবর্তী Resume Point
 
-**PR #79 Holiday Calendar QA gate** — latest head `0f61d67`-এর exact-head Finance CI + Lighthouse ফল যাচাই; 8টি dedicated browser scenario-র ফল inspect; failure হলে fix করে পুনরায় CI। এরপর live provider response/subdivision behavior যাচাই এবং Dashboard আপডেট।
+**PR #79 Holiday Calendar QA gate** — latest head `8ba312c`-এর exact-head Finance CI + Lighthouse ফল যাচাই; 9টি dedicated browser scenario-র ফল inspect; failure হলে fix করে পুনরায় CI। এরপর live provider response/subdivision behavior যাচাই এবং Dashboard আপডেট।
 
 ## স্থায়ী কাজের নিয়ম
 
