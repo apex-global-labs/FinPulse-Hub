@@ -491,7 +491,7 @@ faqs:[
 ]},
 "cube-root":{
 title:"Free Cube Root Calculator: Positive and Negative Values | FinPulse Hub",
-description:"Find the real cube root of a positive, zero or negative number.",
+description:"Find the real cube root of a positive, zero or negative number and review the result for real-number calculations.",
 intro:"Calculate the real cube root of a finite number. Unlike an even root, a cube root is defined for negative real inputs as well as zero and positive values.",
 formula:"y = ∛x. For negative x, y = −(|x|)^(1/3); for non-negative x, y = x^(1/3).",
 example:"Example: ∛(−125) = −5 because (−5) × (−5) × (−5) = −125.",
