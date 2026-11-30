@@ -574,7 +574,7 @@ faqs:[
 ["What input range is supported?","The calculator accepts safe integers from 2 through 1,000,000,000,000. Values outside that range are rejected."]
 ]},
 "modulo":{
-title:"Free Modulo Calculator: Positive Remainder for Any Sign | FinPulse Hub",
+title:"Free Modulo / Remainder Calculator: Positive Remainder for Any Sign | FinPulse Hub",
 description:"Calculate the modulo remainder for finite dividends and non-zero divisors. See how negative inputs are normalized to a non-negative remainder.",
 intro:"Calculate the modulo result after division. Unlike a signed remainder in some programming languages, this calculator normalizes the result to a non-negative value using the divisor's absolute value.",
 formula:"r = ((a mod |b|) + |b|) mod |b|, where a is the dividend and b is a non-zero divisor. The result is in the range 0 ≤ r < |b|.",
