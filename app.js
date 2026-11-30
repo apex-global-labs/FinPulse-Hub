@@ -2441,7 +2441,7 @@ faqs:[
   }
 ,
   "line-sorter": {
-    "title": "Free Line Sorter: Alphabetical, Numeric & Unique Lines | FinPulse Hub",
+    "title": "Free Line Sorter | FinPulse Hub",
     "description": "Sort pasted lines alphabetically or numerically with locale-aware ordering, optional de-duplication and preserved line content.",
     "intro": "Arrange one item per line for alphabetic or numeric review. Choose the sorting mode and whether exact duplicate lines should be removed; the first matching line is retained when de-duplication is enabled.",
     "formula": "Output = sort(input lines, selected locale-aware or numeric comparator); optional exact de-duplication keeps the first occurrence.",
@@ -2468,7 +2468,7 @@ faqs:[
     ]
   },
   "text-to-slug-generator": {
-    "title": "Free Text-to-Slug Generator: Create URL-Friendly Slugs | FinPulse Hub",
+    "title": "Free Text-to-Slug Generator | FinPulse Hub",
     "description": "Turn titles into lowercase URL-friendly slugs using Unicode normalization, punctuation cleanup and hyphen-separated words.",
     "intro": "Create a compact slug from a heading or phrase for use in a URL path. The local transformation normalizes Unicode, lowercases text, removes combining marks and joins letter or number groups with hyphens.",
     "formula": "Slug = lowercase(NFKD(input)); remove combining marks and apostrophes; replace non-letter/number runs with hyphens; trim edge hyphens.",
@@ -2495,7 +2495,7 @@ faqs:[
     ]
   },
   "html-entity-encoder-decoder": {
-    "title": "Free HTML Entity Encoder / Decoder: Convert HTML Characters | FinPulse Hub",
+    "title": "Free HTML Entity Encoder / Decoder | FinPulse Hub",
     "description": "Encode reserved HTML characters or decode supported HTML entities in text, with local processing and no server upload.",
     "intro": "Convert text between literal characters and supported HTML entity references. Encoding is useful when displaying reserved characters as text; decoding converts recognized references back into characters.",
     "formula": "Encode maps reserved characters such as &, <, >, quotes and apostrophes to supported entity forms; decode reverses supported entity references.",
@@ -2522,7 +2522,7 @@ faqs:[
     ]
   },
   "url-encoder-decoder": {
-    "title": "Free URL Encoder / Decoder: Encode URL Components | FinPulse Hub",
+    "title": "Free URL Encoder / Decoder | FinPulse Hub",
     "description": "Encode or decode URL components with percent-encoding validation, including Unicode text, without changing a full URL structure.",
     "intro": "Encode a value for use as a URL component or decode a percent-encoded component back into text. The tool uses the browser's component-level URI functions and reports malformed encoding rather than guessing.",
     "formula": "Encode = encodeURIComponent(input); Decode = decodeURIComponent(input).",
@@ -2549,7 +2549,7 @@ faqs:[
     ]
   },
   "base64-encoder-decoder": {
-    "title": "Free Base64 Encoder / Decoder: Convert UTF-8 Text | FinPulse Hub",
+    "title": "Free Base64 Encoder / Decoder | FinPulse Hub",
     "description": "Encode UTF-8 text to Base64 or decode valid padded Base64 back to UTF-8, with strict validation and local processing.",
     "intro": "Convert text to a Base64 representation or decode Base64 data into UTF-8 text. The encoder first converts text to UTF-8 bytes; the decoder checks Base64 structure and rejects invalid UTF-8 output.",
     "formula": "Encode: UTF-8 bytes are grouped into 6-bit values and mapped to the Base64 alphabet. Decode reverses the mapping and validates UTF-8.",
@@ -2576,7 +2576,7 @@ faqs:[
     ]
   },
   "json-formatter-validator": {
-    "title": "Free JSON Formatter & Validator: Pretty Print or Compact JSON | FinPulse Hub",
+    "title": "Free JSON Formatter & Validator | FinPulse Hub",
     "description": "Validate JSON syntax, format it with indentation or compact it into one line, with clear errors for malformed input.",
     "intro": "Paste a JSON value to check whether it follows JSON syntax, then choose readable pretty output or compact output. The formatter parses the input before serializing it again.",
     "formula": "Parsed value = JSON.parse(input); output = JSON.stringify(parsed value, null, indentation) for pretty mode or compact JSON for compact mode.",
@@ -2603,7 +2603,7 @@ faqs:[
     ]
   },
   "html-formatter": {
-    "title": "Free HTML Formatter: Format Markup with Readable Line Breaks | FinPulse Hub",
+    "title": "Free HTML Formatter | FinPulse Hub",
     "description": "Reformat HTML-like markup by separating adjacent tags onto readable lines, without running or rendering the supplied source.",
     "intro": "Make compact markup easier to scan by inserting line breaks between adjacent tags. This lightweight formatter changes layout whitespace; it is not a full HTML parser or standards validator.",
     "formula": "Formatted output = source markup with adjacent tag boundaries separated by line breaks according to the formatter's simple transformation.",
@@ -2630,7 +2630,7 @@ faqs:[
     ]
   },
   "css-formatter": {
-    "title": "Free CSS Formatter: Beautify CSS Rules and Declarations | FinPulse Hub",
+    "title": "Free CSS Formatter | FinPulse Hub",
     "description": "Format compact CSS with readable rule and declaration spacing after basic delimiter checks, without changing styles intentionally.",
     "intro": "Improve the readability of compact CSS by placing selectors, braces and declarations on separate lines. The utility performs lightweight formatting and checks balanced delimiters before returning output.",
     "formula": "Formatted CSS = source text transformed with rule and declaration line breaks after a basic balanced-delimiter check.",
@@ -2657,7 +2657,7 @@ faqs:[
     ]
   },
   "javascript-formatter": {
-    "title": "Free JavaScript Formatter: Beautify Source Without Execution | FinPulse Hub",
+    "title": "Free JavaScript Formatter | FinPulse Hub",
     "description": "Add readable line breaks to JavaScript source using conservative formatting and delimiter checks; the supplied code is never executed.",
     "intro": "Make compact JavaScript easier to inspect with conservative line breaks around common syntax boundaries. The tool checks strings, comments and delimiters at a basic lexical level and never evaluates the supplied code.",
     "formula": "Formatted output = source text with conservative line breaks after lexical checks for balanced delimiters, strings and block comments.",
@@ -2684,7 +2684,7 @@ faqs:[
     ]
   },
   "html-css-js-minifier": {
-    "title": "Free HTML/CSS/JS Minifier: Reduce Source Whitespace | FinPulse Hub",
+    "title": "Free HTML/CSS/JS Minifier | FinPulse Hub",
     "description": "Apply conservative whitespace and comment reduction to HTML, CSS or JavaScript source without compiler-level optimization.",
     "intro": "Create a more compact text version of selected HTML, CSS or JavaScript source. The tool applies conservative comment and whitespace reduction, with language-specific handling and basic delimiter checks where supported.",
     "formula": "Minified output = source after the selected language's conservative comment and whitespace reduction rules; no AST or compiler optimization is performed.",
@@ -2711,7 +2711,7 @@ faqs:[
     ]
   },
   "uuid-generator": {
-    "title": "Free UUID Generator: Create Random Version 4 Identifiers | FinPulse Hub",
+    "title": "Free UUID Generator | FinPulse Hub",
     "description": "Generate one, five or ten UUID version 4 identifiers locally with the Web Crypto API and selectable lowercase or uppercase output.",
     "intro": "Generate random UUID version 4 identifiers for test data, local development and non-secret record IDs. The tool uses the browser Web Crypto API to create random bytes and sets the version and variant bits required by UUID v4.",
     "formula": "UUID v4 uses 128 random bits with the version and variant bit fields set according to the UUID format.",
@@ -2738,7 +2738,7 @@ faqs:[
     ]
   },
   "regex-tester": {
-    "title": "Free Regex Tester (safe local matching): Test Patterns and Flags | FinPulse Hub",
+    "title": "Free Regex Tester (safe local matching) | FinPulse Hub",
     "description": "Test a bounded regular-expression pattern against short local text, with supported flags and conservative rejection of risky constructs.",
     "intro": "Check how a regular expression matches a short sample of text. Matching runs locally in the browser, with limits on pattern and sample size plus conservative checks that reject several commonly risky constructs.",
     "formula": "Matches = ECMAScript regular-expression results for the selected flags, subject to input limits and pre-checks.",
@@ -2765,7 +2765,7 @@ faqs:[
     ]
   },
   "color-code-converter": {
-    "title": "Free Color Code Converter (HEX/RGB/HSL): Convert Color Values | FinPulse Hub",
+    "title": "Free Color Code Converter (HEX/RGB/HSL) | FinPulse Hub",
     "description": "Convert opaque color values between HEX, RGB and HSL notation, with channel and percentage range validation.",
     "intro": "Convert an opaque color from HEX, RGB or HSL notation and review its equivalent values in the other formats. The converter validates channel ranges and rounds the displayed HSL values.",
     "formula": "HEX channels map to RGB values from 0–255; RGB is normalized to 0–1 and converted to HSL using hue, saturation and lightness relationships.",
@@ -2792,7 +2792,7 @@ faqs:[
     ]
   },
   "unix-timestamp-unit-helper": {
-    "title": "Free Unix Timestamp Unit Helper: Seconds to Milliseconds | FinPulse Hub",
+    "title": "Free Unix Timestamp Unit Helper | FinPulse Hub",
     "description": "Scale safe-integer Unix timestamp quantities between seconds and milliseconds without converting dates or time zones.",
     "intro": "Convert a numeric timestamp quantity between seconds and milliseconds when an API or data field uses a different unit. This helper performs unit scaling only; it does not interpret the value as a calendar date.",
     "formula": "Milliseconds = seconds × 1,000; seconds = milliseconds ÷ 1,000.",
@@ -2819,7 +2819,7 @@ faqs:[
     ]
   },
   "markdown-previewer": {
-    "title": "Free Markdown Previewer: Preview Safe Markdown Locally | FinPulse Hub",
+    "title": "Free Markdown Previewer | FinPulse Hub",
     "description": "Preview a supported Markdown subset with headings, paragraphs, lists and horizontal rules; raw HTML is escaped, not executed.",
     "intro": "Preview simple Markdown content in the browser or switch to plain-text mode. The renderer supports headings, paragraphs, unordered lists and horizontal rules, while escaping raw HTML rather than executing it.",
     "formula": "Preview HTML = safe local rendering of supported Markdown blocks; raw HTML characters are escaped before display.",
@@ -2846,7 +2846,7 @@ faqs:[
     ]
   },
   "gpa-calculator": {
-    "title": "Free GPA Calculator: Calculate Term GPA on 4.0 or 5.0 Scales | FinPulse Hub",
+    "title": "Free GPA Calculator | FinPulse Hub",
     "description": "Calculate credit-weighted term GPA from grade rows using illustrative US 4.0 or Bangladesh 5.0 grade-point mappings.",
     "intro": "Estimate a term GPA by entering one grade and credit value per course. Select the illustrative US 4.0 or Bangladesh 5.0 mapping, then review the weighted grade-point total and credit sum.",
     "formula": "GPA = Σ(grade points × course credits) ÷ Σ(course credits).",
@@ -2873,7 +2873,7 @@ faqs:[
     ]
   },
   "cgpa-calculator": {
-    "title": "Free CGPA Calculator: Combine Previous and Semester GPA by Credits | FinPulse Hub",
+    "title": "Free CGPA Calculator | FinPulse Hub",
     "description": "Update cumulative GPA using previous CGPA, completed credits, semester GPA and new credits on the same 4.0 or 5.0 scale.",
     "intro": "Combine an existing cumulative GPA with a new semester GPA using credit-weighted averaging. Both GPA values must use the same selected maximum scale, and the calculation assumes all credits count equally.",
     "formula": "New CGPA = (previous CGPA × completed credits + semester GPA × semester credits) ÷ (completed credits + semester credits).",
@@ -2900,7 +2900,7 @@ faqs:[
     ]
   },
   "grade-calculator": {
-    "title": "Free Grade Calculator: Convert Marks to a Letter Grade | FinPulse Hub",
+    "title": "Free Grade Calculator | FinPulse Hub",
     "description": "Convert earned marks into a percentage and an illustrative US A–F or Bangladesh letter grade profile.",
     "intro": "Enter marks earned and maximum marks to calculate a percentage, then select an illustrative US or Bangladesh letter-grade profile. The result shows the numeric percentage and the profile's mapped grade.",
     "formula": "Percentage = earned marks ÷ maximum marks × 100; the selected example profile maps that percentage to a letter grade.",
@@ -2927,7 +2927,7 @@ faqs:[
     ]
   },
   "exam-percentage-calculator": {
-    "title": "Free Exam Percentage Calculator: Marks Obtained as a Percentage | FinPulse Hub",
+    "title": "Free Exam Percentage Calculator | FinPulse Hub",
     "description": "Calculate exam percentage from marks obtained and total marks, with selectable zero, one or two decimal places.",
     "intro": "Find the percentage represented by marks obtained in an exam or assessment. Choose the number of decimal places for display; the tool reports a numeric percentage and does not assign a letter grade.",
     "formula": "Exam percentage = marks obtained ÷ total marks × 100.",
@@ -2954,7 +2954,7 @@ faqs:[
     ]
   },
   "marks-required-calculator": {
-    "title": "Free Marks Required Calculator: Find Marks Needed for a Target | FinPulse Hub",
+    "title": "Free Marks Required Calculator | FinPulse Hub",
     "description": "Calculate additional marks needed on remaining assessments to reach a target overall percentage and check whether it is attainable.",
     "intro": "Estimate how many marks are needed from the remaining available points to reach a target overall percentage. The tool compares the required points with the remaining maximum and identifies when the target cannot be reached.",
     "formula": "Required additional marks = target percentage × (earned marks + remaining maximum) − earned marks.",
@@ -2981,7 +2981,7 @@ faqs:[
     ]
   },
   "weighted-grade-calculator": {
-    "title": "Free Weighted Grade Calculator: Combine Scores and Course Weights | FinPulse Hub",
+    "title": "Free Weighted Grade Calculator | FinPulse Hub",
     "description": "Calculate a course percentage from four component scores and weights, validating that all component weights total 100%.",
     "intro": "Combine up to four assessment component percentages using their course weights. Enter each component score and weight, then review the weighted contribution and overall grade; the weights must total 100%.",
     "formula": "Weighted grade = Σ(component score × component weight) ÷ 100, with total component weight = 100%.",
@@ -3008,7 +3008,7 @@ faqs:[
     ]
   },
   "final-exam-grade-calculator": {
-    "title": "Free Final Exam Grade Calculator: Score Needed to Reach a Target | FinPulse Hub",
+    "title": "Free Final Exam Grade Calculator | FinPulse Hub",
     "description": "Estimate the final-exam percentage needed to reach a target overall grade from the current grade and final exam weight.",
     "intro": "Calculate the score required on a final exam to reach a desired overall percentage. The calculation treats the current grade as the weighted result for completed work and uses the entered final-exam share.",
     "formula": "Required final score = [target overall grade − current grade × (1 − final exam weight)] ÷ final exam weight.",
@@ -3035,7 +3035,7 @@ faqs:[
     ]
   },
   "semester-gpa-planner": {
-    "title": "Free Semester GPA Planner: GPA Needed for a Target CGPA | FinPulse Hub",
+    "title": "Free Semester GPA Planner | FinPulse Hub",
     "description": "Estimate the GPA required across upcoming credits to reach a target cumulative GPA on a selected 4.0 or 5.0 scale.",
     "intro": "Plan a future semester or group of credits by solving for the average GPA needed to reach a target cumulative GPA. The calculation uses the current CGPA, completed credits and upcoming credits on one selected scale.",
     "formula": "Required upcoming GPA = [target CGPA × (completed credits + upcoming credits) − current CGPA × completed credits] ÷ upcoming credits.",
@@ -3062,7 +3062,7 @@ faqs:[
     ]
   },
   "attendance-percentage-calculator": {
-    "title": "Free Attendance Percentage Calculator: Current Rate and Classes Needed | FinPulse Hub",
+    "title": "Free Attendance Percentage Calculator | FinPulse Hub",
     "description": "Calculate current class attendance and estimate how many remaining classes must be attended to reach a target percentage.",
     "intro": "Calculate attendance from classes attended and held, then estimate the number of remaining classes that must be attended to reach a target rate. The model assumes each class has equal weight.",
     "formula": "Current attendance = attended ÷ held × 100. Future classes needed = ceil(target% × (held + remaining) − attended).",
@@ -3089,7 +3089,7 @@ faqs:[
     ]
   },
   "study-time-planner": {
-    "title": "Free Study Time Planner: Divide Study Hours into Daily Sessions | FinPulse Hub",
+    "title": "Free Study Time Planner | FinPulse Hub",
     "description": "Divide a total study-time goal across available days and sessions, with break time reported separately from focused study.",
     "intro": "Turn a total study-hours target into a daily and per-session time allocation. Set the number of available days, sessions per day and optional break minutes to review the planned schedule.",
     "formula": "Minutes per session = total study hours × 60 ÷ (days × sessions per day). Total break minutes = days × (sessions per day − 1) × break minutes.",
@@ -3116,7 +3116,7 @@ faqs:[
     ]
   },
   "reading-schedule-planner": {
-    "title": "Free Reading Schedule Planner: Daily Pages and Reading Time | FinPulse Hub",
+    "title": "Free Reading Schedule Planner | FinPulse Hub",
     "description": "Plan pages per day and estimated reading time from a total page count, available days, reading pace and daily sessions.",
     "intro": "Create a simple reading plan from a book or document's page count. Enter the days available, estimated pages per hour and sessions per day to calculate daily and per-session page targets and time.",
     "formula": "Pages per day = total pages ÷ days. Minutes per day = (pages per day ÷ pages per hour) × 60. Pages per session = pages per day ÷ sessions.",
@@ -3143,7 +3143,7 @@ faqs:[
     ]
   },
   "assignment-grade-tracker": {
-    "title": "Free Assignment Grade Tracker: Combine Earned and Possible Marks | FinPulse Hub",
+    "title": "Free Assignment Grade Tracker | FinPulse Hub",
     "description": "Track assignment marks from named rows and calculate the pooled percentage from total earned and maximum points.",
     "intro": "Summarize assignment results by entering one row per task in NAME,EARNED,MAXIMUM format. The tracker checks row values and duplicate names, then pools all earned points against all possible points.",
     "formula": "Combined percentage = Σ(earned marks) ÷ Σ(maximum marks) × 100.",
@@ -3170,7 +3170,7 @@ faqs:[
     ]
   },
   "concrete-volume-calculator": {
-    "title": "Free Concrete Volume Calculator: Slab, Footing and Beam Volume | FinPulse Hub",
+    "title": "Free Concrete Volume Calculator | FinPulse Hub",
     "description": "Estimate rectangular concrete volume for a slab, footing or beam, with a user-entered waste allowance and metric or imperial dimensions.",
     "intro": "Estimate the geometric concrete volume for a rectangular slab, footing or beam. Select the dimension unit, enter length, width and thickness or depth, then add an optional waste allowance to the order estimate.",
     "formula": "Base volume = length × width × thickness. Order estimate = base volume × (1 + waste allowance ÷ 100), converted to cubic metres when dimensions are in feet.",
@@ -3197,7 +3197,7 @@ faqs:[
     ]
   },
   "brick-quantity-estimator": {
-    "title": "Free Brick Quantity Estimator: Wall Area, Openings and Mortar Joints | FinPulse Hub",
+    "title": "Free Brick Quantity Estimator | FinPulse Hub",
     "description": "Estimate brick count from net wall area, brick dimensions, mortar joint thickness and a user-entered waste allowance.",
     "intro": "Estimate the number of bricks for a uniform rectangular wall. The calculator subtracts openings, includes the entered mortar-joint dimensions in the brick module area and rounds the quantity up after waste.",
     "formula": "Net wall area = wall length × wall height − openings. Module area = (brick length + joint) × (brick height + joint). Quantity = ceil(net area ÷ module area × (1 + waste%)).",
@@ -3224,7 +3224,7 @@ faqs:[
     ]
   },
   "cement-sand-aggregate-estimator": {
-    "title": "Free Cement / Sand / Aggregate Estimator: Mix Material Quantities | FinPulse Hub",
+    "title": "Free Cement / Sand / Aggregate Estimator | FinPulse Hub",
     "description": "Estimate cement, sand and coarse aggregate quantities from wet volume, a user-entered mix ratio, dry-volume factor and bag mass.",
     "intro": "Estimate ingredient quantities for a nominal concrete mix by entering wet volume, cement:sand:aggregate parts, dry-volume factor and cement bag mass. The tool allocates dry volume by the selected parts and estimates cement bags.",
     "formula": "Dry volume = wet volume × dry-volume factor. Each material volume = dry volume × its ratio parts ÷ total parts. Cement mass uses the configured density before rounding bags up.",
@@ -3251,7 +3251,7 @@ faqs:[
     ]
   },
   "paint-quantity-calculator": {
-    "title": "Free Paint Quantity Calculator: Litres, Coats and Coverage | FinPulse Hub",
+    "title": "Free Paint Quantity Calculator | FinPulse Hub",
     "description": "Estimate paint litres from net surface area, manufacturer coverage, number of coats and a user-entered waste allowance.",
     "intro": "Estimate the paint volume for a surface by combining its net paintable area, coverage per litre and number of coats. Add a waste allowance to account for the chosen purchasing margin.",
     "formula": "Paint litres = net area × number of coats ÷ coverage per litre × (1 + waste percentage ÷ 100).",
@@ -3278,7 +3278,7 @@ faqs:[
     ]
   },
   "tile-quantity-calculator": {
-    "title": "Free Tile Quantity Calculator: Estimate Tiles from Area and Size | FinPulse Hub",
+    "title": "Free Tile Quantity Calculator | FinPulse Hub",
     "description": "Estimate tile count from the area to cover, tile length and width, plus a cutting and breakage allowance.",
     "intro": "Estimate the number of tiles needed for a measured floor or wall area. The tool converts tile dimensions from centimetres to square metres, calculates the base count and rounds up after the selected waste allowance.",
     "formula": "Tile area (m²) = length (cm) ÷ 100 × width (cm) ÷ 100. Tile count = ceil(net area ÷ tile area × (1 + waste% ÷ 100)).",
@@ -3305,7 +3305,7 @@ faqs:[
     ]
   },
   "flooring-material-estimator": {
-    "title": "Free Flooring Material Estimator: Packs from Floor Area and Coverage | FinPulse Hub",
+    "title": "Free Flooring Material Estimator | FinPulse Hub",
     "description": "Estimate flooring packs from net floor area, pack coverage and a waste allowance, with selectable flooring material type.",
     "intro": "Estimate how many flooring packs are needed for a measured area. Enter the coverage stated on the pack and a waste allowance; the tool rounds up to whole packs and labels the selected material type.",
     "formula": "Required packs = ceil(net floor area × (1 + waste allowance ÷ 100) ÷ coverage per pack).",
@@ -3332,7 +3332,7 @@ faqs:[
     ]
   },
   "roofing-area-calculator": {
-    "title": "Free Roofing Area Calculator: Roof Pitch, Overhang and Surface Area | FinPulse Hub",
+    "title": "Free Roofing Area Calculator | FinPulse Hub",
     "description": "Estimate sloped rectangular roof area from building dimensions, rise and run, overhang and a material allowance.",
     "intro": "Estimate a simple sloped roof surface from a rectangular building footprint. The tool applies a pitch slope factor to the footprint including overhang, then adds the entered material allowance.",
     "formula": "Slope factor = √(1 + (rise ÷ run)²). Adjusted roof area = (length + 2 × overhang) × (width + 2 × overhang) × slope factor × (1 + waste% ÷ 100).",
@@ -3359,7 +3359,7 @@ faqs:[
     ]
   },
   "room-area-calculator": {
-    "title": "Free Room Area Calculator: Floor Area and Perimeter | FinPulse Hub",
+    "title": "Free Room Area Calculator | FinPulse Hub",
     "description": "Calculate rectangular room floor area and perimeter using consistent metre or foot dimensions.",
     "intro": "Calculate the floor area and perimeter of a rectangular room from its length and width. Select metres or feet and keep both dimensions in the same unit.",
     "formula": "Area = length × width. Perimeter = 2 × (length + width).",
@@ -3386,7 +3386,7 @@ faqs:[
     ]
   },
   "wall-area-calculator": {
-    "title": "Free Wall Area Calculator: Gross and Net Wall Surface | FinPulse Hub",
+    "title": "Free Wall Area Calculator | FinPulse Hub",
     "description": "Estimate gross wall area and net paintable or finish area after subtracting measured door and window openings.",
     "intro": "Estimate the surface area of one or more equivalent wall runs and subtract the combined area of doors and windows. Enter total wall length, height, number of runs and opening area.",
     "formula": "Gross wall area = combined wall length × wall height × wall runs. Net wall area = gross wall area − total openings.",
@@ -3413,7 +3413,7 @@ faqs:[
     ]
   },
   "gravel-volume-calculator": {
-    "title": "Free Gravel Volume Calculator: Estimate Layer Volume and Mass | FinPulse Hub",
+    "title": "Free Gravel Volume Calculator | FinPulse Hub",
     "description": "Estimate gravel volume and approximate mass from length, width, depth, waste allowance and editable bulk density.",
     "intro": "Estimate the quantity of gravel for a rectangular layer such as a path or base. Convert the entered depth from centimetres to metres, add the selected allowance and estimate mass using the entered bulk density.",
     "formula": "Volume = length × width × (depth in cm ÷ 100) × (1 + allowance ÷ 100). Mass (tonnes) = volume × bulk density ÷ 1,000.",
@@ -3440,7 +3440,7 @@ faqs:[
     ]
   },
   "fence-material-estimator": {
-    "title": "Free Fence Material Estimator: Posts, Rails and Pickets | FinPulse Hub",
+    "title": "Free Fence Material Estimator | FinPulse Hub",
     "description": "Estimate fence posts, rail length and picket count from total run, gate openings, post spacing and picket dimensions.",
     "intro": "Estimate basic material quantities for one straight fence run. Subtract gate openings, calculate sections from the maximum post spacing, then estimate posts, horizontal rails and pickets from the entered dimensions.",
     "formula": "Fence length = total run − gate openings. Sections = ceil(fence length ÷ post spacing). Posts = sections + 1. Rail length = fence length × rail rows. Pickets = ceil(fence length ÷ (picket width + gap)).",
@@ -3467,7 +3467,7 @@ faqs:[
     ]
   },
   "fuel-cost-calculator": {
-    "title": "Free Fuel Cost Calculator: Trip Fuel Use and Cost Estimate | FinPulse Hub",
+    "title": "Free Fuel Cost Calculator | FinPulse Hub",
     "description": "Estimate trip fuel quantity and cost from distance, fuel economy and a manually entered price using metric or US mpg units.",
     "intro": "Estimate the fuel needed and its cost for a trip using a distance, vehicle fuel-economy figure and a price you enter. Select compatible distance and economy units; no current fuel price is fetched automatically.",
     "formula": "L/100 km: litres = distance in km × economy ÷ 100. km/L: litres = distance in km ÷ economy. US mpg: gallons = distance in miles ÷ mpg. Cost = fuel quantity × entered unit price.",
@@ -3494,7 +3494,7 @@ faqs:[
     ]
   },
   "electricity-bill-estimator": {
-    "title": "Free Electricity Bill Estimator: kWh, Tariff, Fixed Charge and Tax | FinPulse Hub",
+    "title": "Free Electricity Bill Estimator | FinPulse Hub",
     "description": "Estimate an electricity bill from entered kWh usage, a manual per-unit tariff, fixed charge and tax or surcharge percentage.",
     "intro": "Estimate an electricity bill from energy consumption and the tariff values you provide. Enter kWh usage, a manual tariff, any fixed charge and a tax or surcharge percentage; the displayed currency is a formatting choice.",
     "formula": "Energy charge = kWh × entered tariff. Subtotal = energy charge + fixed charge. Estimated total = subtotal × (1 + tax or surcharge percentage ÷ 100).",
