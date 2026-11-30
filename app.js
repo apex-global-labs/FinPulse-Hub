@@ -813,7 +813,549 @@ faqs:[
 ["What does neither probability mean?","It is the probability that neither event occurs: multiply [1 − P(A)] by [1 − P(B)] for independent events."],
 ["Do the events have to be independent?","Yes. The formulas used here assume independence. They are not valid for arbitrary dependent events."]
 ]}
-
+,
+{
+  "variance-standard-deviation": {
+    "title": "Free Variance & Standard Deviation Calculator: Sample and Population | FinPulse Hub",
+    "description": "Calculate population or sample variance and standard deviation. Compare the n and n−1 formulas and review the mean and data spread.",
+    "intro": "Measure how values are spread around their arithmetic mean. Choose population mode when the entered values are the full group of interest, or sample mode when they represent a sample from a larger population.",
+    "formula": "Population variance = Σ(x − μ)² / n. Sample variance = Σ(x − x̄)² / (n − 1). Standard deviation is the square root of the selected variance.",
+    "example": "Example: for 1, 2, 3, 4 and 5, the population variance is 2 and population standard deviation is √2 (about 1.414). In sample mode, the variance is 2.5 and standard deviation is √2.5 (about 1.581).",
+    "assumptions": "All entered observations are finite numbers. Population mode divides squared deviations by n; sample mode uses n−1 and requires at least two observations. The tool accepts up to 10,000 values.",
+    "exclusions": "This calculator does not decide whether a dataset is a population or sample, assess sampling bias, or infer a study design. Select the data type that matches your analysis.",
+    "faqs": [
+      [
+        "What is the difference between population and sample variance?",
+        "Population variance divides the sum of squared deviations by n. Sample variance divides by n−1 to account for estimating the population mean from a sample."
+      ],
+      [
+        "How is standard deviation calculated?",
+        "Standard deviation is the square root of variance, so it is expressed in the same units as the original observations."
+      ],
+      [
+        "When should I use sample variance?",
+        "Use sample mode when your observations are a sample intended to estimate variability in a larger population. It requires at least two values."
+      ],
+      [
+        "Can I enter only one value?",
+        "Population variance can be calculated for one value and is zero. Sample variance requires at least two observations."
+      ]
+    ]
+  },
+  "z-score": {
+    "title": "Free Z-Score Calculator: Standardize a Value | FinPulse Hub",
+    "description": "Calculate a z-score from an observed value, mean and positive standard deviation. See how far the value is from the mean.",
+    "intro": "Convert an observation into a z-score to describe its distance from the mean in standard-deviation units. A positive score is above the mean, a negative score is below it, and zero is exactly at the mean.",
+    "formula": "z = (x − μ) / σ, where x is the observed value, μ is the mean and σ is the positive standard deviation.",
+    "example": "Example: with an observed value of 85, a mean of 70 and standard deviation of 10, z = (85 − 70) / 10 = 1.5. The observation is 1.5 standard deviations above the mean.",
+    "assumptions": "The observed value and mean must be finite, and standard deviation must be greater than zero. The result is a standardized distance, not a probability by itself.",
+    "exclusions": "A z-score alone does not establish a percentile or probability without a distribution model. This tool does not test normality or estimate the mean and standard deviation from raw data.",
+    "faqs": [
+      [
+        "What does a z-score of 1.5 mean?",
+        "It means the observed value is 1.5 standard deviations above the supplied mean."
+      ],
+      [
+        "Can a z-score be negative?",
+        "Yes. A negative z-score means the observed value is below the mean."
+      ],
+      [
+        "Why must standard deviation be positive?",
+        "The formula divides by standard deviation. A zero value would make the z-score undefined."
+      ],
+      [
+        "Does a z-score give a probability?",
+        "No. It gives a standardized distance. Converting it to a probability requires an appropriate distribution assumption, such as a standard normal model."
+      ]
+    ]
+  },
+  "correlation": {
+    "title": "Free Pearson Correlation Calculator: Measure Linear Association | FinPulse Hub",
+    "description": "Calculate Pearson's r for paired X and Y observations. Review the direction and strength of a linear relationship without implying causation.",
+    "intro": "Measure the direction and strength of a linear association between paired X and Y values using Pearson's correlation coefficient. Enter corresponding observations in matched pairs; the coefficient ranges from −1 to +1.",
+    "formula": "Pearson r = Σ[(x − x̄)(y − ȳ)] / √(Σ(x − x̄)² × Σ(y − ȳ)²).",
+    "example": "Example: X values 1, 2, 3, 4, 5 paired with Y values 2, 4, 6, 8, 10 have Pearson correlation r = 1, a perfect positive linear association.",
+    "assumptions": "At least two matched pairs of finite X and Y values are required, up to 10,000 pairs. Both variables must vary; correlation is undefined if either variable is constant.",
+    "exclusions": "Correlation measures linear association, not causation. It does not establish that one variable causes another, identify confounding variables, or describe every possible nonlinear relationship.",
+    "faqs": [
+      [
+        "What does Pearson r = 1 mean?",
+        "It indicates a perfect positive linear relationship in the entered pairs."
+      ],
+      [
+        "What does a negative correlation mean?",
+        "A negative coefficient indicates that larger values of one variable tend to occur with smaller values of the other in a linear pattern."
+      ],
+      [
+        "Does correlation prove causation?",
+        "No. Correlation alone cannot establish cause and effect or rule out confounding factors."
+      ],
+      [
+        "Why can the calculator reject my data?",
+        "The inputs must contain matched finite pairs, and neither variable can be constant because Pearson correlation would be undefined."
+      ]
+    ]
+  },
+  "linear-regression": {
+    "title": "Free Linear Regression Calculator: Least-Squares Line & R² | FinPulse Hub",
+    "description": "Fit a simple least-squares regression line to paired X and Y values. Calculate slope, intercept and R-squared for a linear model.",
+    "intro": "Fit a simple straight-line model to paired observations using ordinary least squares. The calculator reports the slope, intercept and R-squared so you can inspect the fitted relationship.",
+    "formula": "ŷ = b₀ + b₁x. The slope b₁ = Σ[(x − x̄)(y − ȳ)] / Σ(x − x̄)²; the intercept b₀ = ȳ − b₁x̄.",
+    "example": "Example: paired values X = 1, 2, 3, 4, 5 and Y = 3, 5, 7, 9, 11 produce the fitted line ŷ = 2x + 1 with R² = 1.",
+    "assumptions": "At least two matched finite X/Y pairs are required, up to 10,000. X values must vary so a finite slope can be calculated. The fitted model is a simple linear least-squares regression.",
+    "exclusions": "A fitted line does not prove causation or guarantee accurate predictions outside the observed range. This calculator does not diagnose residual assumptions, influential points or model suitability.",
+    "faqs": [
+      [
+        "What does the slope mean?",
+        "The slope estimates the change in the fitted Y value for a one-unit increase in X."
+      ],
+      [
+        "What does the intercept mean?",
+        "The intercept is the fitted Y value when X equals zero, which may or may not be meaningful for the data context."
+      ],
+      [
+        "What does R-squared show?",
+        "R-squared summarizes the proportion of variation in Y explained by the fitted linear model for the entered observations."
+      ],
+      [
+        "Can all X values be the same?",
+        "No. If X has no variation, the slope denominator is zero and the fitted line is undefined."
+      ]
+    ]
+  },
+  "confidence-interval": {
+    "title": "Free Confidence Interval Calculator: Z-Based Mean Interval | FinPulse Hub",
+    "description": "Estimate a two-sided z confidence interval for a sample mean using standard deviation, sample size and a 90%, 95% or 99% level.",
+    "intro": "Estimate a two-sided confidence interval around a sample mean using a z critical value. Enter the mean, positive standard deviation, sample size and one of the supported confidence levels.",
+    "formula": "Confidence interval = x̄ ± z* × s / √n, where z* is the selected standard-normal critical value.",
+    "example": "Example: for mean 50, standard deviation 8 and sample size 64, the standard error is 1. At 95% confidence, the margin is about 1.96 and the interval is approximately 48.04 to 51.96.",
+    "assumptions": "The sample size must be an integer of at least 2 and standard deviation must be positive. Supported confidence levels are 90%, 95% and 99%. This implementation uses z critical values.",
+    "exclusions": "This is not a t-based interval. When population standard deviation is unknown, especially with a small sample, a t method may be more appropriate. The calculator does not assess sampling design or distribution assumptions.",
+    "faqs": [
+      [
+        "Is this a z interval or a t interval?",
+        "It is a z-based interval using fixed standard-normal critical values for 90%, 95% and 99% confidence."
+      ],
+      [
+        "What does a 95% confidence level mean?",
+        "In repeated sampling under the method's assumptions, about 95% of intervals constructed this way would contain the population parameter."
+      ],
+      [
+        "Why must sample size be at least two?",
+        "The tool requires at least two observations represented by the sample size to calculate the interval."
+      ],
+      [
+        "When might a t interval be more appropriate?",
+        "A t interval is often considered when population standard deviation is unknown and is estimated from a small sample. This calculator does not implement that method."
+      ]
+    ]
+  },
+  "age-calculator": {
+    "title": "Free Age Calculator: Years, Months & Days Between Dates | FinPulse Hub",
+    "description": "Calculate calendar age in completed years, months and days between a birth date and a reference date, including leap-day anniversaries.",
+    "intro": "Find calendar age between a date of birth and a chosen reference date. The result separates completed years, remaining calendar months and days, and also reports total elapsed days.",
+    "formula": "Calendar age = completed year anniversaries + completed month anniversaries + remaining calendar days.",
+    "example": "Example: from 2000-02-29 to 2021-02-28, the engine treats the anniversary as February 28 in a common year and returns 21 years, 0 months and 0 days.",
+    "assumptions": "Both inputs must be valid Gregorian dates, and the reference date cannot be earlier than the birth date. Month-end and leap-day anniversaries are clamped to the final valid day of the target month.",
+    "exclusions": "This is a calendar-date calculation, not a medical assessment, identity check or legal determination of age. Rules for official age records may depend on jurisdiction.",
+    "faqs": [
+      [
+        "How does the calculator determine age?",
+        "It compares calendar anniversaries to count completed years, then completed months and remaining days."
+      ],
+      [
+        "Can I calculate age on a past date?",
+        "Yes. Choose any valid reference date on or after the birth date."
+      ],
+      [
+        "How is a February 29 birthday handled in a common year?",
+        "The engine clamps the anniversary to February 28 when the target year has no February 29."
+      ],
+      [
+        "Does total elapsed days equal years times 365?",
+        "No. Total elapsed days uses the actual calendar dates, including leap days."
+      ]
+    ]
+  },
+  "date-difference": {
+    "title": "Free Date Difference Calculator: Days, Weeks & Direction | FinPulse Hub",
+    "description": "Find elapsed calendar days and weeks between two dates. See whether the end date is later or earlier without inclusive endpoint counting.",
+    "intro": "Calculate the signed elapsed time between two Gregorian calendar dates. The result includes the absolute day count, equivalent weeks and whether the end date is earlier, later or the same day.",
+    "formula": "Elapsed days = (end date − start date) measured in UTC calendar days; weeks = elapsed days / 7.",
+    "example": "Example: the elapsed difference from 2026-11-30 to 2026-12-31 is 31 days, or about 4.43 weeks. The start date itself is not counted as an additional inclusive day.",
+    "assumptions": "Both values must be valid YYYY-MM-DD Gregorian dates. Date arithmetic uses UTC midnights to avoid daylight-saving clock changes affecting the calendar-day difference.",
+    "exclusions": "This is elapsed-date arithmetic, not an inclusive count of both endpoints and not a business-day count. Weekends and public holidays are not removed.",
+    "faqs": [
+      [
+        "Is the start date included?",
+        "No. The result measures elapsed days from the start date to the end date; it does not count both endpoints inclusively."
+      ],
+      [
+        "Can the end date be before the start date?",
+        "Yes. The signed result indicates the direction, while the headline also shows the absolute number of days."
+      ],
+      [
+        "Does it count business days?",
+        "No. It counts calendar days, including weekends and holidays."
+      ],
+      [
+        "Why use UTC for date differences?",
+        "UTC calendar-midnight arithmetic avoids daylight-saving clock changes creating partial-day differences."
+      ]
+    ]
+  },
+  "add-days": {
+    "title": "Free Add Days Calculator: Add or Subtract Calendar Days | FinPulse Hub",
+    "description": "Add a positive or negative whole-day offset to a Gregorian date. Calculate the resulting date with UTC calendar arithmetic.",
+    "intro": "Move a starting date forward or backward by a whole number of calendar days. Enter a positive offset to add days or a negative offset to subtract them.",
+    "formula": "Resulting date = starting Gregorian date + signed whole-day offset.",
+    "example": "Example: adding 1 day to 2026-12-31 gives 2027-01-01. Entering −1 instead subtracts one day.",
+    "assumptions": "The starting value must be a valid Gregorian date. The day offset must be a whole number within ±1,000,000, and the resulting year must remain between 0001 and 9999.",
+    "exclusions": "This tool changes calendar dates only. It does not add business days, skip holidays or preserve a particular local time of day.",
+    "faqs": [
+      [
+        "Can I subtract days with this calculator?",
+        "Yes. Enter a negative whole number as the day offset to move backward."
+      ],
+      [
+        "Can I enter zero?",
+        "Yes. A zero offset returns the starting date unchanged."
+      ],
+      [
+        "Does it account for weekends or public holidays?",
+        "No. It adds or subtracts calendar days, including weekends and holidays."
+      ],
+      [
+        "Why is the calculation based on UTC dates?",
+        "UTC date arithmetic prevents daylight-saving clock changes from shifting the calendar result."
+      ]
+    ]
+  },
+  "subtract-days": {
+    "title": "Free Subtract Days Calculator: Count Back from a Date | FinPulse Hub",
+    "description": "Subtract a non-negative whole number of calendar days from a date and find the resulting Gregorian date, including month and year changes.",
+    "intro": "Count backward from a starting date by a selected number of whole calendar days. The calculator returns the resulting date and keeps the number subtracted visible.",
+    "formula": "Resulting date = starting Gregorian date − non-negative whole-day amount.",
+    "example": "Example: subtracting 1 day from 2027-01-01 returns 2026-12-31, crossing the year boundary correctly.",
+    "assumptions": "The starting date must be valid and the amount to subtract must be a non-negative whole number within the shared date engine's ±1,000,000-day offset limit. Result dates must remain in years 0001–9999.",
+    "exclusions": "The tool subtracts calendar days, not working days. It does not automatically exclude weekends, public holidays or organization-specific closures.",
+    "faqs": [
+      [
+        "Can I subtract zero days?",
+        "Yes. Zero returns the original starting date."
+      ],
+      [
+        "Can I subtract more than a month?",
+        "Yes. Enter any supported whole-day amount; the result can cross month and year boundaries."
+      ],
+      [
+        "Are weekends excluded?",
+        "No. This calculator subtracts calendar days, including weekends and public holidays."
+      ],
+      [
+        "Does daylight saving time affect the result?",
+        "No. Date-only arithmetic uses UTC calendar days rather than local clock hours."
+      ]
+    ]
+  },
+  "business-days": {
+    "title": "Free Business Days Calculator: Weekends & Custom Holidays | FinPulse Hub",
+    "description": "Count business days between dates with selectable weekend patterns and a manual holiday list. Public holidays are not fetched automatically.",
+    "intro": "Count eligible weekdays between two dates by choosing a weekend pattern and entering any holidays to exclude. The start date is excluded and the end date is counted in the direction of the range.",
+    "formula": "Business days = signed count of dates after the start through the end, excluding selected weekend weekdays and supplied holiday dates.",
+    "example": "Example: from Monday 2026-11-30 through Friday 2026-12-04, with Saturday and Sunday as weekends and no holidays entered, the result is 4 business days.",
+    "assumptions": "Choose one of the supported weekend patterns: Saturday–Sunday, Friday–Saturday, Friday only or Sunday only. Enter holidays as valid YYYY-MM-DD dates. Date ranges cannot exceed 1,000,000 days.",
+    "exclusions": "Public holidays are not fetched or inferred from country settings. Enter the holidays relevant to your country, employer or organization manually; half-days and local closures are not modeled.",
+    "faqs": [
+      [
+        "Are public holidays included automatically?",
+        "No. Enter relevant public holiday dates in the holiday field; the calculator does not automatically fetch a national holiday calendar."
+      ],
+      [
+        "Can I choose a Friday–Saturday weekend?",
+        "Yes. Select the Friday–Saturday weekend pattern."
+      ],
+      [
+        "Is the start date counted?",
+        "No. The engine counts dates after the start date through the end date, with the range direction preserved."
+      ],
+      [
+        "Can I calculate a reversed date range?",
+        "Yes. A range where the end precedes the start is counted in reverse and produces a signed result."
+      ]
+    ]
+  },
+  "working-days": {
+    "title": "Free Working Days Calculator: Workweek & Holiday Exclusions | FinPulse Hub",
+    "description": "Count working days using a selectable workweek and manually entered holidays. Choose Mon–Fri, Sun–Thu, Mon–Sat or Sun–Fri.",
+    "intro": "Estimate working days between two dates using the workweek pattern that matches your schedule. Add organization or country holidays manually to exclude them from the count.",
+    "formula": "Working days = signed count of dates after the start through the end, excluding configured non-working weekdays and supplied holidays.",
+    "example": "Example: Monday 2026-11-30 through Friday 2026-12-04 with a Monday–Friday workweek and no holidays gives 4 working days.",
+    "assumptions": "Supported workweeks are Monday–Friday, Sunday–Thursday, Monday–Saturday and Sunday–Friday. Holiday entries must be valid dates. The start date is excluded and the end date is included.",
+    "exclusions": "Holidays are user supplied and are not fetched automatically. The result does not model paid leave, half-days, shift schedules or organization-specific exceptions.",
+    "faqs": [
+      [
+        "Can I use a Sunday–Thursday workweek?",
+        "Yes. Select the Sunday–Thursday option to exclude Friday and Saturday."
+      ],
+      [
+        "Are holidays automatically detected?",
+        "No. Add the relevant holiday dates manually; the calculator does not retrieve country-specific calendars."
+      ],
+      [
+        "Does it count the first date?",
+        "No. Dates after the start through the end are counted, subject to the selected workweek and holiday list."
+      ],
+      [
+        "How is it different from business days?",
+        "This tool offers workweek presets such as Monday–Friday or Sunday–Thursday, while the business-days tool offers weekend exclusion patterns."
+      ]
+    ]
+  },
+  "iso-week": {
+    "title": "Free ISO Week Number Calculator: Week & Week-Year | FinPulse Hub",
+    "description": "Find the ISO-8601 week number and week-based year for a date. Check dates near New Year when the ISO year can differ.",
+    "intro": "Convert a Gregorian date into its ISO-8601 week number and week-based year. ISO weeks begin on Monday, and week 1 is the week containing the first Thursday of the year.",
+    "formula": "ISO week-year is the year containing the week's Thursday; ISO week number counts seven-day weeks from the first Thursday-based week.",
+    "example": "Example: 2021-01-01 belongs to ISO week 53 of ISO week-year 2020, even though its calendar year is 2021.",
+    "assumptions": "The input must be a valid Gregorian YYYY-MM-DD date. The calculator follows ISO-8601 Monday-first week numbering and reports the ISO week-year separately.",
+    "exclusions": "ISO week numbering is not the same as every country's local week-number convention. The tool does not apply custom week starts or fiscal calendars.",
+    "faqs": [
+      [
+        "When does an ISO week start?",
+        "An ISO week starts on Monday and ends on Sunday."
+      ],
+      [
+        "What is ISO week 1?",
+        "ISO week 1 is the week that contains the first Thursday of the calendar year."
+      ],
+      [
+        "Can the ISO week-year differ from the calendar year?",
+        "Yes. Dates near New Year can belong to the final ISO week of the previous year or the first ISO week of the next year."
+      ],
+      [
+        "Is ISO week numbering the same worldwide?",
+        "ISO-8601 defines a consistent week-numbering system, but local calendars and business reporting may use different conventions."
+      ]
+    ]
+  },
+  "day-of-year": {
+    "title": "Free Day of Year Calculator: Ordinal Date & Days Remaining | FinPulse Hub",
+    "description": "Find the ordinal day number for a Gregorian date and see how many days remain in its year, including leap-year handling.",
+    "intro": "Find where a date falls within its calendar year. The calculator reports the ordinal day number, total days in the year and days remaining after the selected date.",
+    "formula": "Day of year = elapsed calendar days since January 1 + 1. Days remaining = days in year − day number.",
+    "example": "Example: March 1, 2024 is day 61 of a 366-day leap year, leaving 305 days after that date.",
+    "assumptions": "The input must be a valid Gregorian date. The selected date counts as an elapsed day, so January 1 is day 1. Leap years use the Gregorian rule.",
+    "exclusions": "The result is a calendar ordinal date, not a working-day count or day number in a fiscal year. No holidays or custom year start are applied.",
+    "faqs": [
+      [
+        "Does January 1 count as day 1?",
+        "Yes. The selected date itself is included in the ordinal day count."
+      ],
+      [
+        "Does the calculator account for leap years?",
+        "Yes. It uses 366 days for Gregorian leap years and 365 days for common years."
+      ],
+      [
+        "What is March 1 in a leap year?",
+        "March 1 is day 61 because February has 29 days in a leap year."
+      ],
+      [
+        "Are days remaining inclusive of the selected date?",
+        "No. Days remaining is the number of calendar days after the selected date until the end of the year."
+      ]
+    ]
+  },
+  "days-in-month": {
+    "title": "Free Days in Month Calculator: Gregorian Month Length | FinPulse Hub",
+    "description": "Find the number of days in any Gregorian month and year. February length is calculated with the century-aware leap-year rule.",
+    "intro": "Choose a calendar year and month to find the exact number of days. The calculator follows the Gregorian calendar, including its special rule for century leap years.",
+    "formula": "Month length = number of valid Gregorian dates in the selected year and month.",
+    "example": "Example: February 2024 has 29 days because 2024 is divisible by 4 and is not a century year.",
+    "assumptions": "Enter an integer year from 1 through 9999 and a month from 1 through 12. Month length follows the proleptic Gregorian calendar rules used by the date engine.",
+    "exclusions": "The tool does not calculate lunar months, fiscal periods or historical calendar transitions before the Gregorian calendar was adopted in a particular region.",
+    "faqs": [
+      [
+        "How many days are in February during a leap year?",
+        "February has 29 days in a Gregorian leap year."
+      ],
+      [
+        "Why is 1900 not a leap year?",
+        "Century years must be divisible by 400. Since 1900 is not, it is a common year."
+      ],
+      [
+        "Is 2000 a leap year?",
+        "Yes. The year 2000 is divisible by 400, so it has 366 days."
+      ],
+      [
+        "What year range is supported?",
+        "The calculator accepts whole calendar years from 1 through 9999."
+      ]
+    ]
+  },
+  "leap-year": {
+    "title": "Free Leap Year Checker: Gregorian Calendar Rule | FinPulse Hub",
+    "description": "Check whether a year is a Gregorian leap year. Apply the divisible-by-4, century and divisible-by-400 rules.",
+    "intro": "Check whether a calendar year has 366 days under the Gregorian leap-year rule. The calculator handles ordinary years and century exceptions.",
+    "formula": "A year is a leap year if it is divisible by 4 and either is not divisible by 100 or is divisible by 400.",
+    "example": "Example: 2000 is a leap year because it is divisible by 400. 1900 is not a leap year because it is divisible by 100 but not by 400.",
+    "assumptions": "Enter a whole year from 1 through 9999. The calculator applies the Gregorian calendar rule consistently.",
+    "exclusions": "This tool does not model Julian calendar rules, regional historical adoption dates or non-Gregorian calendars.",
+    "faqs": [
+      [
+        "Is every year divisible by 4 a leap year?",
+        "No. Century years are common years unless they are also divisible by 400."
+      ],
+      [
+        "Is 2000 a leap year?",
+        "Yes. It is divisible by 400, so it has 366 days."
+      ],
+      [
+        "Is 1900 a leap year?",
+        "No. It is a century year but is not divisible by 400."
+      ],
+      [
+        "How many days does a leap year have?",
+        "A Gregorian leap year has 366 days, including February 29."
+      ]
+    ]
+  },
+  "calendar-month": {
+    "title": "Free Calendar Month View: Monday or Sunday Start | FinPulse Hub",
+    "description": "Generate a Gregorian month calendar with Monday-first or Sunday-first columns. View the month dates and blank cells outside the month.",
+    "intro": "Build a month grid for a selected year and month. Choose whether the calendar week begins on Monday or Sunday; blank cells mark positions outside the selected month.",
+    "formula": "Calendar grid = leading weekday blanks + dates 1 through the month's final day + trailing blanks to complete seven-day rows.",
+    "example": "Example: November 2026 begins on Sunday. In a Monday-first calendar, six blank cells appear before November 1.",
+    "assumptions": "Choose a valid year from 1 through 9999, a month from 1 through 12 and either Monday-first or Sunday-first layout. The grid uses seven columns.",
+    "exclusions": "This is a basic Gregorian month view. It does not include public holidays, events, alternate calendars or locale-specific week numbering.",
+    "faqs": [
+      [
+        "Can I make Sunday the first day of the week?",
+        "Yes. Choose Sunday-first to place Sunday in the first calendar column."
+      ],
+      [
+        "Why are there blank cells before day 1?",
+        "They align the first date under its correct weekday column."
+      ],
+      [
+        "Does the calendar include dates from the previous or next month?",
+        "No. Blank cells represent positions outside the selected month rather than showing adjacent-month dates."
+      ],
+      [
+        "Are holidays shown automatically?",
+        "No. This view displays the month grid and does not load holiday or event data."
+      ]
+    ]
+  },
+  "recurring-date": {
+    "title": "Free Recurring Date Calculator: Repeat Dates by Interval | FinPulse Hub",
+    "description": "List dates recurring every set number of days, weeks, months or years. Review month-end clamping and the 1,000-occurrence limit.",
+    "intro": "Generate a sequence of dates from an initial occurrence through an end date. Select a repeat interval in days, weeks, months or years to preview each occurrence.",
+    "formula": "Occurrence k = original start date advanced by k selected intervals; month and year dates are clamped to the last valid day when needed.",
+    "example": "Example: a monthly schedule beginning 2024-01-31 produces January 31, February 29, March 31 and April 30 in the 2024 leap year.",
+    "assumptions": "The end date must be on or after the start date. The repeat interval must be a whole number from 1 to 1,000. The tool returns at most 1,000 occurrences.",
+    "exclusions": "This calculator creates calendar-date occurrences, not payment instructions or reminders. It does not adjust dates for weekends, holidays or business-day conventions.",
+    "faqs": [
+      [
+        "What happens when a monthly date falls in a shorter month?",
+        "The occurrence is clamped to that month's final valid day, such as February 29 in a leap year."
+      ],
+      [
+        "Does a clamped date permanently shift later occurrences?",
+        "No. Each month or year occurrence is calculated from the original start date, so a later month can return to the original day number."
+      ],
+      [
+        "Which repeat units are supported?",
+        "You can repeat by days, weeks, months or years."
+      ],
+      [
+        "How many dates can be listed?",
+        "The preview supports up to 1,000 occurrences. Use a shorter range or longer interval if the limit is exceeded."
+      ]
+    ]
+  },
+  "term-duration": {
+    "title": "Free Term Duration Calculator: Inclusive or Elapsed Days | FinPulse Hub",
+    "description": "Calculate calendar days and weeks between a term start and end date. Choose whether to count the end date as a full day.",
+    "intro": "Measure the calendar duration of a school, work or project term. Choose whether the end date should count as a full day, then review total days, weeks and approximate months.",
+    "formula": "Term days = end date − start date; add 1 when inclusive-end mode is selected.",
+    "example": "Example: January 1 through January 7, 2026 is 6 elapsed days. With the end date included as a full day, the duration is 7 days.",
+    "assumptions": "Both dates must be valid Gregorian dates and the end date cannot precede the start date. Approximate months are calculated using 30.4375 days per month.",
+    "exclusions": "This is calendar duration, not a school-day or working-day count. It does not subtract weekends, holidays, breaks or non-working periods.",
+    "faqs": [
+      [
+        "What is the difference between inclusive and elapsed duration?",
+        "Elapsed duration measures the time between dates. Inclusive mode adds one to count both the start and end dates as full calendar days."
+      ],
+      [
+        "Can the end date be before the start date?",
+        "No. The end date must be on or after the start date."
+      ],
+      [
+        "Are the weeks exact?",
+        "Weeks are calculated as the final day count divided by seven and may include a decimal fraction."
+      ],
+      [
+        "How are approximate months calculated?",
+        "The calculator divides the final day count by 30.4375, an average Gregorian month length."
+      ]
+    ]
+  },
+  "time-duration": {
+    "title": "Free Time Duration Calculator: Elapsed Hours, Minutes & Seconds | FinPulse Hub",
+    "description": "Calculate elapsed time between two date-time values. Review total minutes and seconds, local-time interpretation and daylight-saving validation.",
+    "intro": "Find the signed elapsed duration between two date-and-time inputs. Values without an explicit offset use the device's local time zone; inputs with a UTC offset identify a specific instant.",
+    "formula": "Elapsed seconds = parsed end instant − parsed start instant. The result is formatted as hours, minutes and seconds.",
+    "example": "Example: from 2026-01-01 09:00 UTC to 2026-01-02 10:30 UTC is 25 hours and 30 minutes.",
+    "assumptions": "Inputs must use the supported ISO date-time format. The engine validates calendar and clock fields, supports explicit UTC offsets and rejects nonexistent local clock times during daylight-saving transitions.",
+    "exclusions": "This is a duration calculation, not a time-zone conversion or recurring timer. Offset-free date-times depend on the device's configured time zone.",
+    "faqs": [
+      [
+        "Can I calculate an overnight duration?",
+        "Yes. Enter the actual end date on the following day to calculate the full elapsed time."
+      ],
+      [
+        "Does the calculator use my local time zone?",
+        "Date-times without an explicit UTC offset are interpreted in the device's local time zone."
+      ],
+      [
+        "Can I enter a UTC offset?",
+        "Yes. Supported ISO date-time values can include Z or an explicit numeric UTC offset."
+      ],
+      [
+        "Why might a local date-time be rejected?",
+        "Some clock times do not exist during daylight-saving spring-forward changes. The engine rejects such local times rather than silently adjusting them."
+      ]
+    ]
+  },
+  "time-difference": {
+    "title": "Free Time Difference Calculator: Clock Times & Overnight Mode | FinPulse Hub",
+    "description": "Find the difference between two clock times, including overnight intervals. Enable next-day mode when the end time is earlier.",
+    "intro": "Calculate the elapsed time between two clock readings. If the end clock time is earlier than the start, enable next-day mode to treat it as the following day.",
+    "formula": "Clock difference = end seconds since midnight − start seconds since midnight; add 86,400 seconds when next-day mode is enabled and the end is earlier.",
+    "example": "Example: from 22:30 to 06:15 with next-day mode enabled, the elapsed clock difference is 7 hours and 45 minutes.",
+    "assumptions": "Enter both times as HH:MM or HH:MM:SS. Next-day mode adds 24 hours only when the end time is earlier than the start time.",
+    "exclusions": "This calculator uses clock times only and does not accept calendar dates or time zones. Without next-day mode, an earlier end time is rejected.",
+    "faqs": [
+      [
+        "Can I calculate an overnight shift?",
+        "Yes. Enable the option that marks the end time as the next day when the end clock reading is earlier."
+      ],
+      [
+        "What time format is accepted?",
+        "Enter a 24-hour clock value as HH:MM or HH:MM:SS."
+      ],
+      [
+        "What happens if the end time is earlier and next-day mode is off?",
+        "The calculator reports a validation error rather than assuming an overnight interval."
+      ],
+      [
+        "Does next-day mode always add 24 hours?",
+        "No. It adds one day only when the end time is earlier than the start time."
+      ]
+    ]
+  }
+}
 
 };
 function buildToolMetadata(d){const seo=FINANCE_SEO_CONTENT[d.id];if(seo)return{title:seo.title,description:seo.description};const title="Free "+d.n+" Online Calculator | FinPulse Hub";const raw=d.desc+" Calculate an estimate online with no sign-up; review the inputs and assumptions before using the result.";let description=raw.trim();if(description.length>160)description=description.slice(0,157).replace(/\s+\S*$/,"").trim()+"...";return{title,description}}
