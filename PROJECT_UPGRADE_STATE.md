@@ -796,3 +796,12 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 3. Confirm candidate Lighthouse reports include `transfer-compare`, not the previous unrelated route.
 4. Update this dashboard with exact-head run IDs, counts, artifacts, and final QA decision.
 5. Keep PR #78 and #79 Open / Draft / unmerged; no deployment.
+
+### Final QA sign-off — exact head `99c0b4738f78d07aa1fff25bc2f5a8c1b50f6e02`
+- **Finance CI: Passed** — run #46374540498.
+- **Browser Regression: Passed** — 50/50; all 10 transfer-compare-specific scenarios passed.
+- **Unit tests: Passed** — 331/331; live Frankfurter API verification passed.
+- **220-tool functional audit: Passed** — 440/440 desktop/mobile executions; 0 failures and 0 runtime errors; artifact #15355473794.
+- **Lighthouse/CLS: Passed** — run #46374540492, attempt 2; artifact #15356031801. Mobile transfer-compare Performance 95, Accessibility 100, Best Practices 93, SEO 100, CLS 0.030. Desktop transfer-compare Performance 100, Accessibility 100, Best Practices 96, SEO 100, CLS 0.009.
+- **Decision: `transfer-compare` shared FX Runtime integration QA Passed** on the exact PR #79 head. No change to `finance-core.js` or Provider A/B fee/markup formula semantics.
+- PR #79 and PR #78 remain **Open / Draft / unmerged**. No merge, deployment, or activation was performed.
