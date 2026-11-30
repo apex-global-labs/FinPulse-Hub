@@ -237,7 +237,7 @@ faqs:[
 ["Are shipping and exemptions included?","No. Shipping is not included in the taxable base, and exemptions or special local rules are not modeled."]
 ]},
 "vat-gst":{
-title:"Free VAT & GST Calculator: Add or Remove Tax | FinPulse Hub",
+title:"Free VAT / GST Calculator: Add or Remove Tax | FinPulse Hub",
 description:"Add VAT or GST to a net price or extract included tax from a gross amount. Enter the applicable rate and choose add or remove mode.",
 intro:"Calculate VAT or GST on a net amount, or extract the tax component from a gross tax-inclusive amount. Select the mode and enter the rate that applies to your transaction.",
 formula:"Add mode: tax = net amount × rate ÷ 100; gross total = net amount + tax. Remove mode: net amount = gross amount ÷ (1 + rate ÷ 100); included tax = gross amount − net amount.",
