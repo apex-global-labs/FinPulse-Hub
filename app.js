@@ -1439,7 +1439,7 @@ faqs:[
     ]
   },
   "event-countdown": {
-    "title": "Free Event Countdown Calculator: Calendar Days Until a Date | FinPulse Hub",
+    "title": "Free Event Date Countdown Calculator: Days Until a Date | FinPulse Hub",
     "description": "Count calendar days from a reference date to an event. See upcoming, today or past-event status and the signed date difference.",
     "intro": "Find the number of calendar days between a reference date and an event date. The result identifies whether the event is upcoming, today or in the past.",
     "formula": "Signed days until event = event date − reference date, measured as UTC calendar days.",
