@@ -90,9 +90,29 @@ const cases = [
   ["energy-converter","Free Energy Converter: Joules, Calories, kWh, BTU & More | FinPulse Hub","Convert joules, kilojoules, megajoules, calories, kilocalories, watt-hours, kilowatt-hours, BTU and electronvolts."],
   ["power-converter","Free Power Converter: Watts, Kilowatts, Horsepower & BTU/h | FinPulse Hub","Convert watts, kilowatts, megawatts, mechanical horsepower, metric horsepower and BTU per hour through watts."],
   ["frequency-converter","Free Frequency Converter: Hz, kHz, MHz, GHz & RPM | FinPulse Hub","Convert hertz, kilohertz, megahertz, gigahertz and revolutions per minute using cycles per second as the reference."]
+  ["angle-converter","Free Angle Converter: Degrees, Radians, Gradians & More | FinPulse Hub","Convert degrees, radians, gradians, turns, arcminutes and arcseconds with a selectable direction and standard angular-unit factors."],
+  ["fuel-economy-converter","Free Fuel Economy Converter: km/L, MPG & L/100 km | FinPulse Hub","Convert fuel economy between kilometers per liter, liters per 100 km and US or Imperial miles per gallon using regional factors."],
+  ["density-converter","Free Density Converter: kg/m³, g/cm³, g/mL & More | FinPulse Hub","Convert density between kg/m³, g/cm³, g/mL, kg/L and imperial units through a consistent mass-per-volume reference."],
+  ["cooking-measurement-converter","Free Cooking Measurement Converter: Cups, Tbsp, Tsp & mL | FinPulse Hub","Convert common US and metric kitchen volume measures including cups, tablespoons, teaspoons, fluid ounces, liters and milliliters."],
+  ["data-storage-converter","Free Data Storage Converter: Bytes, KB, MB, GB, GiB & More | FinPulse Hub","Convert storage values between decimal SI units and binary IEC units, keeping KB and KiB definitions separate and explicit."],
+  ["data-transfer-speed-converter","Free Data Transfer Speed Converter: Mbps, MB/s, Gbps & More | FinPulse Hub","Convert network throughput between bits per second and bytes per second across kilo, mega and giga decimal prefixes."],
+  ["download-time-estimator","Free Download Time Estimator: File Size & Internet Speed | FinPulse Hub","Estimate ideal download duration from file size and connection speed, with decimal file units, bit and byte rates, and practical limits."],
+  ["number-base-converter","Free Number Base Converter: Binary, Octal, Decimal & Hex | FinPulse Hub","Convert whole integers between binary, octal, decimal and hexadecimal using exact BigInt arithmetic without floating-point rounding."],
+  ["roman-numeral-converter","Free Roman Numeral Converter: Convert Numbers to Roman Numerals | FinPulse Hub","Encode integers as canonical Roman numerals or decode valid Roman numeral strings within the conventional range from 1 to 3,999."],
+  ["paper-size-converter","Free Paper Size Converter: ISO A4, A3, Letter, Legal & More | FinPulse Hub","Compare ISO A-series and B-series paper dimensions with Letter, Legal, Tabloid and Executive sizes in portrait or landscape orientation."],
+  ["word-counter","Free Word Counter: Count Words, Unique Words & Text | FinPulse Hub","Count words and unique words in pasted text using Unicode-aware letter and number tokens, with a quick overview of text length."],
+  ["character-counter","Free Character Counter: Characters, Words, UTF-8 Bytes & More | FinPulse Hub","Count grapheme clusters, Unicode code points, UTF-16 units and UTF-8 bytes to understand text length across scripts and emoji."],
+  ["sentence-counter","Free Sentence Counter: Count Sentences in Any Text | FinPulse Hub","Estimate sentence count from common English and Unicode sentence punctuation, alongside word and character totals for the same text."],
+  ["paragraph-counter","Free Paragraph Counter: Count Text Paragraphs & Lines | FinPulse Hub","Count non-empty text blocks separated by blank lines and review total lines and words in the same input."],
+  ["reading-time-calculator","Free Reading Time Calculator: Estimate Minutes from Word Count | FinPulse Hub","Estimate reading duration from a text's word count and a user-selected reading speed between 30 and 1,500 words per minute."],
+  ["case-converter","Free Case Converter: Uppercase, Lowercase, Title & camelCase | FinPulse Hub","Convert text to uppercase, lowercase, title case, sentence case, camelCase, snake_case or kebab-case with Unicode-aware handling."],
+  ["text-reverser","Free Text Reverser: Reverse Characters or Word Order | FinPulse Hub","Reverse text by grapheme clusters or reverse the order of whitespace-separated words while preserving each word's spelling."],
+  ["duplicate-line-remover","Free Duplicate Line Remover: Remove Repeated Text Lines | FinPulse Hub","Remove duplicate lines while keeping the first occurrence, with exact, case-insensitive or trimmed comparison modes."],
+  ["text-compare-diff","Free Text Compare & Diff Tool: Find Added and Removed Lines | FinPulse Hub","Compare two text blocks and identify unchanged, added and removed lines using a bounded line-based longest common subsequence diff."],
+  ["whitespace-cleaner","Free Whitespace Cleaner: Trim Spaces, Blank Lines & Line Endings | FinPulse Hub","Clean pasted text by trimming each line, collapsing repeated spaces, removing blank lines, normalizing line endings or trimming all edges."],
 ];
 
-test("rendered SEO metadata and FAQPage JSON-LD for 80 Math, Date & Time and Unit Conversion routes (Batches 1–6)", { timeout: 180000 }, async t => {
+test("rendered SEO metadata and FAQPage JSON-LD for 100 Math, Date & Time, Unit Conversion and Developer Text routes (Batches 1–7)", { timeout: 180000 }, async t => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
     const path = pathname.replace(/^\/+/, "") || "index.html";
