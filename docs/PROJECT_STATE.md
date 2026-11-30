@@ -282,3 +282,5 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - **QA status: pending.** Awaiting the Finance Calculator CI, full Desktop/Mobile browser regression and 220-tool audit, plus Candidate Lighthouse/CLS on the latest Batch 6 head.
 - Batch 6 is not counted among rendered-QA-complete pages until those gates pass.
 - PR #80 remains Draft-only; no merge or production deployment.
+
+- Full browser audit identified one heading/title parity issue on Event Date Countdown; corrected only that SEO title to include the visible H2 and updated the rendered assertion. Re-running CI and Lighthouse on the corrected head before Batch 6 completion.
