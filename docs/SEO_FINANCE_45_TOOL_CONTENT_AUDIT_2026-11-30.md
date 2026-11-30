@@ -9,9 +9,9 @@
 
 - All 45/45 tools have a tool-specific name and description in the registry.
 - The title generator uses one shared pattern for all tools: `Free [Tool Name] Online - Instant & Accurate | FinPulse Hub`. Tool names make titles distinct, but every title still needs intent/accuracy review; the shared “Instant & Accurate” phrase may be generic or overclaim for some tools.
-- 11/45 tools have an inline `seo` object in their registry entry (tool-specific intro/FAQ data).
-- 9/45 tools are additionally supported by `ensureToolSeo()`, which can obtain SEO content from the calculator's own `run()` result.
-- The remaining 34/45 tools have no per-tool SEO object; they rely on the `seoMarkup()` batch-specific or generic fallback FAQ path plus their description. The existence of an FAQ block therefore does not mean the FAQ is unique or sufficiently helpful.
+- 2/45 tools (`student-loan`, `transfer-compare`) have a directly declared registry-level `seo` object.
+- 9/45 additional tools (`freelance-project`, `freelancer-net-income`, `markup`, `break-even`, `business-roi`, `cash-flow`, `rental-yield`, `emergency-fund`, `net-worth`) return SEO content from their calculator `run()` result; `ensureToolSeo()` copies that result onto the tool record at runtime.
+- The remaining 34/45 tools have no dedicated per-tool SEO object or derived SEO payload; they rely on `seoMarkup()` batch-specific or generic fallback FAQs plus their description. The existence of an FAQ block therefore does not mean the FAQ is unique or sufficiently helpful.
 - The meta description is generated from a shared sentence plus the tool description, then truncated to 160 characters. Some important qualifiers may be cut off; each rendered description needs review.
 - Formula/steps and calculator behavior must be checked against the actual core implementation before adding explanatory copy. No content has been rewritten in this audit.
 
@@ -55,15 +55,15 @@
 | 34 | `discount` | Discount Calculator | Description + shared/batch FAQ fallback | Review required |
 | 35 | `exchange-fees` | Exchange Fee & Markup Calculator | Description + shared/batch FAQ fallback | Review required |
 | 36 | `transfer-compare` | International Money Transfer Cost Calculator | Explicit tool-specific SEO object | Review required |
-| 37 | `freelance-project` | Freelance Project Pricing Calculator | Explicit tool-specific SEO object | Review required |
-| 38 | `freelancer-net-income` | Freelancer Net Income After Costs Calculator | Explicit tool-specific SEO object | Review required |
-| 39 | `markup` | Markup Calculator | Explicit tool-specific SEO object | Review required |
-| 40 | `break-even` | Break-even Calculator | Explicit tool-specific SEO object | Review required |
-| 41 | `business-roi` | Business ROI Calculator | Explicit tool-specific SEO object | Review required |
-| 42 | `cash-flow` | Cash Flow Projection Calculator | Explicit tool-specific SEO object | Review required |
-| 43 | `rental-yield` | Rental Yield Calculator | Explicit tool-specific SEO object | Review required |
-| 44 | `emergency-fund` | Emergency Fund Calculator | Explicit tool-specific SEO object | Review required |
-| 45 | `net-worth` | Net Worth Calculator | Explicit tool-specific SEO object | Review required |
+| 37 | `freelance-project` | Freelance Project Pricing Calculator | SEO returned by calculator `run()` (derived at runtime) | Review required |
+| 38 | `freelancer-net-income` | Freelancer Net Income After Costs Calculator | SEO returned by calculator `run()` (derived at runtime) | Review required |
+| 39 | `markup` | Markup Calculator | SEO returned by calculator `run()` (derived at runtime) | Review required |
+| 40 | `break-even` | Break-even Calculator | SEO returned by calculator `run()` (derived at runtime) | Review required |
+| 41 | `business-roi` | Business ROI Calculator | SEO returned by calculator `run()` (derived at runtime) | Review required |
+| 42 | `cash-flow` | Cash Flow Projection Calculator | SEO returned by calculator `run()` (derived at runtime) | Review required |
+| 43 | `rental-yield` | Rental Yield Calculator | SEO returned by calculator `run()` (derived at runtime) | Review required |
+| 44 | `emergency-fund` | Emergency Fund Calculator | SEO returned by calculator `run()` (derived at runtime) | Review required |
+| 45 | `net-worth` | Net Worth Calculator | SEO returned by calculator `run()` (derived at runtime) | Review required |
 
 ## Priority issues to fix
 
