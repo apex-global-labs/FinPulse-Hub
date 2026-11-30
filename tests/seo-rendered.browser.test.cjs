@@ -37,7 +37,19 @@ const cases = [
   ["triangle-area", "Free Triangle Area Calculator: Base & Perpendicular Height | FinPulse Hub", "Calculate triangle area from a base and its perpendicular height. Check the area formula and why the height must meet the base at a right angle."],
   ["linear-equation", "Free Linear Equation Solver: Solve ax + b = 0 | FinPulse Hub", "Solve a one-variable linear equation in the form ax + b = 0. Review the solution and how zero coefficients affect whether a unique answer exists."],
   ["simultaneous-equations", "Free Simultaneous Equations Solver: Two Linear Equations | FinPulse Hub", "Solve two linear equations with two unknowns using determinants. Review the coefficient matrix, unique-solution condition and worked example."],
-  ["polynomial-calculator", "Free Polynomial Calculator: Evaluate a Cubic & Derivative | FinPulse Hub", "Evaluate a polynomial up to degree three and calculate its first derivative at x. See the coefficient form, worked example and scope limits."]
+  ["polynomial-calculator", "Free Polynomial Calculator: Evaluate a Cubic & Derivative | FinPulse Hub", "Evaluate a polynomial up to degree three and calculate its first derivative at x. See the coefficient form, worked example and scope limits."],
+
+  ["logarithm", "Free Logarithm Calculator: Calculate Any Valid Base | FinPulse Hub", "Calculate a real logarithm for a positive value and positive base other than one. Review the change-of-base formula and domain limits."],
+  ["matrix-operations", "Free Matrix Operations Calculator: Add, Subtract & Multiply 2×2 Matrices | FinPulse Hub", "Add, subtract or multiply two 2×2 matrices. Enter all eight elements and review the resulting matrix and multiplication order."],
+  ["matrix-determinant", "Free Matrix Determinant Calculator: 2×2 Matrix Determinant | FinPulse Hub", "Calculate the determinant of a 2×2 matrix using ad − bc. Check whether the matrix is singular and whether an inverse can exist."],
+  ["matrix-inverse", "Free Matrix Inverse Calculator: Find the Inverse of a 2×2 Matrix | FinPulse Hub", "Find the inverse of a non-singular 2×2 matrix. Review its determinant, inverse formula and why a zero determinant prevents inversion."],
+  ["complex-number", "Free Complex Number Calculator: Add, Subtract, Multiply & Divide | FinPulse Hub", "Perform addition, subtraction, multiplication or division on two complex numbers. Review real and imaginary parts of the result."],
+  ["sequence-calculator", "Free Arithmetic & Geometric Sequence Calculator: Find the nth Term | FinPulse Hub", "Find a selected term in an arithmetic or geometric sequence. Enter the first term, common difference or ratio, and term number."],
+  ["series-sum", "Free Series Sum Calculator: Arithmetic & Geometric Series | FinPulse Hub", "Sum a finite arithmetic or geometric series. Enter the first term, common difference or ratio, and number of terms."],
+  ["permutation", "Free Permutation Calculator: Ordered Arrangements of n and r | FinPulse Hub", "Calculate the number of ordered arrangements when selecting r objects from n. Enter whole numbers and review the permutation formula."],
+  ["combination", "Free Combination Calculator: Unordered Selections of n and r | FinPulse Hub", "Calculate the number of unordered selections when choosing r objects from n. Enter whole numbers and review the combination formula."],
+  ["probability", "Free Probability Calculator: AND, OR & Neither for Independent Events | FinPulse Hub", "Calculate AND, inclusive OR or neither probabilities for two independent events. Enter each probability from zero to one."]
+
 ];
 
 test("rendered SEO metadata and FAQPage JSON-LD for the first 30 Math tools", { timeout: 180000 }, async t => {
