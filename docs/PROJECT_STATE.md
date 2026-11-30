@@ -192,3 +192,17 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - The GitHub repository integration available in this session provides source/CI inspection but no interactive browser session against the PR branch. Do not mark the rendered-page spot-check complete until a Playwright browser test is added and passes on the PR head.
 - Proposed next Math content batch, selected from the remaining Math & Statistics inventory and subject to source/formula review before writing: `basic-arithmetic`, `mixed-number`, `proportion`, `percent-error`, `rounding`, `scientific-notation`, `exponent`, `cube-root`, `nth-root`, and `gcd`.
 - No calculation logic changed. No merge or production deployment performed.
+
+## SEO Organic Growth — Math Content Batches 1–2 and Rendered SEO Gate (2026-11-30)
+
+- PR #80 remains Open, Draft and Unmerged. Latest functional implementation commit verified in CI: `768f24d1d03f3515090e5202bbd5478928182eeb`.
+- Finance Calculator CI [run #46413585307](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46413585307): SUCCESS. `npm run check`, `npm test` (324 passed, 0 failed), Frankfurter API verification and Desktop/Mobile Browser Regression all passed.
+- Candidate Lighthouse/CLS [run #46413585188](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46413585188): SUCCESS.
+- Added `tests/seo-rendered.browser.test.cjs` to the browser suite. It checks 20 Math routes individually: rendered title, meta description, canonical URL, four visible FAQ pairs, SoftwareApplication JSON-LD, FAQPage JSON-LD and exact visible-FAQ/schema parity. The rendered SEO test passed (36 assertions/subtests, 0 failures).
+- Added `tests/math-seo-batch-2.test.cjs` for worked examples and domain boundaries. A cube-root floating-point assertion was corrected to use a small numeric tolerance rather than exact equality.
+- Math Batch 1 (10 tools) and Batch 2 (10 tools) now have specific title, description, intro, formula/method, worked example, assumptions, exclusions and four FAQs in the existing `FINANCE_SEO_CONTENT` map. No duplicate content registry or calculation engine changes were introduced.
+- Batch 2 source audit: `docs/SEO_MATH_STATISTICS_BATCH_2_SOURCE_AUDIT_2026-11-30.md`.
+- The global SEO metadata test enforces unique descriptions between 80 and 160 characters. Cube Root description was expanded to meet this existing gate.
+- `docs/SEO_220_TOOL_SCORECARD_2026-11-30.md` now records passing rendered SEO checks for the two Math pilot batches. These 20 pages are still not marked SEO Ready; editorial review and wider quality assessment remain pending.
+- The latest subsequent commits update documentation and clarify the browser-test label; a fresh CI recheck is required for the final tracker head.
+- No calculation logic, formula behavior, stable tool IDs or routes were changed. No merge or production deployment performed.
