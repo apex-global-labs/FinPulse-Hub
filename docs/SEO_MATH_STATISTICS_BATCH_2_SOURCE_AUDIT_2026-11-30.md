@@ -36,8 +36,18 @@
 - Source behavior audit: complete for these 10 tools.
 - SEO content draft: added to the existing FINANCE_SEO_CONTENT map in app.js (shared content architecture; no duplicate registry).
 - Engine/formula changes: none.
-- Unit tests: Passed in Finance CI #46413585307 (worked examples, domain boundaries and floating-point tolerance).
-- Rendered SEO regression: Passed in Finance CI #46413585307 for 20 Math routes, including title, meta description, canonical URL, four visible FAQs and exact FAQPage JSON-LD parity.
-- Desktop/mobile 220-tool browser regression: Passed in Finance CI #46413585307.
-- Lighthouse/CLS: Passed in run #46413585188.
+- Unit tests: Passed in Finance CI #46414721137 (worked examples, domain boundaries and floating-point tolerance).
+- Rendered SEO regression: Passed in Finance CI #46414721137 for 20 Math routes, including title, meta description, canonical URL, four visible FAQs and exact FAQPage JSON-LD parity.
+- Desktop/mobile 220-tool browser regression: Passed in Finance CI #46414721137.
+- Lighthouse/CLS: Passed in run #46414721142.
 - Merge/deployment: not performed; PR #80 remains Draft-only.
+
+
+## Final PR-head recheck (2026-11-30)
+
+- Final recheck head: `09cd71917fa251bb49f3ffdd3a1e80a79309be50`.
+- Finance Calculator CI [run #46414721137](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46414721137): SUCCESS; `npm run check`, `npm test` (324 passed, 0 failed), Math Batch 1 and Batch 2 worked-example tests, Frankfurter API verification, and Desktop/Mobile browser regression passed.
+- Rendered SEO browser test: 20/20 Math route subtests passed; 36 total tests/assertions, 0 failures. Per route it checks title, meta description, canonical, four visible FAQs, SoftwareApplication JSON-LD, FAQPage JSON-LD and exact visible/schema FAQ parity.
+- Candidate Lighthouse/CLS [run #46414721142](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46414721142): SUCCESS on the same head.
+- The PR changes only `app.js`, package scripts, tests and documentation; no `math-core.js`, calculation implementation or formulas were changed in this PR.
+- PR #80 remains Open, Draft and Unmerged. No deployment or merge.
