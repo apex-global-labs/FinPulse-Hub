@@ -638,7 +638,7 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 ### Current exact-head gate — pending
 - PR #79 latest head: `0b4d7f4cf52d39489300e593301c9f9a024e719a` (Open / Draft / unmerged).
 - Finance Calculator CI #46362625788: in progress at last check; `npm run check` and `npm test` passed, live Frankfurter API step passed/in progress as of the run poll, desktop/mobile browser suite was still running.
-- Candidate Lighthouse/CLS #46362625818: in progress at last check.
+- Candidate Lighthouse/CLS #46362625818: **success** on the exact head. Retrieved artifact `finpulse-batch-11-lighthouse-reports` (artifact ID `15351017430`) and inspected all four reports. Desktop homepage: Performance 100, Accessibility 100, Best Practices 96, SEO 100; CLS 0.000, LCP 0.605 s. Desktop tool route: 100/100/96/100; CLS 0.009, LCP 0.673 s. Mobile homepage: Performance 88, Accessibility 92, Best Practices 96, SEO 100; CLS 0.000, LCP 2.433 s, TBT 387 ms. Mobile tool route: Performance 92, Accessibility 100, Best Practices 93, SEO 100; CLS 0.030, LCP 2.949 s, TBT 172 ms.
 - Do **not** mark Holiday Calendar QA Passed until both exact-head runs complete successfully and the final browser test summary is recorded.
 - Direct API endpoint and response shape have been confirmed from a live response, while subdivision selection is covered by a deterministic browser fixture. A full browser-to-live-provider regional holiday run remains a separate optional strengthening step; do not overstate the fixture as a live integration test.
 
