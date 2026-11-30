@@ -13,7 +13,7 @@
 - **Canonical = Dynamic; test needed:** runtime sets the selected tool query URL as canonical and removes input-state parameters. This must be checked on rendered pages and against original HTML.
 - **Structured data = Generated; validate rendered output:** SoftwareApplication and FAQPage JSON-LD are created at runtime from page content. The visible content and JSON-LD must match.
 - **Content quality = Pending:** existence of an intro/FAQ does not prove it is sufficiently distinctive, accurate or useful. Each page needs a human content/intent review.
-- Math & Statistics IDs 046–063 selected in Batch 2 and the first 10 Math pilot IDs now have tool-specific title/meta/content drafts and passing rendered SEO checks. They remain not Ready until editorial review and broader quality assessment.
+- Math & Statistics pilot Batch 1 (IDs 047, 049, 050, 052, 053, 056, 059, 062, 072, 085) and Batch 2 (IDs 046, 048, 051, 054, 055, 057, 058, 060, 061, 063) now have tool-specific title/meta/content drafts and passing rendered SEO checks. They remain not Ready until editorial review and broader quality assessment.
 - No row is marked Ready until actual page output, title/description, canonical, FAQ quality and mobile route have been checked.
 
 ## Source-family inventory
