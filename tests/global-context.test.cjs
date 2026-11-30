@@ -31,11 +31,12 @@ test("global country and currency labels are generated only when settings are op
  assert.equal(displayNameConstructions,1);
 });
 
-test("country selection suggests but does not silently change the currency",()=>{
+test("country selection automatically applies the country currency when available",()=>{
  Global.update({countryCode:null,locale:"en",currencyCode:"USD",currencyMode:"manual",measurementSystem:"metric",financialJurisdiction:null});
  Global.setCountry("BD");
  assert.equal(Global.suggestedCurrency("BD"),"BDT");
- assert.equal(Global.get().currencyCode,"USD");
+ assert.equal(Global.get().currencyCode,"BDT");
+ assert.equal(Global.get().currencyMode,"suggested");
  assert.equal(Global.get().countryCode,"BD");
 });
 
@@ -47,7 +48,8 @@ test("user can explicitly apply a country currency suggestion and later override
  assert.equal(Global.get().currencyCode,"EUR");
  assert.equal(Global.get().currencyMode,"manual");
  Global.setCountry("IN");
- assert.equal(Global.get().currencyCode,"EUR");
+ assert.equal(Global.get().currencyCode,"INR");
+ assert.equal(Global.get().currencyMode,"suggested");
 });
 
 test("territories with multiple legal tender currencies preserve alternatives",()=>{
@@ -68,7 +70,7 @@ test("locale metadata preserves RTL languages without coupling locale to country
  Global.setLocale("ar");
  assert.equal(Global.get().locale,"ar");
  assert.equal(Global.get().countryCode,"IN");
- assert.equal(Global.get().currencyCode,"EUR");
+ assert.equal(Global.get().currencyCode,"INR");
  assert.match(Global.formatNumber(12345.67),/١٢/);
 });
 
@@ -86,7 +88,7 @@ test("homepage exposes accessible independent global settings and loads the modu
  assert.match(html,/id="global-currency"/);
  assert.match(html,/id="global-use-suggested"/);
  assert.ok(html.indexOf('src="global-context.js"')<html.indexOf('src="app.js"'));
- assert.match(html,/Monetary tools display and interpret entered amounts in this currency/);assert.match(html,/Tax-profile and US-specific retirement tools retain their required currencies/);
+ assert.match(html,/Selecting a country automatically applies its mapped primary currency/);assert.match(html,/Tax-profile and US-specific retirement tools retain their required currencies/);
 });
 
 test("syntax and GitHub Pages packaging include the global context module",()=>{
@@ -94,5 +96,5 @@ test("syntax and GitHub Pages packaging include the global context module",()=>{
  const deploy=fs.readFileSync(".github/workflows/deploy.yml","utf8");
  assert.match(pkg.scripts.check,/node --check global-context\.js/);
  assert.match(pkg.scripts.test,/tests\/global-context\.test\.cjs/);
- assert.match(deploy,/smart-ui\.js global-context\.js tax-data\.js/);
+ assert.match(deploy,/smart-ui\.js global-context\.js country-data-runtime\.js tax-data\.js/);
 });
