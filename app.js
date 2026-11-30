@@ -140,7 +140,7 @@ function holidaySetField(){const f=holidayField(),h=window.FinPulseHolidayCalend
 async function loadHolidayCalendar(d,force=false){
  const h=window.FinPulseHolidayCalendar;if(!h)return;
  const country=holidayCountry(),jurisdiction=holidayJurisdiction(),f=holidayField();
- if(!country){holidayCalendarController?.abort();holidayCalendarState=h.createState(null,null);if(f)f.value="";holidayStatus("No country selected. Manual holiday dates only.");return}
+ if(!country){holidayCalendarController?.abort();holidayCalendarState=h.createState(null,null);holidayStatus("No country selected. Manual holiday dates only.");return}
  if(holidayCalendarState?.mode==="manual"&&!force){holidayStatus("Manual holiday dates are active. Use the automatic button to replace these edits.");return}
  if(force&&holidayCalendarState)holidayCalendarState=h.useAutomatic(holidayCalendarState);
  const start=$("#f-start")?.value,end=$("#f-end")?.value;
@@ -149,7 +149,7 @@ async function loadHolidayCalendar(d,force=false){
  const requestId=holidayCalendarState.requestId;holidayPersist();holidayCalendarController?.abort();holidayCalendarController=new AbortController();holidayStatus("Loading public holiday reference dates for "+country+" ("+years.join(", ")+")…");
  try{
   const payloads=await Promise.all(years.map(async year=>{const response=await fetch(HOLIDAY_API_BASE+encodeURIComponent(country)+"/"+year,{signal:holidayCalendarController.signal,headers:{Accept:"application/json"}});if(!response.ok)throw new Error("Holiday provider returned HTTP "+response.status);const json=await response.json();if(!Array.isArray(json))throw new Error("Holiday provider returned an unexpected response");return json}));
-  const rows=payloads.flat();const dates=rows.filter(row=>row&&typeof row.date==="string"&&h.validDate(row.date)).filter(row=>{const types=Array.isArray(row.holidayTypes)?row.holidayTypes:[];const publicType=types.length===0||types.includes("Public")||types.includes("Bank")||types.includes("Authorities");if(!publicType)return false;const subs=Array.isArray(row.subdivisionCodes)?row.subdivisionCodes:[];return row.nationalHoliday===true||subs.length===0||!jurisdiction||subs.includes(jurisdiction)}).map(row=>row.date);
+  const rows=payloads.flat();const dates=rows.filter(row=>row&&typeof row.date==="string"&&h.validDate(row.date)).filter(row=>{const types=Array.isArray(row.holidayTypes)?row.holidayTypes:[];const publicType=types.length===0||types.includes("Public")||types.includes("Bank")||types.includes("Authorities");if(!publicType)return false;const subs=Array.isArray(row.subdivisionCodes)?row.subdivisionCodes:[];return row.nationalHoliday===true||subs.length===0||(!!jurisdiction&&subs.includes(jurisdiction))}).map(row=>row.date);
   const next=h.applyProvider(holidayCalendarState,requestId,country,jurisdiction,dates,years);if(next===holidayCalendarState)return;holidayCalendarState=next;holidayPersist();holidaySetField();holidayStatus("Loaded "+h.visibleDates(holidayCalendarState).length+" public holiday reference dates. Review coverage and add/remove dates for your workplace.");
  }catch(error){if(error.name==="AbortError")return;holidayCalendarState=h.applyFailure(holidayCalendarState,requestId,country,jurisdiction,error.message);holidayPersist();holidayStatus("Automatic holiday data unavailable ("+error.message+"). Manual holiday dates are still supported.");}
 }
