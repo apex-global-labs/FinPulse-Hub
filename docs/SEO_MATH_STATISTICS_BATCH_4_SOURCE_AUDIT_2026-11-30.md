@@ -40,3 +40,9 @@
 - Rendered title, description, canonical, visible FAQ and FAQPage JSON-LD tests: added for all ten routes; CI pending.
 - Desktop/mobile 220-tool regression and Lighthouse/CLS: pending on the new PR head.
 - Merge/deployment: not performed; PR #80 remains Draft-only.
+
+
+## Cycle 1 overlap and QA note (2026-11-30)
+
+- IDs 075–080 overlap with Cycle 1 Batch 4 (canonical scorecard IDs 061–080) and passed the current source/domain, rendered SEO and 220-route browser suites in Finance CI #46484989953 (236/236 assertions).
+- This does not advance editorial closure for IDs 081–084; those remain outside Cycle 1's 40-tool scope and retain their own tracker status.

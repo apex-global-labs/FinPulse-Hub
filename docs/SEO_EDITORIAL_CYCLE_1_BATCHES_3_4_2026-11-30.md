@@ -21,6 +21,17 @@ The scope uses the canonical scorecard IDs, not the separate source-audit docume
 - Existing worked-example/domain suites cover the Finance examples, basic Math cases, IDs 064–074, and advanced Math examples. The new integrity test aggregates the 40 SEO content records.
 - No formula, algorithm, numeric constant, stable ID, route, input contract, calculation engine, locale behavior or country integration is changed by this cycle's editorial integrity test.
 
+### Additional source edge cases verified for Cycle 1 Batch 4
+
+Two IDs were not itemized in the earlier ten-tool Math source-audit tables and were checked directly against their implementations and tests:
+
+| ID | Tool | Verified behavior and content boundary | Worked example / test evidence |
+|---:|---|---|---|
+| 062 | Factorial Calculator | Requires a safe whole number from 0 through 170; defines 0! = 1; results use JavaScript floating-point numbers and very large factorials may not preserve every integer digit exactly. Negative, fractional and >170 inputs are rejected. | 5! = 120; existing test verifies 5! and rejects 171. |
+| 072 | Quadratic Equation Solver | Uses Δ = b² − 4ac; returns two real roots, a repeated real root or a complex-conjugate pair. If a = 0 it falls back to the linear solver; if a and b are both zero the solver reports no unique solution or no solution. | x² − 5x + 6 = 0 gives 2 and 3; existing tests cover complex roots and linear fallback. |
+
+The scorecard confirms the canonical mapping for Polynomial Calculator as ID 074. The earlier source-audit footnote requesting ID confirmation is resolved.
+
 ## QA evidence already available before the aggregate gate
 
 - Finance IDs 041–045: rendered SEO QA previously passed in Finance CI #46465000606.
@@ -39,12 +50,15 @@ Added `tests/seo-editorial-batches-3-4.test.cjs` and registered it in `npm test`
 - substantive introduction, formula, example, assumptions and exclusions;
 - exactly four distinct FAQs with useful answers.
 
-## Pending closure gates
+## Closure results — PASS on PR head 62680c21a533b5d784fba1447a236ad0ce62dc74
 
-- Finance CI on the latest PR head must pass, including the new aggregate test, all existing formula/domain tests, rendered SEO browser tests and the 220-tool desktop/mobile functional audit.
-- Candidate Lighthouse/CLS must pass on the same latest PR head.
-- Inspect the final artifacts and confirm the latest runs reference the exact same PR head.
-- Update scorecard rows 041–080 and the project tracker only after the latest evidence is confirmed.
-- Record mobile Lighthouse follow-up findings separately; passing the CLS budget does not mean all accessibility or LCP issues are fixed.
+- The 40-record editorial integrity gate passed: all stable IDs present; all eight content fields populated; all meta descriptions 80–160 characters; four unique FAQs per record.
+- Finance CI [#46484989953](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46484989953): npm run check PASS; npm test 388/388 PASS; live Frankfurter verification PASS; browser suite 236/236 PASS.
+- Rendered SEO suite verified all 220 routes, including title, meta description, canonical, SoftwareApplication and FAQPage JSON-LD. Cycle 1's 40 routes additionally have visible H2/title parity assertions.
+- Functional audit artifact [#15409003989](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46484989953/artifacts/15409003989): 220 desktop and 220 mobile registry entries, zero failures, zero runtime errors.
+- Candidate Lighthouse/CLS [#46484989696](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46484989696): SUCCESS. Accessibility 100 and SEO 100 on all four pages. CLS: desktop home 0.000; desktop tool 0.009; mobile home 0.000; mobile tool 0.026.
+- Lighthouse Performance: desktop pages 100, mobile homepage 97, mobile tool 91. Mobile tool LCP remains approximately 3.3 seconds and is tracked as a separate performance improvement before Cycle 2; it does not fail the current CLS gate.
+- Homepage contrast and mobile header/touch-target overlap were corrected; Lighthouse accessibility returned to 100 on all four pages.
+- No formulas, engines, constants, IDs, routes or input contracts changed.
 
-Cycle 1 is not complete until both latest workflow gates and artifact checks pass.
+**Cycle 1 Batch 3 + Batch 4 editorial/technical QA is complete.** The remaining pre-Cycle-2 task is the separately tracked mobile Tool LCP optimization. PR #80 remains Open + Draft + Unmerged; no merge or production deployment.

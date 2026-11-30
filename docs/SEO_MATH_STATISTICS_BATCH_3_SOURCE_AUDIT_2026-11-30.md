@@ -20,7 +20,7 @@
 | 073 | Simultaneous Equations | Six finite values for two linear equations. A unique finite solution is returned only when determinant ae − bd is non-zero. Zero determinant is rejected without classifying the system. | 2x + y = 5; x − y = 1 → x = 2, y = 1 |
 | 074 | Polynomial Calculator | Four finite coefficients and finite x. Evaluates a cubic-or-lower polynomial and its first derivative; all-zero coefficients and non-finite results are rejected. | P(x)=x³−2x²+3x+4 at x=2 → P=10, P′=7 |
 
-*Registry IDs are verified against the current canonical mapping; the Polynomial Calculator is listed as ID 074 in the source mapping, while the ten-tool execution batch is defined by the named IDs in the PR scorecard. Confirm exact ID mapping before final scorecard edits.*
+*Canonical scorecard mapping confirms Polynomial Calculator is ID 074. This mapping is resolved.*
 
 ## Content decisions
 
@@ -38,7 +38,8 @@
 - Source review: complete for the ten named tools.
 - SEO content: added to the existing `FINANCE_SEO_CONTENT` map in `app.js`; no duplicate registry or renderer.
 - Engine/formula changes: none.
-- Targeted example/domain and content-structure tests: added; CI pending.
-- Rendered title/meta/canonical/visible FAQ/FAQPage checks: added to the existing browser suite; CI pending.
-- Desktop/mobile 220-tool regression and Lighthouse/CLS: pending on the new PR head.
+- Targeted example/domain and content-structure tests: PASS in Finance CI #46484989953.
+- Rendered title/meta/canonical/visible FAQ/FAQPage checks: PASS in the 220-route suite (236/236 browser assertions).
+- Desktop/mobile 220-tool regression and Lighthouse/CLS: PASS in CI #46484989953 and Lighthouse #46484989696.
+- All ten IDs in this source-audit group fall within Cycle 1's 041–080 scope; no engine or formula changes were made.
 - Merge/deployment: not performed; PR #80 remains Draft-only.
