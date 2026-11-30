@@ -391,7 +391,7 @@ faqs:[
 ["What if none of the five values repeats?","The calculator reports no repeated mode when every value appears once."],
 ["Does this calculator accept a list of any length?","No. Its interface has five value inputs. It calculates the mean, median and mode for those five values only."]
 ]},
-,"basic-arithmetic":{
+"basic-arithmetic":{
 title:"Free Basic Arithmetic Calculator | FinPulse Hub",
 description:"Add, subtract, multiply or divide two numbers and review the selected operation and entered values.",
 intro:"Perform one arithmetic operation on two finite numbers. Choose addition, subtraction, multiplication or division and see the calculated result with both inputs.",
