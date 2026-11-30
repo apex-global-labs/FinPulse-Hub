@@ -26,6 +26,10 @@
 - **Validation status:** GitHub Finance CI and Lighthouse/CLS workflows were triggered for head `652dcce978277651a09b939606320e55c9dc9a2a`; both were in progress when checked. They must be rechecked against the latest head after the final fix commit. Do not mark this pilot complete until the latest-head checks and targeted browser assertions pass.
 - Existing preset rates are treated as indicative starting points, not current legal advice; verify jurisdiction and product-specific rules before relying on them.
 
+
+- **Follow-up fix:** corrected the Global Context listener so a jurisdiction-only change refreshes the Sales Tax pilot once; country changes are handled by the existing country-change branch. Commit: `09a7da862f75ce605ef07c57f4047affe9677616`.
+- **Latest-head QA:** the previous Finance CI browser-test step was still running when inspected; Lighthouse/CLS on head `40db8010a2b704c3cdc867af1aee7634e657afc3` passed, but the head advanced for the jurisdiction refresh fix. Fresh Finance CI run `46392078754` and Lighthouse/CLS run `46392078570` are now running for latest head `09a7da862f75ce605ef07c57f4047affe9677616`. Final QA is pending; no browser-test pass is claimed yet.
+
 ## PR #79 verification snapshot
 
 - PR status: Draft, Open, mergeable, not merged.
