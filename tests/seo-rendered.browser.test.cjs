@@ -109,10 +109,50 @@ const cases = [
   ["text-reverser","Free Text Reverser: Reverse Characters or Word Order | FinPulse Hub","Reverse text by grapheme clusters or reverse the order of whitespace-separated words while preserving each word's spelling."],
   ["duplicate-line-remover","Free Duplicate Line Remover: Remove Repeated Text Lines | FinPulse Hub","Remove duplicate lines while keeping the first occurrence, with exact, case-insensitive or trimmed comparison modes."],
   ["text-compare-diff","Free Text Compare / Diff Tool: Find Added and Removed Lines | FinPulse Hub","Compare two text blocks and identify unchanged, added and removed lines using a bounded line-based longest common subsequence diff."],
-  ["whitespace-cleaner","Free Whitespace Cleaner: Trim Spaces, Blank Lines & Line Endings | FinPulse Hub","Clean pasted text by trimming each line, collapsing repeated spaces, removing blank lines, normalizing line endings or trimming all edges."],
+  ["whitespace-cleaner","Free Whitespace Cleaner: Trim Spaces, Blank Lines & Line Endings | FinPulse Hub","Clean pasted text by trimming each line, collapsing repeated spaces, removing blank lines, normalizing line endings or trimming all edges."],,
+  ["line-sorter", "Free Line Sorter: Alphabetical, Numeric & Unique Lines | FinPulse Hub", "Sort pasted lines alphabetically or numerically with locale-aware ordering, optional de-duplication and preserved line content.", "Line Sorter"],
+  ["text-to-slug-generator", "Free Text-to-Slug Generator: Create URL-Friendly Slugs | FinPulse Hub", "Turn titles into lowercase URL-friendly slugs using Unicode normalization, punctuation cleanup and hyphen-separated words.", "Text-to-Slug Generator"],
+  ["html-entity-encoder-decoder", "Free HTML Entity Encoder / Decoder: Convert HTML Characters | FinPulse Hub", "Encode reserved HTML characters or decode supported HTML entities in text, with local processing and no server upload.", "HTML Entity Encoder / Decoder"],
+  ["url-encoder-decoder", "Free URL Encoder / Decoder: Encode URL Components | FinPulse Hub", "Encode or decode URL components with percent-encoding validation, including Unicode text, without changing a full URL structure.", "URL Encoder / Decoder"],
+  ["base64-encoder-decoder", "Free Base64 Encoder / Decoder: Convert UTF-8 Text | FinPulse Hub", "Encode UTF-8 text to Base64 or decode valid padded Base64 back to UTF-8, with strict validation and local processing.", "Base64 Encoder / Decoder"],
+  ["json-formatter-validator", "Free JSON Formatter & Validator: Pretty Print or Compact JSON | FinPulse Hub", "Validate JSON syntax, format it with indentation or compact it into one line, with clear errors for malformed input.", "JSON Formatter & Validator"],
+  ["html-formatter", "Free HTML Formatter: Format Markup with Readable Line Breaks | FinPulse Hub", "Reformat HTML-like markup by separating adjacent tags onto readable lines, without running or rendering the supplied source.", "HTML Formatter"],
+  ["css-formatter", "Free CSS Formatter: Beautify CSS Rules and Declarations | FinPulse Hub", "Format compact CSS with readable rule and declaration spacing after basic delimiter checks, without changing styles intentionally.", "CSS Formatter"],
+  ["javascript-formatter", "Free JavaScript Formatter: Beautify Source Without Execution | FinPulse Hub", "Add readable line breaks to JavaScript source using conservative formatting and delimiter checks; the supplied code is never executed.", "JavaScript Formatter"],
+  ["html-css-js-minifier", "Free HTML/CSS/JS Minifier: Reduce Source Whitespace | FinPulse Hub", "Apply conservative whitespace and comment reduction to HTML, CSS or JavaScript source without compiler-level optimization.", "HTML/CSS/JS Minifier"],
+  ["uuid-generator", "Free UUID Generator: Create Random Version 4 Identifiers | FinPulse Hub", "Generate one, five or ten UUID version 4 identifiers locally with the Web Crypto API and selectable lowercase or uppercase output.", "UUID Generator"],
+  ["regex-tester", "Free Regex Tester (safe local matching): Test Patterns and Flags | FinPulse Hub", "Test a bounded regular-expression pattern against short local text, with supported flags and conservative rejection of risky constructs.", "Regex Tester (safe local matching)"],
+  ["color-code-converter", "Free Color Code Converter (HEX/RGB/HSL): Convert Color Values | FinPulse Hub", "Convert opaque color values between HEX, RGB and HSL notation, with channel and percentage range validation.", "Color Code Converter (HEX/RGB/HSL)"],
+  ["unix-timestamp-unit-helper", "Free Unix Timestamp Unit Helper: Seconds to Milliseconds | FinPulse Hub", "Scale safe-integer Unix timestamp quantities between seconds and milliseconds without converting dates or time zones.", "Unix Timestamp Unit Helper"],
+  ["markdown-previewer", "Free Markdown Previewer: Preview Safe Markdown Locally | FinPulse Hub", "Preview a supported Markdown subset with headings, paragraphs, lists and horizontal rules; raw HTML is escaped, not executed.", "Markdown Previewer"],
+  ["gpa-calculator", "Free GPA Calculator: Calculate Term GPA on 4.0 or 5.0 Scales | FinPulse Hub", "Calculate credit-weighted term GPA from grade rows using illustrative US 4.0 or Bangladesh 5.0 grade-point mappings.", "GPA Calculator"],
+  ["cgpa-calculator", "Free CGPA Calculator: Combine Previous and Semester GPA by Credits | FinPulse Hub", "Update cumulative GPA using previous CGPA, completed credits, semester GPA and new credits on the same 4.0 or 5.0 scale.", "CGPA Calculator"],
+  ["grade-calculator", "Free Grade Calculator: Convert Marks to a Letter Grade | FinPulse Hub", "Convert earned marks into a percentage and an illustrative US A–F or Bangladesh letter grade profile.", "Grade Calculator"],
+  ["exam-percentage-calculator", "Free Exam Percentage Calculator: Marks Obtained as a Percentage | FinPulse Hub", "Calculate exam percentage from marks obtained and total marks, with selectable zero, one or two decimal places.", "Exam Percentage Calculator"],
+  ["marks-required-calculator", "Free Marks Required Calculator: Find Marks Needed for a Target | FinPulse Hub", "Calculate additional marks needed on remaining assessments to reach a target overall percentage and check whether it is attainable.", "Marks Required Calculator"],
+  ["weighted-grade-calculator", "Free Weighted Grade Calculator: Combine Scores and Course Weights | FinPulse Hub", "Calculate a course percentage from four component scores and weights, validating that all component weights total 100%.", "Weighted Grade Calculator"],
+  ["final-exam-grade-calculator", "Free Final Exam Grade Calculator: Score Needed to Reach a Target | FinPulse Hub", "Estimate the final-exam percentage needed to reach a target overall grade from the current grade and final exam weight.", "Final Exam Grade Calculator"],
+  ["semester-gpa-planner", "Free Semester GPA Planner: GPA Needed for a Target CGPA | FinPulse Hub", "Estimate the GPA required across upcoming credits to reach a target cumulative GPA on a selected 4.0 or 5.0 scale.", "Semester GPA Planner"],
+  ["attendance-percentage-calculator", "Free Attendance Percentage Calculator: Current Rate and Classes Needed | FinPulse Hub", "Calculate current class attendance and estimate how many remaining classes must be attended to reach a target percentage.", "Attendance Percentage Calculator"],
+  ["study-time-planner", "Free Study Time Planner: Divide Study Hours into Daily Sessions | FinPulse Hub", "Divide a total study-time goal across available days and sessions, with break time reported separately from focused study.", "Study Time Planner"],
+  ["reading-schedule-planner", "Free Reading Schedule Planner: Daily Pages and Reading Time | FinPulse Hub", "Plan pages per day and estimated reading time from a total page count, available days, reading pace and daily sessions.", "Reading Schedule Planner"],
+  ["assignment-grade-tracker", "Free Assignment Grade Tracker: Combine Earned and Possible Marks | FinPulse Hub", "Track assignment marks from named rows and calculate the pooled percentage from total earned and maximum points.", "Assignment Grade Tracker"],
+  ["concrete-volume-calculator", "Free Concrete Volume Calculator: Slab, Footing and Beam Volume | FinPulse Hub", "Estimate rectangular concrete volume for a slab, footing or beam, with a user-entered waste allowance and metric or imperial dimensions.", "Concrete Volume Calculator"],
+  ["brick-quantity-estimator", "Free Brick Quantity Estimator: Wall Area, Openings and Mortar Joints | FinPulse Hub", "Estimate brick count from net wall area, brick dimensions, mortar joint thickness and a user-entered waste allowance.", "Brick Quantity Estimator"],
+  ["cement-sand-aggregate-estimator", "Free Cement / Sand / Aggregate Estimator: Mix Material Quantities | FinPulse Hub", "Estimate cement, sand and coarse aggregate quantities from wet volume, a user-entered mix ratio, dry-volume factor and bag mass.", "Cement / Sand / Aggregate Estimator"],
+  ["paint-quantity-calculator", "Free Paint Quantity Calculator: Litres, Coats and Coverage | FinPulse Hub", "Estimate paint litres from net surface area, manufacturer coverage, number of coats and a user-entered waste allowance.", "Paint Quantity Calculator"],
+  ["tile-quantity-calculator", "Free Tile Quantity Calculator: Estimate Tiles from Area and Size | FinPulse Hub", "Estimate tile count from the area to cover, tile length and width, plus a cutting and breakage allowance.", "Tile Quantity Calculator"],
+  ["flooring-material-estimator", "Free Flooring Material Estimator: Packs from Floor Area and Coverage | FinPulse Hub", "Estimate flooring packs from net floor area, pack coverage and a waste allowance, with selectable flooring material type.", "Flooring Material Estimator"],
+  ["roofing-area-calculator", "Free Roofing Area Calculator: Roof Pitch, Overhang and Surface Area | FinPulse Hub", "Estimate sloped rectangular roof area from building dimensions, rise and run, overhang and a material allowance.", "Roofing Area Calculator"],
+  ["room-area-calculator", "Free Room Area Calculator: Floor Area and Perimeter | FinPulse Hub", "Calculate rectangular room floor area and perimeter using consistent metre or foot dimensions.", "Room Area Calculator"],
+  ["wall-area-calculator", "Free Wall Area Calculator: Gross and Net Wall Surface | FinPulse Hub", "Estimate gross wall area and net paintable or finish area after subtracting measured door and window openings.", "Wall Area Calculator"],
+  ["gravel-volume-calculator", "Free Gravel Volume Calculator: Estimate Layer Volume and Mass | FinPulse Hub", "Estimate gravel volume and approximate mass from length, width, depth, waste allowance and editable bulk density.", "Gravel Volume Calculator"],
+  ["fence-material-estimator", "Free Fence Material Estimator: Posts, Rails and Pickets | FinPulse Hub", "Estimate fence posts, rail length and picket count from total run, gate openings, post spacing and picket dimensions.", "Fence Material Estimator"],
+  ["fuel-cost-calculator", "Free Fuel Cost Calculator: Trip Fuel Use and Cost Estimate | FinPulse Hub", "Estimate trip fuel quantity and cost from distance, fuel economy and a manually entered price using metric or US mpg units.", "Fuel Cost Calculator"],
+  ["electricity-bill-estimator", "Free Electricity Bill Estimator: kWh, Tariff, Fixed Charge and Tax | FinPulse Hub", "Estimate an electricity bill from entered kWh usage, a manual per-unit tariff, fixed charge and tax or surcharge percentage.", "Electricity Bill Estimator"]
 ];
 
-test("rendered SEO metadata and FAQPage JSON-LD for 100 Math, Date & Time, Unit Conversion and Developer Text routes (Batches 1–7)", { timeout: 180000 }, async t => {
+test("rendered SEO metadata and FAQPage JSON-LD for 140 routes across Batches 1–9", { timeout: 180000 }, async t => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
     const path = pathname.replace(/^\/+/, "") || "index.html";
@@ -137,7 +177,7 @@ test("rendered SEO metadata and FAQPage JSON-LD for 100 Math, Date & Time, Unit 
     const base = "http://127.0.0.1:" + server.address().port;
     const page = await browser.newPage({ viewport: { width: 1365, height: 900 } });
 
-    for (const [id, expectedTitle, expectedDescription] of cases) {
+    for (const [id, expectedTitle, expectedDescription, expectedHeading] of cases) {
       await t.test(id, async () => {
         await page.goto(base + "/?tool=" + encodeURIComponent(id), { waitUntil: "load" });
         await page.locator(".seo-content details").first().waitFor();
@@ -151,6 +191,10 @@ test("rendered SEO metadata and FAQPage JSON-LD for 100 Math, Date & Time, Unit 
         });
 
         assert.equal(await page.title(), expectedTitle, id + " rendered title");
+        if (expectedHeading) {
+          assert.equal(await page.locator(".heading h2").textContent(), expectedHeading, id + " visible H2");
+          assert.ok(expectedTitle.includes(expectedHeading), id + " title includes visible H2");
+        }
         assert.equal(
           await page.locator('meta[name="description"]').getAttribute("content"),
           expectedDescription,
