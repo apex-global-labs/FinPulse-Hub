@@ -17,6 +17,17 @@ const cases = [
   ["factorial", "Free Factorial Calculator: Calculate n! | FinPulse Hub", "Calculate the factorial of a non-negative whole number from 0 to 170, including the special case 0! = 1."],
   ["quadratic-equation", "Free Quadratic Equation Solver: Real & Complex Roots | FinPulse Hub", "Solve ax² + bx + c = 0 using the quadratic formula. Get real or complex roots and inspect the discriminant."],
   ["mean-median-mode", "Free Mean Median Mode Calculator: Five Values | FinPulse Hub", "Find the mean, median and mode of five values. Review the minimum, maximum and how repeated values determine the mode."]
+,
+  ["basic-arithmetic", "Free Basic Arithmetic Calculator | FinPulse Hub", "Add, subtract, multiply or divide two numbers and review the selected operation and entered values."],
+  ["mixed-number", "Free Mixed Number Calculator: Convert to an Improper Fraction | FinPulse Hub", "Convert a mixed number into an improper fraction and decimal, with whole-number and denominator validation."],
+  ["proportion", "Free Proportion Calculator: Solve for x | FinPulse Hub", "Solve the proportion a:b = c:x by cross multiplication and find the missing fourth value."],
+  ["percent-error", "Free Percent Error Calculator: Absolute Percentage Error | FinPulse Hub", "Compare an observed value with an expected reference and calculate the absolute percent error."],
+  ["rounding", "Free Rounding Calculator: Decimal Places and Rounding Direction | FinPulse Hub", "Round a number to a selected decimal precision using nearest, upward or downward rounding."],
+  ["scientific-notation", "Free Scientific Notation Converter: Significant Figures | FinPulse Hub", "Convert a finite number to normalized scientific notation with a selected number of significant figures."],
+  ["exponent", "Free Exponent Calculator: Calculate Powers | FinPulse Hub", "Raise a finite base to a selected exponent and check that the result is within the supported numeric range."],
+  ["cube-root", "Free Cube Root Calculator: Positive and Negative Values | FinPulse Hub", "Find the real cube root of a positive, zero or negative number."],
+  ["nth-root", "Free Nth Root Calculator: Real Root Solver | FinPulse Hub", "Calculate a real nth root using an integer root index from 1 to 99, with negative-value validation."],
+  ["gcd", "Free GCD Calculator: Greatest Common Divisor | FinPulse Hub", "Find the greatest common divisor of two safe integers using the Euclidean algorithm."]
 ];
 
 test("rendered SEO metadata and FAQPage JSON-LD for the first 10 Math tools", { timeout: 180000 }, async t => {
