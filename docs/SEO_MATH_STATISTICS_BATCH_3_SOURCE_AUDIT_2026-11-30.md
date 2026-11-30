@@ -1,7 +1,7 @@
 # Math & Statistics SEO Content — Batch 3 Source Audit
 
 **Date:** 2026-11-30  
-**Scope:** Tool IDs 064–073 in the canonical 220-tool mapping: LCM, Prime Checker, Prime Factorization, Modulo, Pythagorean Theorem, Circle, Triangle Area, Linear Equation, Simultaneous Equations and Polynomial Calculator.  
+**Scope:** Tool IDs 064–071, 073 and 074 in the canonical 220-tool mapping: LCM, Prime Checker, Prime Factorization, Modulo, Pythagorean Theorem, Circle, Triangle Area, Linear Equation, Simultaneous Equations and Polynomial Calculator.  
 **Source files reviewed:** `math-core.js`, `math-tools.js`, `advanced-math-core.js`, `advanced-math-tools.js`, `app.js` and existing test suites.  
 **Policy:** Add tool-specific SEO content and tests only. Do not change calculation engines, formulas, input contracts, IDs or routes.
 
@@ -18,7 +18,7 @@
 | 070 | Triangle Area | Finite, non-negative base and perpendicular height; non-finite area is rejected. | base = 10, height = 6 → area = 30 |
 | 071 | Linear Equation | Finite coefficients for ax + b = 0. Unique finite solution only when a ≠ 0. a = 0 is rejected whether inconsistent or underdetermined. | 2x − 8 = 0 → x = 4 |
 | 073 | Simultaneous Equations | Six finite values for two linear equations. A unique finite solution is returned only when determinant ae − bd is non-zero. Zero determinant is rejected without classifying the system. | 2x + y = 5; x − y = 1 → x = 2, y = 1 |
-| 074* | Polynomial Calculator | Four finite coefficients and finite x. Evaluates a cubic-or-lower polynomial and its first derivative; all-zero coefficients and non-finite results are rejected. | P(x)=x³−2x²+3x+4 at x=2 → P=10, P′=7 |
+| 074 | Polynomial Calculator | Four finite coefficients and finite x. Evaluates a cubic-or-lower polynomial and its first derivative; all-zero coefficients and non-finite results are rejected. | P(x)=x³−2x²+3x+4 at x=2 → P=10, P′=7 |
 
 *Registry IDs are verified against the current canonical mapping; the Polynomial Calculator is listed as ID 074 in the source mapping, while the ten-tool execution batch is defined by the named IDs in the PR scorecard. Confirm exact ID mapping before final scorecard edits.*
 
