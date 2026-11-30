@@ -2,6 +2,50 @@
 
 > **এই অংশটি Tracker-এর বর্তমান একক Resume Dashboard।** পুরোনো তারিখের নিচের নোটগুলো historical log; কোনো সংখ্যা বা status নিয়ে দ্বন্দ্ব হলে এই Dashboard এবং সংশ্লিষ্ট exact-head verification-কে অগ্রাধিকার দিতে হবে। প্রতিবার কাজ শুরু করার আগে PR head/CI পুনরায় যাচাই করে এই অংশ আপডেট করতে হবে।
 
+
+## Current Country Coverage & Pilot Dashboard — 2026-11-30 07:00 UTC
+
+> This live section supersedes older country-pilot status notes below. Verified against PR #79 head `19304060c27a98cf3b17284a100843689e5f714a`. All changes remain Draft-only.
+
+### 45 financial calculators — country sensitivity and data-source decision
+
+| Group | Calculators / IDs | Data decision |
+|---|---|---|
+| FX reference rates (3) | Currency Converter `currency`; Exchange Fee & Markup `exchange-fees`; International Transfer `transfer-compare` | Frankfurter v2 pair rates + existing ISO/CLDR country→currency mapping. Currency Converter pilot passed; Exchange Fee pilot implemented and under exact-head QA; Transfer Compare remains next eligible reuse candidate. Target currency remains user-selected. |
+| Income tax profile (2) | Income Tax `income-tax`; Salary Take-Home `salary` | Existing official-source-backed bundled profiles only for BD/CA/GB/US. Explicit profile/region selection required; no live universal tax-rate feed. Income Tax country filtering exists; Salary profile still needs separate UI integration review. |
+| Payroll / withholding / refund (4) | Paycheck `paycheck`; Payroll `payroll`; Overtime `overtime`; Tax Refund `tax-refund` | Country rules matter, but existing inputs are simplified/manual and current datasets do not cover a complete jurisdiction/pay-period model. Do not auto-fill statutory values yet. |
+| Consumption tax (4) | Tax `tax`; Sales Tax `sales-tax`; VAT/GST `vat-gst`; Discount `discount` (tax input) | Existing manual rates and selected presets only. Place-of-supply, product classification, exemptions and local stacking prevent safe country-only auto-fill. Keep manual override. |
+| Loan / investment / savings assumptions (20) | `mortgage`, `loan`, `emi`, `compound`, `car`, `amortization`, `savings`, `affordability`, `payoff`, `refinance`, `personal-loan`, `student-loan`, `simple-interest`, `retirement`, `401k`, `ira`, `cd`, `apy`, `inflation`, `cash-flow` | Rates are lender-, product-, customer-, or scenario-specific. No safe universal country default. Retain user-entered assumptions; 401k/IRA remain explicitly US-specific. Inflation historical observations are not forward inflation forecasts. |
+| Property / household context (2) | Rental Yield `rental-yield`; Mortgage Affordability `affordability` (property-tax/insurance inputs) | Local costs vary by property and municipality; no verified universal feed. Manual entry only. |
+| Currency presentation / arithmetic (10) | `tip`, `freelance`, `margin`, `percentage`, `markup`, `break-even`, `business-roi`, `freelance-project`, `freelancer-net-income`, `net-worth` | Currency formatting may follow Global Settings; this is not a need to fetch country-specific rates or change calculation assumptions. |
+
+**Note:** The groups above are a decision-oriented classification, not mutually exclusive tags: Mortgage Affordability appears in the loan and property rows because its rate and property-cost inputs have different source constraints. The 45-tool financial inventory remains intact; no route, ID or formula changed for this audit.
+
+### Verified source coverage
+
+- **Frankfurter v2:** keyless reference-rate API, current pair endpoint `/v2/rate/{base}/{quote}`; rates are published reference observations, not real-time bank/card quotes. Official documentation: https://frankfurter.dev/ . Existing Currency Converter integration and live API CI verification are already in place.
+- **Country→currency:** existing Global Context ISO/CLDR country-currency snapshot (metadata date 2026-11-21). It supplies a primary-currency suggestion only; it does not imply a currency exchange rate.
+- **Holiday dates:** Nager.Date v4, already implemented for Business Days / Working Days. Public-holiday reference data only; first-level subdivision selection; not a complete local/employer closure calendar.
+- **Tax:** existing bundled official-reference profiles (BD/CA/GB/US) and source URLs in `tax-data.js`; coverage and legal completeness remain limited. The 2026-11-22 Tax Jurisdiction Audit documents Canada credits, US state source verification, Bangladesh special rules and other exclusions. No global live tax API is approved.
+- **Loan, deposit, savings, inflation forecasts, payroll, VAT/GST and local sales tax:** no validated universal provider in the current stack. Manual assumptions/presets remain the correct fallback; do not invent a rate.
+
+### Next pilot — Exchange Fee & Markup Calculator
+
+- Added `country-exchange-fees-pilot.js` and `tests/country-exchange-fees-pilot.browser.test.cjs` on PR #79. Reuses Global Context, Country Data Runtime and Frankfurter v2; no duplicate registry or rate engine.
+- Global country suggests the source currency; destination currency remains user-selected; rate auto-fetch is pair-specific. Manual source/rate overrides persist for the selected country/pair; changing country resets old-country state; stale responses are rejected; provider failure leaves manual entry usable.
+- Pages packaging, syntax check and browser suite registration updated. An initial Finance CI run failed only because the Pages copy-order assertion required the existing dependency sequence to remain contiguous; the copy list was corrected without changing runtime dependency order.
+- Exact-head Finance CI [#46369683816](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46369683816), head `19304060c27a98cf3b17284a100843689e5f714a`: `npm run check`, `npm test`, live Frankfurter verification and Playwright installation passed; Desktop/Mobile browser tests were still running at last check. Lighthouse/CLS [#46369683904](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46369683904) was also running. **Pilot QA remains Pending until both exact-head workflows pass and browser logs confirm the new scenarios.**
+
+### Current resume point
+
+1. Finish exact-head Finance CI #46369683816 and inspect all Exchange Fee browser scenarios.
+2. Finish exact-head Lighthouse/CLS #46369683904.
+3. Fix any failures, rerun both gates on the final PR #79 head.
+4. Update this dashboard with exact final commit, browser counts, workflow IDs and artifact evidence.
+5. Only then move to International Transfer Cost Calculator reuse assessment.
+
+**Release policy:** PR #79 and PR #78 remain Open / Draft / Unmerged. No merge, deployment, locale activation or publication.
+
 ## এক নজরে প্রকল্পের অবস্থা
 
 | Workstream | বর্তমান অবস্থা | কী শেষ / কী বাকি |
@@ -10,7 +54,7 @@
 | Localization: 220 × 6 | **অসম্পূর্ণ** | 1,320 locale-record-এর মধ্যে 0 Complete, 384 Partial, 936 Missing |
 | Country automation — Currency Converter | **Pilot QA passed (Draft)** | Country→currency mapping, Frankfurter reference rate, manual override, country-change/stale-response/reset |
 | Country automation — Income Tax | **Pilot QA passed (Draft)** | Existing tax profiles country-filter; explicit profile selection/manual fallback; live tax-rate API নয় |
-| Holiday Calendar — Business Days + Working Days | **Implementation added; CI pending** | Shared runtime, API loader/UI, CSP, country/subdivision lifecycle, manual overrides, 8 browser scenarios added to PR #79; exact-head QA pending |
+| Holiday Calendar — Business Days + Working Days | **QA Passed on exact head 0b4d7f4** | Finance CI + Lighthouse passed; 220-tool 440-execution audit clean. Historical QA remains valid for that head; later Exchange Fee changes are under separate revalidation. |
 | Release | **অনুমোদিত নয়** | সব কাজ Draft; কোনো merge, locale activation/publication বা production deployment নয় |
 
 ## Localization-এর পরিমাপযোগ্য অগ্রগতি
