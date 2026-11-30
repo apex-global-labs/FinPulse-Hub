@@ -770,3 +770,29 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 3. Verify that the same mid-market rate continues to be passed to both provider calculations and that each provider's existing independent fee/markup inputs remain untouched.
 4. Run focused browser tests, full Finance CI and Lighthouse/CLS on the new exact PR #79 head; only then mark the pilot QA passed.
 5. PR #79 and PR #78 remain Open / Draft / unmerged; no merge or deployment.
+
+## transfer-compare Shared FX Runtime Integration — 2026-11-30 07:28 UTC
+
+### Implementation added to PR #79
+- Exact PR #79 head at this checkpoint: `6bbea93f514b0ddb27013c66343426ffe4ebee68`.
+- Added `country-transfer-compare-pilot.js`, loaded after `app.js`, using the existing `FinPulseCountryData` runtime and Frankfurter v2 pair endpoint.
+- Country suggests source currency; destination currency remains user-selectable. The selected source → destination pair controls the single shared reference rate used by both hypothetical provider calculations.
+- Provider A/B fixed fees, percentage fees, and markups remain separate user-entered assumptions. `Core.internationalTransferCompare` and `finance-core.js` are unchanged.
+- Manual source currency and manual rate overrides persist by country / selected pair. Pair changes reload only the pair-specific saved rate or request a fresh reference rate. Country changes reset old-country overrides. Request version and pair checks prevent stale responses from changing the active pair. Same-currency pairs use rate 1 without an external request. Provider failures retain manual entry.
+- Added `tests/country-transfer-compare-pilot.browser.test.cjs` with 9 targeted scenarios: country/source mapping + auto-fetch, manual rate retention after submit, destination pair change, country reset, stale response, provider failure, same-currency behavior, manual-rate persistence, and manual-source persistence.
+- Registered the adapter in `index.html`, `package.json` syntax/browser test commands, and Pages artifact copy list in `.github/workflows/deploy.yml`.
+- Updated `.github/workflows/lighthouse-candidate.yml` to audit the actual `?tool=transfer-compare` route rather than an unrelated tool route.
+
+### Exact-head validation (pending)
+- Finance CI [#46373886260](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46373886260): running on the prior integration head `be1074d0f65de18abdf567b4c10e970e85b54c0e`; check, unit tests, and live Frankfurter verification passed, but this is **not** the final head because the Lighthouse route was then updated.
+- Final-head Finance CI [#46373886260?] is not a final result; use the run associated with exact head `6bbea93f514b0ddb27013c66343426ffe4ebee68` below.
+- Final-head Finance CI: [run #46373886260](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46373886260) was started before the last workflow-only commit; a new exact-head run is expected and must be confirmed before QA sign-off.
+- Final-head Lighthouse/CLS run: [#46373886276](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46373886276) was started before the last workflow-only commit; a new exact-head run is expected and must be confirmed before QA sign-off.
+- Do not mark the transfer-compare integration QA Passed until Finance CI, all 9 targeted tests, full desktop/mobile browser regression, 220-tool audit, and Lighthouse/CLS all pass on the same final head.
+
+### Next gate
+1. Confirm CI run IDs and head SHA for the latest PR #79 revision.
+2. Inspect browser logs for all 9 new transfer-compare tests; fix failures and rerun.
+3. Confirm candidate Lighthouse reports include `transfer-compare`, not the previous unrelated route.
+4. Update this dashboard with exact-head run IDs, counts, artifacts, and final QA decision.
+5. Keep PR #78 and #79 Open / Draft / unmerged; no deployment.
