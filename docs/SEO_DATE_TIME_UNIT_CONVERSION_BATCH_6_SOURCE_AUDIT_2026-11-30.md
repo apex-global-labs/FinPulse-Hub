@@ -43,7 +43,8 @@
 ## Status
 
 - Source review: complete for all 20 stable IDs.
-- SEO content and rendered assertions: not yet implemented.
-- Formula/engine/unit-table changes: none planned or made.
-- CI, browser regression and Lighthouse/CLS: pending implementation.
+- SEO content: 20 page-specific records added to the existing `FINANCE_SEO_CONTENT` map; 20 rendered route assertions added.
+- Source/domain tests: added in `tests/seo-batch-6.test.cjs` and registered in `npm test`.
+- Formula/engine/unit-table changes: none made.
+- Finance Calculator CI, Desktop/Mobile browser regression, 220-tool audit and Candidate Lighthouse/CLS: pending on the latest Batch 6 head.
 - Merge/deployment: not performed; PR #80 remains Draft-only.
