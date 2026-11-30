@@ -354,24 +354,26 @@ test("rendered SEO metadata and FAQPage JSON-LD for 220 routes across Batches 1â
         assert.ok(software, id + " has SoftwareApplication JSON-LD");
       });
     }
-    await t.test("direct tool routes render before the directory mapping resolves", async () => {
-      const delayedPage = await browser.newPage({ viewport: { width: 390, height: 844 } });
-      let releaseMapping;
-      const mappingGate = new Promise(resolve => { releaseMapping = resolve; });
-      await delayedPage.route("**/tool-category-mapping.json", async route => {
-        await mappingGate;
+    await t.test("tool routes skip unused directory mapping while the homepage loads it", async () => {
+      const toolPage = await browser.newPage({ viewport: { width: 390, height: 844 } });
+      let toolMappingRequests = 0;
+      await toolPage.route("**/tool-category-mapping.json", async route => {
+        toolMappingRequests++;
         await route.continue();
       });
-      try {
-        await delayedPage.goto(base + "/?tool=hydration-log-tracker", { waitUntil: "load" });
-        await delayedPage.locator(".heading h2").waitFor({ state: "visible", timeout: 5000 });
-        assert.ok((await delayedPage.locator(".heading h2").textContent()).trim().length > 0);
-        assert.ok(await delayedPage.locator(".seo-content").isVisible());
-      } finally {
-        releaseMapping();
-        await delayedPage.locator("#tool-links .tool-category-group").first().waitFor({ state: "attached", timeout: 5000 }).catch(() => {});
-        await delayedPage.close();
-      }
+      await toolPage.goto(base + "/?tool=hydration-log-tracker", { waitUntil: "load" });
+      await toolPage.locator(".heading h2").waitFor({ state: "visible", timeout: 5000 });
+      assert.ok((await toolPage.locator(".heading h2").textContent()).trim().length > 0);
+      assert.ok(await toolPage.locator(".seo-content").isVisible());
+      assert.equal(toolMappingRequests, 0, "tool routes do not fetch the hidden homepage directory");
+      await toolPage.close();
+
+      const homePage = await browser.newPage({ viewport: { width: 390, height: 844 } });
+      const mappingResponse = homePage.waitForResponse(response => response.url().includes("tool-category-mapping.json"));
+      await homePage.goto(base + "/", { waitUntil: "load" });
+      const response = await mappingResponse;
+      assert.equal(response.status(), 200, "homepage still loads the canonical tool directory");
+      await homePage.close();
     });
     await page.close();
   } finally {
