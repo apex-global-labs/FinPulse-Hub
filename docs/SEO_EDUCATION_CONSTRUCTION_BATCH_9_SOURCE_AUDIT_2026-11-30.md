@@ -48,3 +48,12 @@
 - CI, full Desktop/Mobile regression, 220-tool functional audit and Candidate Lighthouse/CLS are pending on the Batch 8/9 candidate head.
 - Editorial content/intent review remains separate from automated technical QA.
 - No merge or production deployment.
+
+## QA results — verified together with Batch 9
+
+- Candidate code/test head: 7c15d9f566d9554f3078b8700f5d3f341ec3bb67.
+- Finance CI #46455335845: SUCCESS; npm check passed, npm test 384/384, API verification passed, Desktop/Mobile Browser Regression passed.
+- Rendered SEO suite: 156/156 passed across 140 routes (Batches 1–9); all 20 Batch 9 cases passed individually with visible H2/title parity and exact visible FAQ/FAQPage parity.
+- 220-tool functional audit: 440/440 desktop/mobile executions passed with zero runtime errors. Artifact: https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46455335845/artifacts/15395977474.
+- Candidate Lighthouse/CLS #46455335794: SUCCESS; four route/device audits passed, all CLS below 0.10 and SEO 100. Artifact: https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46455335794/artifacts/15395601886.
+- Batch 9 QA complete. Editorial review remains pending; not globally SEO Ready.
