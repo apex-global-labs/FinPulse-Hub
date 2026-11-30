@@ -36,5 +36,8 @@
 - Source behavior audit: complete for these 10 tools.
 - SEO content draft: added to the existing FINANCE_SEO_CONTENT map in app.js (shared content architecture; no duplicate registry).
 - Engine/formula changes: none.
-- Automated verification: pending CI on the latest PR #80 head.
+- Unit tests: Passed in Finance CI #46413585307 (worked examples, domain boundaries and floating-point tolerance).
+- Rendered SEO regression: Passed in Finance CI #46413585307 for 20 Math routes, including title, meta description, canonical URL, four visible FAQs and exact FAQPage JSON-LD parity.
+- Desktop/mobile 220-tool browser regression: Passed in Finance CI #46413585307.
+- Lighthouse/CLS: Passed in run #46413585188.
 - Merge/deployment: not performed; PR #80 remains Draft-only.
