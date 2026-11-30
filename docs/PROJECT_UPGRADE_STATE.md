@@ -76,3 +76,18 @@ This section supersedes earlier “in progress/pending” notes above for the ex
 - No failing jobs or failed steps were reported in either workflow.
 - `Core.salesTax` calculation formula remains unchanged; existing Global Context, country-data runtime, and SmartUI presets are reused. No duplicate Country Engine or preset registry was introduced.
 - Final QA for head `b80af5b`: **PASS**. This tracker update creates a new commit/head, so CI must be rechecked once more against that resulting head. Draft-only policy remains in force.
+
+## PR #79 — 45 Finance Tool Country Data Coverage Audit (2026-11-30)
+
+- Added `docs/COUNTRY_DATA_COVERAGE_MATRIX_2026-11-30.md` with a source-based first-pass matrix for all 45 Finance Calculator stable IDs from the master registry.
+- The matrix distinguishes country-to-currency/context, country-specific tax/rate/fee data, and manual fallback; it does not treat a global currency selector as country-specific automatic pricing.
+- Matrix totals:
+  - Country → currency/context: **3 Complete / 39 Partial / 0 Missing / 3 N/A**.
+  - Country-specific tax/rate/fee data: **0 Complete / 10 Partial / 34 Missing / 1 N/A**.
+  - Manual fallback: **42 Complete / 2 Partial / 0 Missing / 1 N/A**.
+- Existing country-aware tool pilots evidenced on this branch: Currency Converter, Income Tax profile filtering, Sales Tax, VAT/GST, Exchange Fee & Markup, Transfer Compare; the Business/Working Days holiday calendar is a separate Date & Time workstream, not one of the 45 Finance IDs.
+- Key gaps: country-to-currency is not bound automatically across all calculators; supported tax profiles cover only US/UK/Canada/Bangladesh and require explicit profile choice; Tax Refund, Paycheck and Payroll lack verified tool-specific country rules in this audit; most lending/return/fee/tariff assumptions remain manual.
+- Tax profile and preset datasets remain bounded estimates/starting points, not a complete tax engine or legal advice. US sales tax requires a local rate; Canada VAT/GST and Sales Tax require province/territory; product treatment/place-of-supply remain user decisions.
+- Recommended next work: a small country-to-currency confirmation pilot on one high-impact manual-first calculator group, then separately decide whether Paycheck/Payroll should remain manual-first or receive official jurisdiction/year-specific rule profiles. No duplicate engine or registry is proposed.
+- Audit scope is documentation-only; no formula, runtime, tool route, sitemap, deployment or production branch changed.
+- **Draft-only release boundary remains in force.** The matrix commit(s) create a new PR head and require fresh Finance CI + Lighthouse/CLS verification before the updated head can be considered fully QA-verified.
