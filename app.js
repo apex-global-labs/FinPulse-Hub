@@ -111,7 +111,7 @@ function applyCountryPreset(d,id){
 }
 const FINANCE_SEO_CONTENT={
 "mortgage":{
-title:"Mortgage Calculator: Payment & Interest | FinPulse Hub",
+title:"Free Mortgage Calculator: Payment & Interest | FinPulse Hub",
 description:"Estimate a mortgage payment from home price, down payment, rate and term. Compare total interest and optional extra monthly payments.",
 intro:"Estimate the principal-and-interest payment for a fixed-rate mortgage. Enter the home price, down payment, annual rate and term; an optional extra monthly amount shows how faster principal repayment changes the schedule.",
 formula:"Monthly payment = P × r ÷ [1 − (1 + r)^−n]. P is the home price less down payment, r is the annual interest rate divided by 12, and n is the number of monthly payments.",
@@ -125,7 +125,7 @@ faqs:[
 ["Is this a mortgage offer or approval estimate?","No. It is a mathematical estimate based on the values entered. Lenders may use different fees, qualification rules, payment dates and rounding."]
 ]},
 "loan":{
-title:"Loan Calculator: Monthly Payment & Total Cost | FinPulse Hub",
+title:"Free Loan Calculator: Monthly Payment & Total Cost | FinPulse Hub",
 description:"Calculate a fixed-rate loan payment, total interest and payoff schedule. Compare standard repayments with an optional extra monthly payment.",
 intro:"Estimate payments for a fixed-rate, reducing-balance loan. Enter the amount borrowed, annual interest rate and term; add an optional extra monthly payment to compare repayment time and interest.",
 formula:"Monthly payment = P × r ÷ [1 − (1 + r)^−n]. P is the loan principal, r is the annual rate divided by 12, and n is the number of monthly payments. The schedule applies interest to the opening balance each month.",
@@ -139,7 +139,7 @@ faqs:[
 ["Are fees included in the loan payment?","Only values represented by the calculator inputs are included. Check the lender's disclosure for origination fees, insurance and other charges."]
 ]},
 "emi":{
-title:"EMI Calculator: Equated Monthly Instalment | FinPulse Hub",
+title:"Free EMI Calculator: Equated Monthly Instalment | FinPulse Hub",
 description:"Work out the monthly EMI for a reducing-balance loan using principal, annual interest rate and tenure. See total repayment and interest.",
 intro:"Calculate the equated monthly instalment (EMI) for a fixed-rate reducing-balance loan. The monthly amount is based on the principal, annual interest rate and number of instalments.",
 formula:"EMI = P × r × (1 + r)^n ÷ [(1 + r)^n − 1], where P is principal, r is the monthly interest rate (annual rate ÷ 12), and n is the total number of monthly instalments. At 0% interest, EMI is principal ÷ n.",
@@ -153,7 +153,7 @@ faqs:[
 ["Why might a lender quote a different EMI?","A lender may use different rounding, payment dates, fee treatment or interest-accrual conventions. Compare the assumptions as well as the payment amount."]
 ]},
 "compound":{
-title:"Compound Interest Calculator: Growth & Deposits | FinPulse Hub",
+title:"Free Compound Interest Calculator: Growth & Deposits | FinPulse Hub",
 description:"Project compound growth from an opening balance, monthly deposits and an assumed annual rate. Compare scenarios without treating returns as guaranteed.",
 intro:"Project how a starting balance and regular monthly deposits may grow when interest is compounded monthly. Change the assumed annual rate or time period to compare illustrative scenarios.",
 formula:"Each month: new balance = opening balance × (1 + annual rate ÷ 12) + monthly deposit. The calculator adds the deposit after that month's modeled interest, then repeats for the selected number of months.",
@@ -167,7 +167,7 @@ faqs:[
 ["Does the result include tax and fees?","No. Taxes, account charges and inflation are excluded, so the displayed future value is before those effects."]
 ]},
 "percentage":{
-title:"Percentage Calculator: Percent, Change & Reverse | FinPulse Hub",
+title:"Free Percentage Calculator: Percent, Change & Reverse | FinPulse Hub",
 description:"Find a percentage of a value, calculate percentage increase or decrease, or reverse a percentage to find the original base amount.",
 intro:"Use the mode selector to calculate a percentage of a number, the percentage change between two values, or the base amount represented by a known percentage.",
 formula:"Percentage of a value = value × percent ÷ 100. Percentage change = (new value − original value) ÷ |original value| × 100. Reverse percentage base = amount ÷ (percent ÷ 100).",
@@ -181,7 +181,7 @@ faqs:[
 ["What does reverse percentage mean?","It finds the original base when you know that an amount represents a given percentage of that base."]
 ]},
 "savings":{
-title:"Savings Goal Calculator: Monthly Deposit Needed | FinPulse Hub",
+title:"Free Savings Goal Calculator: Monthly Deposit Needed | FinPulse Hub",
 description:"Estimate the monthly deposit needed to reach a savings target using current savings, time available and an assumed annual interest rate.",
 intro:"Work backwards from a savings target to estimate the monthly deposit required. Enter current savings, the target, the number of months or years available and an assumed annual interest rate.",
 formula:"First grow current savings: FVcurrent = current savings × (1 + r)^n. The remaining target is max(0, goal − FVcurrent). Required month-end deposit = remaining target × r ÷ [(1 + r)^n − 1]. At 0% interest, divide the remaining target by n.",
@@ -195,7 +195,7 @@ faqs:[
 ["Is the assumed interest rate guaranteed?","No. It is a scenario input. Actual account rates may change and taxes or fees may reduce growth."]
 ]},
 "simple-interest":{
-title:"Simple Interest Calculator: Interest by Days | FinPulse Hub",
+title:"Free Simple Interest Calculator: Interest by Days | FinPulse Hub",
 description:"Calculate non-compounding interest from principal, annual rate and number of days. Choose a 360-, 365- or 366-day basis.",
 intro:"Calculate interest on the original principal for a specified number of days. Choose the day-count basis used to convert days into a fraction of a year.",
 formula:"Simple interest = principal × (annual rate ÷ 100) × (days ÷ day-count basis). Total amount = principal + simple interest. The selected basis can be 360, 365 or 366 days.",
@@ -209,7 +209,7 @@ faqs:[
 ["Are fees and taxes included?","No. The calculation uses the principal, annual rate, number of days and selected day-count basis only."]
 ]},
 "income-tax":{
-title:"Income Tax Calculator: 2026 Brackets by Jurisdiction | FinPulse Hub",
+title:"Free Income Tax Calculator: 2026 Brackets by Jurisdiction | FinPulse Hub",
 description:"Estimate income tax with a supported 2026 jurisdiction profile. Enter annual income and deductions; review configured allowances and progressive tax bands.",
 intro:"Estimate income tax using one of the supported 2026 jurisdiction profiles. The result depends on the selected profile, entered annual gross income, eligible deductions and any supported state selection.",
 formula:"For a single progressive schedule, taxable income = max(0, gross income − entered deductions − configured allowance). Tax is calculated band by band: add each taxable portion × that band's rate. Profiles with multiple configured components calculate those components separately and apply configured credits.",
@@ -223,7 +223,7 @@ faqs:[
 ["Can I use this as an official tax calculation?","No. It is an educational estimate, not a tax return or professional advice. Verify current rules with the relevant official tax authority or a qualified tax professional."]
 ]},
 "sales-tax":{
-title:"Sales Tax Calculator: Discount & Checkout Total | FinPulse Hub",
+title:"Free Sales Tax Calculator: Discount & Checkout Total | FinPulse Hub",
 description:"Calculate sales tax after a discount or extract tax from a tax-inclusive subtotal. Enter the rate and choose how the subtotal is treated.",
 intro:"Estimate a checkout total by applying a discount and sales tax. Choose whether the entered subtotal is before tax or already tax-inclusive; the calculator applies the entered rate using that selected mode.",
 formula:"Add mode: discount = subtotal × discount rate; taxable amount = subtotal − discount; sales tax = taxable amount × tax rate; final total = taxable amount + sales tax. Included mode first extracts the pre-discount base as gross subtotal ÷ (1 + tax rate), then applies the discount and recalculates tax.",
@@ -237,7 +237,7 @@ faqs:[
 ["Are shipping and exemptions included?","No. Shipping is not included in the taxable base, and exemptions or special local rules are not modeled."]
 ]},
 "vat-gst":{
-title:"VAT & GST Calculator: Add or Remove Tax | FinPulse Hub",
+title:"Free VAT & GST Calculator: Add or Remove Tax | FinPulse Hub",
 description:"Add VAT or GST to a net price or extract included tax from a gross amount. Enter the applicable rate and choose add or remove mode.",
 intro:"Calculate VAT or GST on a net amount, or extract the tax component from a gross tax-inclusive amount. Select the mode and enter the rate that applies to your transaction.",
 formula:"Add mode: tax = net amount × rate ÷ 100; gross total = net amount + tax. Remove mode: net amount = gross amount ÷ (1 + rate ÷ 100); included tax = gross amount − net amount.",
