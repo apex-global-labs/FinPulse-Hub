@@ -35,7 +35,7 @@
 
 - Added 20 distinct tool-specific records to the existing `FINANCE_SEO_CONTENT` map.
 - Every record contains title, meta description, introduction, formula, worked example, assumptions, exclusions and four distinct FAQs.
-- Meta descriptions are 80–160 characters; titles include the visible H2 tool name.
+- Meta descriptions are 80–160 characters; concise titles include the exact visible H2 tool name and brand.
 - Educational calculators disclose illustrative grade scales, equal-credit assumptions and institution-specific variation.
 - Construction estimators disclose geometric/material assumptions and avoid structural, safety or engineering claims.
 - Fuel and electricity estimators require user-entered prices; no live tariff or fuel-price source is implied.
