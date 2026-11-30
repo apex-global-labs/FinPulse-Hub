@@ -89,7 +89,7 @@ const cases = [
   ["pressure-converter","Free Pressure Converter: Pa, kPa, bar, atm, psi & mmHg | FinPulse Hub","Convert pascals, kilopascals, megapascals, bar, atmospheres, psi and millimeters of mercury using pascals as the base unit."],
   ["energy-converter","Free Energy Converter: Joules, Calories, kWh, BTU & More | FinPulse Hub","Convert joules, kilojoules, megajoules, calories, kilocalories, watt-hours, kilowatt-hours, BTU and electronvolts."],
   ["power-converter","Free Power Converter: Watts, Kilowatts, Horsepower & BTU/h | FinPulse Hub","Convert watts, kilowatts, megawatts, mechanical horsepower, metric horsepower and BTU per hour through watts."],
-  ["frequency-converter","Free Frequency Converter: Hz, kHz, MHz, GHz & RPM | FinPulse Hub","Convert hertz, kilohertz, megahertz, gigahertz and revolutions per minute using cycles per second as the reference."]
+  ["frequency-converter","Free Frequency Converter: Hz, kHz, MHz, GHz & RPM | FinPulse Hub","Convert hertz, kilohertz, megahertz, gigahertz and revolutions per minute using cycles per second as the reference."],
   ["angle-converter","Free Angle Converter: Degrees, Radians, Gradians & More | FinPulse Hub","Convert degrees, radians, gradians, turns, arcminutes and arcseconds with a selectable direction and standard angular-unit factors."],
   ["fuel-economy-converter","Free Fuel Economy Converter: km/L, MPG & L/100 km | FinPulse Hub","Convert fuel economy between kilometers per liter, liters per 100 km and US or Imperial miles per gallon using regional factors."],
   ["density-converter","Free Density Converter: kg/m³, g/cm³, g/mL & More | FinPulse Hub","Convert density between kg/m³, g/cm³, g/mL, kg/L and imperial units through a consistent mass-per-volume reference."],
@@ -108,7 +108,7 @@ const cases = [
   ["case-converter","Free Case Converter: Uppercase, Lowercase, Title & camelCase | FinPulse Hub","Convert text to uppercase, lowercase, title case, sentence case, camelCase, snake_case or kebab-case with Unicode-aware handling."],
   ["text-reverser","Free Text Reverser: Reverse Characters or Word Order | FinPulse Hub","Reverse text by grapheme clusters or reverse the order of whitespace-separated words while preserving each word's spelling."],
   ["duplicate-line-remover","Free Duplicate Line Remover: Remove Repeated Text Lines | FinPulse Hub","Remove duplicate lines while keeping the first occurrence, with exact, case-insensitive or trimmed comparison modes."],
-  ["text-compare-diff","Free Text Compare & Diff Tool: Find Added and Removed Lines | FinPulse Hub","Compare two text blocks and identify unchanged, added and removed lines using a bounded line-based longest common subsequence diff."],
+  ["text-compare-diff","Free Text Compare / Diff Tool: Find Added and Removed Lines | FinPulse Hub","Compare two text blocks and identify unchanged, added and removed lines using a bounded line-based longest common subsequence diff."],
   ["whitespace-cleaner","Free Whitespace Cleaner: Trim Spaces, Blank Lines & Line Endings | FinPulse Hub","Clean pasted text by trimming each line, collapsing repeated spaces, removing blank lines, normalizing line endings or trimming all edges."],
 ];
 
