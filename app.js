@@ -250,6 +250,147 @@ faqs:[
 ["Does this choose the correct rate for my country?","No. Enter the rate applicable to your product, service and transaction. VAT/GST rules and rates vary by jurisdiction."],
 ["Does it handle exemptions or input-tax credits?","No. The calculation is a simple rate-based illustration and does not model registration, exemptions, reverse charge, input credits or place-of-supply rules."]
 ]}
+
+"fraction":{
+title:"Free Fraction Calculator: Simplify Fractions | FinPulse Hub",
+description:"Simplify a fraction, see its decimal value and understand how the greatest common divisor reduces the numerator and denominator.",
+intro:"Reduce a numerator and denominator to an equivalent fraction in lowest terms. The calculator also displays the decimal value, while keeping the denominator positive in the simplified fraction.",
+formula:"g = gcd(|n|, |d|); simplified numerator = n ÷ g (with the sign moved to the numerator); simplified denominator = |d| ÷ g. Decimal value = n ÷ d.",
+example:"Example: 18/24 has a greatest common divisor of 6. Divide both terms by 6 to get 3/4, which equals 0.75.",
+assumptions:"Both inputs must be safe whole numbers. The denominator may be positive or negative, but it cannot be zero. A negative sign is normalized to the numerator.",
+exclusions:"This tool does not convert repeating decimals into fractions or accept arbitrary-precision integers beyond JavaScript's safe-integer range.",
+faqs:[
+["How do you simplify a fraction?","Find the greatest common divisor of the absolute numerator and denominator, then divide both terms by it. The result is an equivalent fraction in lowest terms."],
+["Can the denominator be negative?","Yes. The calculator moves the sign to the numerator and displays a positive denominator. A denominator of zero is rejected."],
+["What happens when the numerator is zero?","A zero numerator with a non-zero denominator simplifies to 0/1."],
+["Does the calculator accept decimal inputs?","No. Numerator and denominator must be safe whole numbers. Use the Decimal to Fraction Converter for a decimal value."]
+]},
+"decimal-fraction":{
+title:"Free Decimal to Fraction Converter | FinPulse Hub",
+description:"Convert a decimal to a simplified fraction using a maximum-denominator limit. See the decimal approximation difference.",
+intro:"Approximate a finite decimal with a fraction. The calculator searches denominators up to the limit you enter, selects a close numerator and reduces the resulting fraction.",
+formula:"For each denominator d from 1 to the selected maximum, choose n = round(x × d). Compare the absolute error |x − n/d| and retain the fraction with the smallest searched error; then reduce n/d by its greatest common divisor.",
+example:"Example: 0.625 converts exactly to 5/8 because 5 ÷ 8 = 0.625. With the default maximum denominator of 1,000, the converter can find this exact match.",
+assumptions:"The decimal input must be finite. The maximum denominator must be a positive whole number and cannot exceed 1,000,000. The result is the best match found by the calculator's bounded denominator search.",
+exclusions:"This is a bounded approximation, not a symbolic recognition system for every repeating decimal. A larger denominator limit can require more search work; floating-point precision can affect extremely close comparisons.",
+faqs:[
+["Will every decimal convert to an exact fraction?","No. Terminating decimals such as 0.625 have exact fractions, but many decimal inputs are approximated within the selected denominator limit."],
+["What does the maximum denominator control?","It sets the largest denominator the search may test. The implementation supports a positive whole-number limit up to 1,000,000."],
+["How can I improve the approximation?","Increase the maximum denominator if the current fraction is not close enough. A higher limit expands the search but may take longer."],
+["Why does the converter show an approximation difference?","It reports the absolute difference between the entered decimal and the decimal value of the selected fraction, helping you judge the approximation."]
+]},
+"ratio":{
+title:"Free Ratio Calculator: Simplify a Ratio | FinPulse Hub",
+description:"Reduce a two-term ratio to its simplest whole-number form. Enter non-negative integers and compare equivalent ratios.",
+intro:"Simplify a two-term ratio by dividing both terms by their greatest common divisor. The order of the terms is preserved, so the first input remains the first part of the ratio.",
+formula:"For non-negative integer terms a and b (not both zero), let g = gcd(a,b). Simplified ratio = (a ÷ g) : (b ÷ g).",
+example:"Example: 24:36 has a greatest common divisor of 12. Dividing both terms by 12 gives the simplified ratio 2:3.",
+assumptions:"Both terms must be non-negative safe whole numbers. One term may be zero, but 0:0 is rejected because it has no defined simplest ratio.",
+exclusions:"The calculator handles two terms only. It does not compare units, convert rates or simplify ratios containing decimal or negative terms.",
+faqs:[
+["How do you simplify a ratio?","Find the greatest common divisor of both terms and divide each term by that common factor. For 24:36, the common divisor is 12, so the simplest ratio is 2:3."],
+["Can one part of a ratio be zero?","Yes. A ratio such as 0:36 simplifies to 0:1. The calculator rejects 0:0 because both terms are zero."],
+["Do the terms need to be whole numbers?","Yes. Both inputs must be non-negative safe integers; decimal and negative terms are outside this calculator's supported domain."],
+["Does the order of a ratio matter?","Yes. A:B and B:A express different comparisons unless the terms are equal. The calculator preserves the input order."]
+]},
+"average":{
+title:"Free Average Calculator: Arithmetic Mean | FinPulse Hub",
+description:"Calculate the arithmetic mean of three values. See the total and how each entered value contributes to the average.",
+intro:"Find the arithmetic mean of three entered values. Add the values together and divide their sum by three; every entered value contributes equally to the result.",
+formula:"Arithmetic mean = (x₁ + x₂ + x₃) ÷ 3.",
+example:"Example: for 10, 20 and 30, the sum is 60. Divide 60 by 3 to get an arithmetic mean of 20.",
+assumptions:"This calculator uses exactly three finite numeric inputs. Negative, zero and positive values are allowed; the calculation treats each input with equal weight.",
+exclusions:"It does not calculate a median, mode, weighted average or average from a variable-length list. Use the Mean Median Mode Calculator for a five-value descriptive-statistics summary.",
+faqs:[
+["How is the arithmetic mean calculated?","Add the three entered values and divide the total by three. For 10, 20 and 30, the mean is (10 + 20 + 30) ÷ 3 = 20."],
+["Can I enter negative values?","Yes. The inputs may be negative, zero or positive, as long as each value is a finite number."],
+["Can I average more than three values here?","No. This calculator has three value fields. For a five-value mean, median and mode comparison, use the Mean Median Mode Calculator."],
+["Is the average the same as the median?","No. The mean is the sum divided by the count. The median is the middle value after sorting; they can differ, especially when values are unevenly distributed."]
+]},
+"percentage-change":{
+title:"Free Percentage Change Calculator | FinPulse Hub",
+description:"Calculate the percentage increase or decrease between an original value and a new value, with the signed change shown.",
+intro:"Compare an original value with a new value to calculate the relative percentage change. A positive result means the new value is higher; a negative result means it is lower.",
+formula:"Percentage change = ((new value − original value) ÷ |original value|) × 100. The absolute value of the original value is used as the denominator.",
+example:"Example: a change from 80 to 100 is ((100 − 80) ÷ 80) × 100 = 25%. A change from 100 to 80 is −20%.",
+assumptions:"Both values must be finite numbers. The implementation divides by the absolute original value, so the percentage is undefined when the original value is zero.",
+exclusions:"The result is a mathematical comparison, not an inflation adjustment, investment return, tax rate or forecast. It does not infer the meaning or unit of the values.",
+faqs:[
+["What is the percentage change formula?","Subtract the original value from the new value, divide by the absolute original value, then multiply by 100."],
+["How do I tell an increase from a decrease?","A positive result means the new value is greater than the original value. A negative result means it is lower; for example, 100 to 80 is −20%."],
+["Can percentage change be calculated from an original value of zero?","No. The formula would divide by zero, so the calculator reports percentage change as undefined for an original value of zero."],
+["Is percentage change the same as percentage difference?","No. This tool measures change relative to a specified original value. Percentage difference usually compares two values without treating one as the starting baseline."]
+]},
+"significant-figures":{
+title:"Free Significant Figures Calculator | FinPulse Hub",
+description:"Round a number to a selected number of significant figures, with support for 1 to 15 significant digits.",
+intro:"Round a finite number to the requested number of significant figures. The calculator uses numeric precision to retain the selected count, rather than rounding to a fixed number of decimal places.",
+formula:"For non-zero x and requested precision p, round using x.toPrecision(p), then convert the rounded representation back to a numeric value. Supported p is an integer from 1 through 15.",
+example:"Example: rounding 12,345.678 to 4 significant figures gives 12,350 (equivalent to 1.235 × 10⁴).",
+assumptions:"The value must be finite and the significant-figure count must be a whole number from 1 to 15. An input of zero returns zero.",
+exclusions:"The result is returned as a JavaScript number, so trailing zeros that communicate measurement precision may not remain visibly formatted. The calculator does not determine the uncertainty or measurement quality of the original value.",
+faqs:[
+["What counts as a significant figure?","Significant figures are the digits used to express the precision of a measured or calculated value. Leading zeros are placeholders; zeros between significant digits count."],
+["How many significant figures can I select?","The calculator supports whole-number precision from 1 through 15 significant figures."],
+["What is 12,345.678 to 4 significant figures?","The rounded numeric result is 12,350, equivalent to 1.235 × 10⁴."],
+["Why might trailing zeros not appear?","The calculation returns a numeric value after rounding. Numeric formatting may omit trailing zeros, even though those zeros can be important when writing a measurement to a stated precision."]
+]},
+"square-root":{
+title:"Free Square Root Calculator | FinPulse Hub",
+description:"Find the principal square root of a non-negative number and check the result by squaring it.",
+intro:"Calculate the principal square root of a non-negative real number. The principal square root is the non-negative value whose square equals the input.",
+formula:"y = √x = x^(1/2), where x ≥ 0 and y ≥ 0.",
+example:"Example: √144 = 12 because 12 × 12 = 144.",
+assumptions:"The input must be a finite, non-negative real number. Zero is valid, and the result is the principal (non-negative) square root.",
+exclusions:"Negative inputs are rejected because this calculator returns real square roots only. It does not solve a general equation such as x² = 144 for both +12 and −12.",
+faqs:[
+["What is the principal square root?","It is the non-negative number whose square equals the input. For 144, the principal square root is 12."],
+["Can I calculate the square root of a negative number?","No. This calculator is limited to real square roots and rejects negative inputs."],
+["Is zero a valid input?","Yes. The square root of zero is zero."],
+["Is solving x² = 144 the same as finding √144?","No. The principal square root is 12. The equation x² = 144 has two real solutions, x = 12 and x = −12."]
+]},
+"factorial":{
+title:"Free Factorial Calculator: Calculate n! | FinPulse Hub",
+description:"Calculate the factorial of a non-negative whole number from 0 to 170, including the special case 0! = 1.",
+intro:"Calculate n factorial, the product of the positive integers from 1 through n. The calculator accepts non-negative whole numbers and defines 0 factorial as 1.",
+formula:"n! = n × (n − 1) × … × 2 × 1 for n ≥ 1; 0! = 1.",
+example:"Example: 5! = 5 × 4 × 3 × 2 × 1 = 120. The special case 0! also equals 1.",
+assumptions:"The input must be a safe whole number from 0 through 170. The implementation uses JavaScript floating-point numbers; very large factorial results may not retain every integer digit exactly.",
+exclusions:"Negative numbers, non-integers and values above 170 are rejected. This is not a gamma-function calculator and does not calculate factorials for non-integer inputs.",
+faqs:[
+["What does factorial mean?","The factorial n! is the product of all positive whole numbers from 1 to n. For example, 5! = 5 × 4 × 3 × 2 × 1 = 120."],
+["Why is 0 factorial equal to 1?","The value 0! is defined as 1. This convention makes factorial identities used in counting and algebra work consistently."],
+["What input range is supported?","The calculator accepts whole numbers from 0 through 170. Negative values, decimals and larger inputs are rejected."],
+["Are very large factorials exact?","The implementation uses JavaScript's finite floating-point number type. Although 170! remains within its finite range, large results may be rounded and may not preserve every integer digit exactly."]
+]},
+"quadratic-equation":{
+title:"Free Quadratic Equation Solver: Real & Complex Roots | FinPulse Hub",
+description:"Solve ax² + bx + c = 0 using the quadratic formula. Get real or complex roots and inspect the discriminant.",
+intro:"Solve a quadratic equation in the form ax² + bx + c = 0. The calculator evaluates the discriminant to determine whether the roots are two real values, one repeated real value or a complex-conjugate pair.",
+formula:"Discriminant: Δ = b² − 4ac. For a ≠ 0, roots are x = (−b ± √Δ) ÷ (2a). If Δ < 0, the roots are −b/(2a) ± i√(−Δ)/(2|a|). If a = 0, the implementation falls back to solving the linear equation bx + c = 0.",
+example:"Example: x² − 5x + 6 = 0 has Δ = 25 − 24 = 1. Its roots are (5 ± 1)/2, giving x = 2 and x = 3.",
+assumptions:"All three coefficients must be finite numbers. A non-zero a gives a quadratic; a = 0 triggers the linear solver. A negative discriminant is represented with complex roots.",
+exclusions:"The calculator does not explain application-specific meanings of the coefficients or choose a preferred root for a real-world model. When a = 0 and b = 0, there is no unique linear solution; the solver reports the corresponding no-solution or infinitely-many-solutions condition.",
+faqs:[
+["How does the discriminant identify the roots?","The discriminant is Δ = b² − 4ac. A positive value gives two distinct real roots, zero gives one repeated real root, and a negative value gives two complex-conjugate roots."],
+["Can a quadratic equation have complex roots?","Yes. When the discriminant is negative, the square root term is imaginary. The calculator reports the shared real part and the magnitude of the imaginary part."],
+["What happens if coefficient a is zero?","The equation is no longer quadratic. The implementation falls back to solving bx + c = 0; if b is also zero, it reports no unique solution or no solution as appropriate."],
+["Which formula is used?","For a non-zero a, it uses x = (−b ± √(b² − 4ac)) ÷ (2a), with a separate complex-root calculation when the discriminant is negative."]
+]},
+"mean-median-mode":{
+title:"Free Mean Median Mode Calculator: Five Values | FinPulse Hub",
+description:"Find the mean, median and mode of five values. Review the minimum, maximum and how repeated values determine the mode.",
+intro:"Summarize five entered numeric values using three measures of central tendency. The calculator reports the arithmetic mean, the middle value after sorting and every value tied for the highest frequency.",
+formula:"Mean = (x₁ + x₂ + x₃ + x₄ + x₅) ÷ 5. Median = the third value after sorting the five inputs. Mode = each value with the highest frequency, provided at least one value repeats.",
+example:"Example: for 1, 2, 2, 4 and 6, the mean is 3, the sorted middle value (median) is 2, and the mode is 2. The minimum is 1 and maximum is 6.",
+assumptions:"Exactly five finite numeric values are entered. Values are sorted numerically for the median; all values tied at the highest frequency are returned as modes. If every value occurs once, the result reports no repeated mode.",
+exclusions:"This tool does not accept a variable-length dataset, calculate weighted mean, quartiles, variance or standard deviation, or infer whether the five values represent a sample or a full population.",
+faqs:[
+["How is the median found for five values?","Sort the five values from smallest to largest. The third value is the median because it sits in the middle."],
+["Can a dataset have more than one mode?","Yes. If multiple values share the highest frequency, the calculator reports all of them."],
+["What if none of the five values repeats?","The calculator reports no repeated mode when every value appears once."],
+["Does this calculator accept a list of any length?","No. Its interface has five value inputs. It calculates the mean, median and mode for those five values only."]
+]},
 };
 function buildToolMetadata(d){const seo=FINANCE_SEO_CONTENT[d.id];if(seo)return{title:seo.title,description:seo.description};const title="Free "+d.n+" Online Calculator | FinPulse Hub";const raw=d.desc+" Calculate an estimate online with no sign-up; review the inputs and assumptions before using the result.";let description=raw.trim();if(description.length>160)description=description.slice(0,157).replace(/\s+\S*$/,"").trim()+"...";return{title,description}}
 function syncToolStructuredData(d,url){const faq=[...document.querySelectorAll("#app .seo-content details")].map(el=>({question:el.querySelector("summary")?.textContent?.trim()||"",answer:el.querySelector("p")?.textContent?.trim()||""})).filter(x=>x.question&&x.answer);const graph=[{"@type":"SoftwareApplication","name":d.n,"description":d.desc,"applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":url,"publisher":{"@type":"Organization","name":"FinPulse Hub","url":"https://apex-global-labs.github.io/FinPulse-Hub/"}},{"@type":"FAQPage","mainEntity":faq.map(x=>({"@type":"Question","name":x.question,"acceptedAnswer":{"@type":"Answer","text":x.answer}}))}];let node=document.getElementById("tool-structured-data");if(!node){node=document.createElement("script");node.id="tool-structured-data";node.type="application/ld+json";document.head.appendChild(node)}node.textContent=JSON.stringify({"@context":"https://schema.org","@graph":graph})}
