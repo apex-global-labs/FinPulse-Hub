@@ -25,7 +25,7 @@ const cases = [
   ["rounding", "Free Rounding Calculator: Decimal Places and Rounding Direction | FinPulse Hub", "Round a number to a selected decimal precision using nearest, upward or downward rounding."],
   ["scientific-notation", "Free Scientific Notation Converter: Significant Figures | FinPulse Hub", "Convert a finite number to normalized scientific notation with a selected number of significant figures."],
   ["exponent", "Free Exponent Calculator: Calculate Powers | FinPulse Hub", "Raise a finite base to a selected exponent and check that the result is within the supported numeric range."],
-  ["cube-root", "Free Cube Root Calculator: Positive and Negative Values | FinPulse Hub", "Find the real cube root of a positive, zero or negative number."],
+  ["cube-root", "Free Cube Root Calculator: Positive and Negative Values | FinPulse Hub", "Find the real cube root of a positive, zero or negative number and review the result for real-number calculations."],
   ["nth-root", "Free Nth Root Calculator: Real Root Solver | FinPulse Hub", "Calculate a real nth root using an integer root index from 1 to 99, with negative-value validation."],
   ["gcd", "Free GCD Calculator: Greatest Common Divisor | FinPulse Hub", "Find the greatest common divisor of two safe integers using the Euclidean algorithm."]
 ];
