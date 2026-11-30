@@ -35,7 +35,7 @@
 
 - Added 20 distinct tool-specific records to the existing `FINANCE_SEO_CONTENT` map.
 - Every record contains title, meta description, introduction, formula/algorithm explanation, worked example, assumptions, exclusions and four distinct FAQs.
-- Meta descriptions are 80–160 characters; titles include the visible H2 tool name.
+- Meta descriptions are 80–160 characters; concise titles include the exact visible H2 tool name and brand.
 - Content distinguishes encoding from encryption, URL components from complete URLs, lightweight formatters from full parsers, and heuristic regex checks from a formal safety guarantee.
 - Academic content explicitly labels GPA scales and letter-grade thresholds as illustrative and directs users to institutional policy.
 - No unsupported claim of privacy, security, standards compliance or official academic equivalence is made.
