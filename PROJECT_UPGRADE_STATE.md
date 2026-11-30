@@ -774,8 +774,8 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 ## transfer-compare Shared FX Runtime Integration — 2026-11-30 07:28 UTC
 
 ### Implementation added to PR #79
-- Exact PR #79 head at this checkpoint: `6bbea93f514b0ddb27013c66343426ffe4ebee68`.
-- Added `country-transfer-compare-pilot.js`, loaded after `app.js`, using the existing `FinPulseCountryData` runtime and Frankfurter v2 pair endpoint.
+- Latest PR #79 head at this checkpoint: `5775a8434891e2be89148f7c76344e7880b99125`.
+- Added `country-transfer-compare-pilot.js`, loaded after `app.js`, using the existing `FinPulseCountryData` runtime and Frankfurter v2 pair endpoint. A follow-up correctness fix triggers recalculation after an automatic rate load, so displayed Provider A/B results refresh when the pair/country rate changes.
 - Country suggests source currency; destination currency remains user-selectable. The selected source → destination pair controls the single shared reference rate used by both hypothetical provider calculations.
 - Provider A/B fixed fees, percentage fees, and markups remain separate user-entered assumptions. `Core.internationalTransferCompare` and `finance-core.js` are unchanged.
 - Manual source currency and manual rate overrides persist by country / selected pair. Pair changes reload only the pair-specific saved rate or request a fresh reference rate. Country changes reset old-country overrides. Request version and pair checks prevent stale responses from changing the active pair. Same-currency pairs use rate 1 without an external request. Provider failures retain manual entry.
