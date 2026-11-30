@@ -44,7 +44,7 @@ async function loadRate(submitAfter,force){
  if(force&&rateState?.mode==="manual")rateState=r.resetToAuto(rateState);
  const c=country(),p=pair();
  if(!/^[A-Z]{3}$/.test(p.from)||!/^[A-Z]{3}$/.test(p.to)){note("Enter valid three-letter currency codes. Manual rate entry remains available.");if(submitAfter)originalSubmit();return}
- if(p.from===p.to){abort();rateState=r.applyAutoResult(r.createFieldState("rate",c),0,c,"1",new Date().toISOString().slice(0,10));applying=true;$("#f-rate").value="1";applying=false;persist();note("Same-currency pair: rate set to 1. No external rate lookup was needed.");if(submitAfter)originalSubmit();return}
+ if(p.from===p.to){abort();rateState=r.applyAutoResult(r.createFieldState("rate",c),0,c,"1",new Date().toISOString().slice(0,10));applying=true;$("#f-rate").value="1";applying=false;persist();note("Same-currency pair: rate set to 1. No external rate lookup was needed.");if(!submitAfter)originalSubmit();if(submitAfter)originalSubmit();return}
  rateState=r.beginAutoRequest(rateState||r.createFieldState("rate",c),c);const requestId=rateState.requestId,requestVersion=++version;busy=true;const button=$("#form button[type=submit]");if(button)button.disabled=true;
  try{
   const ctl=new AbortController();controller=ctl;const timeout=setTimeout(()=>ctl.abort(),10000);let response;
@@ -52,7 +52,7 @@ async function loadRate(submitAfter,force){
   const data=await response.json().catch(()=>null);
   if(requestVersion!==version||country()!==c||pairId(pair())!==pairId(p))return;
   if(!response.ok||!data||data.base!==p.from||data.quote!==p.to||!Number.isFinite(Number(data.rate))||Number(data.rate)<=0)throw new Error(data?.message||"No published reference rate is available for this pair.");
-  const next=r.applyAutoResult(rateState,requestId,c,String(data.rate),data.date||"Date not supplied");if(next===rateState)return;rateState=next;applying=true;$("#f-rate").value=String(data.rate);applying=false;persist();note("Frankfurter reference rate loaded for "+pairId(p)+" ("+(data.date||"date unavailable")+"). Both hypothetical providers use this shared reference rate; their fees and markups remain separate.");
+  const next=r.applyAutoResult(rateState,requestId,c,String(data.rate),data.date||"Date not supplied");if(next===rateState)return;rateState=next;applying=true;$("#f-rate").value=String(data.rate);applying=false;persist();note("Frankfurter reference rate loaded for "+pairId(p)+" ("+(data.date||"date unavailable")+"). Both hypothetical providers use this shared reference rate; their fees and markups remain separate.");if(!submitAfter)originalSubmit();
  }catch(error){if(requestVersion===version){rateState=r.applyAutoFailure(rateState,requestId,c,error.message||"Reference rate unavailable");persist();note("Automatic rate unavailable. Enter a rate manually; both provider comparisons remain usable. "+(error.name==="AbortError"?"Request timed out.":error.message||""))}}
  finally{if(requestVersion===version){busy=false;controller=null;if(button)button.disabled=false;if(submitAfter)originalSubmit()}}
 }
