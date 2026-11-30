@@ -40,8 +40,21 @@
 
 - Static map parse and presence check: 35/35 IDs found.
 - Static metadata length and FAQ-count check: no failures.
-- Automated Finance CI and browser execution: pending.
-- 220-tool functional audit: pending.
-- Candidate Lighthouse/CLS: pending.
+- Finance CI and desktop/mobile browser execution: PASS — Run 46458520551.
+- Rendered SEO browser suite: PASS — 191/191 assertions, including 175/175 tool routes.
+- 220-tool functional audit: PASS — 440/440 desktop/mobile executions, zero failures and zero runtime errors.
+- Candidate Lighthouse/CLS: PASS — Run 46458520711; SEO 100 on all four routes; all CLS values below 0.10.
+- Remaining follow-up: editorial/intent review; mobile homepage Accessibility 92 and mobile tool LCP 3,132 ms are improvement opportunities.
 - Content/editorial review: separate pending gate; no page is SEO Ready.
 - PR #80 must remain Draft; no merge or production deployment without explicit approval.
+
+
+## Final QA evidence — current PR head `0e3129bc29e217cef89341daa8b17ea949a71d5a`
+
+- Finance CI [46458520551](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46458520551): SUCCESS; `npm run check`, `npm test` (385/385), Frankfurter verification and desktop/mobile browser tests all passed.
+- Rendered SEO suite: 191/191 assertions, with 175 individual routes (all 35 Batch 10/11 cases included) passing.
+- Functional audit summary: 220 tools × 2 viewports = 440 executions; desktop 220/220, mobile 220/220, zero failures, zero runtime errors.
+- Candidate Lighthouse/CLS [46458520711](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46458520711): SUCCESS. SEO 100 for mobile homepage, mobile tool, desktop homepage and desktop tool. CLS respectively 0.000, 0.0303, 0.000 and 0.0087.
+- Performance/Accessibility: mobile homepage 86/92; mobile tool 90/100; desktop homepage 100/100; desktop tool 100/100. Mobile homepage accessibility and mobile tool LCP are not perfect and remain follow-up opportunities.
+- Audit artifact: [220-tool registry](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46458520551/artifacts/15397811313). Lighthouse reports: [artifact](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46458520711/artifacts/15397473009).
+- Technical QA is complete; editorial review remains outstanding. PR #80 remains Draft-only; no merge or production deployment.
