@@ -50,3 +50,15 @@
 - `docs/PROJECT_UPGRADE_STATE.md` was not found in the branch's docs directory at the time of this update; this file establishes a new central progress dashboard.
 - Preset values are existing code snapshots and have not been independently verified against current jurisdictional law/rates here.
 - No merge or deployment was performed.
+
+## PR #79 — Sales Tax Country Context Pilot QA (2026-11-30)
+
+- Latest implementation head verified: `86d735efdf8db08c41a9fe24aa8a7c48d3ccce1e`.
+- Finance Calculator CI run `46393083001`: **PASS**. `npm run check`, `npm test` (331/331), Frankfurter API verification (1/1), and browser suite (70/70) passed.
+- Sales Tax pilot browser coverage: 8/8 passed (BD/GB presets, US manual fallback, Canada province selection, unsupported-country fallback, per-scope persistence, country-switch isolation, reset).
+- 220-tool functional audit: 440/440 desktop/mobile executions passed; zero failures and zero runtime errors.
+- Lighthouse/CLS run `46393083054`: **PASS**. Mobile and desktop audits and CLS budget enforcement passed.
+- Earlier failures on the prior head were fixed: missing Sales Tax state declarations and malformed test server-path regex. The legacy browser assertion now also passes against the existing preset behavior.
+- `Core.salesTax` calculation formula was not changed. Existing Smart UI presets/runtime were reused; no duplicate Country Engine or preset registry introduced.
+- QA status for this verified head: **PASS**. This does not constitute merge or deployment approval. PR #79 remains Draft/Open/Unmerged.
+- Follow-up required: after this tracker commit creates a new PR head, rerun/verify CI on that exact head before treating the tracker commit itself as fully verified.
