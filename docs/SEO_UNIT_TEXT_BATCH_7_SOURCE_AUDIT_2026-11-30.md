@@ -43,7 +43,7 @@
 - Rendered browser assertions: 20 added for title, description, canonical, visible FAQs and FAQPage parity.
 - Dedicated content integrity test: `tests/seo-batch-7.test.cjs` is present and validates all 20 stable IDs, required content fields, description length and four unique FAQs.
 - `npm test` registration: confirmed in `package.json`; no duplicate registration or extra script change is needed.
-- Source-level integrity check on current PR head 453934b93b6d4114cbe9374eca3ca9b89c74666a: PASS (20/20 records present; all eight required content fields present; descriptions 80–160 characters; four unique FAQs per tool).
+- Source-level integrity check on Batch 7 code snapshot 453934b93b6d4114cbe9374eca3ca9b89c74666a: PASS (subsequent commits in this tracker update changed documentation only) (20/20 records present; all eight required content fields present; descriptions 80–160 characters; four unique FAQs per tool).
 - Rendered browser test source: 20/20 Batch 7 cases are present in the 100-route suite, asserting rendered title, meta description, canonical, four visible FAQs, SoftwareApplication JSON-LD and exact FAQPage parity. Execution on the current head is not yet verified.
 - CI / Desktop-Mobile Browser Regression / 220-tool functional audit / Lighthouse-CLS: pending fresh run on current Batch 7 head. GitHub returned no PR-triggered workflow runs for this head. Previous successful runs #46441993577/#46441993557 belong to Batch 6 head a60c9e78df51ef97bc04a81f9f6afe3d1eb26596 and are not Batch 7 sign-off.
 - Merge/deployment: not performed; PR #80 remains Draft-only.
