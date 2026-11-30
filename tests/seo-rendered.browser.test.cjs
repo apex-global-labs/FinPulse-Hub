@@ -232,6 +232,49 @@ const cases = [
   ["net-worth", "Free Net Worth Calculator: Assets Minus Liabilities | FinPulse Hub", "Estimate net worth by adding cash, investments and property, then subtracting loans and other liabilities.", "Net Worth Calculator"]
 ];
 
+const cycle3And4Headings = {
+  "business-roi": "Business ROI Calculator",
+  "cash-flow": "Cash Flow Projection Calculator",
+  "rental-yield": "Rental Yield Calculator",
+  "emergency-fund": "Emergency Fund Calculator",
+  "net-worth": "Net Worth Calculator",
+  "basic-arithmetic": "Basic Arithmetic Calculator",
+  "fraction": "Fraction Calculator",
+  "mixed-number": "Mixed Number Calculator",
+  "decimal-fraction": "Decimal to Fraction Converter",
+  "ratio": "Ratio Calculator",
+  "proportion": "Proportion Calculator",
+  "average": "Average Calculator",
+  "percentage-change": "Percentage Change Calculator",
+  "percent-error": "Percent Error Calculator",
+  "rounding": "Rounding Calculator",
+  "significant-figures": "Significant Figures Calculator",
+  "scientific-notation": "Scientific Notation Converter",
+  "exponent": "Exponent Calculator",
+  "square-root": "Square Root Calculator",
+  "cube-root": "Cube Root Calculator",
+  "nth-root": "Nth Root Calculator",
+  "factorial": "Factorial Calculator",
+  "gcd": "GCD Calculator",
+  "lcm": "LCM Calculator",
+  "prime-checker": "Prime Number Checker",
+  "prime-factorization": "Prime Factorization Calculator",
+  "modulo": "Modulo / Remainder Calculator",
+  "pythagorean": "Pythagorean Theorem Calculator",
+  "circle": "Circle Calculator",
+  "triangle-area": "Triangle Area Calculator",
+  "linear-equation": "Linear Equation Solver",
+  "quadratic-equation": "Quadratic Equation Solver",
+  "simultaneous-equations": "Simultaneous Equations Solver",
+  "polynomial-calculator": "Polynomial Calculator",
+  "logarithm": "Logarithm Calculator",
+  "matrix-operations": "Matrix Operations Calculator",
+  "matrix-determinant": "Matrix Determinant Calculator",
+  "matrix-inverse": "Matrix Inverse Calculator",
+  "complex-number": "Complex Number Calculator",
+  "sequence-calculator": "Arithmetic & Geometric Sequence Calculator"
+};
+
 test("rendered SEO metadata and FAQPage JSON-LD for 220 routes across Batches 1â€“14", { timeout: 180000 }, async t => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
@@ -271,9 +314,10 @@ test("rendered SEO metadata and FAQPage JSON-LD for 220 routes across Batches 1â
         });
 
         assert.equal(await page.title(), expectedTitle, id + " rendered title");
-        if (expectedHeading) {
-          assert.equal(await page.locator(".heading h2").textContent(), expectedHeading, id + " visible H2");
-          assert.ok(expectedTitle.includes(expectedHeading), id + " title includes visible H2");
+        const visibleHeading = expectedHeading || cycle3And4Headings[id];
+        if (visibleHeading) {
+          assert.equal(await page.locator(".heading h2").textContent(), visibleHeading, id + " visible H2");
+          assert.ok(expectedTitle.includes(visibleHeading), id + " title includes visible H2");
         }
         assert.equal(
           await page.locator('meta[name="description"]').getAttribute("content"),
