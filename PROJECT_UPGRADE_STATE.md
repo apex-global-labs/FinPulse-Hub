@@ -431,3 +431,17 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - Country Pilot PR #79 remains Draft. Its current head is `dfcc3a68696a8e724e766638aa36d91b6fd7b877`; Finance CI [46254313172](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46254313172) and Lighthouse/CLS [46254313093](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46254313093) passed. Shared auto/manual state-machine tests exist, but calculator UI integration and end-to-end auto-fetch remain outstanding.
 - Next: inspect/derive the 7-locale per-tool matrix from the current PR #73 files; then integrate PR #79 state machine into one suitable existing calculator and add auto-fetch, manual override, country-change, stale-response and reset E2E coverage. Expand only after pilot evidence.
 - Release policy unchanged: PRs remain Draft; no merge or deployment without explicit user approval.
+
+
+## 220 × 6 locale matrix — 2026-11-30
+
+- Re-read the actual `translations/tool-content.json` Git blob at PR #73 head `9ee224531ea17b658d1fc387c1dbac51d04ee437` (2,250,936 bytes); inventory has 220 tools and six target locales (1,320 tool-locale records).
+- Generated `docs/TRANSLATION_220X6_TOOL_LOCALE_MATRIX_2026-11-30.csv` (220 rows, one per tool ID; columns for all six locale coverage states and raw record statuses) on this Draft tracker branch. Commit: `daa6775515f3fa63f2e631e386cd66590fac0def`.
+- Current field-content coverage per each locale: Complete 0, Partial 64, Missing 156. Across all locales: Complete 0/1,320; Partial 384/1,320; Missing 936/1,320. All 64 populated records per locale have raw status `draft`; remaining 156 have `not-started`. Complete requires all required translated content plus approved/published status; no target locale is approved/published.
+- Shared shell catalogue contains translated interface strings, but this does not make all 220 calculator pages localized. Do not state the full website is seven-language complete.
+- Classification method: non-empty translated field content = Partial unless approved/published and complete; empty locale field set = Missing. This is a coverage/status matrix, not linguistic quality certification.
+
+### Country Pilot integration inspection
+- PR #79 head remains `dfcc3a68696a8e724e766638aa36d91b6fd7b877`, Draft. Its `country-data-runtime.js` has generic request/manual-override/country-change/reset state transitions, but no binding to a calculator UI or actual network fetch provider yet.
+- Existing app already has a currency converter with a Frankfurter reference-rate fetch flow and manual-rate control; global country context maps ISO country to primary currency. This is the lowest-risk pilot candidate for country→target-currency auto-selection plus existing rate lookup, while retaining manual input. No app integration or E2E has been committed in this update.
+- Next implementation gate: inspect the currency converter render/fetch/reset event lifecycle, bind state machine to its target currency/rate fields, then add E2E tests for auto-fetch, manual override, country change, stale response and reset. Keep PR Draft; no merge/deploy.
