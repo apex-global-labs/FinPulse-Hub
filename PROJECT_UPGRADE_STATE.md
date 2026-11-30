@@ -395,3 +395,17 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 - PR #73 exact head `2af7e6629bb95362a6c52ef7306ffda7cf9b77c7`: Finance CI `46254297225` has `npm run check`, `npm test`, and Frankfurter API steps marked **success**. Desktop/mobile browser step was still running at the last job inspection. Candidate Lighthouse/CLS `46254297209` and Math Batch 71–77 Mobile Lighthouse `46254297205` were also still running. The preceding run `46254164030` is **not** a passing run: 541/547 tests passed and the six failures were the expected English-only formula-description assertions on #85 after translation. The latest test update separates localized prose from the exact source-integrity formula and numeric constraints.
 - PR #79 exact head `dfcc3a68696a8e724e766638aa36d91b6fd7b877`: Finance CI `46254313172` has `npm run check`, `npm test`, and Frankfurter API steps marked **success**; desktop/mobile browser step was still running. Candidate Lighthouse/CLS `46254313093` was still running. Exact test totals and final workflow conclusions have not yet been retrieved.
 - Do not mark either workstream CI-complete until the browser steps and all required candidate audits finish successfully on these exact heads.
+
+
+## CI verification and corrective action — 2026-11-30
+
+### Results checked from exact previously audited heads
+- PR #79 head `dfcc3a68696a8e724e766638aa36d91b6fd7b877`: Finance CI run `46254313172` **success**; Candidate Lighthouse/CLS run `46254313093` **success**. The CI steps include `npm run check`, `npm test`, live Frankfurter check and desktop/mobile functional browser audit. Final workflow conclusion is success.
+- PR #73 head `2af7e6629bb95362a6c52ef7306ffda7cf9b77c7`: Candidate Lighthouse/CLS `46254297209` **success** and Math Batch 71–77 Mobile Lighthouse `46254297205` **success**. Finance CI `46254297225` failed only during the L4 browser locale-contract tests; `npm run check`, `npm test`, Frankfurter and the 220-tool desktop/mobile functional audit passed (functional audit summary: 220 desktop + 220 mobile passed, no runtime errors).
+- The six browser failures were #85 mean/median/mode locale-contract assertions (one per locale), which incorrectly asserted that localized formula prose must remain identical to English. The actual localized prose is expected. Updated `tests/localization-l4-81-90.browser.test.cjs` to require localized text and independently validate exact source formula through `record.sourceIntegrity.formula`. New correction commit: `9ee224531ea17b658d1fc387c1dbac51d04ee437`. Fresh CI on this commit must still be checked; the corrected test is not yet certified by a run.
+- Country pilot PR #79 CI and Lighthouse are green on its current head, but this is only the shared state-machine test foundation. Calculator/UI integration remains not done. Avoid a rushed integration into app.js without tracing the chosen calculator's input render/handler contract and adding targeted end-to-end tests.
+
+### Next resume point
+1. Re-fetch PR #73 exact latest head and verify new Finance CI/browser run triggered by `9ee2245`; confirm all six L4 browser-contract tests pass.
+2. Choose one simple, relevant country-sensitive tool and trace its source/inputs/UI update handler; implement a narrowly scoped pilot using the shared runtime with country selection, manual override, explicit reset, and tests. Do not fetch or invent unverified rate data.
+3. Re-run CI/browser and update tracker. PRs stay Draft; no merge, activation or deployment.
