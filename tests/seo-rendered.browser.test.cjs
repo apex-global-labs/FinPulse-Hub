@@ -72,7 +72,7 @@ const cases = [
   ["time-difference","Free Time Difference Calculator: Clock Times & Overnight Mode | FinPulse Hub","Find the difference between two clock times, including overnight intervals. Enable next-day mode when the end time is earlier."]
 ];
 
-test("rendered SEO metadata and FAQPage JSON-LD for the first 30 Math tools", { timeout: 180000 }, async t => {
+test("rendered SEO metadata and FAQPage JSON-LD for 60 Math and Date & Time routes (Batches 1–5)", { timeout: 180000 }, async t => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
     const path = pathname.replace(/^\/+/, "") || "index.html";
