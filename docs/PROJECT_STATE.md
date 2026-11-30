@@ -299,7 +299,7 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - PR #80 remains Open, Draft and Unmerged. No production deployment.
 
 
-## SEO Organic Growth — Batch 7 implementation in progress (20 tools)
+## SEO Organic Growth — Batch 7 implementation (historical; QA subsequently completed)
 
 - Stable IDs 126–135: remaining Unit & Data Conversion tools (Angle, Fuel Economy, Density, Cooking Measurement, Data Storage, Data Transfer Speed, Download Time, Number Base, Roman Numeral and Paper Size).
 - Stable IDs 136–145: first ten Developer & Text Utilities (Word, Character, Sentence, Paragraph, Reading Time, Case, Text Reverser, Duplicate Line Remover, Text Compare / Diff and Whitespace Cleaner).
@@ -307,7 +307,7 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Added 20 page-specific records to existing `FINANCE_SEO_CONTENT` and 20 rendered route assertions; total rendered SEO route coverage now 100.
 - Dedicated content integrity test `tests/seo-batch-7.test.cjs` added to `npm test`.
 - No calculation formulas, unit factors, engine, route, stable ID or input contract changes.
-- QA pending on Batch 7 head. PR #80 remains Draft-only; no merge or production deployment.
+- QA completion is recorded in the Batch 7 QA-complete section below. PR #80 remains Draft-only; no merge or production deployment.
 
 ## SEO Organic Growth — Batch 7 QA status (2026-11-30)
 
@@ -315,8 +315,8 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Batch 7 scope: stable IDs 126–145 (10 Unit & Data Conversion + 10 Developer & Text tools). Batch 5 and Batch 6 were not repeated.
 - Content Integrity Test: tests/seo-batch-7.test.cjs is already registered in npm test. A source-level execution against current app.js passed 20/20 records: all required content fields present, descriptions 80–160 characters, four unique FAQs each.
 - Rendered SEO assertions: 20/20 Batch 7 cases are present in tests/seo-rendered.browser.test.cjs; shared suite now contains 100 route cases. Expected assertions include rendered title, meta description, canonical, four visible FAQs, SoftwareApplication JSON-LD and exact visible FAQ/FAQPage parity.
-- Not yet QA-signed-off: no fresh PR-triggered Finance CI or Candidate Lighthouse/CLS workflow run was returned for current head 453934b93b6d4114cbe9374eca3ca9b89c74666a. Therefore actual 20-route rendered execution, Desktop/Mobile Browser Regression and current-head Lighthouse/CLS remain pending.
-- Prior CI #46441993577 and Lighthouse #46441993557 passed on Batch 6 head a60c9e78df51ef97bc04a81f9f6afe3d1eb26596; they are not counted as Batch 7 QA evidence. Prior 220-tool audit result on that run was 220/220 desktop + 220/220 mobile (440 executions, zero failures/runtime errors), but must be repeated on Batch 7 head.
+- QA subsequently completed on exact PR head 5a21805b9ac39efd1744ae39f840509c44f2e611; see the Batch 7 QA-complete section below.
+- Prior Batch 6 runs #46441993577/#46441993557 are historical only and are not used as Batch 7 QA evidence. Batch 7 was independently verified on its own PR head.
 - Scorecard updated with Batch 7 implementation/source checks while keeping editorial review and QA execution pending. No tool is marked globally SEO Ready.
 - No calculation formulas, unit factors, engines, stable IDs, routes or input contracts changed. No merge or production deployment. AdSense application remains deferred.
 - Next: run Finance Calculator CI on current PR head; verify Batch 7 rendered routes 20/20 and Desktop/Mobile regression; verify 220-tool functional audit 440/440; run Candidate Lighthouse/CLS; then update this tracker and Batch 7 scorecard with actual run IDs and measured results. PR #80 stays Draft-only.
@@ -329,3 +329,13 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Candidate Lighthouse/CLS passed on mobile/desktop homepage and final tool route. CLS: mobile home 0.000; mobile tool 0.0303; desktop home 0.000; desktop tool 0.0087 (all below 0.10). SEO score 100 on all four. Mobile homepage Performance 73 / Accessibility 92; mobile tool Performance 92 / Accessibility 100; desktop both 100. Reports: https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46452183861/artifacts/15394846583.
 - Batch 7 stable IDs 126–145 are QA complete; content/editorial review remains a separate gate. No page is marked globally SEO Ready.
 - Next: start Batch 8 (IDs 146–165) and Batch 9 (IDs 166–185) together, auditing existing source logic and constraints first. Reuse FINANCE_SEO_CONTENT and existing renderer/tests; no duplicate SEO registry, no formula or route changes. Keep PR #80 Draft-only; no merge/deploy.
+
+## SEO Organic Growth — Batches 8 and 9 implementation started together (2026-11-30)
+
+- Batch 8 scope: IDs 146–165 (15 Developer & Text tools + 5 Education & Study tools). Source audit: docs/SEO_DEVELOPER_EDUCATION_BATCH_8_SOURCE_AUDIT_2026-11-30.md.
+- Batch 9 scope: IDs 166–185 (7 Education & Study + 11 Home & Construction + 2 Everyday Lifestyle tools). Source audit: docs/SEO_EDUCATION_CONSTRUCTION_BATCH_9_SOURCE_AUDIT_2026-11-30.md.
+- Added 40 tool-specific SEO records to the existing FINANCE_SEO_CONTENT map; no duplicate registry, renderer or SEO engine. Titles are concise and include visible H2 names; descriptions are 80–160 characters; every record has an intro, formula, example, assumptions, exclusions and four unique FAQs.
+- Added tests/seo-batch-8.test.cjs and tests/seo-batch-9.test.cjs to npm test. Added 40 rendered SEO cases and visible-H2 parity assertions to tests/seo-rendered.browser.test.cjs. Total rendered route suite: 140 routes across Batches 1–9.
+- No calculation formulas, algorithms, unit factors, tool IDs, routes or input contracts changed. Content clearly discloses limitations: regex checks are heuristic, encoders are not security controls, GPA thresholds are illustrative, and construction/fuel/electricity estimates depend on user-entered assumptions.
+- Source-level integrity verification currently passes 40/40 records, including required fields, title/H2 inclusion, description length, formula/example detail and four unique FAQs. Actual CI and browser execution are pending on this candidate head.
+- Next QA: Finance CI (npm check/test + API verification), rendered SEO 140-route suite, Desktop/Mobile browser regression, 220-tool audit 440/440 and Candidate Lighthouse/CLS. Keep PR #80 Draft-only; no merge/deployment.
