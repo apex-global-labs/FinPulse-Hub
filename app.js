@@ -1356,7 +1356,7 @@ faqs:[
     ]
   }
 ,
-{
+
   "add-time": {
     "title": "Free Add Time Calculator: Add Hours, Minutes & Seconds | FinPulse Hub",
     "description": "Add hours, minutes and seconds to a clock time. See the wrapped result and how many calendar days the duration crosses.",
@@ -1896,7 +1896,7 @@ faqs:[
         "No. One rpm is 1/60 Hz; 60 rpm equals 1 Hz."
       ]
     ]
-  }
+  
 
 
 };
