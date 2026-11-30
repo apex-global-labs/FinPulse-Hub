@@ -747,3 +747,26 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 3. Reuse the existing runtime only where the calculator's semantics match; do not invent provider-specific fees or imply the reference rate is a guaranteed transfer quote.
 4. If a minimal integration is justified, add focused desktop/mobile tests for auto-rate, manual override, country/pair changes, stale responses, and provider failure; run exact-head Finance CI and Lighthouse/CLS again.
 5. Keep PR #79 and PR #78 Open / Draft / unmerged. No merge or deployment without explicit approval.
+
+## transfer-compare — shared FX Runtime Reuse Assessment — 2026-11-30 07:15 UTC
+
+### Existing calculator contract (verified on PR #79 head)
+- Tool ID: `transfer-compare`; title: International Money Transfer Cost Calculator.
+- Existing inputs: send amount, one shared mid-market rate, Provider A fixed fee / percentage fee / rate markup, Provider B fixed fee / percentage fee / rate markup, source currency, and recipient currency.
+- Existing calculation function: `Core.internationalTransferCompare` in `finance-core.js`, which calls the existing `exchangeFeeMarkup` twice using the same entered mid-market rate and compares the estimated recipient amounts.
+- Existing fee and comparison semantics are already user-entered hypothetical assumptions. The calculator explicitly does not represent live provider quotes and excludes recipient-side fees and delivery-time comparison.
+
+### Reuse decision
+- **Suitable for the existing FX runtime; no new FX engine or registry required.**
+- The shared `FinPulseCountryData` state machine already provides country-scoped field state, automatic/manual modes, request identity, stale-response rejection, provider-failure state, reset-to-auto, and persistence helpers.
+- The existing Exchange Fee pilot's Frankfurter v2 pair lookup is a suitable behavioral reference for the rate-fetch lifecycle. For `transfer-compare`, country mapping should suggest the **source currency**; the recipient currency remains a user-selected destination. Fetch only the selected source → recipient pair.
+- One reference rate can continue to feed both provider calculations; do not fetch or fabricate provider-specific exchange rates, fee schedules, delivery promises, or guaranteed quotes.
+- Manual rate and currency selections must remain editable and persist until explicit reset or country/pair change according to the agreed state policy. A country change must not allow an old pair response to overwrite the new pair.
+- Keep `finance-core.js` and `Core.internationalTransferCompare` unchanged. Integration belongs in the existing UI/runtime layer.
+
+### Implementation gates for the next batch
+1. Add a focused `transfer-compare` UI adapter reusing `FinPulseCountryData` and the same Frankfurter v2 pair endpoint / response validation pattern.
+2. Cover source-currency suggestion, rate auto-fetch, manual rate retention after submit/refresh, destination-pair change, country change, stale response rejection, provider failure/manual fallback, same-currency rate=1, and persistence/reset behavior.
+3. Verify that the same mid-market rate continues to be passed to both provider calculations and that each provider's existing independent fee/markup inputs remain untouched.
+4. Run focused browser tests, full Finance CI and Lighthouse/CLS on the new exact PR #79 head; only then mark the pilot QA passed.
+5. PR #79 and PR #78 remain Open / Draft / unmerged; no merge or deployment.
