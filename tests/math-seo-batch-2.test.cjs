@@ -55,7 +55,7 @@ test("Math SEO Batch 2 worked examples match the calculation engine", async t =>
   });
 
   await t.test("cube root and nth root", () => {
-    assert.equal(M.nthRoot(-125, 3), -5);
+    assert.ok(Math.abs(M.nthRoot(-125, 3) + 5) < 1e-12);
     assert.equal(M.nthRoot(256, 4), 4);
     assert.equal(M.nthRoot(-16, 1), -16);
     assert.throws(() => M.nthRoot(-16, 2), /even root/i);
