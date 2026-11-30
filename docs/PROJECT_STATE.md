@@ -272,3 +272,13 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Batch 5 is rendered-QA verified; content/editorial review remains pending. Do not mark these pages globally SEO Ready.
 - PR #80 remains Open, Draft and Unmerged. No merge or production deployment; AdSense application remains deferred.
 - **Next:** Batch 6, 20 tools, IDs 106–125. First audit the source registry and existing SEO records, then draft content and tests without changing formulas or routes.
+
+
+## SEO Organic Growth — Batch 6 implementation in progress (20 tools)
+
+- Batch 6 IDs 106–125 covers 10 Date & Time and 10 Unit & Data Conversion tools.
+- Added source audit `docs/SEO_DATE_TIME_UNIT_CONVERSION_BATCH_6_SOURCE_AUDIT_2026-11-30.md`, 20 SEO content records in the existing `FINANCE_SEO_CONTENT` map, 20 rendered SEO browser assertions, and `tests/seo-batch-6.test.cjs` registered in `npm test`.
+- No formula, calculation engine, unit factor, input contract, stable ID or route changes.
+- **QA status: pending.** Awaiting the Finance Calculator CI, full Desktop/Mobile browser regression and 220-tool audit, plus Candidate Lighthouse/CLS on the latest Batch 6 head.
+- Batch 6 is not counted among rendered-QA-complete pages until those gates pass.
+- PR #80 remains Draft-only; no merge or production deployment.
