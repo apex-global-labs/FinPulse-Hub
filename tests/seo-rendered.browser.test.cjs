@@ -27,10 +27,20 @@ const cases = [
   ["exponent", "Free Exponent Calculator: Calculate Powers | FinPulse Hub", "Raise a finite base to a selected exponent and check that the result is within the supported numeric range."],
   ["cube-root", "Free Cube Root Calculator: Positive and Negative Values | FinPulse Hub", "Find the real cube root of a positive, zero or negative number and review the result for real-number calculations."],
   ["nth-root", "Free Nth Root Calculator: Real Root Solver | FinPulse Hub", "Calculate a real nth root using an integer root index from 1 to 99, with negative-value validation."],
-  ["gcd", "Free GCD Calculator: Greatest Common Divisor | FinPulse Hub", "Find the greatest common divisor of two safe integers using the Euclidean algorithm."]
+  ["gcd", "Free GCD Calculator: Greatest Common Divisor | FinPulse Hub", "Find the greatest common divisor of two safe integers using the Euclidean algorithm."],
+  ["lcm", "Free LCM Calculator: Least Common Multiple of Two Integers | FinPulse Hub", "Find the least common multiple of two safe integers, including negative inputs and zero. See how the LCM relates to the greatest common divisor."],
+  ["prime-checker", "Free Prime Number Checker: Test Integer Primality | FinPulse Hub", "Check whether an integer is prime using trial division. Review the definition, the treatment of values below two and the supported input limit."],
+  ["prime-factorization", "Free Prime Factorization Calculator: Prime Factors & Powers | FinPulse Hub", "Break an integer into prime factors and their exponents. Check the supported range and see how the factors multiply back to the input."],
+  ["modulo", "Free Modulo Calculator: Positive Remainder for Any Sign | FinPulse Hub", "Calculate the modulo remainder for finite dividends and non-zero divisors. See how negative inputs are normalized to a non-negative remainder."],
+  ["pythagorean", "Free Pythagorean Theorem Calculator: Find the Hypotenuse | FinPulse Hub", "Find the hypotenuse of a right triangle from its two perpendicular sides. Review the Pythagorean formula and non-negative side-length limits."],
+  ["circle", "Free Circle Calculator: Area, Circumference & Diameter | FinPulse Hub", "Calculate a circle's area, circumference and diameter from its radius. Review the three formulas and the supported non-negative radius input."],
+  ["triangle-area", "Free Triangle Area Calculator: Base & Perpendicular Height | FinPulse Hub", "Calculate triangle area from a base and its perpendicular height. Check the area formula and why the height must meet the base at a right angle."],
+  ["linear-equation", "Free Linear Equation Solver: Solve ax + b = 0 | FinPulse Hub", "Solve a one-variable linear equation in the form ax + b = 0. Review the solution and how zero coefficients affect whether a unique answer exists."],
+  ["simultaneous-equations", "Free Simultaneous Equations Solver: Two Linear Equations | FinPulse Hub", "Solve two linear equations with two unknowns using determinants. Review the coefficient matrix, unique-solution condition and worked example."],
+  ["polynomial-calculator", "Free Polynomial Calculator: Evaluate a Cubic & Derivative | FinPulse Hub", "Evaluate a polynomial up to degree three and calculate its first derivative at x. See the coefficient form, worked example and scope limits."]
 ];
 
-test("rendered SEO metadata and FAQPage JSON-LD for the first 20 Math tools", { timeout: 180000 }, async t => {
+test("rendered SEO metadata and FAQPage JSON-LD for the first 30 Math tools", { timeout: 180000 }, async t => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
     const path = pathname.replace(/^\/+/, "") || "index.html";
