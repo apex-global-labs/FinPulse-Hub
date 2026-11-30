@@ -1,4 +1,4 @@
-# Executive Progress Dashboard — 2026-11-30 05:02 UTC
+# Executive Progress Dashboard — 2026-11-30 05:12 UTC
 
 > **এই অংশটি Tracker-এর বর্তমান একক Resume Dashboard।** পুরোনো তারিখের নিচের নোটগুলো historical log; কোনো সংখ্যা বা status নিয়ে দ্বন্দ্ব হলে এই Dashboard এবং সংশ্লিষ্ট exact-head verification-কে অগ্রাধিকার দিতে হবে। প্রতিবার কাজ শুরু করার আগে PR head/CI পুনরায় যাচাই করে এই অংশ আপডেট করতে হবে।
 
@@ -10,7 +10,7 @@
 | Localization: 220 × 6 | **অসম্পূর্ণ** | 1,320 locale-record-এর মধ্যে 0 Complete, 384 Partial, 936 Missing |
 | Country automation — Currency Converter | **Pilot QA passed (Draft)** | Country→currency mapping, Frankfurter reference rate, manual override, country-change/stale-response/reset |
 | Country automation — Income Tax | **Pilot QA passed (Draft)** | Existing tax profiles country-filter; explicit profile selection/manual fallback; live tax-rate API নয় |
-| Holiday Calendar — Business Days + Working Days | **পরবর্তী implementation** | Source audit ও pilot selection শেষ; PR #77-এর পুরোনো loader-কে PR #79 shared auto/manual runtime-এ reconcile, dedicated E2E এখনো বাকি |
+| Holiday Calendar — Business Days + Working Days | **Implementation added; CI pending** | Shared runtime, API loader/UI, CSP, country/subdivision lifecycle, manual overrides, 8 browser scenarios added to PR #79; exact-head QA pending |
 | Release | **অনুমোদিত নয়** | সব কাজ Draft; কোনো merge, locale activation/publication বা production deployment নয় |
 
 ## Localization-এর পরিমাপযোগ্য অগ্রগতি
@@ -35,20 +35,20 @@
 - Candidate Lighthouse/CLS [46354571771](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571771): success।
 - 220-tool audit artifact ID `15348600150`: 220 registered tools; 440 representative browser executions (220 desktop + 220 mobile); 220/220 handlers each viewport; zero reported runtime/functional failures. এটি representative handler sweep, exhaustive edge-case/formula certification নয়।
 
-## Holiday Calendar — integration audit complete; implementation next
+## Holiday Calendar — implementation in PR #79; QA pending
 
-**Audit checked on 2026-11-30 against PR #77 and PR #79 exact heads.**
+**Implementation commit chain on PR #79 branch `feat/country-data-auto-manual-fallback-phase-1`; latest head `5c3dafb242ac4fc202544696e73752347d38b470`.**
 
-- PR #79 currently has the shared `country-data-runtime.js` state machine but no Business Days / Working Days holiday loader, holiday UI status, or holiday-specific browser tests.
-- PR #77 contains an existing Nager.Date v4 loader in `app.js`, status UI, country/year cache, national + selected first-level subdivision filtering, manual date entry, and one/two-year range validation. Its old merge logic infers manual dates from the current text field and the previous auto-date list; it does not provide a robust explicit record of user-removed auto dates or a country-scoped manual override lifecycle.
-- PR #77's CSP allows `https://nagerholidays.com`; PR #79's CSP currently allows only Frankfurter. A PR #79 integration must add the holiday provider to `connect-src`.
-- Official Nager.Date v4 docs confirm `GET https://nagerholidays.com/api/v4/Holidays/{countryCode}/{year}`, response fields `date`, `nationalHoliday`, `subdivisionCodes`, `holidayTypes`, and first-level ISO 3166-2 subdivision support. Sources: [v4 REST examples](https://github.com/nager/Nager.Date/blob/main/doc/examples/rest-api.md), [project README / precision limits](https://github.com/nager/Nager.Date).
-- Holiday dates are reference suggestions only. The UI must retain manual additions/removals and must not imply that provider data includes every local, employer, religious, moon-sighting, school, or organization closure.
-- **Integration decision:** implement within PR #79's existing `app.js` + `country-data-runtime.js` lifecycle; do not add a duplicate country registry or a separate holiday engine. Keep `date-time-core.js` calculation formulas unchanged. Track provider dates separately from user edits; use request identity/generation and country + year + jurisdiction checks to reject stale responses; keep country-scoped manual edits; reset explicitly returns to auto mode.
-- **Not yet implemented:** loader/UI integration, CSP update, country-scoped manual date persistence, and dedicated browser tests. PR #77 code has been audited but not copied wholesale.
+- Added `holiday-calendar-runtime.js`: strict Gregorian date validation; country + first-level jurisdiction-scoped state; provider dates separated from manual additions/removals; request identity checks; reset-to-auto; country-scoped localStorage restore/persistence including provider dates and years.
+- Integrated Business Days and Working Days in existing `app.js`: Nager.Date v4 lookup for the one/two calendar years in the selected range; country and jurisdiction changes; stale request abort/identity protection; public/national holiday filtering; no-country manual-only mode; provider failure fallback; explicit manual date editing and reset button.
+- Added `https://nagerholidays.com` to `connect-src` in `index.html`; loaded the shared runtime before `app.js`.
+- Added 8 unit tests in `tests/holiday-calendar-runtime.test.cjs` and 8 desktop/mobile browser scenarios in `tests/holiday-calendar-pilot.browser.test.cjs`; included both suites in npm scripts.
+- `date-time-core.js` and `date-time-tools.js` calculation logic were not changed. No new country registry or separate calculator engine was created.
+- Holiday suggestions are reference data only; not a guarantee of all local, employer, religious, school, or organization closures. Subdivision-only dates are excluded unless matching first-level jurisdiction is selected.
 
-**Dedicated E2E scenarios required before calling the pilot QA-passed:** national dates; supported first-level subdivision; no-country/manual-only; unsupported/empty response; API/network failure; manual add and remove of dates; manual edit retention across background refresh; country and jurisdiction changes; stale response rejection; reset-to-auto; one-year and two-year boundaries; invalid/out-of-range fallback; desktop and mobile; source labeling and CSP.
+**QA status:** not yet passed. An early Finance CI attempt failed because the initial runtime date regex was over-escaped; this was corrected at commit `97d80db`. Latest commit `5c3dafb` also removes a duplicate syntax-check entry. Current exact-head Finance CI [46357806813](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46357806813) and Lighthouse/CLS [46357806851](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46357806851) were running when this dashboard was updated. Do not call the Holiday Calendar pilot complete until these and browser scenarios pass.
 
+**Still required after CI:** inspect all eight browser scenarios, verify provider response compatibility against live API samples, test selected subdivision behavior against a real supported subdivision, check two-year boundary/empty response, and fix any failures before marking QA passed.
 ## Active Pull Requests — সর্বশেষ যাচাই
 
 | PR | কাজ | State | Exact head | Exact-head CI |
@@ -56,7 +56,7 @@
 | [#73](https://github.com/apex-global-labs/FinPulse-Hub/pull/73) | 7-language localization | Open · Draft · Unmerged | `9ee224531ea17b658d1fc387c1dbac51d04ee437` | Finance CI [46348707071](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707071) success; Lighthouse [46348707244](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707244) success |
 | [#77](https://github.com/apex-global-labs/FinPulse-Hub/pull/77) | Country/currency/tax/holiday linkage candidate | Open · Draft · Unmerged | `feffe7654ba9020960d6c739cbbdad999d693062` | Finance CI [46110910866](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46110910866) success; Lighthouse [46110910908](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46110910908) success |
 | [#78](https://github.com/apex-global-labs/FinPulse-Hub/pull/78) | This tracker/dashboard | Open · Draft · Unmerged | `2bcf119c889aeef6d28f87c53a3d642dfbca71a1` | New commit; exact-head workflow runs not yet returned/verified |
-| [#79](https://github.com/apex-global-labs/FinPulse-Hub/pull/79) | Shared country auto/manual runtime + pilots | Open · Draft · Unmerged | `5e89cac861be496f98b333898b3cb988620889d3` | Finance CI [46354571763](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571763) success; Lighthouse [46354571771](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46354571771) success |
+| [#79](https://github.com/apex-global-labs/FinPulse-Hub/pull/79) | Country pilots + Holiday Calendar implementation | Open · Draft · Unmerged | `5c3dafb242ac4fc202544696e73752347d38b470` | Finance CI [46357806813](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46357806813) running; Lighthouse [46357806851](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46357806851) running |
 
 **PR audit result:** চারটি PR-ই Open/Draft/Unmerged। এই update-এ কোনো PR merge/close বা deployment করা হয়নি।
 
@@ -70,7 +70,7 @@
 
 ## পরবর্তী Resume Point
 
-**PR #79-এ Holiday Calendar implementation শুরু করা** — audit সম্পন্ন। এখন existing `app.js` + `country-data-runtime.js`-এ country-scoped auto/manual holiday state, Nager.Date v4 loader, CSP allowlist, এবং dedicated desktop/mobile E2E tests যোগ করতে হবে। PR #77-এর loader wholesale copy নয়; `date-time-core.js` formulas অপরিবর্তিত।
+**PR #79 Holiday Calendar QA gate** — latest head `5c3dafb`-এর Finance CI + Lighthouse ফল যাচাই; 8টি dedicated browser scenario-র ফল inspect; failure হলে fix করে পুনরায় CI। এরপর live provider response/subdivision behavior যাচাই এবং Dashboard আপডেট।
 
 ## স্থায়ী কাজের নিয়ম
 
