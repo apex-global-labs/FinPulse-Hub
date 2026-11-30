@@ -814,7 +814,7 @@ faqs:[
 ["Do the events have to be independent?","Yes. The formulas used here assume independence. They are not valid for arbitrary dependent events."]
 ]}
 ,
-{
+
   "variance-standard-deviation": {
     "title": "Free Variance & Standard Deviation Calculator: Sample and Population | FinPulse Hub",
     "description": "Calculate population or sample variance and standard deviation. Compare the n and n−1 formulas and review the mean and data spread.",
@@ -1355,7 +1355,7 @@ faqs:[
       ]
     ]
   }
-}
+
 
 };
 function buildToolMetadata(d){const seo=FINANCE_SEO_CONTENT[d.id];if(seo)return{title:seo.title,description:seo.description};const title="Free "+d.n+" Online Calculator | FinPulse Hub";const raw=d.desc+" Calculate an estimate online with no sign-up; review the inputs and assumptions before using the result.";let description=raw.trim();if(description.length>160)description=description.slice(0,157).replace(/\s+\S*$/,"").trim()+"...";return{title,description}}
