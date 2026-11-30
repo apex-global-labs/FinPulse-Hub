@@ -110,7 +110,7 @@ function updateIncomeTaxProfileOptions(d,country,allowDefault=false){
  const matched=resolved?.tax?.profiles||[];
  const entries=matched.length?matched.map(item=>[item.id,profiles[item.id]]).filter(item=>item[1]):Object.entries(profiles);
  const key=incomeTaxProfileStorageKey(country);
- const saved=country?runtime.restoreFieldState(localStorage,key,"tax-profile",country):runtime.createFieldState("tax-profile",country);
+ const saved=runtime.restoreFieldState(localStorage,key,"tax-profile",country);
  const prior=select.value;
  select.innerHTML=(allowDefault&&!country?"":'<option value="">Choose a tax profile…</option>')+entries.map(([id,p])=>'<option value="'+id+'">'+p.label+'</option>').join("");
  if(allowDefault&&!country){select.value=prior&&profiles[prior]?prior:(entries[0]?.[0]||"");incomeTaxProfileState=runtime.createFieldState("tax-profile",null,select.value);note.textContent="Choose a country in Global settings to filter the existing tax profiles, or select a profile manually. No tax rate is inferred from location."}
