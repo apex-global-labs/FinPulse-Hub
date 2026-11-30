@@ -220,41 +220,41 @@
 | 183 | `fence-material-estimator` | Fence Material Estimator | Home & Construction | Present | Tool-specific title; includes visible H2 | Dynamic; rendered canonical assertion added | SoftwareApplication + FAQPage; parity assertion added | Batch 9 rendered QA passed; editorial review pending |
 | 184 | `fuel-cost-calculator` | Fuel Cost Calculator | Everyday Life | Present | Tool-specific title; includes visible H2 | Dynamic; rendered canonical assertion added | SoftwareApplication + FAQPage; parity assertion added | Batch 9 rendered QA passed; editorial review pending |
 | 185 | `electricity-bill-estimator` | Electricity Bill Estimator | Everyday Life | Present | Tool-specific title; includes visible H2 | Dynamic; rendered canonical assertion added | SoftwareApplication + FAQPage; parity assertion added | Batch 9 rendered QA passed; editorial review pending |
-| 186 | `bill-split-calculator` | Bill Split Calculator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 187 | `unit-price-comparator` | Unit Price Comparator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 188 | `sales-commission-calculator` | Sales Commission Calculator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 189 | `study-topic-organizer` | Study Topic Organizer | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 190 | `qr-code-generator` | QR Code Generator | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 191 | `sleep-duration-calculator` | Sleep Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 192 | `bedtime-planner` | Bedtime Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 193 | `wake-up-time-planner` | Wake-up Time Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 194 | `sleep-schedule-consistency-tracker` | Sleep Schedule Consistency Tracker | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 195 | `sleep-log-summary` | Sleep Log Summary | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 196 | `running-pace-calculator` | Running Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 197 | `running-speed-calculator` | Running Speed Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 198 | `distance-time-pace-calculator` | Distance-Time-Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 199 | `race-finish-time-predictor` | Race Finish Time Predictor | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 200 | `race-split-calculator` | Race Split Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 201 | `walking-pace-calculator` | Walking Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 202 | `hiking-time-estimator` | Hiking Time Estimator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 203 | `cycling-speed-calculator` | Cycling Speed Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 204 | `cycling-time-distance-calculator` | Cycling Time & Distance Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 205 | `swimming-pace-calculator` | Swimming Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 206 | `swimming-interval-planner` | Swimming Split Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 207 | `rowing-pace-calculator` | Rowing Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 208 | `exercise-session-duration-calculator` | Session Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 209 | `interval-training-timer` | Interval Schedule Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 210 | `rest-interval-planner` | Gap Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 211 | `workout-session-planner-time-only` | Time Block Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 212 | `weekly-activity-minutes-tracker` | Weekly Time Log Summary | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 213 | `activity-goal-progress-tracker` | User-Defined Progress Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 214 | `step-to-distance-converter` | Step-to-Distance Converter | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 215 | `distance-to-step-estimator` | Distance-to-Step Estimator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 216 | `elevation-gain-rate-calculator` | Elevation Gain Rate Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 217 | `hiking-elevation-pace-calculator` | Hiking Elevation Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 218 | `breathing-exercise-timer` | Pattern Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 219 | `meditation-session-planner` | Meditation Session Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
-| 220 | `hydration-log-tracker` | Hydration Log Tracker | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Pending |
+| 186 | `bill-split-calculator` | Bill Split Calculator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 187 | `unit-price-comparator` | Unit Price Comparator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 188 | `sales-commission-calculator` | Sales Commission Calculator | Everyday Life | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 189 | `study-topic-organizer` | Study Topic Organizer | Education & Study | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 190 | `qr-code-generator` | QR Code Generator | Developer & Text Tools | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 191 | `sleep-duration-calculator` | Sleep Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 192 | `bedtime-planner` | Bedtime Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 193 | `wake-up-time-planner` | Wake-up Time Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 194 | `sleep-schedule-consistency-tracker` | Sleep Schedule Consistency Tracker | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 195 | `sleep-log-summary` | Sleep Log Summary | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 196 | `running-pace-calculator` | Running Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 197 | `running-speed-calculator` | Running Speed Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 198 | `distance-time-pace-calculator` | Distance-Time-Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 199 | `race-finish-time-predictor` | Race Finish Time Predictor | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 200 | `race-split-calculator` | Race Split Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 201 | `walking-pace-calculator` | Walking Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 202 | `hiking-time-estimator` | Hiking Time Estimator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 203 | `cycling-speed-calculator` | Cycling Speed Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 204 | `cycling-time-distance-calculator` | Cycling Time & Distance Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 205 | `swimming-pace-calculator` | Swimming Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 206 | `swimming-interval-planner` | Swimming Split Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 207 | `rowing-pace-calculator` | Rowing Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 208 | `exercise-session-duration-calculator` | Session Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 209 | `interval-training-timer` | Interval Schedule Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 210 | `rest-interval-planner` | Gap Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 211 | `workout-session-planner-time-only` | Time Block Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 212 | `weekly-activity-minutes-tracker` | Weekly Time Log Summary | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 213 | `activity-goal-progress-tracker` | User-Defined Progress Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 214 | `step-to-distance-converter` | Step-to-Distance Converter | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 215 | `distance-to-step-estimator` | Distance-to-Step Estimator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 216 | `elevation-gain-rate-calculator` | Elevation Gain Rate Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 217 | `hiking-elevation-pace-calculator` | Hiking Elevation Pace Calculator | Health & Activity | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 218 | `breathing-exercise-timer` | Pattern Duration Calculator | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 219 | `meditation-session-planner` | Meditation Session Planner | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
+| 220 | `hydration-log-tracker` | Hydration Log Tracker | Health & Wellness | Present | Generated from tool data | Dynamic; test needed | Generated; validate rendered output | Source-backed content draft added; rendered QA pending |
 
 ## Initial portfolio-level findings
 
@@ -370,3 +370,20 @@ No keyword stuffing, copied content, fabricated reviews/ratings, or guaranteed r
 - Same CI, browser, 220-tool and Lighthouse evidence as Batch 8 because both batches were tested together on the same candidate head 7c15d9f566d9554f3078b8700f5d3f341ec3bb67.
 - Batch 9's 20 rendered SEO cases passed individually (route assertions 121–140); content integrity tests passed and the full rendered suite passed 156/156.
 - Editorial content/intent review remains separate; no pages are marked globally SEO Ready.
+
+
+## Batch 10 — source-backed content drafted; QA pending (IDs 186–205)
+
+- Scope: 20 stable IDs 186–205, verified against the canonical scorecard and live source registry: 3 Everyday Life, 1 Education & Study, 1 Developer & Text, 5 Health & Wellness (sleep/schedule) and 10 Health & Activity (pace, distance and split calculations).
+- Added 20 tool-specific records to the existing `FINANCE_SEO_CONTENT` map. Each has title, 80–160 character meta description, introduction, source-aligned formula/rule, worked example, assumptions, exclusions and four FAQs.
+- Content follows actual source behavior: weighted bill allocation, normalized unit-price comparison, fixed threshold commission bonus, deterministic topic grouping, local QR generation and sleep/time arithmetic. Pace and route estimates disclose that they are descriptive estimates, not training or health recommendations.
+- Added a dedicated integrity test and 20 rendered route cases. Browser assertions include visible H2/title parity, meta description, canonical, four visible FAQs and JSON-LD parity.
+- Automated CI, browser, 220-tool audit and Lighthouse/CLS execution are pending on the latest PR head. No page is marked SEO Ready.
+
+## Batch 11 — source-backed content drafted; QA pending (IDs 206–220)
+
+- Scope: 15 remaining stable IDs 206–220, verified against the canonical scorecard and source registry: 6 Health & Activity and 9 Health & Wellness.
+- Added 15 tool-specific SEO records to the same existing content map, with the same content and integrity requirements as Batch 10.
+- Health-related pages explicitly avoid prescribing exercise, sleep, breathing, meditation or hydration targets. They summarize user-entered durations, distances, pace, ascent, timing patterns or beverage logs only. No medical claims or personalized recommendations are made.
+- Added 15 rendered route cases; combined rendered suite now has 175 route cases across Batches 1–11. Full QA remains pending.
+- Editorial review remains separate from automated technical QA; no page is marked globally SEO Ready.
