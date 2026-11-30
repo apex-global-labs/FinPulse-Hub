@@ -3588,7 +3588,142 @@ faqs:[
 "freelance-project":{"title":"Free Freelance Project Pricing Calculator | FinPulse Hub","description":"Build a project quote from estimated labor hours, hourly rate, expenses, contingency allowance and target gross margin.","intro":"Estimate a project price by combining labor and direct expenses, adding a contingency allowance and grossing the resulting cost up to a target margin.","formula":"Labor = hours × hourly rate. Cost base = labor + expenses. Contingency = cost base × contingency rate. Quote = total modeled cost ÷ (1 − target gross margin).","example":"Example: 40 hours at 60 per hour plus 500 expenses and 10% contingency creates 3,190 modeled cost; at a 25% target gross margin, the quote is about 4,253.33.","assumptions":"The hourly rate is applied to all entered hours, contingency is a percentage of labor plus expenses, and the target margin is below 90%.","exclusions":"It excludes tax, scope changes, payment risk, subcontractor pricing, market demand and validation of whether the hour estimate is realistic.","faqs":[["How does the Freelance Project Pricing Calculator calculate its result?","Labor = hours × hourly rate. Cost base = labor + expenses. Contingency = cost base × contingency rate. Quote = total modeled cost ÷ (1 − target gross margin)."],["Which inputs affect the estimate?","The hourly rate is applied to all entered hours, contingency is a percentage of labor plus expenses, and the target margin is below 90%."],["What is outside the calculation?","It excludes tax, scope changes, payment risk, subcontractor pricing, market demand and validation of whether the hour estimate is realistic."],["Is this a guaranteed quote or final decision?","No. It is an estimate based on the entered values and stated assumptions. Confirm current terms, official rules and source data before relying on it."]]},
 "freelancer-net-income":{"title":"Free Freelancer Net Income After Costs Calculator | FinPulse Hub","description":"Estimate freelance profit and remaining income after entered business expenses and a user-selected tax reserve percentage.","intro":"Summarize gross freelance revenue, business expenses, modeled profit and a reserve applied to that profit. The reserve is a planning assumption, not a tax calculation.","formula":"Profit = revenue − expenses. Tax reserve = profit × entered percentage. Estimated net income = profit − reserve.","example":"Example: 60,000 revenue less 12,000 expenses leaves 48,000 modeled profit; a 20% reserve is 9,600, leaving 38,400.","assumptions":"Expenses cannot exceed revenue in this simplified model; the entered reserve is applied only to positive profit.","exclusions":"It does not calculate actual tax, deductions, social contributions, quarterly payments, business structure or personal living costs.","faqs":[["How does the Freelancer Net Income After Costs Calculator calculate its result?","Profit = revenue − expenses. Tax reserve = profit × entered percentage. Estimated net income = profit − reserve."],["Which inputs affect the estimate?","Expenses cannot exceed revenue in this simplified model; the entered reserve is applied only to positive profit."],["What is outside the calculation?","It does not calculate actual tax, deductions, social contributions, quarterly payments, business structure or personal living costs."],["Is this a guaranteed quote or final decision?","No. It is an estimate based on the entered values and stated assumptions. Confirm current terms, official rules and source data before relying on it."]]},
 "markup":{"title":"Free Markup Calculator | FinPulse Hub","description":"Calculate a markup amount and selling price from unit cost and markup percentage, and show the equivalent gross margin.","intro":"Apply a percentage markup to cost to estimate a selling price. The result also converts the markup into gross margin, which uses selling price rather than cost as its denominator.","formula":"Markup amount = cost × markup percentage ÷ 100. Selling price = cost + markup amount. Gross margin = markup amount ÷ selling price × 100.","example":"Example: an 80 unit cost with a 40% markup adds 32, producing a 112 selling price and about 28.57% gross margin.","assumptions":"The entered percentage is applied to the full unit cost, and no additional expenses are included.","exclusions":"It does not set a market price or include overhead, shipping, tax, discounts, payment fees or inventory losses.","faqs":[["How does the Markup Calculator calculate its result?","Markup amount = cost × markup percentage ÷ 100. Selling price = cost + markup amount. Gross margin = markup amount ÷ selling price × 100."],["Which inputs affect the estimate?","The entered percentage is applied to the full unit cost, and no additional expenses are included."],["What is outside the calculation?","It does not set a market price or include overhead, shipping, tax, discounts, payment fees or inventory losses."],["Is this a guaranteed quote or final decision?","No. It is an estimate based on the entered values and stated assumptions. Confirm current terms, official rules and source data before relying on it."]]},
-"break-even":{"title":"Free Break-even Calculator | FinPulse Hub","description":"Estimate the unit sales and revenue required to cover fixed costs when selling price and variable cost per unit are entered.","intro":"Estimate the sales volume at which contribution from units sold covers fixed costs. The calculator rounds the required unit count up to a whole unit.","formula":"Contribution per unit = selling price − variable cost. Exact break-even units = fixed costs ÷ contribution. Required whole units = ceiling of exact units; revenue = whole units × selling price.","example":"Example: 12,000 fixed costs, 50 selling price and 20 variable cost create 30 contribution per unit and require 400 units to break even.","assumptions":"Selling price must exceed variable cost; fixed costs and unit economics are assumed constant across the modeled volume.","exclusions":"It does not model multiple products, capacity limits, price changes, taxes, financing costs or step-fixed expenses.","faqs":[["How does the Break-even Calculator calculate its result?","Contribution per unit = selling price − variable cost. Exact break-even units = fixed costs ÷ contribution. Required whole units = ceiling of exact units; revenue = whole units × selling price."],["Which inputs affect the estimate?","Selling price must exceed variable cost; fixed costs and unit economics are assumed constant across the modeled volume."],["What is outside the calculation?","It does not model multiple products, capacity limits, price changes, taxes, financing costs or step-fixed expenses."],["Is this a guaranteed quote or final decision?","No. It is an estimate based on the entered values and stated assumptions. Confirm current terms, official rules and source data before relying on it."]]}
+"break-even":{"title":"Free Break-even Calculator | FinPulse Hub","description":"Estimate the unit sales and revenue required to cover fixed costs when selling price and variable cost per unit are entered.","intro":"Estimate the sales volume at which contribution from units sold covers fixed costs. The calculator rounds the required unit count up to a whole unit.","formula":"Contribution per unit = selling price − variable cost. Exact break-even units = fixed costs ÷ contribution. Required whole units = ceiling of exact units; revenue = whole units × selling price.","example":"Example: 12,000 fixed costs, 50 selling price and 20 variable cost create 30 contribution per unit and require 400 units to break even.","assumptions":"Selling price must exceed variable cost; fixed costs and unit economics are assumed constant across the modeled volume.","exclusions":"It does not model multiple products, capacity limits, price changes, taxes, financing costs or step-fixed expenses.","faqs":[["How does the Break-even Calculator calculate its result?","Contribution per unit = selling price − variable cost. Exact break-even units = fixed costs ÷ contribution. Required whole units = ceiling of exact units; revenue = whole units × selling price."],["Which inputs affect the estimate?","Selling price must exceed variable cost; fixed costs and unit economics are assumed constant across the modeled volume."],["What is outside the calculation?","It does not model multiple products, capacity limits, price changes, taxes, financing costs or step-fixed expenses."],["Is this a guaranteed quote or final decision?","No. It is an estimate based on the entered values and stated assumptions. Confirm current terms, official rules and source data before relying on it."]]},
+"business-roi":{
+  "title": "Free Business ROI Calculator: Simple Return on Investment | FinPulse Hub",
+  "description": "Calculate simple ROI, net gain and return multiple by comparing an entered ending value with the initial investment.",
+  "intro": "Compare the ending value of a completed project or investment with its initial cost. The calculator reports net gain or loss, simple percentage ROI and the ending-value multiple.",
+  "formula": "Net gain or loss = ending value − initial investment. Simple ROI (%) = (net gain or loss ÷ initial investment) × 100. Return multiple = ending value ÷ initial investment.",
+  "example": "Example: an initial investment of $25,000 and an ending value of $32,000 produce a $7,000 gain, 28% simple ROI and a 1.28× return multiple.",
+  "assumptions": "Treats the initial investment and ending value as single point-in-time amounts. The percentage is a simple, non-annualized return and assumes the entered values use the same currency.",
+  "exclusions": "Cash-flow timing, interim distributions, additional contributions, taxes, transaction costs, inflation, risk and future performance are not modeled.",
+  "faqs": [
+    [
+      "How is simple ROI calculated?",
+      "Subtract the initial investment from the ending value, divide the gain or loss by the initial investment and multiply by 100."
+    ],
+    [
+      "Does the calculator annualize the return?",
+      "No. It reports a simple, non-annualized percentage and does not use the time held or cash-flow dates."
+    ],
+    [
+      "Can ROI be negative?",
+      "Yes. If the ending value is below the initial investment, the net gain is negative and the simple ROI is below zero."
+    ],
+    [
+      "Does this predict future investment performance?",
+      "No. It compares only the two values entered and is not a forecast, recommendation or guarantee."
+    ]
+  ]
+},
+"cash-flow":{
+  "title": "Free Cash Flow Projection Calculator: Monthly Balance | FinPulse Hub",
+  "description": "Project monthly cash balances from opening cash, inflows, outflows and optional monthly growth assumptions.",
+  "intro": "Model a sequence of month-end cash balances from an opening amount and recurring monthly inflows and outflows. Optional growth assumptions change each month's modeled amounts.",
+  "formula": "For month t, closing cash = prior closing cash + base inflows × (1 + inflow growth)^(t−1) − base outflows × (1 + outflow growth)^(t−1). The next month starts with the previous closing balance.",
+  "example": "Example: with $10,000 opening cash, $8,000 monthly inflows, $6,500 outflows and zero growth for 12 months, projected ending cash is $28,000.",
+  "assumptions": "Uses recurring monthly inflows and outflows, compounded growth assumptions from month to month, and one of the supported projection periods: 3, 6, 12 or 24 months.",
+  "exclusions": "Invoice timing, delayed collections, one-off payments, seasonality, taxes, financing, interest, currency changes and accounting adjustments are excluded.",
+  "faqs": [
+    [
+      "How is each month's closing cash calculated?",
+      "The calculator adds that month's projected inflows and subtracts projected outflows from the previous closing balance."
+    ],
+    [
+      "What does a growth percentage change?",
+      "It applies the entered monthly growth rate repeatedly to the base inflow or outflow amount for each later month."
+    ],
+    [
+      "Can the projected balance become negative?",
+      "Yes. A negative balance indicates a potential cash shortfall under the assumptions entered; it is not a financing assessment."
+    ],
+    [
+      "Is this a full accounting cash-flow statement?",
+      "No. It is a simplified scenario projection and does not model invoice timing, working-capital movements, tax or financing details."
+    ]
+  ]
+},
+"rental-yield":{
+  "title": "Free Rental Yield Calculator: Gross & Net Yield | FinPulse Hub",
+  "description": "Estimate gross and net rental yield from property price, monthly rent, vacancy allowance and annual operating costs.",
+  "intro": "Estimate gross and net rental yield using a property purchase price, scheduled monthly rent, a vacancy allowance and annual operating costs entered by the user.",
+  "formula": "Gross yield (%) = (monthly scheduled rent × 12 ÷ purchase price) × 100. Net operating income = annual rent after vacancy allowance − annual operating costs. Net yield (%) = net operating income ÷ purchase price × 100.",
+  "example": "Example: a $250,000 property with $1,800 monthly rent, 5% vacancy and $4,500 annual costs has an estimated 8.64% gross yield and 6.41% net yield.",
+  "assumptions": "Assumes monthly scheduled rent remains constant for a year and the vacancy percentage applies to annual scheduled rent. Only the annual operating costs entered are deducted.",
+  "exclusions": "Mortgage payments, interest, acquisition and closing costs, capital expenditure, income tax, insurance not entered as a cost, appreciation and resale costs are excluded.",
+  "faqs": [
+    [
+      "What is gross rental yield?",
+      "Gross yield is annual scheduled rent divided by the property purchase price, expressed as a percentage."
+    ],
+    [
+      "How is net rental yield estimated?",
+      "The calculator reduces annual scheduled rent by the vacancy allowance and entered annual operating costs, then divides net operating income by purchase price."
+    ],
+    [
+      "Are mortgage payments included?",
+      "No. The calculation is an unlevered estimate and does not subtract loan principal or interest."
+    ],
+    [
+      "Does the result guarantee a property's return?",
+      "No. It is a simplified estimate based on user-entered values and does not predict occupancy, costs, market prices or future rent."
+    ]
+  ]
+},
+"emergency-fund":{
+  "title": "Free Emergency Fund Calculator: Savings Target & Gap | FinPulse Hub",
+  "description": "Estimate an emergency fund target from essential monthly expenses, chosen coverage months and current savings.",
+  "intro": "Calculate an illustrative reserve target by multiplying essential monthly expenses by a selected number of coverage months, then compare the target with current savings.",
+  "formula": "Target fund = essential monthly expenses × target months. Remaining gap = max(0, target fund − current savings). Current expense coverage = current savings ÷ monthly expenses.",
+  "example": "Example: $2,500 in essential monthly expenses over a six-month target gives a $15,000 target. With $5,000 saved, the modeled gap is $10,000.",
+  "assumptions": "Uses the monthly expense amount and coverage period entered by the user. The supported target period is up to 24 months; the progress display is capped at 100%.",
+  "exclusions": "It does not assess personal risk, income stability, insurance, debt priorities, access to credit, investment products or an appropriate reserve for an individual household.",
+  "faqs": [
+    [
+      "How is the target amount calculated?",
+      "The target is essential monthly expenses multiplied by the selected number of months."
+    ],
+    [
+      "What if current savings are above the target?",
+      "The remaining gap is shown as zero and the progress percentage is capped at 100%."
+    ],
+    [
+      "Can I choose more than 24 months?",
+      "The calculator accepts a target period up to 24 months and validates values above that limit."
+    ],
+    [
+      "Does this tell me where to keep emergency savings?",
+      "No. It is arithmetic for comparing entered amounts, not a savings-product recommendation or personal financial plan."
+    ]
+  ]
+},
+"net-worth":{
+  "title": "Free Net Worth Calculator: Assets Minus Liabilities | FinPulse Hub",
+  "description": "Estimate net worth by adding cash, investments and property, then subtracting loans and other liabilities.",
+  "intro": "Create a point-in-time balance-sheet estimate by adding the values of entered assets and subtracting mortgages, loans, card balances and other liabilities.",
+  "formula": "Total assets = cash + investments + property + vehicles + other assets. Total liabilities = mortgage + other loans + credit cards + other liabilities. Net worth = total assets − total liabilities.",
+  "example": "Example: $185,000 in total assets minus $120,000 in total liabilities gives an estimated net worth of $65,000.",
+  "assumptions": "Treats all entered amounts as current values in the same currency and adds each asset and liability category once. Property and vehicle values are user estimates.",
+  "exclusions": "Future income, pension entitlements not entered, asset-sale costs, taxes, market-value uncertainty, contingent liabilities and changes after the valuation date are excluded.",
+  "faqs": [
+    [
+      "What is net worth?",
+      "Net worth is the value of assets minus the value of liabilities at a particular point in time."
+    ],
+    [
+      "Which assets can I include?",
+      "The inputs include cash, investments, property, vehicles and other assets; enter current estimates in the same currency."
+    ],
+    [
+      "Which debts are subtracted?",
+      "The calculator subtracts mortgage balances, other loans, credit card balances and other liabilities entered."
+    ],
+    [
+      "Is this a formal financial statement?",
+      "No. It is a personal estimate based on the values entered and does not replace accounting, tax or valuation advice."
+    ]
+  ]
+}
 };
 function buildToolMetadata(d){const seo=FINANCE_SEO_CONTENT[d.id];if(seo)return{title:seo.title,description:seo.description};const title="Free "+d.n+" Online Calculator | FinPulse Hub";const raw=d.desc+" Calculate an estimate online with no sign-up; review the inputs and assumptions before using the result.";let description=raw.trim();if(description.length>160)description=description.slice(0,157).replace(/\s+\S*$/,"").trim()+"...";return{title,description}}
 function syncToolStructuredData(d,url){const faq=[...document.querySelectorAll("#app .seo-content details")].map(el=>({question:el.querySelector("summary")?.textContent?.trim()||"",answer:el.querySelector("p")?.textContent?.trim()||""})).filter(x=>x.question&&x.answer);const graph=[{"@type":"SoftwareApplication","name":d.n,"description":d.desc,"applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":url,"publisher":{"@type":"Organization","name":"FinPulse Hub","url":"https://apex-global-labs.github.io/FinPulse-Hub/"}},{"@type":"FAQPage","mainEntity":faq.map(x=>({"@type":"Question","name":x.question,"acceptedAnswer":{"@type":"Answer","text":x.answer}}))}];let node=document.getElementById("tool-structured-data");if(!node){node=document.createElement("script");node.id="tool-structured-data";node.type="application/ld+json";document.head.appendChild(node)}node.textContent=JSON.stringify({"@context":"https://schema.org","@graph":graph})}
