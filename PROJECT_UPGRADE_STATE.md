@@ -409,3 +409,25 @@ All three latest workflow runs were associated with PR #73 head `eb9c5cc41f1990d
 1. Re-fetch PR #73 exact latest head and verify new Finance CI/browser run triggered by `9ee2245`; confirm all six L4 browser-contract tests pass.
 2. Choose one simple, relevant country-sensitive tool and trace its source/inputs/UI update handler; implement a narrowly scoped pilot using the shared runtime with country selection, manual override, explicit reset, and tests. Do not fetch or invent unverified rate data.
 3. Re-run CI/browser and update tracker. PRs stay Draft; no merge, activation or deployment.
+
+
+## Fresh verification update — 2026-11-30 03:53 UTC
+
+### Latest PR #73 head and CI
+- PR #73 remains open, Draft, unmerged. Exact head: `9ee224531ea17b658d1fc387c1dbac51d04ee437`.
+- Finance Calculator CI run [46348707071](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707071) (#1252): **success**. `npm run check`, `npm test`, Frankfurter API verification, desktop/mobile browser tests, and 220-tool audit artifact upload all completed successfully.
+- Candidate Lighthouse/CLS run [46348707244](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707244) (#897): **success**; desktop and mobile homepage/final tool route audits and CLS budget passed.
+- Math Batch 71–77 Mobile Lighthouse run [46348707116](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707116) (#262): **success**; all seven Math routes rendered before mobile audit and report uploaded.
+
+### 220-tool functional audit artifact
+- Artifact: [220-tool-functional-audit](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46348707071), artifact ID `15345960411`, SHA-256 `c5fa45eb97c1779b5fd1bcf8c43df5594211b6ae3b4a25d6e9199dccedaee836`.
+- Registry: 220 tools; browser executions: 440 (220 desktop + 220 mobile Chromium).
+- Handler results: desktop 220/220 pass; mobile 220/220 pass; runtime/console errors 0; functional/layout failures 0.
+- Existing expected-value formula/calculation/transformation suites: 219 tools; one generator/validation suite; zero render-only tools. These are grouped family/engine tests, not 220 individually isolated formula test suites. Representative handler execution is not exhaustive edge-case proof.
+- The artifact is a fresh PR #73 CI artifact. It is not a statement that every tool has every edge case verified or that PR changes are deployed to production.
+
+### Remaining verified scope and resume point
+- Seven-language completeness across all 220 tools is **not established** by this CI. Continue the per-tool translation coverage matrix (Complete / Partial / Missing) and preserve Draft status; do not infer full localization from locale runtime/browser checks.
+- Country Pilot PR #79 remains Draft. Its current head is `dfcc3a68696a8e724e766638aa36d91b6fd7b877`; Finance CI [46254313172](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46254313172) and Lighthouse/CLS [46254313093](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46254313093) passed. Shared auto/manual state-machine tests exist, but calculator UI integration and end-to-end auto-fetch remain outstanding.
+- Next: inspect/derive the 7-locale per-tool matrix from the current PR #73 files; then integrate PR #79 state machine into one suitable existing calculator and add auto-fetch, manual override, country-change, stale-response and reset E2E coverage. Expand only after pilot evidence.
+- Release policy unchanged: PRs remain Draft; no merge or deployment without explicit user approval.
