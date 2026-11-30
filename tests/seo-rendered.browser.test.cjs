@@ -30,7 +30,7 @@ const cases = [
   ["gcd", "Free GCD Calculator: Greatest Common Divisor | FinPulse Hub", "Find the greatest common divisor of two safe integers using the Euclidean algorithm."]
 ];
 
-test("rendered SEO metadata and FAQPage JSON-LD for the first 10 Math tools", { timeout: 180000 }, async t => {
+test("rendered SEO metadata and FAQPage JSON-LD for the first 20 Math tools", { timeout: 180000 }, async t => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
     const path = pathname.replace(/^\/+/, "") || "index.html";
