@@ -149,10 +149,45 @@ const cases = [
   ["gravel-volume-calculator", "Free Gravel Volume Calculator | FinPulse Hub", "Estimate gravel volume and approximate mass from length, width, depth, waste allowance and editable bulk density.", "Gravel Volume Calculator"],
   ["fence-material-estimator", "Free Fence Material Estimator | FinPulse Hub", "Estimate fence posts, rail length and picket count from total run, gate openings, post spacing and picket dimensions.", "Fence Material Estimator"],
   ["fuel-cost-calculator", "Free Fuel Cost Calculator | FinPulse Hub", "Estimate trip fuel quantity and cost from distance, fuel economy and a manually entered price using metric or US mpg units.", "Fuel Cost Calculator"],
-  ["electricity-bill-estimator", "Free Electricity Bill Estimator | FinPulse Hub", "Estimate an electricity bill from entered kWh usage, a manual per-unit tariff, fixed charge and tax or surcharge percentage.", "Electricity Bill Estimator"]
+  ["electricity-bill-estimator", "Free Electricity Bill Estimator | FinPulse Hub", "Estimate an electricity bill from entered kWh usage, a manual per-unit tariff, fixed charge and tax or surcharge percentage.", "Electricity Bill Estimator"],
+  ["bill-split-calculator", "Free Bill Split Calculator | FinPulse Hub", "Split a shared bill equally or by positive custom weights. Review each participant share and the total allocation.", "Bill Split Calculator"],
+  ["unit-price-comparator", "Free Unit Price Comparator | FinPulse Hub", "Compare two products using normalized price per kilogram, litre or item. Both quantities must use the same basis.", "Unit Price Comparator"],
+  ["sales-commission-calculator", "Free Sales Commission Calculator | FinPulse Hub", "Estimate commission from eligible sales and an entered rate, with an optional fixed bonus at a defined threshold.", "Sales Commission Calculator"],
+  ["study-topic-organizer", "Free Study Topic Organizer | FinPulse Hub", "Organize distinct user-entered topics into sequential or round-robin revision sessions without ranking topic importance.", "Study Topic Organizer"],
+  ["qr-code-generator", "Free QR Code Generator | FinPulse Hub", "Create a downloadable QR image from entered text or a URL in the browser, with selectable error correction and image size.", "QR Code Generator"],
+  ["sleep-duration-calculator", "Free Sleep Duration Calculator | FinPulse Hub", "Calculate elapsed time between entered sleep and wake timestamps, including intervals that cross midnight.", "Sleep Duration Calculator"],
+  ["bedtime-planner", "Free Bedtime Planner | FinPulse Hub", "Calculate a planned bedtime by subtracting a user-entered duration and optional wind-down allowance from wake-up time.", "Bedtime Planner"],
+  ["wake-up-time-planner", "Free Wake-up Time Planner | FinPulse Hub", "Add user-selected elapsed-time intervals to a bedtime and display the resulting clock times and date offsets.", "Wake-up Time Planner"],
+  ["sleep-schedule-consistency-tracker", "Free Sleep Schedule Consistency Tracker | FinPulse Hub", "Summarize variation in entered bedtime clock times against a chosen reference, including overnight clock wrap.", "Sleep Schedule Consistency Tracker"],
+  ["sleep-log-summary", "Free Sleep Log Summary | FinPulse Hub", "Summarize entered sleep-duration records with count, mean, minimum, maximum and range; no quality score is inferred.", "Sleep Log Summary"],
+  ["running-pace-calculator", "Free Running Pace Calculator | FinPulse Hub", "Calculate average running time per kilometre or mile from an entered distance and elapsed time.", "Running Pace Calculator"],
+  ["running-speed-calculator", "Free Running Speed Calculator | FinPulse Hub", "Calculate average running speed in kilometres or miles per hour from distance and elapsed time.", "Running Speed Calculator"],
+  ["distance-time-pace-calculator", "Free Distance-Time-Pace Calculator | FinPulse Hub", "Solve for distance, elapsed time or pace from the other two values using consistent distance units.", "Distance-Time-Pace Calculator"],
+  ["race-finish-time-predictor", "Free Race Finish Time Predictor | FinPulse Hub", "Estimate a target-distance time from a reference performance using an adjustable Riegel-style exponent; results are approximate.", "Race Finish Time Predictor"],
+  ["race-split-calculator", "Free Race Split Calculator | FinPulse Hub", "Divide a target distance and elapsed time into equal segments to inspect even-split distance and time.", "Race Split Calculator"],
+  ["walking-pace-calculator", "Free Walking Pace Calculator | FinPulse Hub", "Calculate average walking pace and speed from entered distance and elapsed time, without setting an activity target.", "Walking Pace Calculator"],
+  ["hiking-time-estimator", "Free Hiking Time Estimator | FinPulse Hub", "Estimate route time from entered distance, elevation gain and user-selected pace assumptions; terrain conditions are not modeled.", "Hiking Time Estimator"],
+  ["cycling-speed-calculator", "Free Cycling Speed Calculator | FinPulse Hub", "Calculate average cycling speed from entered distance and elapsed time, with kilometre or mile output.", "Cycling Speed Calculator"],
+  ["cycling-time-distance-calculator", "Free Cycling Time & Distance Calculator | FinPulse Hub", "Solve a missing cycling distance, elapsed time or average speed from the other two entered values.", "Cycling Time & Distance Calculator"],
+  ["swimming-pace-calculator", "Free Swimming Pace Calculator | FinPulse Hub", "Calculate average swim pace per selected pool-distance unit from entered distance and elapsed time.", "Swimming Pace Calculator"],
+  ["swimming-interval-planner", "Free Swimming Split Calculator | FinPulse Hub", "Divide an entered swim distance and elapsed time into equal segments for a mathematical split summary.", "Swimming Split Calculator"],
+  ["rowing-pace-calculator", "Free Rowing Pace Calculator | FinPulse Hub", "Calculate average rowing pace per 500 metres or kilometre from entered distance and elapsed time.", "Rowing Pace Calculator"],
+  ["exercise-session-duration-calculator", "Free Session Duration Calculator | FinPulse Hub", "Add user-entered time-block durations and gaps to calculate total elapsed session time.", "Session Duration Calculator"],
+  ["interval-training-timer", "Free Interval Schedule Calculator | FinPulse Hub", "Calculate the total duration of a user-defined repeating interval pattern; this is a schedule estimate, not a live timer.", "Interval Schedule Calculator"],
+  ["rest-interval-planner", "Free Gap Duration Calculator | FinPulse Hub", "Calculate total gaps between generic time segments using user-entered gap length and segment count.", "Gap Duration Calculator"],
+  ["workout-session-planner-time-only", "Free Time Block Planner | FinPulse Hub", "Arrange user-entered time blocks and transition gaps into a simple schedule without selecting activities or intensity.", "Time Block Planner"],
+  ["weekly-activity-minutes-tracker", "Free Weekly Time Log Summary | FinPulse Hub", "Summarize seven user-entered daily time records as a weekly total and daily average.", "Weekly Time Log Summary"],
+  ["activity-goal-progress-tracker", "Free User-Defined Progress Calculator | FinPulse Hub", "Compare a user-entered completed value with their own target and calculate percentage progress and remaining amount.", "User-Defined Progress Calculator"],
+  ["step-to-distance-converter", "Free Step-to-Distance Converter | FinPulse Hub", "Estimate distance from a step count and user-entered stride length, with kilometre or mile output.", "Step-to-Distance Converter"],
+  ["distance-to-step-estimator", "Free Distance-to-Step Estimator | FinPulse Hub", "Estimate step count from entered distance and a user-supplied stride length; the result assumes a constant stride.", "Distance-to-Step Estimator"],
+  ["elevation-gain-rate-calculator", "Free Elevation Gain Rate Calculator | FinPulse Hub", "Calculate average elevation gain per elapsed hour from entered ascent and duration.", "Elevation Gain Rate Calculator"],
+  ["hiking-elevation-pace-calculator", "Free Hiking Elevation Pace Calculator | FinPulse Hub", "Summarize ascent per route distance and average elevation gain rate from entered route measurements.", "Hiking Elevation Pace Calculator"],
+  ["breathing-exercise-timer", "Free Pattern Duration Calculator | FinPulse Hub", "Calculate total duration from two user-entered timing intervals and a cycle count; no breathing method is prescribed.", "Pattern Duration Calculator"],
+  ["meditation-session-planner", "Free Meditation Session Planner | FinPulse Hub", "Add user-selected session and break durations to create a simple schedule with an optional start time.", "Meditation Session Planner"],
+  ["hydration-log-tracker", "Free Hydration Log Tracker | FinPulse Hub", "Summarize user-entered beverage quantities and averages without setting a daily intake target or recommending fluid amounts.", "Hydration Log Tracker"]
 ];
 
-test("rendered SEO metadata and FAQPage JSON-LD for 140 routes across Batches 1–9", { timeout: 180000 }, async t => {
+test("rendered SEO metadata and FAQPage JSON-LD for 175 routes across Batches 1–11", { timeout: 180000 }, async t => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
     const path = pathname.replace(/^\/+/, "") || "index.html";
