@@ -92,7 +92,7 @@ const cases = [
   ["frequency-converter","Free Frequency Converter: Hz, kHz, MHz, GHz & RPM | FinPulse Hub","Convert hertz, kilohertz, megahertz, gigahertz and revolutions per minute using cycles per second as the reference."]
 ];
 
-test("rendered SEO metadata and FAQPage JSON-LD for 60 Math and Date & Time routes (Batches 1–5)", { timeout: 180000 }, async t => {
+test("rendered SEO metadata and FAQPage JSON-LD for 80 Math, Date & Time and Unit Conversion routes (Batches 1–6)", { timeout: 180000 }, async t => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
     const path = pathname.replace(/^\/+/, "") || "index.html";
