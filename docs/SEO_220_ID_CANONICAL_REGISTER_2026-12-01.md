@@ -297,3 +297,13 @@
 - `docs/KEYWORD_RESEARCH.md` still documents a 115-tool scope and needs a 220-tool audit; this is a real documentation gap, not a reason to redo tool content.
 - Privacy/data-flow findings remain important: calculator input values are reflected in `v_<field>` URL parameters; up to 10 recent calculations are retained in browser localStorage; Frankfurter receives currency-pair codes for reference rates. Do not claim that no data is stored or that inputs never appear in request URLs. Confirm exact current behavior before policy edits.
 - Search Console / GA4 ownership or connection is not confirmed. No indexing or traffic claims without owner-side evidence.
+
+
+## 2026-12-01 technical blocker reconciliation (PR #80)
+
+- QA on FAQ-content head `79d8581` succeeded: Finance CI #46609987710, Lighthouse #46609987756 and Mobile Overflow Diagnostic #46609987703.
+- Confirmed deployment packaging gap: the Pages workflow copy list omitted the five trust HTML pages and `trust-pages.css`, despite source links and sitemap entries. Minimal draft fix adds these files to `_site/`; automated source guard added to `tests/trust-pages.test.cjs`.
+- This fix is pending consolidated QA on its updated head. No merge or production deployment has occurred.
+- Technical canonical/rendering review: calculator-specific canonical/title/description/FAQ metadata is created client-side. Rendered browser tests do not prove first-response HTML or Google indexing. This is recorded as a separate architecture/verification blocker; no SSR/prerender or URL architecture change has been made without a confirmed scope and test plan.
+- Latest known PR head before this documentation update: `f395840992d8b7f297f2072692b0bb4c67737876` (deployment packaging fix + guard). Exact current-head QA evidence is pending.
+- Next gate: consolidated Finance CI, Browser Regression and Lighthouse on the updated head; then document evidence, keep PR Draft and no deployment.
