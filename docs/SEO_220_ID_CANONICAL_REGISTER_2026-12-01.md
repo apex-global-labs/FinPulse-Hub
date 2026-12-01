@@ -371,3 +371,11 @@
 - **Known minor overlap:** seven repeated FAQ question stems remain across 14 related Math/Date-Time records; answers are context-specific and those protected/completed batches were not rewritten. No duplicate title or full page was identified by the portfolio audit.
 - **SEO boundaries still open:** first-response HTML canonical/title/description/FAQ rendering and Google-selected canonical/indexing are not proven by client-rendered browser tests. Search Console/GA4 and live-host indexing require owner access and approved deployment.
 - **Next resume point:** investigate Mobile Home LCP render delay and Mobile Tool TBT using Lighthouse report evidence; make only a minimal proven patch, then run exact-head Finance CI/Lighthouse. In parallel after the performance gate, validate global SERP demand by country using dated evidence. PR #80 remains Draft/unmerged; no production deployment; AdSense remains deferred.
+
+
+## Current PR-head QA boundary — 2026-12-01
+
+- Last successful Finance CI #46622522391, Lighthouse #46622522380 and Mobile Overflow #46622522463 tested branch head `624adf3` (synthetic merge `3a773775`); these results do not cover the latest PR-head changes.
+- Current PR head at this reconciliation: `7962a503d3df0992a7b7b24e34c7ea3f6f6a8fd9` (Draft). It includes 34 Finance FAQ rewrites, single-source app.js cleanup, mobile directory first-fold CSS spacing and a new 375×812 diagnostic assertion.
+- Static audit: 34 Finance pages have 136/136 unique FAQ questions; 220 canonical SEO records remain with four FAQs each. Regression guard is added. Current-head CI/browser/Lighthouse is still pending.
+- Do not claim current-head PASS or merge/deploy until Finance CI, Candidate Lighthouse and Mobile Overflow Diagnostic run against the current head.
