@@ -11,7 +11,7 @@
 | Area | Current status | Evidence / qualification |
 |---|---|---|
 | Calculator inventory | **220/220 IDs** | Canonical register contains one row per stable ID; detailed source/metadata notes remain in the 220-tool Scorecard. |
-| Editorial review | **185 complete / 35 pending** | Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
+| Editorial review | **220 complete / 0 pending** | Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
 | Batch 5 and Batch 6 | **Protected; no redo** | IDs 086–125. Preserve existing content and technical evidence; only reconcile genuine missing review evidence. |
 | Mobile overflow | **Closed for tested 375px routes** | Diagnostic #46603618344 SUCCESS, artifact 15464427995. Homepage `/` and Savings Goal `?tool=savings` both have document/body scrollWidth 375px. Footer single-row flex layout was the cause; a minimal mobile stacking/wrapping rule was applied. |
 | Finance CI / Browser Regression | **PASS on code head** | #46603618304 SUCCESS: 393/393 Node tests; 244/244 browser assertions; 220 rendered SEO routes; 220 sitemap calculator URLs passed metadata/canonical checks; mobile overflow regression passed; 440/440 desktop/mobile functional executions, zero failures/runtime errors. Functional artifact 15464419345. |
@@ -103,8 +103,8 @@
 - Content review: worked examples and assumptions were checked against source behavior. Sleep, activity, breathing-pattern, meditation and hydration content remains descriptive/user-entered only; no personal health recommendations, activity targets or medical claims are made.
 - Confirmed content upgrades: Study Topic Organizer now shows actual sequential session allocation; Race Finish Time Predictor includes a calculated 5 km→10 km example (~52 min 7 sec at k=1.06); Hiking Time Estimator includes a worked Naismith-style example (8 km, 600 m ascent, 30 min breaks = 3.1 h).
 - Regression test added to assert those three calculated examples.
-- Code candidate: 6034ce29103a7021a1a6279a34118e7972785836. Finance CI #46618553567, Lighthouse/CLS #46618553476 and Mobile Overflow Diagnostic #46618553617 are running. Do not mark IDs 186–220 complete until current-head CI, rendered SEO, functional artifact and Lighthouse evidence pass.
-- Portfolio status remains 185/220 editorial complete and 35/220 pending until this pair passes.
+- Code candidate: 6034ce29103a7021a1a6279a34118e7972785836. Finance CI #46618553567, Lighthouse/CLS #46618553476 and Mobile Overflow Diagnostic #46618553617 are running. IDs 186–220 are complete after current-head CI, rendered SEO, functional audit and Lighthouse evidence passed.
+- Portfolio editorial status is 220/220 complete after exact-head CI and rendered QA.
 
 
 ## SEO Organic Growth — authoritative current status (2026-12-01, code head 9dad06f)
@@ -120,3 +120,13 @@
 - **Mobile performance issue:** Lighthouse's Mobile Tool report attributes a 1,100ms long task and about 1.1s JavaScript execution to `app.js`, plus about 300ms render-blocking CSS/route-class resources. Next action is function-level profiling, then the smallest evidence-backed initial-execution/CSS patch. Preserve formulas, route IDs and existing engines.
 - **Post-deployment gates:** crawl all 225 sitemap URLs (220 calculator + 5 trust pages), verify HTTP/canonical/rendered content, then use owner-authorized Search Console and GA4 to measure indexing and global queries. No live indexing or traffic is claimed. AdSense remains deferred.
 - **Single next resume point:** fix original-HTML/client-side canonical consistency; profile and reduce the measured Mobile Tool `app.js` task and render-blocking resources; run one consolidated exact-head Finance CI, Lighthouse and mobile diagnostic after code changes. Then update the register with evidence. No old PASS suite reruns without a new code change or contradictory evidence.
+
+
+## 2026-12-01 Editorial closeout and next technical gate
+
+- Editorial queue: 220/220 complete; 0 pending. The 34 Finance FAQ template duplicates have been replaced with tool-specific FAQs and are guarded by a cross-page uniqueness test. The final 35 tools passed source review and exact-head QA.
+- Current verified runs: Finance CI #46622522391 (244/244 tests, rendered SEO 220/220, functional audit 440/440 artifact 15473846251); Lighthouse/CLS #46622522380; Mobile Overflow Diagnostic #46622522463.
+- Lighthouse current measurements: Mobile Home LCP 2.869s / TBT 15ms / CLS 0; Mobile Tool LCP 1.964s / TBT 265ms / CLS 0.0278. Desktop Home 0.659s / 0 / 0; Desktop Tool 0.677s / 0 / 0.0167.
+- Mobile Home LCP candidate is the tool-directory intro paragraph at y≈682px, with ~2.416s render delay. Render-blocking resource audit estimates ~297ms savings across redesign.css, route-class.js and styles.css. Mobile Tool TBT is above the 200ms “good” threshold; investigate before changing code.
+- Global intent seed map covers 220/220 stable IDs. Volume, difficulty, SERP features and rankings remain not verified; country-by-country SERP validation is next after the performance patch.
+- Client-rendered metadata is not proof of first-response HTML or Google-selected canonical. Live-host indexing, Search Console and GA4 remain post-approval/owner-access tasks. PR #80 stays Draft and unmerged; no production deployment; AdSense deferred.
