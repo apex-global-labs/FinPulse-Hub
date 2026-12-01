@@ -425,3 +425,14 @@
 - No copy/title/meta/formula/calculation changes were made. No new URLs proposed. Findings are candidate vocabulary and localization safeguards only; actual Google SERP rank, query volume, KD, CPC, traffic and Search Console performance remain Not verified.
 - Notable safeguards: IRA and CD/APY are US-specific product/rule terminology; tax/payroll/overtime are jurisdiction-dependent; inflation index and time basis vary by country; math variants include HCF/GCF for GCD, “standard form” for scientific notation in UK curricula, and Pythagoras theorem as a regional name.
 - Next research batch: IDs 071–120 (50 IDs). Do not repeat 021–070 absent new evidence.
+
+
+## Global Search Intent Research Batch 2 complete — IDs 071–120
+
+- Completed **50/50 unique stable IDs (071–120)**. Per-ID international intent, regional vocabulary and runtime capability boundaries are recorded in the Global 220-Tool Intent Map.
+- Source inspection covered advanced-math-tools.js, date-time-tools.js and unit-converter-tools.js on the PR branch. Official/standards references include OpenStax, IANA, IETF RFC 3339, NASA ISO date/week guidance and NIST SI conversion references.
+- **No code or editorial content changed**; no titles, descriptions, FAQs, formulas, routes or registries were rewritten. No new URLs proposed.
+- High-priority capability safeguards: ID074 evaluates polynomial/derivative but does not solve roots; IDs076–078 are 2×2 only; ID084 assumes independent events; IDs088–090 have strict statistical method/sample limits; IDs095–096 require manually supplied holidays and have no automatic country holiday feed; ID108 does not auto-tick; IDs110–111 use device-local time for input/display and support seconds/milliseconds; IDs116–120 must preserve exact unit-system distinctions.
+- Search volume, KD, CPC, country SERP rankings, impressions, traffic and Search Console evidence remain **Not verified**.
+- **Next research batch:** IDs **121–170**. Do not repeat 021–070 or 071–120 absent new evidence. PR #80 remains Open / Draft / Unmerged; no merge or deployment; AdSense remains deferred.
+
