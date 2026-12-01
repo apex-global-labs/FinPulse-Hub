@@ -227,3 +227,12 @@
 - **Demand metrics and country-level SERP rankings remain Not verified.**
 - **Next:** Batch 3 IDs 121–170. Preserve Batch 1 and Batch 2; no re-audit absent new evidence.
 
+
+## 2026-12-01 — Global Intent Batch 3 completed
+
+- **Completed:** IDs 121–170, 50/50 unique stable IDs. Full per-ID findings are in the Global 220-Tool Intent Map.
+- **Research-only disposition:** no editorial rewrite, code change, formula change, URL creation or registry change.
+- **Priority safeguards:** script-dependent Unicode counting (136–138); slug transliteration boundaries (147); limited HTML entity decoding (148); URL component vs full-URL and plus-to-space behavior (149); Base64 is not encryption (150); limited parser/formatter/minifier/Markdown capabilities (152–155, 160); regex heuristic checks do not guarantee safety (157); institution-specific GPA/grade systems (161–163); simple equal-weight assumptions for marks/grade/attendance tools (165–169).
+- **Demand metrics and country-level SERP rankings remain Not verified.**
+- **Next:** Batch 4 IDs 171–220 (final 50). Preserve Batch 1–3; no re-audit absent new evidence.
+
