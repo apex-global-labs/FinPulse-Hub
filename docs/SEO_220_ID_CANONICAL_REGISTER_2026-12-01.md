@@ -389,3 +389,13 @@
 - ID 165 has a material formula wording error (missing `/100`); ID 158 has an input/output behavior discrepancy (RGBA/HSLA alpha accepted then discarded); IDs 146, 149 and 161 need precise edge-case wording/profile clarification.
 - The prior Cycle 2 QA reference #46616425728 / Lighthouse #46616425809 remains historical. Current `app.js` blob `8719bac6...` differs from tested-head blob `83bba32f...`; do not claim current-head QA PASS. Finance CI, browser regression and Lighthouse must run on the current code head after fixes.
 - No application code, calculation logic, deployment or merge was changed by this source audit.
+
+
+## 2026-12-01 workflow-blocker retirement and active SEO resume
+
+- **Current PR #80 head after cleanup:** `28ca4527f38e32fa6fb2faba87a0923b0c5f05e1`; PR remains Open / Draft / Unmerged.
+- **CI dispatch workaround retired:** `.github/workflows/ci.yml` on this Draft branch has been restored to match `main`. The ineffective `workflow_dispatch` addition was removed. No main-branch file was changed; no merge or deployment occurred. Do not spend further work trying to dispatch Actions through the current connector.
+- **IDs 146, 149, 158 and 165:** their source-backed correction code and targeted regression assertions remain in the Draft branch, but execution is not verified. Their validation status remains Pending / Deferred; do not call them PASS or Editorial Complete, and do not reopen/rewrite their audits. They are removed from the active work queue unless a suitable validation path becomes available or a real defect is independently observed.
+- **Active SEO work resumes independently:** next investigate and resolve the known first-response/client-rendered canonical conflict, with a focused regression test. After that, return to evidence-led Mobile Tool TBT / Home LCP profiling and global country-level SERP demand validation. Preserve calculator logic, stable IDs and existing engines.
+- Historical CI/Lighthouse evidence remains attached only to the SHA it tested; it does not validate the four deferred corrections or the new cleanup head.
+- No merge or production deployment without explicit user approval. AdSense remains deferred.
