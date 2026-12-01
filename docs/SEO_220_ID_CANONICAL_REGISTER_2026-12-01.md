@@ -436,3 +436,13 @@
 - Search volume, KD, CPC, country SERP rankings, impressions, traffic and Search Console evidence remain **Not verified**.
 - **Next research batch:** IDs **121–170**. Do not repeat 021–070 or 071–120 absent new evidence. PR #80 remains Open / Draft / Unmerged; no merge or deployment; AdSense remains deferred.
 
+
+## Global Search Intent Research Batch 3 complete — IDs 121–170
+
+- Completed **50/50 unique stable IDs (121–170)**. Per-ID international intent, terminology and implementation boundaries are recorded in the Global 220-Tool Intent Map.
+- Source inspection covered unit-converter-tools.js, unit-converter-core.js, developer-tools.js and education-lifestyle-tools.js on the PR branch. Standards and official references include NIST, Unicode UAX #29, IETF RFC 3986/4648/8259/9562, WHATWG HTML, ISO 216, CBSE, Australian Government and UK Office for Students.
+- **No code or editorial content changed**; no titles, descriptions, FAQs, formulas, routes, canonicals or registries were rewritten. No new URLs proposed.
+- High-priority capability safeguards: script-dependent word/sentence/character segmentation (136–138); Unicode slug is not universal ASCII transliteration (147); limited HTML entities (148); component-only URL encoding and plus-to-space behavior (149); Base64 is not encryption (150); lightweight formatters/minifier and Markdown subset (152–155, 160); regex heuristics are not a safety guarantee (157); GPA/grade scales are not globally interchangeable (161–163); fixed weighting assumptions in grade/attendance planners (165–169).
+- Search volume, KD, CPC, country SERP rankings, impressions, traffic and Search Console evidence remain **Not verified**.
+- **Next research batch:** IDs **171–220** (final 50). Do not repeat 021–070, 071–120 or 121–170 absent new evidence. PR #80 remains Open / Draft / Unmerged; no merge or deployment; AdSense remains deferred.
+
