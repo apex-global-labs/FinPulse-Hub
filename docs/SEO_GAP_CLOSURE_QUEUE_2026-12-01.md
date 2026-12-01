@@ -11,7 +11,7 @@
 | Area | Current status | Evidence / qualification |
 |---|---|---|
 | Calculator inventory | **220/220 IDs** | Canonical register contains one row per stable ID; detailed source/metadata notes remain in the 220-tool Scorecard. |
-| Editorial review | **80 complete / 140 pending** | Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
+| Editorial review | **105 complete / 115 pending** | Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
 | Batch 5 and Batch 6 | **Protected; no redo** | IDs 086–125. Preserve existing content and technical evidence; only reconcile genuine missing review evidence. |
 | Mobile overflow | **Closed for tested 375px routes** | Diagnostic #46603618344 SUCCESS, artifact 15464427995. Homepage `/` and Savings Goal `?tool=savings` both have document/body scrollWidth 375px. Footer single-row flex layout was the cause; a minimal mobile stacking/wrapping rule was applied. |
 | Finance CI / Browser Regression | **PASS on code head** | #46603618304 SUCCESS: 393/393 Node tests; 244/244 browser assertions; 220 rendered SEO routes; 220 sitemap calculator URLs passed metadata/canonical checks; mobile overflow regression passed; 440/440 desktop/mobile functional executions, zero failures/runtime errors. Functional artifact 15464419345. |
@@ -25,8 +25,8 @@
 
 ## Remaining work — ordered
 
-### P0 — Reconcile the 140 pending editorial records
-- Review IDs 081–220 against the Scorecard, existing batch reports, source audits and rendered QA evidence.
+### P0 — Reconcile the 115 pending editorial records
+- Review IDs 146–220 against the Scorecard, existing batch reports, source audits and rendered QA evidence. IDs 081–085 and 126–145 are complete after correction-test verification; IDs 086–125 remain protected.
 - For each ID, record separately whether title, meta, introduction, formula/method, worked example, assumptions/limitations, FAQs, internal links, intent/duplication review and sign-off are present.
 - Classify each as: existing content + evidence reusable; content exists but review/sign-off missing; genuine content gap; or technical evidence gap.
 - Do not rewrite pages simply because the Scorecard says editorial review pending.
@@ -85,3 +85,13 @@
 - **Loop-Exit Audit:** PASS for the bounded repeat-QA/reconciliation loop: artifact provenance is explained; current-head CI/Lighthouse/mobile diagnostic evidence is attached to the exact run/head; all three status documents now share this single authority and resume point. This does **not** mean all SEO work is complete or that the canonical metadata/live-indexing issue is closed.
 - **Single next resume point:** perform a gap-only evidence reconciliation of the 140 editorial-pending IDs (reuse existing drafts and sign-offs; never redo IDs 086–125), then proceed only with confirmed gaps in paired batches of 20. Keep client-side canonical/first-response verification as a separate documented technical decision. Do not rerun the completed QA suite absent a new code change or contradictory evidence.
 - **Execution guardrails:** documentation-only commits; no application/CSS/calculation changes; no unnecessary CI rerun; PR #80 remains Draft; no merge or production deployment without explicit user approval.
+
+
+## 2026-12-01 Editorial Cycle 2 — Batches 8 and 9
+
+- Editorial scope: IDs 146–165 and 166–185, audited together using the existing source-audit reports, app.js SEO records, developer/education/construction runtime code and integrity tests.
+- Confirmed content corrections are on code candidate 38f70c5e0514fcd3b3bcbe9cf18eaa48e8a0b4bf. Corrections include numeric worked examples, an Electricity Bill arithmetic fix (36.05 → 36.75), a Regex Tester example escape fix, and preservation of Bengali vowel signs in generated slugs with a regression test.
+- Existing Batch 8/9 technical QA is historical and does not validate these new changes. No workflow run has yet been returned for the current code candidate; do not claim current-head PASS.
+- Editorial status: 105 complete / 115 pending. IDs 146–185 remain pending until exact-head CI and rendered QA validate the corrections. Batch 5/6 IDs 086–125 remain protected.
+- Current branch head after documentation updates: 78f639c1ab1d87bd296709f56f6aabdf886168d0. Current code candidate remains 38f70c5e0514fcd3b3bcbe9cf18eaa48e8a0b4bf.
+- Next: obtain exact-head Finance CI and Lighthouse/CLS for the code candidate; inspect failures; only then close IDs 146–185 and continue to 186–220 in paired batches.
