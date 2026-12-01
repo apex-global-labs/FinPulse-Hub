@@ -82,3 +82,10 @@ FAQ formula answers were kept in sync with the corresponding formula text. No ca
 - Batch 2 code corrections are new; post-edit Finance CI, rendered SEO/browser regression, functional audit and Lighthouse/CLS must run on the new correction head before this batch is marked technically validated.
 - Batch 1 technical QA remains PASS on CI #46474278437 and Lighthouse/CLS #46474278345.
 - PR #80 remains Open + Draft + Unmerged. No merge or production deployment.
+
+
+## Final post-edit QA and FAQ uniqueness follow-up — 2026-12-01
+
+- Current code head `9dad06f3cdda1e939c7e34aadfcc6195ea8a7c70` passes Finance CI #46621380221; `npm test` 244/244. The Finance FAQ uniqueness test passes for 34 pages / 136 unique questions.
+- The correction replaces generic shared FAQ prompts with tool-specific questions/answers in the existing SEO content map. Calculation engine, formulas, routes and input contracts were not changed.
+- Functional artifact #15473480675 confirms 440/440 desktop/mobile executions, zero failures and zero runtime errors. Lighthouse #46621380234 and mobile overflow #46621380201 succeeded; mobile Tool TBT 1,238ms remains a performance follow-up, not a pass against an optimization target.
