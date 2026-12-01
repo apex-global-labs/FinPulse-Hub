@@ -58,3 +58,13 @@
 - Performance/Accessibility: mobile homepage 86/92; mobile tool 90/100; desktop homepage 100/100; desktop tool 100/100. Mobile homepage accessibility and mobile tool LCP are not perfect and remain follow-up opportunities.
 - Audit artifact: [220-tool registry](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46458520551/artifacts/15397811313). Lighthouse reports: [artifact](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46458520711/artifacts/15397473009).
 - Technical QA is complete; editorial review remains outstanding. PR #80 remains Draft-only; no merge or production deployment.
+
+
+## Final exact-head verification — 2026-12-01
+
+- Code head: `9dad06f3cdda1e939c7e34aadfcc6195ea8a7c70`.
+- Finance CI #46621380221 SUCCESS; `npm test` 244/244; final-batch regression tests and rendered SEO/browser checks passed.
+- Functional audit artifact #15473480675: 220 unique tool IDs on desktop and 220 on mobile; 440 executions; zero failures and zero browser runtime errors. Its `sourceCommit=5aaaa62...` is GitHub's synthetic PR merge commit merging code head `9dad06f` into base `e85e446`.
+- Lighthouse/CLS #46621380234 SUCCESS. Mobile Tool: LCP 1,986ms, TBT 1,238ms, CLS 0.0278; Mobile Home: LCP 1,973ms, TBT 467ms, CLS 0; Desktop Tool: LCP 657ms, TBT 0, CLS 0.0167; Desktop Home: LCP 687ms, TBT 0, CLS 0.
+- Mobile Overflow Diagnostic #46621380201 SUCCESS: homepage and Savings route each have document/body scrollWidth 375px at 375px viewport.
+- IDs 186–220 editorial review and current-head functional QA are complete. The mobile TBT is a separate outstanding performance issue and is not marked optimized.
