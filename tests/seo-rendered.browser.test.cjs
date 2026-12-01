@@ -373,6 +373,8 @@ test("rendered SEO metadata and FAQPage JSON-LD for 220 routes across Batches 1â
       await homePage.goto(base + "/", { waitUntil: "load" });
       const response = await mappingResponse;
       assert.equal(response.status(), 200, "homepage still loads the canonical tool directory");
+      assert.equal(await homePage.locator('link[rel="canonical"]').count(), 1, "homepage has exactly one runtime canonical");
+      assert.equal(await homePage.locator('link[rel="canonical"]').getAttribute("href"), base + "/", "homepage canonical is self-referential");
       await homePage.close();
     });
     await page.close();
@@ -455,4 +457,10 @@ test("all 220 sitemap tool URLs render crawlable metadata and canonical output",
     if (browser) await browser.close();
     await new Promise(resolve => server.close(resolve));
   }
+});
+
+
+test("original HTML leaves canonical selection to the route-aware runtime", async () => {
+  const html = await readFile(join(process.cwd(), "index.html"), "utf8");
+  assert.doesNotMatch(html, /<link\\b[^>]*\\brel=["\']canonical["\']/i, "source HTML must not conflict with per-route JavaScript canonical URLs");
 });
