@@ -445,7 +445,7 @@ test("all 220 sitemap tool URLs render crawlable metadata and canonical output",
       assert.ok(!/noindex/i.test(rendered.robots), id + " is not marked noindex");
       const canonical = new URL(rendered.canonical);
       assert.equal(canonical.searchParams.get("tool"), id, id + " canonical points to its own tool URL");
-      assert.equal(canonical.searchParams.has("v_example"), false, id + " canonical excludes calculator input-state parameters");
+      assert.equal([...canonical.searchParams.keys()].some(key => key.startsWith("v_")), false, id + " canonical excludes all calculator input-state parameters");
       assert.ok(rendered.visibleFaqCount >= 1, id + " has visible SEO FAQ content");
       assert.ok(rendered.hasSoftwareApplication, id + " has SoftwareApplication structured data");
       assert.ok(rendered.hasFaqPage, id + " has FAQPage structured data");
