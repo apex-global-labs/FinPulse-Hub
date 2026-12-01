@@ -457,3 +457,62 @@
 - Search volume, KD, CPC, country SERP positions, impressions, traffic and Search Console evidence remain Not verified.
 - All four 50-ID research batches are now documented: 021–070, 071–120, 121–170 and 171–220. Do not repeat absent new evidence. The primary inventory already contains IDs 001–220, but the four 50-ID research batches cover IDs 021–220; do not misstate this as 220/220 batch-reviewed.
 - PR #80 remains Open / Draft / Unmerged. No merge or deployment; AdSense deferred.
+
+
+---
+
+## Authoritative resume checkpoint — 2026-12-01 12:58 UTC
+
+This checkpoint supersedes conflicting older "current head", "latest QA", and next-step statements elsewhere in this file and in the Gap Closure Queue. Preserve all historical evidence, but do not treat it as current-head evidence unless its commit SHA matches the code tree being evaluated.
+
+### Repository and PR provenance
+
+- Repository: `apex-global-labs/FinPulse-Hub`
+- PR #80: Open, Draft, Unmerged; no production deployment.
+- Branch: `feat/seo-organic-growth-phase-1`
+- PR head at checkpoint: `4785dd9ce4356675e9f7b4be9804bfef802e140f`
+- PR metadata base SHA: `240256f65f6cd69a154f1f81330d8f1002ef01d7` (stale; do not use as current main).
+- Current main SHA from GitHub compare: `d234cdbeffb31ef89f7f1415329234a168b8434d`.
+- Direct compare `main...feat/seo-organic-growth-phase-1`: **377 commits ahead, 4 commits behind; status diverged**. This is not a simple four-commit fast-forward. Do not merge, rebase, reset, force-push, or synchronize automatically. First inspect the four main-only commits and preserve the PR's existing work.
+- The earlier comparison `9dad06f...4785dd9` reports 95 commits ahead and includes application, CSS, test, workflow and documentation changes. Therefore the old claim that all commits after `9dad06f` were documentation-only is false.
+- PR #80 currently reports 376 commits and 65 changed files; GitHub compare output reports 377 commits in the current main-to-branch comparison. Treat the direct compare as the branch divergence evidence.
+
+### Exact-head QA evidence
+
+- Querying PR-triggered workflow runs for PR head `4785dd9...` returned no runs. This means **no exact-head Finance CI or Lighthouse evidence was found**, not that the workflows failed.
+- No exact-head PASS may be inferred from earlier runs.
+- Historical reference only: run `#46611118114` / Lighthouse `#46611118093` was recorded against code head `83db3c5...`; run `#46603618304` / Lighthouse `#46603618370` against `5796d6a...`; run `#46622522391` / Lighthouse `#46622522380` against the earlier `624adf3...` candidate. These do not validate `4785dd9...`.
+- Current exact-head gates: Finance CI (check, test, API, browser, 220-route rendered SEO and 440 desktop/mobile functional audit) **PENDING**; Lighthouse Mobile/Desktop **PENDING**. Do not launch duplicate runs for the same SHA; first confirm the branch synchronization decision and then run one consolidated QA cycle on the final code head.
+
+### 220-ID editorial status
+
+- Inventory: 220/220 unique stable IDs.
+- Editorial register rows: **216 complete; 4 pending exact-head correction validation**.
+- Pending IDs only: **146, 149, 158, 165**. Their source-aligned corrections and regression assertions are recorded above; keep them pending until tests execute on the final code head.
+- All other 216 editorial reviews remain complete. Do not reopen or repeat them without new contradictory evidence.
+- Batch 5/6 (IDs 086–125) remain protected; no redo.
+- The register's 220 rows were counted directly at this checkpoint; pending rows were counted as 146, 149, 158 and 165.
+
+### Global search-intent research status
+
+- `docs/SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md` and `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md` already contain completed source-backed regional intent research for IDs **021–220** in four batches: 021–070, 071–120, 121–170 and 171–220.
+- **Only IDs 001–020 remain outside those four research batches.** Do not restart or repeat 021–220.
+- The 220-ID keyword map is a seed/intent map, not verified search-volume, KD, CPC, ranking or Search Console performance data. Those measures remain unverified unless a dated source is added.
+
+### Sitemap / Search Console facts
+
+- On 2026-12-01, user-run HTTP checks returned sitemap `200 OK`, `Content-Type: application/xml`, 21,067 bytes; robots.txt `200 OK`, `Content-Type: text/plain; charset=utf-8`.
+- Google URL Inspection Live Test for sitemap reported successful fetch and crawl allowed. Search Console Sitemaps report still showed `Couldn't fetch` / `Sitemap could not be read`. Keep this as a separate Google processing/diagnostic monitor; it is not evidence to restart the source audit or change sitemap code.
+- PR #80 remains Draft. No merge or deployment without explicit user approval. AdSense application remains deferred.
+
+### Single next sequence — do not restart completed work
+
+1. Inspect only the four commits present on main but absent from the PR branch, and make a documented preserve/merge decision. No automatic branch mutation.
+2. Once the final code head is fixed, run one consolidated Finance CI + 220-route Browser Regression and one Lighthouse Mobile/Desktop cycle on that same SHA.
+3. Validate pending editorial corrections only for IDs 146, 149, 158 and 165 in that run; do not re-audit other IDs.
+4. Complete source-backed intent/terminology research for IDs 001–020 only, reusing the existing map format. Do not repeat IDs 021–220.
+5. After that, proceed only to newly evidenced SEO gaps. Keep live crawl/indexing, Search Console processing, and first-response canonical verification as separate gates.
+
+### Loop-exit rule
+
+A task is closed only when its evidence, commit SHA, run/artifact (if applicable), and final status are recorded here. Documentation-only updates do not trigger a full application QA rerun. A new code change invalidates only the QA gates affected by that change. Never re-run a completed audit solely because a new chat or checkpoint began.
