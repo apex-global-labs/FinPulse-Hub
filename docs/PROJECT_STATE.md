@@ -698,3 +698,12 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Editorial register: 216/220 complete; 4 correction validations pending (146, 149, 158, 165).
 - Exact-head workflow lookup returned zero runs. Historical PASS runs #46622522391 / #46622522380 / #46622522463 apply to prior code head `624adf3` only. Current-head Finance CI, Browser Regression and Lighthouse are **PENDING**; no PASS is claimed.
 - No merge or deployment. PR #80 remains Draft; AdSense deferred.
+
+
+## 2026-12-01 SEO resume reset — CI dispatch blocker retired
+
+- PR #80 current head after cleanup: `28ca4527f38e32fa6fb2faba87a0923b0c5f05e1`; Open / Draft / Unmerged.
+- Draft `.github/workflows/ci.yml` restored to match `main`; ineffective `workflow_dispatch` workaround removed. No change to `main`, no merge/deployment. Do not keep pursuing this connector's unavailable dispatch action.
+- Four correction validations (IDs 146, 149, 158, 165) remain Pending / Deferred. Their source corrections and tests are retained; they are not declared complete and will not block independent SEO work or be re-audited.
+- Resume active SEO at canonical source/runtime consistency: original HTML currently declares the homepage canonical while `app.js` changes it for calculator routes. Add a targeted test, then make the minimal standards-aligned change. Next investigate measured mobile LCP/TBT and validate global SERP demand with dated country-specific evidence.
+- Preserve the 220/220 editorial work and Batch 5/6. PR #80 remains Draft; no merge/deploy without explicit approval; AdSense deferred.
