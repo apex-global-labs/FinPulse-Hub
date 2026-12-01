@@ -15,7 +15,7 @@
 | Dimension | Status | Evidence / qualification |
 |---|---:|---|
 | Inventory | 220/220 IDs present | Scorecard contains 220 distinct rows; inventory source is `tool-category-mapping.json`. |
-| Editorial review | 80/220 complete; 140/220 pending | Completion means the Scorecard explicitly records “Editorial audit complete” or “Cycle 1 Editorial QA PASS”; pending rows are not assumed to lack draft content. |
+| Editorial review | 105/220 complete; 115/220 pending | Completion means a documented source-based editorial review plus correction/test evidence where a correction was needed; pending rows are not assumed to lack draft content. |
 | Existing content work | Preserve and reuse | Batch/source/rendered evidence recorded per row below; do not rewrite merely because editorial review is pending. |
 | Batch 5 & 6 | Protected; no redo | IDs 086–125 contain existing Batch 5/6 content and QA evidence in the Scorecard. Reconcile only missing sign-off/evidence; no implementation redo. |
 | Last code-tested Finance CI / Browser Regression | **PASS** | PR code head `5796d6a580862c0d5d0bb885c69d28d470d03d62`; Finance CI #46603618304 SUCCESS; Browser Regression 244/244; 220 rendered SEO routes and canonical checks passed; 220 desktop + 220 mobile functional audit, zero failures/runtime errors. |
@@ -55,7 +55,7 @@
 - **Structural result:** 25/25 records contain all eight required fields; all 25 descriptions are 80–160 characters; all 25 have four FAQs; no duplicate titles or exact duplicate FAQ questions were found within this scope.
 - **Confirmed editorial gap:** ID 136 `word-counter` example claimed five tokens for “Don't stop—keep going; 123 items.” The existing Unicode tokenizer counts six tokens (Don't, stop, keep, going, 123, items). Corrected the example in app commit `8e9e046151dd6c16d215ff1a69a9afac2e6d38d5`; added a regression assertion in test commit `92baaba8654c5a277533fe2024cc9af39410480e`.
 - **Other reviewed records:** no additional confirmed factual or source-contradiction gap found in this first scope. This is a qualitative editorial pass, not search-volume validation; Search Console/keyword demand remains unverified.
-- **Status boundary:** editorial completion is not marked until the correction's automated test is verified on the updated PR head. No calculation logic, routes, stable IDs or SEO renderer changed.
+- **Status update:** the ID 136 word-count correction and regression assertion were verified by Finance CI #46611118114 on PR code head 83db3c5; IDs 081–085 and 126–145 are now editorial review complete. No calculation logic, routes, stable IDs or SEO renderer changed.
 
 ## Per-ID register
 
@@ -141,11 +141,11 @@
 | 078 | `matrix-inverse` | Matrix Inverse Calculator | Math & Statistics | Editorial review complete | Batch 4 content draft; worked examples and domain tests passed; Cycle 1 Editorial QA PASS: source review, 40-record integrity, rendered title/H2/meta/canonical/FAQPage checks passed in CI #46484989953 (220 routes; 236/236 browser assertions). 
 | 079 | `complex-number` | Complex Number Calculator | Math & Statistics | Editorial review complete | Batch 4 content draft; worked examples and domain tests passed; Cycle 1 Editorial QA PASS: source review, 40-record integrity, rendered title/H2/meta/canonical/FAQPage checks passed in CI #46484989953 (220 routes; 236/236 browser assertions). 
 | 080 | `sequence-calculator` | Arithmetic & Geometric Sequence Calculator | Math & Statistics | Editorial review complete | Batch 4 content draft; worked examples and domain tests passed; Cycle 1 Editorial QA PASS: source review, 40-record integrity, rendered title/H2/meta/canonical/FAQPage checks passed in CI #46484989953 (220 routes; 236/236 browser assertions). 
-| 081 | `series-sum` | Series Sum Calculator | Math & Statistics | Editorial review pending | Batch 4 content draft; worked examples and domain tests passed; editorial review pending 
-| 082 | `permutation` | Permutation Calculator | Math & Statistics | Editorial review pending | Batch 4 content draft; worked examples and domain tests passed; editorial review pending 
-| 083 | `combination` | Combination Calculator | Math & Statistics | Editorial review pending | Batch 4 content draft; worked examples and domain tests passed; editorial review pending 
-| 084 | `probability` | Probability Calculator | Math & Statistics | Editorial review pending | Batch 4 content draft; worked examples and domain tests passed; editorial review pending 
-| 085 | `mean-median-mode` | Mean Median Mode Calculator | Math & Statistics | Editorial review pending | Batch 1 content draft; worked examples and browser checks passed; editorial review pending 
+| 081 | `series-sum` | Series Sum Calculator | Math & Statistics | Editorial review complete | Batch 4 content draft; worked examples and domain tests passed; editorial review pending 
+| 082 | `permutation` | Permutation Calculator | Math & Statistics | Editorial review complete | Batch 4 content draft; worked examples and domain tests passed; editorial review pending 
+| 083 | `combination` | Combination Calculator | Math & Statistics | Editorial review complete | Batch 4 content draft; worked examples and domain tests passed; editorial review pending 
+| 084 | `probability` | Probability Calculator | Math & Statistics | Editorial review complete | Batch 4 content draft; worked examples and domain tests passed; editorial review pending 
+| 085 | `mean-median-mode` | Mean Median Mode Calculator | Math & Statistics | Editorial review complete | Batch 1 content draft; worked examples and browser checks passed; editorial review pending 
 | 086 | `variance-standard-deviation` | Variance & Standard Deviation Calculator | Math & Statistics | Editorial review pending | Batch 5 content draft; source/domain and rendered checks passed; editorial review pending 
 | 087 | `z-score` | Z-Score Calculator | Math & Statistics | Editorial review pending | Batch 5 content draft; source/domain and rendered checks passed; editorial review pending 
 | 088 | `correlation` | Correlation Calculator | Math & Statistics | Editorial review pending | Batch 5 content draft; source/domain and rendered checks passed; editorial review pending 
@@ -186,26 +186,26 @@
 | 123 | `energy-converter` | Energy Converter | Unit & Data Conversion | Editorial review pending | Batch 6 content draft; source/domain and rendered browser QA passed; editorial review pending 
 | 124 | `power-converter` | Power Converter | Unit & Data Conversion | Editorial review pending | Batch 6 content draft; source/domain and rendered browser QA passed; editorial review pending 
 | 125 | `frequency-converter` | Frequency Converter | Unit & Data Conversion | Editorial review pending | Batch 6 content draft; source/domain and rendered browser QA passed; editorial review pending 
-| 126 | `angle-converter` | Angle Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 127 | `fuel-economy-converter` | Fuel Economy Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 128 | `density-converter` | Density Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 129 | `cooking-measurement-converter` | Cooking Measurement Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 130 | `data-storage-converter` | Data Storage Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 131 | `data-transfer-speed-converter` | Data Transfer Speed Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 132 | `download-time-estimator` | Download Time Estimator | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 133 | `number-base-converter` | Number Base Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 134 | `roman-numeral-converter` | Roman Numeral Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 135 | `paper-size-converter` | Paper Size Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 136 | `word-counter` | Word Counter | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; gap-only review corrected worked-example token count from five to six; regression assertion added, pending updated-head verification 
-| 137 | `character-counter` | Character Counter | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 138 | `sentence-counter` | Sentence Counter | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 139 | `paragraph-counter` | Paragraph Counter | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 140 | `reading-time-calculator` | Reading Time Calculator | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 141 | `case-converter` | Case Converter | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 142 | `text-reverser` | Text Reverser | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 143 | `duplicate-line-remover` | Duplicate Line Remover | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 144 | `text-compare-diff` | Text Compare / Diff Tool | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 145 | `whitespace-cleaner` | Whitespace Cleaner | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
+| 126 | `angle-converter` | Angle Converter | Unit & Data Conversion | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 127 | `fuel-economy-converter` | Fuel Economy Converter | Unit & Data Conversion | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 128 | `density-converter` | Density Converter | Unit & Data Conversion | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 129 | `cooking-measurement-converter` | Cooking Measurement Converter | Unit & Data Conversion | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 130 | `data-storage-converter` | Data Storage Converter | Unit & Data Conversion | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 131 | `data-transfer-speed-converter` | Data Transfer Speed Converter | Unit & Data Conversion | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 132 | `download-time-estimator` | Download Time Estimator | Unit & Data Conversion | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 133 | `number-base-converter` | Number Base Converter | Unit & Data Conversion | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 134 | `roman-numeral-converter` | Roman Numeral Converter | Unit & Data Conversion | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 135 | `paper-size-converter` | Paper Size Converter | Unit & Data Conversion | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 136 | `word-counter` | Word Counter | Developer & Text Tools | Editorial review complete | Batch 7 QA passed; gap-only review corrected worked-example token count from five to six; regression assertion added, pending updated-head verification 
+| 137 | `character-counter` | Character Counter | Developer & Text Tools | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 138 | `sentence-counter` | Sentence Counter | Developer & Text Tools | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 139 | `paragraph-counter` | Paragraph Counter | Developer & Text Tools | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 140 | `reading-time-calculator` | Reading Time Calculator | Developer & Text Tools | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 141 | `case-converter` | Case Converter | Developer & Text Tools | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 142 | `text-reverser` | Text Reverser | Developer & Text Tools | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 143 | `duplicate-line-remover` | Duplicate Line Remover | Developer & Text Tools | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 144 | `text-compare-diff` | Text Compare / Diff Tool | Developer & Text Tools | Editorial review complete | Batch 7 QA passed; editorial review pending 
+| 145 | `whitespace-cleaner` | Whitespace Cleaner | Developer & Text Tools | Editorial review complete | Batch 7 QA passed; editorial review pending 
 | 146 | `line-sorter` | Line Sorter | Developer & Text Tools | Editorial review pending | Batch 8 rendered QA passed; editorial review pending 
 | 147 | `text-to-slug-generator` | Text-to-Slug Generator | Developer & Text Tools | Editorial review pending | Batch 8 rendered QA passed; editorial review pending 
 | 148 | `html-entity-encoder-decoder` | HTML Entity Encoder / Decoder | Developer & Text Tools | Editorial review pending | Batch 8 rendered QA passed; editorial review pending 
@@ -287,8 +287,8 @@
 1. Preserve this register as the single per-ID status authority.
 2. Mobile overflow blocker is closed for the verified 375px homepage and Savings Goal routes; the route uses stable ID `savings`.
 3. Exact code-head Finance CI, Browser Regression, 220-tool audit artifact, rendered 220-route SEO checks and Lighthouse have passed; see the latest QA evidence section below.
-4. Next task is an audit-only editorial gap reconciliation for IDs 081–220, with special care to preserve Batch 5/6 (086–125). Do not start implementation until real content gaps are identified.
-5. After that audit, continue in paired batches of 20 tools, reusing evidence and excluding already-completed work.
+4. IDs 081–085 and 126–145 are editorial review complete; IDs 086–125 remain protected. Next, complete the paired editorial review of IDs 146–185 using existing drafts and source audits.
+5. Fix only confirmed content/behavior mismatches, then require exact-head Finance CI and rendered browser QA before marking those IDs complete. Continue in paired batches of 20.
 
 ## Known documentation reconciliation items
 
@@ -321,3 +321,15 @@
 - **Loop-Exit Audit:** PASS for the bounded repeat-QA/reconciliation loop: artifact provenance is explained; current-head CI/Lighthouse/mobile diagnostic evidence is attached to the exact run/head; all three status documents now share this single authority and resume point. This does **not** mean all SEO work is complete or that the canonical metadata/live-indexing issue is closed.
 - **Single next resume point:** perform a gap-only evidence reconciliation of the 140 editorial-pending IDs (reuse existing drafts and sign-offs; never redo IDs 086–125), then proceed only with confirmed gaps in paired batches of 20. Keep client-side canonical/first-response verification as a separate documented technical decision. Do not rerun the completed QA suite absent a new code change or contradictory evidence.
 - **Execution guardrails:** documentation-only commits; no application/CSS/calculation changes; no unnecessary CI rerun; PR #80 remains Draft; no merge or production deployment without explicit user approval.
+
+
+## 2026-12-01 Editorial Cycle 2 — Batches 8 and 9 (IDs 146–185)
+
+- Scope reviewed against source audit documents, existing SEO content records, runtime implementations and integrity tests: IDs 146–165 (Batch 8) and 166–185 (Batch 9).
+- Structural review: all 40 records already contain title, meta description, introduction, formula/method, example, assumptions, exclusions and four distinct FAQs; meta descriptions are within the existing 80–160 character rule. Historical rendered QA exists for all 40 routes. These checks do not by themselves establish editorial accuracy.
+- Confirmed corrections applied on candidate head 38f70c5e0514fcd3b3bcbe9cf18eaa48e8a0b4bf: complete numeric examples for GPA/CGPA, semester GPA planner, weighted grade, attendance, reading schedule, brick count, cement material split, tile count, roof area, fence post count and fuel cost; corrected Electricity Bill example total from 36.05 to 36.75 currency units; clarified worked examples for line sorting, HTML entity encoding, URL component encoding and JSON formatting; corrected Regex Tester digit-pattern example escaping.
+- Multilingual behavior defect found and fixed: prior slug normalization removed all Unicode combining marks, which stripped Bengali vowel signs (বাংলা ভাষা → বল-ভষ). The revised slug routine removes decomposed marks only after Latin letters and preserves non-Latin script marks; expected Bengali output is বাংলা-ভাষা. Added a regression assertion in tests/developer-tools.test.cjs.
+- Source audit for Batch 8 updated to reflect the revised slug behavior. No calculator formula, stable ID, route, SEO renderer, or new registry/engine was introduced.
+- Editorial review of IDs 146–185 is in progress pending exact-head automated verification. The prior Batch 8/9 technical QA runs apply to the older code head and do not validate these corrections. Current PR head 38f70c5e0514fcd3b3bcbe9cf18eaa48e8a0b4bf; no current-head workflow result has yet been returned.
+- Do not mark IDs 146–185 complete until the current-head integrity tests, rendered route assertions, Browser Regression and required functional audit pass.
+- Next resume point: obtain exact-head Finance CI and Lighthouse/CLS evidence for 38f70c5; inspect any failures; only then mark IDs 146–185 complete and proceed to IDs 186–220 in paired batches.
