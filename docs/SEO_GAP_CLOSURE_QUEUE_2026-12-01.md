@@ -144,3 +144,12 @@
 - Evidence: Lighthouse #46622522380 identified `body > section#tool-directory > p` as Mobile Home LCP at y≈682px; render delay ~2.416s. The default calculator remains above the directory.
 - Minimal CSS-only candidate commit: `02cd347a5ec3d1ef2b08cb5ac31649fec5eea4c7`; at <=700px, add 9rem top margin to `.home-route #tool-directory` so the long directory remains below the initial mobile viewport. No calculator, formula, URL, or metadata code changed.
 - Exact-head Finance CI, Lighthouse/CLS and 375px mobile overflow QA are required before accepting this spacing change. If LCP does not improve or layout is poor, revert it; do not declare success based only on CSS commit.
+
+
+## Current PR head verification gate — 2026-12-01 (authoritative)
+
+- Last successful full QA runs #46622522391 (Finance CI), #46622522380 (Lighthouse/CLS) and #46622522463 (Mobile Overflow) tested branch head `624adf3` via synthetic merge `3a773775`; they do **not** cover the subsequent current-head changes.
+- Current PR head: `862ebb897622cb12fe23b57682ae4e5f63625db4` (Draft). It includes: 34 Finance FAQ replacements; 220-record single-source cleanup (removal of legacy `batchFaqs` and four overridden duplicate literals); mobile directory first-fold CSS candidate; and a mobile diagnostic assertion that the directory is below the 375×812 viewport.
+- Static audit: 34 Finance pages have 136/136 unique FAQ question strings; 220 SEO map keys remain unique; all 220 records retain four FAQs. The regression guard is in the test suite. These are static checks only, not current-head CI.
+- **QA status for current head: PENDING.** No new Finance CI, Candidate Lighthouse or Mobile Overflow run is available for `862ebb`. Do not claim current-head PASS, and do not merge/deploy.
+- Next action: trigger Finance Calculator CI, Candidate Lighthouse and Mobile Overflow Diagnostic against the current PR head through a normal PR branch update/Actions run. If the CSS first-fold change fails the new assertion or does not improve Mobile Home LCP without harming layout, revert it. Only then update the QA evidence rows.
