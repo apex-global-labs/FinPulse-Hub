@@ -11,7 +11,7 @@
 | ID | Tool | Source behavior and boundaries |
 |---:|---|---|
 | 146 | Line Sorter | Locale-aware text or numeric line ordering; optional exact de-duplication; line content is not rewritten. |
-| 147 | Text-to-Slug Generator | NFKD normalization, combining-mark removal, lowercase conversion and hyphenated Unicode letter/number runs; no URL collision lookup. |
+| 147 | Text-to-Slug Generator | NFKD normalization; decomposed Latin diacritics are removed while non-Latin script marks are preserved; lowercase conversion and hyphenated Unicode letter/mark/number runs; no URL collision lookup. |
 | 148 | HTML Entity Encoder / Decoder | Encodes reserved HTML characters and decodes the implemented supported entity set; not a full sanitizer or parser. |
 | 149 | URL Encoder / Decoder | Uses component-level URI encoding/decoding; malformed percent encoding is rejected; not a full-URL safety validator. |
 | 150 | Base64 Encoder / Decoder | Converts Unicode text to UTF-8 bytes before Base64 encoding; decoder requires padded Base64 and valid UTF-8; not encryption. |
@@ -39,6 +39,7 @@
 - Content distinguishes encoding from encryption, URL components from complete URLs, lightweight formatters from full parsers, and heuristic regex checks from a formal safety guarantee.
 - Academic content explicitly labels GPA scales and letter-grade thresholds as illustrative and directs users to institutional policy.
 - No unsupported claim of privacy, security, standards compliance or official academic equivalence is made.
+- Editorial audit found that blanket combining-mark removal damaged Bengali vowel signs. The existing slug helper was revised to preserve non-Latin script marks while still normalizing Latin diacritics; a regression assertion now checks বাংলা ভাষা → বাংলা-ভাষা. Exact-head CI remains pending.
 
 ## QA gates
 
