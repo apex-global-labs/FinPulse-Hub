@@ -408,3 +408,11 @@
 - Draft patch: removed the static canonical from `index.html`; homepage runtime now injects a self-referential canonical with query/hash cleared; calculator routes retain their existing route-specific canonical logic. Added regression checks for no source canonical, one homepage canonical, and exactly one self-referential canonical per calculator route.
 - Validation is pending: no local or GitHub test execution has been completed for this patch. Existing historical PASS runs do not cover this head. Do not call the patch accepted until syntax checks, targeted rendered SEO tests, full Finance CI and route regression evidence are available.
 - The four unrelated corrections (146,149,158,165) remain Pending / Deferred and are not reopened. CI dispatch workaround remains retired; no changes to `main`, merge or deployment.
+
+
+## 2026-12-01 global market-language research checkpoint
+
+- Latest PR branch head: `f69a98bb6e58c4615ea330fe642b9aa6cc5ef66c`; this latest commit updates the global intent research note only. The application/test candidate remains `c77ad13e404e6a20d28f43dc10c39ca3b1e1201d`.
+- Completed a limited four-market vocabulary spot-check for mortgage / home-loan / EMI intent using official sources from the US CFPB, UK MoneyHelper, Australian Moneysmart and India's SBI. Findings and sources are recorded in `docs/SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md`.
+- This is terminology/task validation only—not controlled Google SERP capture, search-volume, KD, CPC, traffic or ranking evidence. Those fields remain Not verified. No copy/title changes were made from this sample.
+- Next active SEO research: expand the same source-backed, capability-aware market-language review to the next priority tool families, grouped in 20-ID pairs. Keep regional synonyms on the existing canonical page unless a genuinely distinct task is demonstrated.
