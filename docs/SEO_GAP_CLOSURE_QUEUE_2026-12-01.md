@@ -11,7 +11,7 @@
 | Area | Current status | Evidence / qualification |
 |---|---|---|
 | Calculator inventory | **220/220 IDs** | Canonical register contains one row per stable ID; detailed source/metadata notes remain in the 220-tool Scorecard. |
-| Editorial review | **220 complete / 0 pending** | Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
+| Editorial review | **215 complete / 5 reopened/pending** | Supplemental source re-audit reopened IDs 146, 149, 158, 161 and 165; see the dedicated audit report. Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
 | Batch 5 and Batch 6 | **Evidence reconciliation complete; no redo** | IDs 086–125. Existing source audits and QA were reused; no content/code rewritten. |
 | Mobile overflow | **Closed for tested 375px routes** | Diagnostic #46622522463 SUCCESS. Homepage `/` and Savings `?tool=savings` both have document/body scrollWidth 375px. Footer single-row flex layout was the cause; a minimal mobile stacking/wrapping rule was applied. |
 | Finance CI / Browser Regression | **PASS on latest tested code** | #46622522391 SUCCESS: 244/244 tests; rendered SEO 220/220; 34-page Finance FAQ uniqueness and single-registry guards passed; 440/440 desktop/mobile functional executions, zero failures/runtime errors. Artifact 15473846251. |
@@ -153,3 +153,12 @@
 - Static audit: 34 Finance pages have 136/136 unique FAQ question strings; 220 SEO map keys remain unique; all 220 records retain four FAQs. The regression guard is in the test suite. These are static checks only, not current-head CI.
 - **QA status for current head: PENDING.** No new Finance CI, Candidate Lighthouse or Mobile Overflow run is available for `862ebb`. Do not claim current-head PASS, and do not merge/deploy.
 - Next action: trigger Finance Calculator CI, Candidate Lighthouse and Mobile Overflow Diagnostic against the current PR head through a normal PR branch update/Actions run. If the CSS first-fold change fails the new assertion or does not improve Mobile Home LCP without harming layout, revert it. Only then update the QA evidence rows.
+
+
+## Supplemental re-audit — IDs 146–165 (2026-12-01)
+
+- Current PR head: `a1672b1b07d046ac7166f613de440d197f8b01f4`; branch `feat/seo-organic-growth-phase-1`; PR #80 remains Open/Draft/Unmerged.
+- 20/20 source records contain page-specific SEO fields and four FAQs. Fifteen records pass this supplemental check; five exceptions require correction: 146 (blank-line behavior wording), 149 (plus-to-space decoding behavior), 158 (RGBA/HSLA alpha silently discarded), 161 (B+ example needs explicit US 4.0 profile and computed result), 165 (formula missing `/100`).
+- Reopened count: 5; portfolio editorial status is now 215 complete / 5 pending. Do not repeat completed content for the other 15 records.
+- Current `app.js` blob `8719bac6...` differs from previously tested blob `83bba32f...`; latest exact-code-head Finance CI / Browser Regression / Lighthouse remains pending. Earlier PASS evidence is not transferable to this code head.
+- Next: resolve the five documented exceptions with minimal changes, then run consolidated exact-head QA. No merge or deployment without explicit approval.
