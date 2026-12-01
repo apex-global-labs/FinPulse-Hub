@@ -2,9 +2,9 @@
 
 - **Version:** 1.1
 - **Updated:** 2026-11-18
-- **Status:** Finance keyword evidence retained; separate search-demand validation remains required for the added math/statistics and date/time tool families
+- **Status:** Finance keyword evidence retained as a directional sample; 220-ID global English intent mapping and category-level demand validation remain required
 
-## Scope note (2026-11-19)\n\nThe production portfolio now contains 115 tools: 45 finance, 45 math/statistics and 25 date/time. The keyword figures below remain a finance-focused directional sample; they do not validate demand or traffic potential for every one of the 115 tools. Research the math/statistics and date/time families separately before making traffic forecasts.\n\n## 1. Target market assumption
+## Scope note (2026-11-19)\n\nThe candidate portfolio contains 220 tools across finance, math/statistics, date/time, everyday life, developer/text, education, construction, health/wellness and health/activity. The keyword figures below remain a finance-focused directional sample; they do not validate demand or traffic potential for all 220 tools. Build a one-primary-intent-per-canonical-URL map and validate each family before making traffic forecasts.\n\n## 1. Target market assumption
 
 Until a market decision is made, research is based on **global English search demand**, with country-specific validation planned for the United States, United Kingdom, Canada, Australia, India and Bangladesh. Search intent and tax/payroll conventions are not interchangeable across these markets.
 
@@ -64,7 +64,7 @@ The following are directional third-party keyword estimates observed in November
 
 ## 4. Research workflow before final URL/content freeze
 
-For each of the 45 registry entries:
+For each of the 220 registry entries:
 1. Record exact keyword, country, language, source and date.
 2. Collect volume range, keyword difficulty, trend, SERP features and intent.
 3. Inspect at least the first-page competitors and note their calculator features.
@@ -83,3 +83,13 @@ For tax/payroll tools, show jurisdiction, tax year, source, effective date and l
 ## 6. Analytics and measurement
 
 After launch, measure actual Search Console impressions/clicks, index coverage, query/page CTR, performance and calculator interaction completion. Never send entered financial values to analytics. Traffic, ranking, AdSense approval and income cannot be guaranteed.
+
+
+## 7. Global 220-tool coverage status (2026-12-01)
+
+- Default target: worldwide English search; English remains the default language.
+- One primary query intent must map to each stable tool ID/canonical URL. Related synonyms belong in the same page unless a genuinely distinct user task justifies a separate route.
+- Existing third-party volume figures above are historical directional evidence from November 2026 and cover only a small finance keyword sample. Do not extrapolate them to the full portfolio.
+- The 220-ID map must include primary intent, supporting variants, intent type, geo/unit sensitivity, overlap/cannibalization notes, evidence source/date and demand status.
+- Mark volume, difficulty, trend and SERP features as “not verified” until a dated source is recorded. No fabricated volumes, rankings, traffic forecasts or AdSense income estimates.
+- Priority global clusters for validation: financial calculators with jurisdiction sensitivity; common math/statistics utilities; date/time/time-zone tools; developer/text utilities; education tools; construction estimators with unit conversion; neutral health/activity time and distance calculators.
