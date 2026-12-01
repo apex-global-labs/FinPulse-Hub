@@ -93,5 +93,5 @@
 - Confirmed content corrections are on code candidate 38f70c5e0514fcd3b3bcbe9cf18eaa48e8a0b4bf. Corrections include numeric worked examples, an Electricity Bill arithmetic fix (36.05 → 36.75), a Regex Tester example escape fix, and preservation of Bengali vowel signs in generated slugs with a regression test.
 - Existing Batch 8/9 technical QA is historical and does not validate these new changes. No workflow run has yet been returned for the current code candidate; do not claim current-head PASS.
 - Editorial status: 105 complete / 115 pending. IDs 146–185 remain pending until exact-head CI and rendered QA validate the corrections. Batch 5/6 IDs 086–125 remain protected.
-- Current branch head after documentation updates: 78f639c1ab1d87bd296709f56f6aabdf886168d0. Current code candidate remains 38f70c5e0514fcd3b3bcbe9cf18eaa48e8a0b4bf.
+- Subsequent commits after the code candidate are documentation-only. Current code candidate remains 38f70c5e0514fcd3b3bcbe9cf18eaa48e8a0b4bf.
 - Next: obtain exact-head Finance CI and Lighthouse/CLS for the code candidate; inspect failures; only then close IDs 146–185 and continue to 186–220 in paired batches.
