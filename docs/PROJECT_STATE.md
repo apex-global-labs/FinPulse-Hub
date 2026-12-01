@@ -581,3 +581,13 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Editorial status remains 80/220 complete and 140/220 pending. Batch 5/6 IDs 086–125 remain protected. No new content batch has started.
 - Next: audit actual editorial gaps and missing review evidence across the 140 pending IDs, preserving all existing drafts; only then proceed in paired 20-tool batches.
 - PR #80 remains Draft/unmerged. No production deployment, AdSense application, Mathematical Logic Audit, Country Engine, Translation or other upgrade work.
+
+
+## 2026-12-01 technical blocker reconciliation (PR #80)
+
+- QA on FAQ-content head `79d8581` succeeded: Finance CI #46609987710, Lighthouse #46609987756 and Mobile Overflow Diagnostic #46609987703.
+- Confirmed deployment packaging gap: the Pages workflow copy list omitted the five trust HTML pages and `trust-pages.css`, despite source links and sitemap entries. Minimal draft fix adds these files to `_site/`; automated source guard added to `tests/trust-pages.test.cjs`.
+- This fix is pending consolidated QA on its updated head. No merge or production deployment has occurred.
+- Technical canonical/rendering review: calculator-specific canonical/title/description/FAQ metadata is created client-side. Rendered browser tests do not prove first-response HTML or Google indexing. This is recorded as a separate architecture/verification blocker; no SSR/prerender or URL architecture change has been made without a confirmed scope and test plan.
+- Latest known PR head before this documentation update: `f395840992d8b7f297f2072692b0bb4c67737876` (deployment packaging fix + guard). Exact current-head QA evidence is pending.
+- Next gate: consolidated Finance CI, Browser Regression and Lighthouse on the updated head; then document evidence, keep PR Draft and no deployment.
