@@ -103,3 +103,8 @@ After launch, measure actual Search Console impressions/clicks, index coverage, 
 - Use the map to prevent keyword cannibalization and to guide priority research; do not mass-edit titles or descriptions solely to insert these draft phrases.
 - Global priority remains worldwide English, with jurisdiction-specific research for tax/payroll and clear locale/unit handling for currency, date/time, construction and converters.
 - Google Search Central confirms Google can render JavaScript and index rendered HTML, while recommending clear canonical signals in the original HTML where possible and noting server/static rendering can improve speed and crawler compatibility. See the official references in the intent map.
+
+
+## 8. 220-ID global intent map
+
+The canonical seed map is maintained in `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`. It covers all 220 stable tool IDs with one primary English intent per canonical URL and geo/locale sensitivity notes. It is not a volume report: demand, difficulty, SERP features and rankings remain unverified until dated, country-specific evidence is recorded.
