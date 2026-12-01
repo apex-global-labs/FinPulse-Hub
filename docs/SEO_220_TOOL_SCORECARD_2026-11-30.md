@@ -1,5 +1,8 @@
 # FinPulse Hub — 220-Tool SEO Page-Level Scorecard
 
+> **Status authority:** use [`SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md`](SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md) for the current single status per ID, exact-head QA state and resume point. This file is retained as detailed historical source/metadata evidence; it is not a second status authority.
+
+
 - Audit date: 2026-11-30
 - Source baseline: `main` at `240256f65f6cd69a154f1f81330d8f1002ef01d7`
 - Scorecard branch: `feat/seo-organic-growth-phase-1`

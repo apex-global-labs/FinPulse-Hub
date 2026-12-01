@@ -556,3 +556,17 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - 220 URL rendered crawlability/canonical test: added; exact-head execution pending.
 - Trust/Policy pages: deliberately not drafted until URL sharing and data-retention behavior are decided and verified.
 - No production code, formulas, route IDs or deployment changed in this audit step.
+
+
+## SEO Phase 1 — Canonical 220-ID status and resume point (2026-12-01)
+
+- **Single status authority:** `docs/SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md`. It contains one primary editorial status for each of the 220 stable IDs, existing content/source evidence, historical QA evidence, and the current exact-head QA gate.
+- **Current candidate:** PR #80, branch `feat/seo-organic-growth-phase-1`, head `98986c92ceff261a2f9b6afbb03562700038c5bd`; PR is Open/Draft/unmerged. Production remains on `main`; no merge or deployment.
+- **Editorial portfolio:** 80/220 IDs have explicit editorial-completion evidence; 140/220 remain editorial review pending. Pending does not imply absent content. Batch 5 and 6 IDs 086–125 retain existing content and QA work and must not be reimplemented.
+- **Current-head QA:** Finance CI #46592595959 ended before Browser Regression completed; no mobile diagnostic output or 220-tool audit artifact was obtained. Lighthouse #46592596006 succeeded, but mobile tool LCP 3.275s, TBT 348ms, CLS 0.028; baseline LCP 3.012s / TBT 89ms. Do not claim current-head Browser Regression PASS or LCP improvement.
+- **Open blocker:** identify the actual mobile horizontal-overflow element on `/` and `?tool=savings-goal`. No CSS or `app.js` change until reliable diagnostic evidence exists.
+- **Trust-page reconciliation:** PR branch source includes About, Privacy, Terms, Disclaimer and Contact pages plus stylesheet, homepage links and sitemap entries. Older Gap Queue notes claiming these files are absent are superseded. Source presence does not establish live-host verification.
+- **Sitemap count:** 220 calculator URLs plus 5 trust-page URLs = 225 total candidate URLs on this branch.
+- **Other known gap:** `docs/KEYWORD_RESEARCH.md` still reflects a 115-tool scope and requires a 220-tool evidence-based refresh later. Search Console/GA4 owner verification is not established.
+- **Next sequence:** (1) reliable mobile diagnostic; (2) minimal evidence-based fix only if needed; (3) one consolidated exact-head Finance CI, Browser Regression/220-ID artifact and Lighthouse cycle; (4) gap-only editorial review; then paired batches of 20, with no duplicate implementation.
+- **Scope guard:** no Mathematical Logic Audit, Country Engine, Translation or other upgrades until SEO is complete. AdSense remains deferred. No merge/deploy without explicit approval.

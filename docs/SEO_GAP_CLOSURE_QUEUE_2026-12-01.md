@@ -1,5 +1,32 @@
 # FinPulse Hub — SEO Gap Closure Queue
 
+> **Status authority:** The single current per-ID status is in [SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md](SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md). This document is only the verified gap/action queue. Earlier sections below are historical audit notes and are superseded wherever they conflict with the reconciliation dated 2026-12-01.
+
+## Current reconciliation — 2026-12-01 (supersedes conflicting earlier notes)
+
+- Current PR #80 head at reconciliation: `98986c92ceff261a2f9b6afbb03562700038c5bd`; PR remains Open/Draft/unmerged.
+- The detailed Scorecard has 220/220 stable-ID rows: 80 editorial-complete records and 140 editorial-pending records. “Pending” does not mean the content draft or technical work is absent.
+- The old trust-page audit text below is stale: the PR branch contains `about.html`, `privacy.html`, `terms.html`, `disclaimer.html`, `contact.html`, `trust-pages.css`, homepage footer links and sitemap entries. Trust pages are present in source; public-host verification is still separate.
+- Sitemap count distinction: 220 calculator query URLs + 5 trust-page URLs = 225 total URLs on this branch. Do not report 220 as the total URL count when trust pages are included.
+- Current-head Finance CI #46592595959 did not complete Browser Regression; the job ended during browser steps after runner shutdown. No diagnostic output or 220-tool audit artifact was retrieved. It is not PASS.
+- Current-head Lighthouse #46592596006 succeeded, but mobile tool LCP 3.275s / TBT 348ms / CLS 0.028; prior mobile tool baseline LCP 3.012s / TBT 89ms. This is not an optimization success and does not clear the mobile blocker.
+- Mobile overflow source remains unidentified on `/` and `?tool=savings-goal`. No further CSS/`app.js` patch until diagnostic evidence identifies the actual element.
+- Batch 5 and 6 work (IDs 086–125) is protected. No redo; reconcile only genuine missing editorial sign-off or evidence.
+- `docs/KEYWORD_RESEARCH.md` has an obsolete 115-tool scope; update only after the Mobile blocker and portfolio reconciliation, without fabricated search volumes.
+- Search Console/GA4 account verification remains unknown; no indexing/readiness claim without owner-side evidence.
+
+## Authoritative work order
+
+1. Reliable Mobile Regression diagnostic.
+2. Minimal patch only if a specific overflow element is proven.
+3. One consolidated exact-head Finance CI + Browser Regression/220-ID artifact + Lighthouse cycle.
+4. Audit actual content gaps across editorial-pending IDs; preserve all existing drafts and Batch 5/6.
+5. Continue in two batches of 20 only after blocker closure.
+6. Update the canonical register first; then mirror summary status here and in `PROJECT_STATE.md`.
+
+---
+
+
 - Audit checkpoint: 2026-12-01
 - Audited candidate head: 5091a7f0e0807dfdb258fc6d0572419c82d923e8
 - Work branch: `feat/seo-organic-growth-phase-1`
