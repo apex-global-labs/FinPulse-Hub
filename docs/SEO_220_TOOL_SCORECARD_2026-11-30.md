@@ -1,6 +1,6 @@
 # FinPulse Hub — 220-Tool SEO Page-Level Scorecard
 
-> **Status authority:** use [`SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md`](SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md) for the current single status per ID, exact-head QA state and resume point. This file is retained as detailed historical source/metadata evidence; it is not a second status authority.
+> **Status authority:** use [`SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md`](SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md) for the current single status per ID, exact-head QA state and resume point. The per-row notes below are source/metadata and historical QA evidence snapshots; they are not a second status authority and must not override the canonical register.
 
 
 - Audit date: 2026-11-30

@@ -2,7 +2,7 @@
 
 - **Authority:** This file is the single current status register for all 220 calculator IDs on PR #80.
 - **Branch:** `feat/seo-organic-growth-phase-1`
-- **Current PR branch head:** `e74ffeb92a61ca98058dd91bfc3b3de8d30f20d3` (documentation + workflow-trigger filtering only; no application, CSS, browser-test or diagnostic-script changes after the tested code head).
+- **Branch history:** subsequent commits after the code-tested head are documentation reconciliation and workflow path-filter changes only; no application, CSS, browser-test or diagnostic-script changes.
 - **Last code-tested PR head:** `5796d6a580862c0d5d0bb885c69d28d470d03d62`.
 - **PR:** [#80](https://github.com/apex-global-labs/FinPulse-Hub/pull/80) — Open, Draft, unmerged.
 - **Production baseline:** `main` at `240256f65f6cd69a154f1f81330d8f1002ef01d7`; production deployment remains unchanged.
@@ -37,7 +37,7 @@
 
 ## Latest exact-head diagnostic and QA — 2026-12-01
 
-- **Current PR branch head:** `e74ffeb92a61ca98058dd91bfc3b3de8d30f20d3`; comparison against `5796d6a580862c0d5d0bb885c69d28d470d03d62` shows one later commit affecting only `docs/PROJECT_STATE.md`, this register, Gap Queue and workflow path filters. Application code, CSS, browser tests and diagnostic scripts are unchanged.
+- **Branch comparison:** commits after `5796d6a580862c0d5d0bb885c69d28d470d03d62` affect only documentation and workflow path filters; application code, CSS, browser tests and diagnostic scripts are unchanged.
 - **Code-tested head:** `5796d6a580862c0d5d0bb885c69d28d470d03d62`; QA evidence below is for this exact code head.
 - **Mobile diagnostic:** dedicated run [#46603618344](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46603618344) SUCCESS; artifact `15464427995`. At a 375px visual viewport, homepage `/` and Savings Goal `?tool=savings` both report document/body `scrollWidth=375`. The earlier 502px document width came from the footer's single-row flex layout: the five-link footer navigation plus copyright extended beyond the viewport. The minimal mobile-only footer column/wrapping rule closes this blocker.
 - **Route correction:** `savings-goal` is not a stable tool ID. The registered ID and homepage link are `savings`; the browser regression and diagnostic now use `?tool=savings`.

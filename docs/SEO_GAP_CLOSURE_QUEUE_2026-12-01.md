@@ -2,7 +2,7 @@
 
 - **Checkpoint:** 2026-12-01
 - **Authority:** `docs/SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md` is the single source of per-ID editorial status and evidence.
-- **Current PR head:** `e74ffeb92a61ca98058dd91bfc3b3de8d30f20d3` (documentation and workflow-trigger filtering only).
+- **Branch history:** commits after the last code-tested head are documentation reconciliation and workflow-trigger filtering only; no application or browser-test code changed.
 - **Last code-tested head:** `5796d6a580862c0d5d0bb885c69d28d470d03d62`.
 - **Release state:** PR #80 Open / Draft / Unmerged. Production remains on `main`; no merge or deployment.
 

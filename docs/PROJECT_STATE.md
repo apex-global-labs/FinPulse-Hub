@@ -561,7 +561,7 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 ## SEO Phase 1 — Canonical status and current resume point (2026-12-01)
 
 - **Single per-ID authority:** `docs/SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md`. It contains 220 unique calculator IDs and one primary editorial status per ID. Detailed source and historical QA notes remain in the Scorecard.
-- **Current PR #80 head:** `e74ffeb92a61ca98058dd91bfc3b3de8d30f20d3`; the one commit after the code-tested head changes documentation and workflow path filters only. PR remains Open/Draft/Unmerged.
+- **PR #80 branch:** subsequent commits after the code-tested head change documentation and workflow path filters only; no application or browser-test code changed. PR remains Open/Draft/Unmerged.
 - **Last code-tested head:** `5796d6a580862c0d5d0bb885c69d28d470d03d62`. Finance CI #46603618304, mobile diagnostic #46603618344 and Lighthouse #46603618370 all succeeded on this code head; details and artifacts are in the canonical register.
 - **Mobile overflow:** closed for the tested 375px homepage and Savings Goal routes. The footer's single-row flex layout was identified and corrected with a minimal mobile-only stacking/wrapping rule. Correct route ID is `savings`, not `savings-goal`.
 - **Editorial portfolio:** 80/220 complete; 140/220 pending review. Pending is not equivalent to missing content. Preserve existing drafts and evidence; Batch 5/6 IDs 086–125 must not be redone.
