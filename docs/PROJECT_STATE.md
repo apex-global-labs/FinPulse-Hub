@@ -672,3 +672,16 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Supplemental ID 146–165 audit found 20/20 page-specific SEO records and four FAQs each; five exceptions are documented in `docs/SEO_EDITORIAL_GAP_AUDIT_146-165_2026-12-01.md`.
 - Current `app.js` source blob `8719bac6a7f44855184b052921ec8fd9ded85b1b` differs from the previously tested blob `83bba32f292ef3618a501541519a0709daabb54f`. Therefore current-code-head Finance CI, Browser Regression and Lighthouse are **PENDING**, even though historical Cycle 2 checks passed.
 - No calculator logic, application code, production deployment or merge was changed during the source audit. Next: minimal resolution of the five exceptions, then consolidated exact-head QA. PR #80 remains Draft; AdSense deferred.
+
+
+## SEO correction implementation checkpoint — 2026-12-01
+
+- PR #80 current head: `6d1e203c3f0be1a1d5d6ba4caae1f3c2982f6a3c` (Open / Draft / Unmerged).
+- ID 146: SEO assumptions/FAQ now accurately disclose that blank lines remain items and numeric mode compares an empty line as zero; no blank-line removal option exists.
+- ID 149: SEO formula, intro and FAQ now disclose that '+' is changed to a space before percent-decoding; `%2B` represents a literal plus.
+- ID 158: runtime now accepts only opaque RGB/HSL forms; alpha-bearing RGBA/HSLA inputs are rejected rather than silently discarded. Added targeted tests.
+- ID 161: rechecked; current SEO example already identifies illustrative US 4.0 profile and correctly shows GPA 3.66. False-positive finding closed; no content rewrite.
+- ID 165: SEO formula corrected to `R=(T/100)×(E+M)−E`; example remains 70. Added targeted content assertion.
+- Portfolio status: 216/220 editorial complete; 4 correction validations pending (146, 149, 158, 165). Regression assertions are committed but have not yet been executed in GitHub Actions.
+- Actions lookup for exact current head returned zero runs. Latest available Finance CI #46622522391, Lighthouse #46622522380 and Mobile Overflow #46622522463 refer to prior tested code head `624adf3`; no current-head PASS is claimed.
+- No production deployment or merge. PR #80 remains Draft; AdSense deferred.
