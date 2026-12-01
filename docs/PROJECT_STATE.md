@@ -722,3 +722,11 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Latest PR #80 branch head: `f69a98bb6e58c4615ea330fe642b9aa6cc5ef66c`; this is documentation-only after canonical application/test candidate `c77ad13e404e6a20d28f43dc10c39ca3b1e1201d`.
 - Added a source-backed terminology spot-check for mortgage / home-loan / EMI language in the US, UK, Australia and India. Details and official references are recorded in the global 220-tool intent map. It is not search-volume, ranking, difficulty or traffic evidence.
 - Next: continue global intent/terminology research in paired groups of 20 stable IDs; keep all copy changes grounded in actual tool behavior. Canonical code candidate remains unvalidated; IDs 146/149/158/165 remain Deferred validation. PR #80 Draft/unmerged; no production deployment.
+
+
+## 2026-12-01 global search-intent research progress
+
+- Completed Global Search Intent Research Batch 1: **50 IDs (021–070)**. The per-ID audit and official references are recorded in `docs/SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md`.
+- This was a research-only batch: no existing editorial content was rewritten and no calculator code/logic was changed. No new regional URLs were proposed. Search volume, KD, CPC, Google rankings, traffic and Search Console data remain unverified.
+- Next resume: Batch 2, **IDs 071–120**. Do not repeat Batch 1 absent new evidence.
+- Canonical patch candidate remains QA pending; IDs 146/149/158/165 remain Deferred validation. PR #80 Draft/unmerged; no merge/deploy; AdSense remains deferred.
