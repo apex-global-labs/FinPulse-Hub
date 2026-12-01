@@ -416,3 +416,12 @@
 - Completed a limited four-market vocabulary spot-check for mortgage / home-loan / EMI intent using official sources from the US CFPB, UK MoneyHelper, Australian Moneysmart and India's SBI. Findings and sources are recorded in `docs/SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md`.
 - This is terminology/task validation only—not controlled Google SERP capture, search-volume, KD, CPC, traffic or ranking evidence. Those fields remain Not verified. No copy/title changes were made from this sample.
 - Next active SEO research: expand the same source-backed, capability-aware market-language review to the next priority tool families, grouped in 20-ID pairs. Keep regional synonyms on the existing canonical page unless a genuinely distinct task is demonstrated.
+
+
+## 2026-12-01 Global Search Intent Research Batch 1 complete (IDs 021–070)
+
+- Completed the first 50-ID research batch, IDs 021–070 inclusive, and recorded per-ID regional terminology/task-boundary findings in `docs/SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md`.
+- Official-source checks covered US IRS/CFPB, UK GOV.UK/Bank of England/MoneyHelper, Australia ATO/RBA/Moneysmart/Fair Work, India Income Tax Department/RBI, plus OpenStax/NIST/UK curriculum for math terminology.
+- No copy/title/meta/formula/calculation changes were made. No new URLs proposed. Findings are candidate vocabulary and localization safeguards only; actual Google SERP rank, query volume, KD, CPC, traffic and Search Console performance remain Not verified.
+- Notable safeguards: IRA and CD/APY are US-specific product/rule terminology; tax/payroll/overtime are jurisdiction-dependent; inflation index and time basis vary by country; math variants include HCF/GCF for GCD, “standard form” for scientific notation in UK curricula, and Pythagoras theorem as a regional name.
+- Next research batch: IDs 071–120 (50 IDs). Do not repeat 021–070 absent new evidence.
