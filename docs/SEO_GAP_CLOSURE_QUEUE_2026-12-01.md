@@ -12,36 +12,34 @@
 |---|---|---|
 | Calculator inventory | **220/220 IDs** | Canonical register contains one row per stable ID; detailed source/metadata notes remain in the 220-tool Scorecard. |
 | Editorial review | **220 complete / 0 pending** | Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
-| Batch 5 and Batch 6 | **Protected; no redo** | IDs 086–125. Preserve existing content and technical evidence; only reconcile genuine missing review evidence. |
-| Mobile overflow | **Closed for tested 375px routes** | Diagnostic #46603618344 SUCCESS, artifact 15464427995. Homepage `/` and Savings Goal `?tool=savings` both have document/body scrollWidth 375px. Footer single-row flex layout was the cause; a minimal mobile stacking/wrapping rule was applied. |
-| Finance CI / Browser Regression | **PASS on code head** | #46603618304 SUCCESS: 393/393 Node tests; 244/244 browser assertions; 220 rendered SEO routes; 220 sitemap calculator URLs passed metadata/canonical checks; mobile overflow regression passed; 440/440 desktop/mobile functional executions, zero failures/runtime errors. Functional artifact 15464419345. |
-| Lighthouse / CLS | **PASS on same code head** | #46603618370 SUCCESS; artifact 15465415754. Mobile Tool LCP 2.0s / TBT 80ms / CLS 0.028; Mobile Home 2.9s / 210ms / 0; Desktop Tool 0.5s / 0ms / 0.017; Desktop Home 0.7s / 0ms / 0. |
+| Batch 5 and Batch 6 | **Evidence reconciliation complete; no redo** | IDs 086–125. Existing source audits and QA were reused; no content/code rewritten. |
+| Mobile overflow | **Closed for tested 375px routes** | Diagnostic #46622522463 SUCCESS. Homepage `/` and Savings `?tool=savings` both have document/body scrollWidth 375px. Footer single-row flex layout was the cause; a minimal mobile stacking/wrapping rule was applied. |
+| Finance CI / Browser Regression | **PASS on latest tested code** | #46622522391 SUCCESS: 244/244 tests; rendered SEO 220/220; 34-page Finance FAQ uniqueness and single-registry guards passed; 440/440 desktop/mobile functional executions, zero failures/runtime errors. Artifact 15473846251. |
+| Lighthouse / CLS | **Workflow PASS; Core Web Vitals follow-up** | #46622522380 SUCCESS. Mobile Home LCP 2.869s / TBT 15ms / CLS 0; Mobile Tool 1.964s / 265ms / 0.0278; Desktop Home 0.659s / 0 / 0; Desktop Tool 0.677s / 0 / 0.0167. |
 | Trust / policy pages | **Present in PR branch source** | About, Privacy, Terms, Disclaimer and Contact pages, shared stylesheet, navigation/footer links and sitemap entries exist. This is source-level evidence, not live-host verification. |
 | Sitemap scope | **225 candidate URLs** | 220 calculator URLs plus 5 trust-page URLs. Live HTTP/canonical behavior remains a separate check. |
 | Live crawl / Google indexing | **Not verified** | Branch-local tests do not prove live-host crawlability, Google-selected canonical or indexing. Search Console URL Inspection requires owner verification. |
 | Search Console / GA4 | **Not verified** | No owner-account verification or connected property evidence is recorded. |
-| Keyword research | **Needs refresh** | `docs/KEYWORD_RESEARCH.md` still documents a 115-tool scope; refresh to 220 only with traceable sources, dates and confidence. |
+| Keyword research | **Seed map complete; demand validation pending** | `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md` maps 220/220 IDs. Volume, difficulty and country-level SERP evidence remain unverified. |
 | SEO-ready / AdSense-ready | **Not claimed** | Editorial review, live crawl, search performance and policy verification remain open. AdSense application is deferred. |
 
 ## Remaining work — ordered
 
-### P0 — Reconcile the 115 pending editorial records
-- Review IDs 146–220 against the Scorecard, existing batch reports, source audits and rendered QA evidence. IDs 081–085 and 126–145 are complete after correction-test verification; IDs 086–125 remain protected.
-- For each ID, record separately whether title, meta, introduction, formula/method, worked example, assumptions/limitations, FAQs, internal links, intent/duplication review and sign-off are present.
-- Classify each as: existing content + evidence reusable; content exists but review/sign-off missing; genuine content gap; or technical evidence gap.
-- Do not rewrite pages simply because the Scorecard says editorial review pending.
-- Do not re-implement IDs 086–125 (Batch 5/6).
-- Only after this reconciliation, group genuine gaps into paired batches of 20 tools each; never duplicate an ID across batches.
+### P0 — Mobile performance and first-response canonical verification
+- Investigate the Mobile Home LCP element `#tool-directory > p` (approx. y=682px, render delay ~2.416s) and render-blocking `redesign.css`, `route-class.js`, `styles.css` (estimated savings ~297ms).
+- Investigate Mobile Tool TBT 265ms after removal of the dead FAQ registry and duplicate SEO records; use trace evidence before any code changes.
+- Keep Mobile Home LCP and Mobile Tool TBT as separate metrics; do not declare performance complete from workflow success alone.
+- Canonical metadata remains client-rendered; decide whether first-response HTML/prerender is required, without changing URLs or calculation logic.
 
-### P1 — Live-host crawl and canonical validation
+### P1 — Live-host crawl, indexing and analytics (after approved deployment)
 - After an explicitly approved deployment, crawl all 225 sitemap URLs and record HTTP status, robots directives, canonical, rendered title/description, visible content and redirects.
 - Keep 220 calculator-route results distinct from the 5 trust-page results.
 - Do not claim Google indexing based on sitemap inclusion or branch-local tests.
 
-### P1 — Keyword research refresh
-- Replace the stale 115-tool scope with the exact 220-ID inventory.
-- Assign one primary intent/keyword cluster per stable ID, record source/date/confidence, and identify overlap/cannibalization.
-- Do not invent search-volume or competition figures.
+### P1 — Global SERP demand validation
+- Use the 220-ID seed map; validate high-priority query families across multiple countries (at minimum US, UK, India and another relevant market).
+- Record country, date, query, SERP format, competitor page type, intent fit and source.
+- Add volume/difficulty only from dated, traceable sources; never infer them from the tool name.
 
 ### P1 — Privacy and policy accuracy
 - Preserve the confirmed runtime facts: calculator input values can be written into `v_<field>` URL parameters and copied through Share; recent calculations are stored in browser localStorage; Currency Converter requests reference currency-pair data from Frankfurter.
@@ -130,3 +128,12 @@
 - Mobile Home LCP candidate is the tool-directory intro paragraph at y≈682px, with ~2.416s render delay. Render-blocking resource audit estimates ~297ms savings across redesign.css, route-class.js and styles.css. Mobile Tool TBT is above the 200ms “good” threshold; investigate before changing code.
 - Global intent seed map covers 220/220 stable IDs. Volume, difficulty, SERP features and rankings remain not verified; country-by-country SERP validation is next after the performance patch.
 - Client-rendered metadata is not proof of first-response HTML or Google-selected canonical. Live-host indexing, Search Console and GA4 remain post-approval/owner-access tasks. PR #80 stays Draft and unmerged; no production deployment; AdSense deferred.
+
+
+## Current closeout — 2026-12-01
+
+- Editorial: 220/220 complete; 0 pending. Finance FAQ template duplicates corrected and guarded; Batch 5/6 evidence-only reconciliation complete without rewriting.
+- QA: Finance CI #46622522391, Lighthouse/CLS #46622522380 and Mobile Overflow Diagnostic #46622522463 all succeeded. Artifact 15473846251 confirms 440/440 executions with zero failures/runtime errors.
+- Performance: Mobile Home LCP 2.869s and Mobile Tool TBT 265ms remain above “good” thresholds; next work is root-cause analysis and minimal patch.
+- Global intent map: 220/220 primary query seeds mapped; demand/volume and country SERPs not yet validated.
+- PR #80 remains Draft/unmerged; no deployment; AdSense deferred.
