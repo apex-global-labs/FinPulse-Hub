@@ -196,7 +196,7 @@
 | 133 | `number-base-converter` | Number Base Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
 | 134 | `roman-numeral-converter` | Roman Numeral Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
 | 135 | `paper-size-converter` | Paper Size Converter | Unit & Data Conversion | Editorial review pending | Batch 7 QA passed; editorial review pending 
-| 136 | `word-counter` | Word Counter | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
+| 136 | `word-counter` | Word Counter | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; gap-only review corrected worked-example token count from five to six; regression assertion added, pending updated-head verification 
 | 137 | `character-counter` | Character Counter | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
 | 138 | `sentence-counter` | Sentence Counter | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
 | 139 | `paragraph-counter` | Paragraph Counter | Developer & Text Tools | Editorial review pending | Batch 7 QA passed; editorial review pending 
