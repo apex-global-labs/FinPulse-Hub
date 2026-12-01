@@ -663,3 +663,12 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Static audit of current content: 34 Finance pages have 136/136 unique FAQ question strings; 220 canonical SEO records remain, with four FAQs per record. The new regression guard is added. This does not substitute for current-head CI/browser/Lighthouse results.
 - Current-head QA status is **PENDING**. No PASS claim is made for PR head 862ebb until Finance CI, Candidate Lighthouse and Mobile Overflow Diagnostic are run against that exact head.
 - Editorial content review is 220/220 complete; global query-demand validation, first-response canonical metadata, Search Console/GA4 and live-host indexing remain open. PR #80 remains Draft/unmerged; no deployment; AdSense deferred.
+
+
+## SEO source re-audit correction — 2026-12-01
+
+- PR #80 actual current head at reconciliation: `a1672b1b07d046ac7166f613de440d197f8b01f4` (Open / Draft / Unmerged). This supersedes stale head references in older checkpoint notes.
+- Correct portfolio status after supplemental audit: 215/220 editorial reviews complete; 5 reopened/pending (IDs 146, 149, 158, 161, 165). The earlier 80/220 and 140-pending figure was based on a stale register snapshot and is not current.
+- Supplemental ID 146–165 audit found 20/20 page-specific SEO records and four FAQs each; five exceptions are documented in `docs/SEO_EDITORIAL_GAP_AUDIT_146-165_2026-12-01.md`.
+- Current `app.js` source blob `8719bac6a7f44855184b052921ec8fd9ded85b1b` differs from the previously tested blob `83bba32f292ef3618a501541519a0709daabb54f`. Therefore current-code-head Finance CI, Browser Regression and Lighthouse are **PENDING**, even though historical Cycle 2 checks passed.
+- No calculator logic, application code, production deployment or merge was changed during the source audit. Next: minimal resolution of the five exceptions, then consolidated exact-head QA. PR #80 remains Draft; AdSense deferred.
