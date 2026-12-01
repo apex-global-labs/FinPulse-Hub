@@ -399,3 +399,12 @@
 - **Active SEO work resumes independently:** next investigate and resolve the known first-response/client-rendered canonical conflict, with a focused regression test. After that, return to evidence-led Mobile Tool TBT / Home LCP profiling and global country-level SERP demand validation. Preserve calculator logic, stable IDs and existing engines.
 - Historical CI/Lighthouse evidence remains attached only to the SHA it tested; it does not validate the four deferred corrections or the new cleanup head.
 - No merge or production deployment without explicit user approval. AdSense remains deferred.
+
+
+## 2026-12-01 canonical consistency patch candidate — QA pending
+
+- Current PR #80 head: `c77ad13e404e6a20d28f43dc10c39ca3b1e1201d`; PR remains Open / Draft / Unmerged.
+- Confirmed source conflict: original `index.html` declared the homepage canonical, while `app.js` replaced it with tool-specific canonicals for calculator routes. Google Search Central says that when a route-specific canonical cannot be emitted in original HTML, omit the original source canonical and set the canonical with JavaScript; only one canonical link should exist.
+- Draft patch: removed the static canonical from `index.html`; homepage runtime now injects a self-referential canonical with query/hash cleared; calculator routes retain their existing route-specific canonical logic. Added regression checks for no source canonical, one homepage canonical, and exactly one self-referential canonical per calculator route.
+- Validation is pending: no local or GitHub test execution has been completed for this patch. Existing historical PASS runs do not cover this head. Do not call the patch accepted until syntax checks, targeted rendered SEO tests, full Finance CI and route regression evidence are available.
+- The four unrelated corrections (146,149,158,165) remain Pending / Deferred and are not reopened. CI dispatch workaround remains retired; no changes to `main`, merge or deployment.
