@@ -715,3 +715,10 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Removed the static homepage canonical that conflicted with per-tool canonical values injected by `app.js`. Homepage now receives one runtime self-canonical; calculator routes keep route-specific canonical generation. Added regression assertions for original source HTML, homepage canonical and one canonical per calculator route.
 - QA has not run on this head. Treat as an unvalidated Draft candidate; do not claim PASS or merge/deploy. Historical CI evidence is not applicable to this SHA.
 - Four correction validations (146,149,158,165) remain Pending / Deferred and outside active work. CI dispatch workaround retired. Next active work: canonical patch validation when possible, then evidence-led mobile LCP/TBT profiling and global country-level SERP demand research.
+
+
+## 2026-12-01 global search-language checkpoint
+
+- Latest PR #80 branch head: `f69a98bb6e58c4615ea330fe642b9aa6cc5ef66c`; this is documentation-only after canonical application/test candidate `c77ad13e404e6a20d28f43dc10c39ca3b1e1201d`.
+- Added a source-backed terminology spot-check for mortgage / home-loan / EMI language in the US, UK, Australia and India. Details and official references are recorded in the global 220-tool intent map. It is not search-volume, ranking, difficulty or traffic evidence.
+- Next: continue global intent/terminology research in paired groups of 20 stable IDs; keep all copy changes grounded in actual tool behavior. Canonical code candidate remains unvalidated; IDs 146/149/158/165 remain Deferred validation. PR #80 Draft/unmerged; no production deployment.
