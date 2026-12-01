@@ -516,3 +516,13 @@ This checkpoint supersedes conflicting older "current head", "latest QA", and ne
 ### Loop-exit rule
 
 A task is closed only when its evidence, commit SHA, run/artifact (if applicable), and final status are recorded here. Documentation-only updates do not trigger a full application QA rerun. A new code change invalidates only the QA gates affected by that change. Never re-run a completed audit solely because a new chat or checkpoint began.
+
+
+### Checkpoint addendum — concurrent test-only commit detected
+
+- A follow-up PR metadata read after the checkpoint commit showed the PR head had advanced to `eda1fe5d8ff7c18a560240a9bc44167e1b94e9e2`.
+- Comparing `4785dd9...` to `eda1fe5...` shows a change to `tests/seo-rendered.browser.test.cjs` (23 lines added) plus this register update. The added browser test verifies that calculator canonicals retain only the stable `tool` parameter and that homepage canonicals exclude tracking parameters/fragments.
+- No `app.js`, CSS, HTML, calculation source, sitemap, or runtime file changed in that two-commit delta. Thus the application code candidate remains `4785dd9...`, but the browser-test tree changed and **Browser Regression / Finance CI must run on the final PR head before the new assertion is considered passed**.
+- The new test is relevant to the canonical behavior change and is not a repeated audit. Do not remove it or re-author an equivalent test.
+- The main-to-branch comparison after this update reports 378 commits ahead and 4 behind, status diverged. This supersedes the earlier 377-ahead count.
+- This addendum is documentation-only; it does not itself require application QA. The PR head will advance once more for this addendum; use the GitHub PR head after this commit as the documentation head and retain `eda1fe5...` as the code+test candidate for the next consolidated QA run.
