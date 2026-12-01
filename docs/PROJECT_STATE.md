@@ -685,3 +685,16 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Portfolio status: 216/220 editorial complete; 4 correction validations pending (146, 149, 158, 165). Regression assertions are committed but have not yet been executed in GitHub Actions.
 - Actions lookup for exact current head returned zero runs. Latest available Finance CI #46622522391, Lighthouse #46622522380 and Mobile Overflow #46622522463 refer to prior tested code head `624adf3`; no current-head PASS is claimed.
 - No production deployment or merge. PR #80 remains Draft; AdSense deferred.
+
+
+## Final correction checkpoint — 2026-12-01
+
+- Current PR #80 head: `e516048ae9491649bda573061c456831794e57d2` (Open / Draft / Unmerged). The actual code/test correction commit is `6d1e203c3f0be1a1d5d6ba4caae1f3c2982f6a3c`; later commits only reconcile tracker documents.
+- ID 146: clarified blank-line preservation and numeric empty-line-as-zero behavior; tests added.
+- ID 149: documented plus-to-space decoding and literal plus as `%2B`; tests added.
+- ID 158: alpha-bearing RGBA/HSLA now rejected; opaque RGB/HSL remain supported; tests added.
+- ID 161: verified pre-existing example already identifies illustrative US 4.0 profile and computes 3.66; false-positive gap closed, no rewrite.
+- ID 165: corrected target percentage formula to divide by 100; test assertion added.
+- Editorial register: 216/220 complete; 4 correction validations pending (146, 149, 158, 165).
+- Exact-head workflow lookup returned zero runs. Historical PASS runs #46622522391 / #46622522380 / #46622522463 apply to prior code head `624adf3` only. Current-head Finance CI, Browser Regression and Lighthouse are **PENDING**; no PASS is claimed.
+- No merge or deployment. PR #80 remains Draft; AdSense deferred.
