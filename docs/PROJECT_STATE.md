@@ -654,3 +654,12 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - **Current Lighthouse:** Mobile Home LCP 2.869s / TBT 15ms / CLS 0; Mobile Tool LCP 1.964s / TBT 265ms / CLS 0.0278; Desktop Home 0.659s / 0 / 0; Desktop Tool 0.677s / 0 / 0.0167. LCP home candidate is `#tool-directory > p` at ~682px, with ~2.416s render delay; render-blocking resources show ~297ms possible savings. Mobile Tool TBT remains above 200ms.
 - **Next resume point:** targeted, evidence-led Mobile Home LCP and Mobile Tool TBT investigation; minimal proven patch; exact-head CI/Lighthouse revalidation. Then country-level global SERP validation and first-response canonical metadata decision. Search Console/GA4 and live indexing require owner access and approved deployment.
 - PR #80 remains Draft/unmerged. No merge or production deployment. AdSense remains deferred.
+
+
+## QA evidence qualification — current PR head (2026-12-01)
+
+- The last successful Finance CI #46622522391, Lighthouse #46622522380 and Mobile Overflow Diagnostic #46622522463 ran on branch head `624adf3` (synthetic merge `3a773775`). They verified 244/244 tests, 220 rendered routes and 440/440 functional executions for that tested revision.
+- Current PR head `862ebb897622cb12fe23b57682ae4e5f63625db4` contains later refinements not covered by those runs: 34 Finance FAQ rewrites; removal of the unused duplicate FAQ registry and four overridden SEO literals; mobile directory first-fold CSS spacing; and a diagnostic assertion for the 375×812 viewport.
+- Static audit of current content: 34 Finance pages have 136/136 unique FAQ question strings; 220 canonical SEO records remain, with four FAQs per record. The new regression guard is added. This does not substitute for current-head CI/browser/Lighthouse results.
+- Current-head QA status is **PENDING**. No PASS claim is made for PR head 862ebb until Finance CI, Candidate Lighthouse and Mobile Overflow Diagnostic are run against that exact head.
+- Editorial content review is 220/220 complete; global query-demand validation, first-response canonical metadata, Search Console/GA4 and live-host indexing remain open. PR #80 remains Draft/unmerged; no deployment; AdSense deferred.
