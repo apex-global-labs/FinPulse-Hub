@@ -26,3 +26,12 @@ test("Batches 10 and 11 use tool-specific FAQ questions, not repeated generic te
  }
  assert.equal(new Set(allQuestions).size,allQuestions.length,"FAQ wording should be distinct across the 35 gap pages");
 });
+
+test("Batch 10 and 11 complex examples show source-calculated outputs",()=>{
+ const app=fs.readFileSync("app.js","utf8"),m=app.match(/const FINANCE_SEO_CONTENT\s*=\s*(\{[\s\S]*?\n\});\s*function buildToolMetadata/);
+ assert.ok(m,"existing SEO content map found");
+ const map=Function("return ("+m[1]+")")();
+ assert.match(map["study-topic-organizer"].example,/Session 1: Fractions, Decimals/);
+ assert.match(map["race-finish-time-predictor"].example,/52 min 7 sec/);
+ assert.match(map["hiking-time-estimator"].example,/3\.1 hours/);
+});
