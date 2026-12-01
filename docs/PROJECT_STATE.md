@@ -753,3 +753,14 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - **Next resume:** Global Search Intent Research Batch 4, **IDs 171–220** (final 50). Do not repeat 021–070, 071–120 or 121–170 absent new evidence.
 - PR #80 remains Open / Draft / Unmerged; no merge/deployment; canonical code candidate QA remains pending; IDs 146/149/158/165 remain Deferred validation; AdSense remains deferred.
 
+
+
+## 2026-12-01 Global Search Intent Research — Batch 4 complete
+
+- Completed final **50/50 IDs, 171–220**, using runtime source inspection and official references. Per-ID evidence is recorded in `docs/SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md`.
+- Four 50-ID batches are complete for **IDs 021–220**: 021–070, 071–120, 121–170, 171–220. The 220-ID intent inventory includes IDs 001–220, but the four source-backed 50-ID batches do not cover 001–020; do not claim four-batch source-backed validation of all 220 without a separately documented 001–020 audit.
+- No application code, formula, title, meta description, FAQ, URL, canonical, registry or sitemap changed in Batch 4. No new regional URLs.
+- Key safeguards: construction calculators use simplified geometry and entered dimensions; electricity/fuel prices are manual; fuel-economy units are market-specific (US mpg vs L/100 km/km/L); GPA scales vary by institution/country; QR capacity depends on encoding/version/error correction; sleep, hydration and activity tools remain neutral user-entered calculations/logs, not medical or exercise advice.
+- Search volume, KD, CPC, country SERP rank, impressions, traffic and Search Console evidence remain Not verified.
+- Next: dated country-level SERP/query evidence acquisition and gap prioritization from owner-authorized Search Console/GA4. Do not repeat Batches 1–4 absent new evidence.
+- PR #80 remains Open / Draft / Unmerged; no merge or deployment; AdSense deferred.
