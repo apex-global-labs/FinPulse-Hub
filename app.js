@@ -2388,9 +2388,9 @@ faqs:[
     "title": "Free Line Sorter | FinPulse Hub",
     "description": "Sort pasted lines alphabetically or numerically with locale-aware ordering, optional de-duplication and preserved line content.",
     "intro": "Arrange one item per line for alphabetic or numeric review. Choose the sorting mode and whether exact duplicate lines should be removed; the first matching line is retained when de-duplication is enabled.",
-    "formula": "Output = sort(input lines, selected locale-aware or numeric comparator); optional exact de-duplication keeps the first occurrence.",
+    "formula": "Output = sort(input lines, selected locale-aware or numeric comparator); blank lines remain entries and compare as zero in numeric mode; optional exact de-duplication keeps the first occurrence.",
     "example": "Example: numeric input lines 10, 2 and 1 sort to 1, 2 and 10; alphabetical mode instead compares each line as locale-aware text.",
-    "assumptions": "Enter non-empty text within the utility's 50,000-character limit. Each line is treated as one item; blank-line handling follows the selected options.",
+    "assumptions": "Enter text within the utility's 50,000-character limit. Each line, including a blank line, is treated as an item; numeric sorting compares a blank line as zero. There is no blank-line removal option.",
     "exclusions": "Sorting is not semantic ranking. Numeric mode does not parse arbitrary units, dates or mixed natural-language values; de-duplication is based on the configured exact comparison rule.",
     "faqs": [
       [
@@ -2406,8 +2406,8 @@ faqs:[
         "No. It changes line order; it does not rewrite the text inside a line."
       ],
       [
-        "Can I sort mixed text and numbers?",
-        "Yes, but the selected comparator determines ordering; mixed values are not interpreted as a custom data schema."
+        "How are blank lines handled?",
+        "Blank lines remain as items. In numeric mode an empty line compares as zero; use the Whitespace Cleaner if you need to remove blank lines."
       ]
     ]
   },
@@ -2468,8 +2468,8 @@ faqs:[
   "url-encoder-decoder": {
     "title": "Free URL Encoder / Decoder | FinPulse Hub",
     "description": "Encode or decode URL components with percent-encoding validation, including Unicode text, without changing a full URL structure.",
-    "intro": "Encode a value for use as a URL component or decode a percent-encoded component back into text. The tool uses the browser's component-level URI functions and reports malformed encoding rather than guessing.",
-    "formula": "Encode = encodeURIComponent(input); Decode = decodeURIComponent(input).",
+    "intro": "Encode a value for use as a URL component or decode a percent-encoded component back into text. During decoding, plus signs are first treated as spaces (form-style query-value behavior); malformed encoding is reported rather than guessed.",
+    "formula": "Encode = encodeURIComponent(input); Decode = decodeURIComponent(input with + replaced by %20), so plus signs decode as spaces.",
     "example": "Example: encoding the query value “red shoes” as a component produces “red%20shoes”; the full URL separators are not encoded as part of this value.",
     "assumptions": "Enter a non-empty component value within the input limit. Decoding requires valid percent escapes and valid URI component encoding.",
     "exclusions": "Do not apply component encoding blindly to an entire URL containing separators such as : / ? # &. This tool does not validate destinations, domains or URL safety.",
@@ -2479,8 +2479,8 @@ faqs:[
         "No. Encode individual path or query components; encoding the full URL would also encode structural separators."
       ],
       [
-        "Why does decoding show an error?",
-        "Malformed percent escapes or invalid component encoding are rejected instead of being silently repaired."
+        "What happens to plus signs when decoding?",
+        "A plus sign (+) is converted to a space before percent-decoding, matching common form-style query-value encoding. Use %2B for a literal plus sign."
       ],
       [
         "Does it support Unicode?",
@@ -2712,7 +2712,7 @@ faqs:[
     "title": "Free Color Code Converter (HEX/RGB/HSL) | FinPulse Hub",
     "description": "Convert opaque color values between HEX, RGB and HSL notation, with channel and percentage range validation.",
     "intro": "Convert an opaque color from HEX, RGB or HSL notation and review its equivalent values in the other formats. The converter validates channel ranges and rounds the displayed HSL values.",
-    "formula": "HEX channels map to RGB values from 0–255; RGB is normalized to 0–1 and converted to HSL using hue, saturation and lightness relationships.",
+    "formula": "HEX channels map to RGB values from 0–255; RGB is normalized to 0–1 and converted to HSL using hue, saturation and lightness relationships. Alpha-bearing RGBA/HSLA inputs are rejected because transparency is not preserved.",
     "example": "Example: HEX #23805a corresponds to RGB 35, 128, 90 and an approximately equivalent HSL color.",
     "assumptions": "Enter a valid three- or six-digit HEX value, RGB channels from 0 to 255, or HSL hue 0–360 with saturation and lightness 0–100%.",
     "exclusions": "Only opaque colors are supported. Alpha transparency, named CSS colors, color profiles, gamut mapping and perceptual color difference are outside the tool's scope.",
@@ -2722,8 +2722,8 @@ faqs:[
         "The converter accepts HEX, RGB and HSL notation."
       ],
       [
-        "Can it convert transparent colors?",
-        "No. The tool handles opaque color values and does not preserve alpha transparency."
+        "What happens if I enter RGBA or HSLA?",
+        "Alpha-bearing RGBA and HSLA values are rejected. Use opaque HEX, RGB or HSL input; transparency is not converted or silently discarded."
       ],
       [
         "Are HSL values exact?",
@@ -2901,7 +2901,7 @@ faqs:[
     "title": "Free Marks Required Calculator | FinPulse Hub",
     "description": "Calculate additional marks needed on remaining assessments to reach a target overall percentage and check whether it is attainable.",
     "intro": "Estimate how many marks are needed from the remaining available points to reach a target overall percentage. The tool compares the required points with the remaining maximum and identifies when the target cannot be reached.",
-    "formula": "Required additional marks = target percentage × (earned marks + remaining maximum) − earned marks.",
+    "formula": "Required additional marks = (target percentage ÷ 100) × (earned marks + remaining maximum) − earned marks.",
     "example": "Example: with 320 marks already earned and 200 marks remaining, a 75% target requires 70 additional marks.",
     "assumptions": "Enter non-negative marks already earned, a positive remaining maximum and a target from 0% to 100%. All marks are treated as one combined points total.",
     "exclusions": "The tool does not model weighted assessment categories, grade caps, bonus marks, dropped assignments or different denominators across components.",
