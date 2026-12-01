@@ -1,0 +1,76 @@
+# FinPulse Hub — SEO Gap Closure Queue
+
+- Audit checkpoint: 2026-12-01
+- Audited candidate head: 5091a7f0e0807dfdb258fc6d0572419c82d923e8
+- Work branch: `feat/seo-organic-growth-phase-1`
+- PR #80 remains Draft / unmerged. No production deployment.
+- This is an evidence-reconciled queue, not a blanket SEO-ready declaration.
+
+## Verified at this checkpoint
+
+| Area | Evidence / status |
+|---|---|
+| Tool registry and sitemap scope | Previously reconciled as 220 unique tools / URLs; continue exact reconciliation in crawler audit |
+| Latest candidate Finance CI | Run 46491136436 SUCCESS on head 5091a7f0; check, tests, browser regressions and audit upload succeeded |
+| Functional audit | 220 desktop + 220 mobile executions (440 total); zero functional/layout failures and zero browser runtime/console errors |
+| Latest candidate Lighthouse/CLS | Run 46491136437 SUCCESS; SEO 100 on all four audited pages; mobile Tool LCP 1,984 ms, TBT 79 ms, CLS 0.0278 |
+| Latest patch vs baseline | Mobile Tool LCP 1,973 ms → 1,984 ms (+11 ms, no demonstrated LCP gain); TBT 340 ms → 79 ms (-261 ms); CLS stable at 0.0278 |
+| Tool route rendering optimization | Patch removes hidden clone measurement and avoids loading directory mapping on direct tool routes; regression verified on latest candidate |
+| Release | Draft only; no merge/deployment |
+
+## Gap closure priorities
+
+### P0 — Public trust / policy / contact pages: re-verify and close
+- [ ] Verify whether About, Privacy Policy, Terms, Contact and relevant financial/health disclaimers exist and are linked from the public layout.
+- [ ] Ensure wording reflects actual data processing, analytics, third-party APIs and limitations; do not invent contact details or practices.
+- [ ] Verify on rendered site and mobile.
+
+### P0 — Live crawlability and canonical validation
+- [ ] Fetch/crawl all 220 sitemap entries; record HTTP status, robots directives, canonical, rendered title/description, visible content and redirect behavior.
+- [ ] Confirm sitemap URLs correspond exactly to stable tool IDs; identify query-parameter/state variants.
+- [ ] Check source HTML and rendered HTML for key metadata, content and JSON-LD parity.
+- [ ] Validate no accidental noindex, broken route, canonical-to-homepage, or missing rendered content.
+- [ ] Obtain Google Search Console URL Inspection evidence after owner verification; no indexing claim without evidence.
+
+### P1 — Portfolio keyword research reconciliation
+- [ ] Replace the obsolete 115-tool scope in docs/KEYWORD_RESEARCH.md with current 220-tool inventory and category-level research plan.
+- [ ] Map one primary search intent/keyword cluster to each stable tool URL, with country/language, evidence source/date, and confidence.
+- [ ] Identify overlapping intent/cannibalization and competitor gaps.
+- [ ] Keep unverified volume estimates explicitly unverified; do not fabricate metrics.
+
+### P1 — Editorial quality coverage
+- [ ] Reconcile all editorial audit documents and source audit batches against exact 220 IDs.
+- [ ] Establish per-page status for title, meta, introduction, formula/method, worked example, assumptions/limitations, FAQ, related links, intent/duplication and technical evidence.
+- [ ] Confirm prior batches are not repeated; identify actual incomplete/failed items only.
+- [ ] Editorial audit completion is not equivalent to Google ranking or AdSense eligibility.
+
+### P1 — Search Console / GA4 setup evidence
+- [ ] Owner verifies Search Console property and submits sitemap.
+- [ ] Owner confirms GA4 property/measurement ID if analytics is desired.
+- [ ] Test event/privacy behavior only after real IDs and consent/privacy requirements are confirmed.
+- [ ] Track indexed/not-indexed, impressions, queries and clicks once data becomes available.
+
+### P2 — Social / branding
+- [ ] Verify Open Graph and social metadata, share-image assets, favicon and mobile share previews.
+- [ ] These are presentation/brand gaps, not assumed direct ranking blockers.
+
+### P2 — Performance observation
+- [ ] Mobile Tool TBT improvement is verified; LCP remains essentially unchanged.
+- [ ] CSS remains render-blocking; fetchpriority is not a non-blocking stylesheet technique.
+- [ ] Further optimization should be targeted and regression-tested; do not claim LCP improvement from current patch.
+
+## Work sequence (audit-first)
+1. Source reconciliation of trust/policy pages and social metadata.
+2. Full 220-URL rendered crawl/canonical/indexability audit.
+3. Reconcile editorial batches and create a gap-only queue.
+4. Update keyword research to current inventory and evidence.
+5. Close critical/high-priority gaps and run exact-head CI/browser/Lighthouse.
+6. Search Console verification requires owner action; assess crawl/index evidence once available.
+7. Resume two SEO editorial batches at a time only after critical audit blockers are closed.
+
+## Explicitly not claimed
+- Google has indexed all 220 URLs.
+- The site is fully SEO-ready or AdSense-approved.
+- Keyword demand is verified for all 220 tools.
+- Current performance patch improved LCP.
+- Search Console or GA4 is connected without account evidence.
