@@ -48,6 +48,15 @@
 - **Next:** inspect all 140 pending IDs for actual editorial gaps and missing sign-off/evidence, reusing existing drafts. Only then begin paired 20-tool batches. No new work on already-covered IDs.
 - PR #80 remains Open/Draft/unmerged. No production deploy, no AdSense application, and no unrelated upgrades.
 
+## Gap-only editorial audit — first scope (2026-12-01)
+
+- **Reviewed IDs:** 081–085 and 126–145 (25 tools); existing drafts and source-audit notes were reused.
+- **Checks:** title/search-intent fit, meta description, introduction, formula/method, worked example, assumptions, exclusions, FAQ relevance/uniqueness, source consistency and exact duplicate titles/questions.
+- **Structural result:** 25/25 records contain all eight required fields; all 25 descriptions are 80–160 characters; all 25 have four FAQs; no duplicate titles or exact duplicate FAQ questions were found within this scope.
+- **Confirmed editorial gap:** ID 136 `word-counter` example claimed five tokens for “Don't stop—keep going; 123 items.” The existing Unicode tokenizer counts six tokens (Don't, stop, keep, going, 123, items). Corrected the example in app commit `8e9e046151dd6c16d215ff1a69a9afac2e6d38d5`; added a regression assertion in test commit `92baaba8654c5a277533fe2024cc9af39410480e`.
+- **Other reviewed records:** no additional confirmed factual or source-contradiction gap found in this first scope. This is a qualitative editorial pass, not search-volume validation; Search Console/keyword demand remains unverified.
+- **Status boundary:** editorial completion is not marked until the correction's automated test is verified on the updated PR head. No calculation logic, routes, stable IDs or SEO renderer changed.
+
 ## Per-ID register
 
 | ID | Stable ID | Tool | Category | Primary editorial status | Existing content / source / historical QA evidence |
