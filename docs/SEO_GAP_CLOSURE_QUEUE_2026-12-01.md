@@ -99,3 +99,9 @@
 - The 220 query-parameter URLs are valid candidates, but URL clarity and Google-selected canonical behavior require rendered/live validation. Google states sitemap inclusion is a discovery/canonical hint, not an indexing guarantee; JavaScript-rendered metadata/canonical must be checked after rendering.
 - Global SEO quality gate: unique intent-matched content, original user value, formula/method accuracy, worked examples, assumptions, exclusions, jurisdiction scope, useful internal links, crawlable links, mobile UX and measured Search Console performance. Do not create mass-produced near-duplicate pages to fill the 220 inventory.
 - No application code, formulas, route IDs or production deployment changed in this audit update.
+
+
+### Additional privacy wording risk confirmed in app.js
+
+- `updateShareParams()` writes calculator input values into URL query parameters named `v_<field>` using `history.replaceState()`; the Share action copies the current URL. Therefore, the current blanket UI phrase “Inputs are not sent to a server” is too broad without qualification: a shared/reloaded URL can carry those values in the request URL, browser history and other URL-handling contexts. This must be accurately disclosed and reviewed; consider a user-controlled share-with-inputs design or avoid placing input values in URLs.
+- This does not establish that FinPulse sends entered values to an analytics provider; no Google Analytics/gtag or sendBeacon code was found in `app.js`.
