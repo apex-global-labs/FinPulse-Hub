@@ -47,3 +47,11 @@ test("sitemap includes all trust pages", () => {
   const sitemap = fs.readFileSync(path.join(root, "sitemap.xml"), "utf8");
   for (const file of pages) assert.ok(sitemap.includes(base + file), file);
 });
+
+
+test("Pages deployment artifact includes all trust-page documents and shared stylesheet", () => {
+  const workflow = fs.readFileSync(path.join(root, ".github", "workflows", "deploy.yml"), "utf8");
+  for (const file of [...pages, "trust-pages.css"]) {
+    assert.match(workflow, new RegExp(`\\b${file.replace(".", "\\\\.")}\\b`), file + " must be copied into Pages artifact");
+  }
+});
