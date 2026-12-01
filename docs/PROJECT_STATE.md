@@ -730,3 +730,15 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - This was a research-only batch: no existing editorial content was rewritten and no calculator code/logic was changed. No new regional URLs were proposed. Search volume, KD, CPC, Google rankings, traffic and Search Console data remain unverified.
 - Next resume: Batch 2, **IDs 071–120**. Do not repeat Batch 1 absent new evidence.
 - Canonical patch candidate remains QA pending; IDs 146/149/158/165 remain Deferred validation. PR #80 Draft/unmerged; no merge/deploy; AdSense remains deferred.
+
+
+## 2026-12-01 Global Search Intent Research — Batch 2 complete
+
+- Completed **50/50 stable IDs, 071–120**, without repeating Batch 1 IDs 021–070.
+- Research map now includes source-backed per-ID intent, market terminology and runtime capability notes for this batch. Source files reviewed: advanced-math-tools.js, date-time-tools.js, unit-converter-tools.js; references include OpenStax, IANA, IETF RFC 3339, NASA ISO week guidance and NIST metrology/unit conversion.
+- Research-only: no app code, calculator formula, page title, meta description, FAQ, route, canonical or registry changed. No new regional URLs.
+- Strongest content safeguards: 2×2 matrix scope; polynomial evaluator vs root solver; independent-event probability; fixed statistical sample/method constraints; manual-only holiday inputs; non-auto-ticking countdown; local-time/Unix timestamp semantics; US customary vs Imperial units.
+- Search volume, KD, CPC, country SERP rank, impressions, traffic and Search Console evidence remain Not verified.
+- **Next resume:** Global Search Intent Research Batch 3, **IDs 121–170**. Do not repeat 021–070 or 071–120 absent new evidence.
+- PR #80 remains Open / Draft / Unmerged; no merge/deployment; canonical code candidate QA remains pending; IDs 146/149/158/165 remain Deferred validation; AdSense remains deferred.
+
