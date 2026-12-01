@@ -137,3 +137,10 @@
 - Performance: Mobile Home LCP 2.869s and Mobile Tool TBT 265ms remain above “good” thresholds; next work is root-cause analysis and minimal patch.
 - Global intent map: 220/220 primary query seeds mapped; demand/volume and country SERPs not yet validated.
 - PR #80 remains Draft/unmerged; no deployment; AdSense deferred.
+
+
+## Mobile Home LCP patch candidate — QA pending (2026-12-01)
+
+- Evidence: Lighthouse #46622522380 identified `body > section#tool-directory > p` as Mobile Home LCP at y≈682px; render delay ~2.416s. The default calculator remains above the directory.
+- Minimal CSS-only candidate commit: `02cd347a5ec3d1ef2b08cb5ac31649fec5eea4c7`; at <=700px, add 9rem top margin to `.home-route #tool-directory` so the long directory remains below the initial mobile viewport. No calculator, formula, URL, or metadata code changed.
+- Exact-head Finance CI, Lighthouse/CLS and 375px mobile overflow QA are required before accepting this spacing change. If LCP does not improve or layout is poor, revert it; do not declare success based only on CSS commit.
