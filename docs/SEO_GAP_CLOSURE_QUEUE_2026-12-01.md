@@ -208,3 +208,12 @@
 - Completed a limited US / UK / Australia / India terminology spot-check for mortgage and EMI using official sources. Evidence and safe content implications are in the global intent map. This does not establish actual Google rank, search volume, KD, CPC or traffic; all remain unverified.
 - Continue global intent research in paired 20-ID groups. Do not create duplicate regional URLs or claim calculator features the runtime does not support. No new editorial rewrite is authorized by this sample alone.
 - Canonical consistency code candidate remains QA pending; the four correction validations 146/149/158/165 remain Deferred and outside active work. CI dispatch workaround remains retired; PR #80 remains Draft and unmerged.
+
+
+## 2026-12-01 active queue update — Global Intent Batch 1 complete
+
+- **Completed:** Global Search Intent Research IDs 021–070 (50 IDs). Per-ID findings and official source URLs are in `docs/SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md`.
+- **Disposition:** terminology/localization recommendations only; no content rewrite or code changes in this batch. No new regional URLs. No demand volume, KD, CPC or ranking claims; those remain Not verified.
+- **Priority risks recorded:** US-specific IRA/CD/APY terminology; jurisdiction/tax-year sensitivity for tax, payroll, salary and overtime; country/index specificity for inflation; math vocabulary variants (HCF/GCF, standard form, Pythagoras theorem).
+- **Next:** Batch 2, IDs 071–120. Preserve completed 021–070 findings; no re-audit without new evidence.
+- Canonical patch remains a draft candidate with QA pending; IDs 146/149/158/165 remain Deferred validation. PR #80 stays Draft/unmerged; no main/deployment changes; AdSense deferred.
