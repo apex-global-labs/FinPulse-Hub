@@ -236,3 +236,12 @@
 - **Demand metrics and country-level SERP rankings remain Not verified.**
 - **Next:** Batch 4 IDs 171–220 (final 50). Preserve Batch 1–3; no re-audit absent new evidence.
 
+
+
+## Global Search Intent Research — final batch closed (2026-12-01)
+
+- Batch 4 IDs 171–220: **50/50 source-backed intent and runtime-boundary reviews complete**.
+- No page copy, title/meta, FAQ, URL or calculation logic was changed. No new URLs.
+- Candidate copy safeguards are evidence-only until a separate content implementation task is authorized; only add same-page terminology when the runtime supports it.
+- All four research batches (021–220) are complete. No Batch 1–4 rerun unless new source/Query/SERP evidence contradicts the recorded findings.
+- Next priority: collect reproducible country-level SERP evidence and owner-authorized Search Console query data; prioritize by actual impressions/clicks and page/query fit. Volume, KD, CPC and rank remain unverified.
