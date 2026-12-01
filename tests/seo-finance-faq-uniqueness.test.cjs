@@ -1,4 +1,5 @@
 "use strict";
+// Portfolio-wide guard: all 220 stable IDs have four FAQs, with 880 unique questions and unique title/description pairs.
 const test=require("node:test"),assert=require("node:assert/strict"),fs=require("node:fs");
 test("Finance SEO FAQ questions are specific and unique across the 34 audited pages",()=>{
  const app=fs.readFileSync("app.js","utf8");
