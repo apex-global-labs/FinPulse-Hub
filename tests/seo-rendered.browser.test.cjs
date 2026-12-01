@@ -465,3 +465,26 @@ test("original HTML leaves canonical selection to the route-aware runtime", asyn
   const html = await readFile(join(process.cwd(), "index.html"), "utf8");
   assert.doesNotMatch(html, /<link\b[^>]*\brel=["\']canonical["\']/i, "source HTML must not conflict with per-route JavaScript canonical URLs");
 });
+
+
+test("tool canonicals ignore non-route query parameters", async () => {
+  const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  await page.goto(base + "/?tool=currency&utm_source=search&utm_campaign=seo#tools", { waitUntil: "load" });
+  await page.locator(".heading h2").waitFor({ state: "visible", timeout: 5000 });
+  assert.equal(await page.locator('link[rel="canonical"]').count(), 1);
+  assert.equal(
+    await page.locator('link[rel="canonical"]').getAttribute("href"),
+    base + "/?tool=currency",
+    "calculator canonical contains only its stable tool ID"
+  );
+
+  await page.goto(base + "/?utm_source=search#tool-directory", { waitUntil: "load" });
+  await page.locator("#tool-links a").first().waitFor({ state: "visible", timeout: 5000 });
+  assert.equal(await page.locator('link[rel="canonical"]').count(), 1);
+  assert.equal(
+    await page.locator('link[rel="canonical"]').getAttribute("href"),
+    base + "/",
+    "homepage canonical excludes tracking parameters and fragments"
+  );
+  await page.close();
+});
