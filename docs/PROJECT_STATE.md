@@ -507,3 +507,15 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - These are source-level findings only. Before writing policy text, verify actual data flows (including third-party reference-rate API calls) and obtain owner-approved contact details; do not fabricate legal statements or contact information.
 - Next: audit exact runtime/network data flows and existing public content, then draft accurate policy/trust pages and add verified footer links. After that proceed to the 220-URL crawl/canonical/render audit.
 - PR #80 remains Draft/unmerged; no production changes or deployment.
+
+
+
+## Portfolio Reconciliation and Privacy/Data-Flow Notes (2026-12-01)
+
+- Reconciled the current 220-row scorecard: 220/220 stable-ID records are present. 80 records (IDs 001–080) have explicit editorial completion / Cycle 1 Editorial QA PASS evidence in the scorecard; 140 records (IDs 081–220) still state editorial review pending. Do not describe the editorial work as only 40 pages or as 220/220 complete.
+- Technical SEO evidence is unevenly recorded: rows 001–080 cite the 220-route/236-assertion suite; several later rows cite 175-route evidence or only source/rendered QA. Reconcile these row-level references against the latest exact-head test run before calling 220/220 rendered SEO current.
+- Sitemap source check: exactly 220 loc entries, 220 unique URLs and 220 unique tool IDs; no missing tool IDs. URLs currently use the homepage query pattern ?tool=stable-id. robots.txt allows crawling and declares the sitemap.
+- Runtime data-flow source check: calculator history is stored in browser localStorage; the Currency Converter may call Frankfurter's public reference-rate endpoint with currency pair codes; no GA/gtag, Google Analytics, or sendBeacon integration was found in app.js. Privacy copy must explain local storage and third-party requests accurately. The broad statement that inputs never leave the browser must be checked against URL/share-state behavior before policy publication.
+- The 220 query-parameter URLs are valid candidates, but URL clarity and Google-selected canonical behavior require rendered/live validation. Google states sitemap inclusion is a discovery/canonical hint, not an indexing guarantee; JavaScript-rendered metadata/canonical must be checked after rendering.
+- Global SEO quality gate: unique intent-matched content, original user value, formula/method accuracy, worked examples, assumptions, exclusions, jurisdiction scope, useful internal links, crawlable links, mobile UX and measured Search Console performance. Do not create mass-produced near-duplicate pages to fill the 220 inventory.
+- No application code, formulas, route IDs or production deployment changed in this audit update.
