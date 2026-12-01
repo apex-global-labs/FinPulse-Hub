@@ -525,3 +525,34 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 
 - `updateShareParams()` writes calculator input values into URL query parameters named `v_<field>` using `history.replaceState()`; the Share action copies the current URL. Therefore, the current blanket UI phrase “Inputs are not sent to a server” is too broad without qualification: a shared/reloaded URL can carry those values in the request URL, browser history and other URL-handling contexts. This must be accurately disclosed and reviewed; consider a user-controlled share-with-inputs design or avoid placing input values in URLs.
 - This does not establish that FinPulse sends entered values to an analytics provider; no Google Analytics/gtag or sendBeacon code was found in `app.js`.
+
+
+
+## Calculator URL Input-State / Privacy Audit — 2026-12-01
+
+### Confirmed runtime behavior
+- In `render(d)`, the app reads `v_<field>` query parameters and assigns them back into matching calculator fields. These values are not merely decorative URL fragments: a shared URL can pre-populate the recipient's calculator.
+- On numeric, text, date/time and textarea input changes, `calculate(d)` runs; successful calculations call `updateShareParams(d, v)`, which writes every defined field value (up to 299 characters per field) into the page URL via `history.replaceState()`.
+- The Share button copies the current URL. Therefore calculator inputs can be included in a link that the user shares. A subsequent page request for that URL sends those query values to the hosting origin as part of the request URL.
+- `saveRecentCalculation()` stores up to 10 recent entries, including tool ID, input values, UI context and result, in browser `localStorage` under `finpulse-history-v1`. The data persists on that browser profile until cleared; the history UI has a Clear history action.
+- Currency Converter's rate refresh sends the selected base/quote currency codes to `api.frankfurter.dev` to obtain a reference rate. The amount entered by the user is calculated locally; the inspected rate request URL contains currency codes, not the amount field.
+- The inspected `app.js` contains no Google Analytics/gtag, Google Tag Manager, `sendBeacon` or other identified analytics event integration. This source check does not rule out host-level logs or integrations outside this file.
+- `index.html`'s blanket “Inputs are not sent to a server” notice is inaccurate without qualification. It must be revised after the product decision on shareable input URLs and data retention.
+  
+### Privacy decision required before policy publication
+- Recommended: do not put calculator input values into the default page URL. Keep the clean canonical tool URL; make input-sharing an explicit user action with a clear warning/confirmation, or provide a share link that contains no input values by default.
+- If share-with-inputs remains available, clearly disclose that values are encoded in the URL and may be visible to recipients, browser history and hosting request logs when opened. Avoid sensitive personal/financial data in shared links.
+- Add clear controls/explanation for local recent-history storage, including how to clear it. Do not claim no data is stored.
+- Verify the final behavior with Playwright before writing the final Privacy Policy.
+
+### 220-route rendered audit test
+- Added `tests/seo-rendered.browser.test.cjs` coverage that reads the sitemap and asserts all 220 unique tool URLs return HTTP 200 in the local PR-branch static server, render tool-specific title/description/heading, are not `noindex`, have self-referencing tool canonical without `v_` state, visible FAQ content, and SoftwareApplication + FAQPage structured data.
+- New test commit: `a38f6da62a15874916fbe21afe8556c451cb5763`.
+- Finance CI run `46572553279` and Lighthouse run `46572553519` were triggered for prior commit `fbf724a51162fe866e76770de6dbd2636970a458`; final result pending. The regex correction is the latest test commit, so these runs do not yet validate the corrected test source. Await a new exact-head CI run before claiming results.
+- This is branch-local rendered testing, not a live-host crawl and not Google Search Console indexing evidence. Live-host validation remains separate because PR #80 is not deployed.
+
+### Status
+- Privacy/Data-flow source audit: findings confirmed; product behavior change not yet implemented.
+- 220 URL rendered crawlability/canonical test: added; exact-head execution pending.
+- Trust/Policy pages: deliberately not drafted until URL sharing and data-retention behavior are decided and verified.
+- No production code, formulas, route IDs or deployment changed in this audit step.
