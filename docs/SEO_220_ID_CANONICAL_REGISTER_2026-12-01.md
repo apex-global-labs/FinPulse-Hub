@@ -18,9 +18,9 @@
 | Editorial review | 220/220 complete; 0 pending | Completion means a documented source-based editorial review plus correction/test evidence where a correction was needed; pending rows are not assumed to lack draft content. |
 | Existing content work | Preserve and reuse | Batch/source/rendered evidence recorded per row below; do not rewrite merely because editorial review is pending. |
 | Batch 5 & 6 | Protected; no redo | IDs 086–125 contain existing Batch 5/6 content and QA evidence in the Scorecard. Reconcile only missing sign-off/evidence; no implementation redo. |
-| Latest Finance CI / Browser Regression | **PASS** | Code head `9dad06f`; Finance CI #46621380221 SUCCESS; `npm test` 244/244; 34-page Finance FAQ uniqueness test PASS; functional audit 440/440, zero failures/runtime errors (artifact #15473480675). |
-| Latest Lighthouse / CLS | **RUN SUCCESS; mobile TBT follow-up required** | #46621380234 on code head `9dad06f`; Mobile Tool LCP 1.986s / TBT 1,238ms / CLS 0.0278; Mobile Home 1.973s / 467ms / 0; Desktop Tool 0.657s / 0ms / 0.0167; Desktop Home 0.687s / 0ms / 0. Performance run succeeded, but mobile TBT is not accepted as optimized. |
-| Mobile overflow blocker | **CLOSED for verified 375px routes** | Diagnostic #46621380201 SUCCESS; homepage and `?tool=savings` both document/body scrollWidth 375px. Scope remains these two routes at 375px. |
+| Latest Finance CI / Browser Regression | **PASS** | Code candidate `a80b224`; Finance CI #46622522391 SUCCESS; `npm test` 244/244; 34-page Finance FAQ uniqueness test and single-registry guard PASS; rendered SEO 220/220; functional audit 440/440, zero failures/runtime errors (artifact #15473846251). |
+| Latest Lighthouse / CLS | **RUN SUCCESS; mobile TBT follow-up required** | #46622522380 on tested branch head `624adf3`; Mobile Home LCP 2.869s / TBT 15ms / CLS 0; Mobile Tool LCP 1.964s / TBT 265ms / CLS 0.0278; Desktop Home 0.659s / 0ms / 0; Desktop Tool 0.677s / 0ms / 0.0167. Home LCP and Tool TBT still need improvement. |
+| Mobile overflow blocker | **CLOSED for verified 375px routes** | Diagnostic #46622522463 SUCCESS; homepage and `?tool=savings` both document/body scrollWidth 375px. Scope remains these two routes at 375px. |
 | Live 220-URL crawl / Search Console | **NOT VERIFIED** | Branch-local tests and sitemap presence do not prove live-host crawlability, indexing or Google selection. |
 | SEO-ready / AdSense-ready | **NOT CLAIMED** | No blanket readiness or indexing claim. AdSense remains deferred. |
 
