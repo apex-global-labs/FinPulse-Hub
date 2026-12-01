@@ -14,4 +14,11 @@ test("Finance SEO FAQ questions are specific and unique across the 34 audited pa
   for(const q of questions){assert.ok(!["which inputs affect the estimate?","what is outside the calculation?","is this a guaranteed quote or final decision?"].includes(q),id+" still contains a generic shared FAQ");all.push(q);}
  }
  assert.equal(new Set(all).size,all.length,"the 34 finance pages must not repeat FAQ question wording");
+ const keys=Object.keys(map);
+ assert.equal(keys.length,220,"the canonical SEO object should contain 220 stable tool IDs");
+ for(const id of keys){
+  const occurrences=[...match[1].matchAll(new RegExp('"'+id+'":','g'))].length;
+  assert.equal(occurrences,1,id+" must have exactly one literal SEO record");
+ }
+ assert.ok(!/const batchFaqs\\s*=/.test(app),"legacy duplicate FAQ registry must not be loaded in app.js");
 });
