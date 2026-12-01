@@ -304,7 +304,7 @@ exclusions:"Negative numbers, non-integers and values above 170 are rejected. Th
 faqs:[
 ["What does factorial mean?","The factorial n! is the product of all positive whole numbers from 1 to n. For example, 5! = 5 × 4 × 3 × 2 × 1 = 120."],
 ["Why is 0 factorial equal to 1?","The value 0! is defined as 1. This convention makes factorial identities used in counting and algebra work consistently."],
-["What input range is supported?","The calculator accepts whole numbers from 0 through 170. Negative values, decimals and larger inputs are rejected."],
+["What maximum input does this factorial calculator accept?","The calculator accepts whole numbers from 0 through 170. Negative values, decimals and larger inputs are rejected."],
 ["Are very large factorials exact?","The implementation uses JavaScript's finite floating-point number type. Although 170! remains within its finite range, large results may be rounded and may not preserve every integer digit exactly."]
 ]},
 "quadratic-equation":{
@@ -345,7 +345,7 @@ assumptions:"Both inputs must be finite numbers and the operation must be one of
 exclusions:"This tool performs one operation on two values. It does not parse a multi-step expression, apply operator precedence or evaluate parentheses.",
 faqs:[
 ["Which arithmetic operations are available?","Choose addition, subtraction, multiplication or division for the two entered numbers."],
-["Can I divide by zero?","No. The calculator rejects a zero divisor because division by zero is undefined."],
+["Why does the arithmetic calculator reject a zero divisor?","No. The calculator rejects a zero divisor because division by zero is undefined."],
 ["Can I enter negative numbers?","Yes. The inputs accept finite positive, negative and zero values."],
 ["Does it solve a full arithmetic expression?","No. It performs one selected operation on two numbers rather than parsing a longer expression."]
 ]},
@@ -515,7 +515,7 @@ faqs:[
 ["What is prime factorization?","Prime factorization expresses an integer greater than 1 as a product of prime numbers, including repeated factors."],
 ["What is the prime factorization of 360?","It is 2³ × 3² × 5, which multiplies to 360."],
 ["Why are some factors written with exponents?","An exponent records how many times a prime factor occurs. For example, 2³ means 2 × 2 × 2."],
-["What input range is supported?","The calculator accepts safe integers from 2 through 1,000,000,000,000. Values outside that range are rejected."]
+["Which integer range can the prime-factorization tool process?","The calculator accepts safe integers from 2 through 1,000,000,000,000. Values outside that range are rejected."]
 ]},
 "modulo":{
 title:"Free Modulo / Remainder Calculator: Positive Remainder for Any Sign | FinPulse Hub",
@@ -684,7 +684,7 @@ exclusions:"This tool does not calculate complex roots, powers, logarithms, pola
 faqs:[
 ["What is a complex number?","A complex number has a real part and an imaginary part and is written a + bi, where i² = −1."],
 ["How do I multiply two complex numbers?","Multiply the terms and use i² = −1. The result is (ac − bd) + (ad + bc)i."],
-["Can I divide by zero?","No. Division by the complex number 0 + 0i is rejected."],
+["What makes a complex denominator invalid for division?","No. Division by the complex number 0 + 0i is rejected."],
 ["Can the real or imaginary part be negative?","Yes. Each component may be any finite positive, negative or zero value."]
 ]},
 "sequence-calculator":{
@@ -727,7 +727,7 @@ faqs:[
 ["What is a permutation?","A permutation is an arrangement in which order matters. Changing the order creates a different arrangement."],
 ["What is the permutation formula?","P(n, r) = n! divided by (n − r)!, for whole numbers where 0 ≤ r ≤ n."],
 ["How many permutations are there when choosing 2 from 5?","There are 20 ordered arrangements: five choices for the first position and four for the second."],
-["What input range is supported?","Both inputs must be safe whole numbers, r cannot exceed n, and n cannot exceed 170."]
+["What constraints must n and r satisfy in a permutation?","Both inputs must be safe whole numbers, r cannot exceed n, and n cannot exceed 170."]
 ]},
 "combination":{
 title:"Free Combination Calculator: Unordered Selections of n and r | FinPulse Hub",
@@ -935,11 +935,11 @@ faqs:[
         "No. The result measures elapsed days from the start date to the end date; it does not count both endpoints inclusively."
       ],
       [
-        "Can the end date be before the start date?",
+        "How does Date Difference display a reversed range?",
         "Yes. The signed result indicates the direction, while the headline also shows the absolute number of days."
       ],
       [
-        "Does it count business days?",
+        "Are weekends and holidays excluded from the calendar-day result?",
         "No. It counts calendar days, including weekends and holidays."
       ],
       [
@@ -1128,7 +1128,7 @@ faqs:[
         "Century years must be divisible by 400. Since 1900 is not, it is a common year."
       ],
       [
-        "Is 2000 a leap year?",
+        "When does February contain 29 days in the Gregorian calendar?",
         "Yes. The year 2000 is divisible by 400, so it has 366 days."
       ],
       [
@@ -1151,7 +1151,7 @@ faqs:[
         "No. Century years are common years unless they are also divisible by 400."
       ],
       [
-        "Is 2000 a leap year?",
+        "Why is 2000 a leap year under the Gregorian rule?",
         "Yes. It is divisible by 400, so it has 366 days."
       ],
       [
@@ -1232,7 +1232,7 @@ faqs:[
         "Elapsed duration measures the time between dates. Inclusive mode adds one to count both the start and end dates as full calendar days."
       ],
       [
-        "Can the end date be before the start date?",
+        "What date order is required for Term Duration?",
         "No. The end date must be on or after the start date."
       ],
       [
@@ -1263,7 +1263,7 @@ faqs:[
         "Date-times without an explicit UTC offset are interpreted in the device's local time zone."
       ],
       [
-        "Can I enter a UTC offset?",
+        "How does Time Duration interpret an explicit UTC offset?",
         "Yes. Supported ISO date-time values can include Z or an explicit numeric UTC offset."
       ],
       [
@@ -1286,7 +1286,7 @@ faqs:[
         "Yes. Enable the option that marks the end time as the next day when the end clock reading is earlier."
       ],
       [
-        "What time format is accepted?",
+        "Can Time Difference include seconds in the elapsed interval?",
         "Enter a 24-hour clock value as HH:MM or HH:MM:SS."
       ],
       [
@@ -1315,7 +1315,7 @@ faqs:[
         "Yes. The displayed clock wraps into a 24-hour day and the day offset reports how many calendar days were crossed."
       ],
       [
-        "What time format is accepted?",
+        "Can Add Time accept a starting value with seconds?",
         "Enter a 24-hour clock time as HH:MM or HH:MM:SS."
       ],
       [
@@ -1404,7 +1404,7 @@ faqs:[
         "Yes. The reference date can be changed instead of relying only on the current date."
       ],
       [
-        "Does it count business days?",
+        "Does Event Countdown report calendar days or working days?",
         "No. It counts calendar days, including weekends and public holidays."
       ]
     ]
@@ -1431,7 +1431,7 @@ faqs:[
         "No. An offset-free date-time is interpreted in the device's local time zone."
       ],
       [
-        "Can I enter a UTC offset?",
+        "How does a UTC offset change the Unix timestamp conversion?",
         "Yes. The supported ISO date-time format accepts Z or a numeric UTC offset."
       ]
     ]

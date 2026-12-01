@@ -23,5 +23,9 @@ test("Finance SEO FAQ questions are specific and unique across the 34 audited pa
  assert.ok(!/const batchFaqs\\s*=/.test(app),"legacy duplicate FAQ registry must not be loaded in app.js");
  const registry=JSON.parse(fs.readFileSync("tool-category-mapping.json","utf8"));
  assert.equal(registry.tools.length,220,"canonical directory must contain 220 tools");
- for(const tool of registry.tools)assert.equal(map[tool.id]?.faqs?.length,4,tool.id+" must have canonical SEO FAQs");
+ const allQuestions=registry.tools.flatMap(tool=>map[tool.id].faqs.map(f=>f[0].trim().toLowerCase()));
+ assert.equal(allQuestions.length,880,"220 tools × four FAQs");
+ assert.equal(new Set(allQuestions).size,880,"all 880 FAQ questions must be unique across the 220-tool portfolio");
+ assert.equal(new Set(registry.tools.map(tool=>map[tool.id].title.trim().toLowerCase())).size,220,"all tool titles must be unique");
+ assert.equal(new Set(registry.tools.map(tool=>map[tool.id].description.trim().toLowerCase())).size,220,"all meta descriptions must be unique");
 });
