@@ -1,6 +1,6 @@
 # FinPulse Hub — Project State
 
-- **Last verified:** 2026-11-30
+- **Last verified:** 2026-12-01
 - **Repository:** https://github.com/apex-global-labs/FinPulse-Hub
 - **Production branch:** `main`
 - **Production website:** https://apex-global-labs.github.io/FinPulse-Hub/
@@ -558,19 +558,18 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - No production code, formulas, route IDs or deployment changed in this audit step.
 
 
-## SEO Phase 1 — Canonical 220-ID status and resume point (2026-12-01)
+## SEO Phase 1 — Canonical status and current resume point (2026-12-01)
 
-- **Single status authority:** `docs/SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md`. It contains one primary editorial status for each of the 220 stable IDs, existing content/source evidence, historical QA evidence, and the current exact-head QA gate.
-- **Current candidate:** PR #80, branch `feat/seo-organic-growth-phase-1`, head `98986c92ceff261a2f9b6afbb03562700038c5bd`; PR is Open/Draft/unmerged. Production remains on `main`; no merge or deployment.
-- **Editorial portfolio:** 80/220 IDs have explicit editorial-completion evidence; 140/220 remain editorial review pending. Pending does not imply absent content. Batch 5 and 6 IDs 086–125 retain existing content and QA work and must not be reimplemented.
-- **Current-head QA:** Finance CI #46592595959 ended before Browser Regression completed; no mobile diagnostic output or 220-tool audit artifact was obtained. Lighthouse #46592596006 succeeded, but mobile tool LCP 3.275s, TBT 348ms, CLS 0.028; baseline LCP 3.012s / TBT 89ms. Do not claim current-head Browser Regression PASS or LCP improvement.
-- **Open blocker:** identify the actual mobile horizontal-overflow element on `/` and `?tool=savings-goal`. No CSS or `app.js` change until reliable diagnostic evidence exists.
-- **Trust-page reconciliation:** PR branch source includes About, Privacy, Terms, Disclaimer and Contact pages plus stylesheet, homepage links and sitemap entries. Older Gap Queue notes claiming these files are absent are superseded. Source presence does not establish live-host verification.
-- **Sitemap count:** 220 calculator URLs plus 5 trust-page URLs = 225 total candidate URLs on this branch.
-- **Other known gap:** `docs/KEYWORD_RESEARCH.md` still reflects a 115-tool scope and requires a 220-tool evidence-based refresh later. Search Console/GA4 owner verification is not established.
-- **Next sequence:** (1) reliable mobile diagnostic; (2) minimal evidence-based fix only if needed; (3) one consolidated exact-head Finance CI, Browser Regression/220-ID artifact and Lighthouse cycle; (4) gap-only editorial review; then paired batches of 20, with no duplicate implementation.
+- **Single per-ID authority:** `docs/SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md`. It contains 220 unique calculator IDs and one primary editorial status per ID. Detailed source and historical QA notes remain in the Scorecard.
+- **Current PR #80 head:** `e74ffeb92a61ca98058dd91bfc3b3de8d30f20d3`; the one commit after the code-tested head changes documentation and workflow path filters only. PR remains Open/Draft/Unmerged.
+- **Last code-tested head:** `5796d6a580862c0d5d0bb885c69d28d470d03d62`. Finance CI #46603618304, mobile diagnostic #46603618344 and Lighthouse #46603618370 all succeeded on this code head; details and artifacts are in the canonical register.
+- **Mobile overflow:** closed for the tested 375px homepage and Savings Goal routes. The footer's single-row flex layout was identified and corrected with a minimal mobile-only stacking/wrapping rule. Correct route ID is `savings`, not `savings-goal`.
+- **Editorial portfolio:** 80/220 complete; 140/220 pending review. Pending is not equivalent to missing content. Preserve existing drafts and evidence; Batch 5/6 IDs 086–125 must not be redone.
+- **Trust pages:** About, Privacy, Terms, Disclaimer and Contact pages are present in the PR branch source, with stylesheet and links. This does not prove live-host availability.
+- **Sitemap:** 220 calculator URLs plus 5 trust-page URLs (225 candidate URLs total). Live crawl and Google indexing remain unverified.
+- **Known portfolio gaps:** `docs/KEYWORD_RESEARCH.md` still reflects a 115-tool scope; Search Console/GA4 owner verification is not established; privacy wording needs to reflect URL-carried calculator inputs and localStorage retention.
+- **Next:** reconcile actual editorial gaps and missing sign-off across the 140 pending IDs, reusing all existing drafts/evidence. Start no content batch until this gap-only inventory is complete. Then proceed in paired batches of 20, with a consolidated QA cycle.
 - **Scope guard:** no Mathematical Logic Audit, Country Engine, Translation or other upgrades until SEO is complete. AdSense remains deferred. No merge/deploy without explicit approval.
-
 
 ## SEO Phase 1 — Mobile overflow closure and consolidated QA (2026-12-01)
 
