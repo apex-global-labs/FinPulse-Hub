@@ -446,3 +446,14 @@
 - Search volume, KD, CPC, country SERP rankings, impressions, traffic and Search Console evidence remain **Not verified**.
 - **Next research batch:** IDs **171–220** (final 50). Do not repeat 021–070, 071–120 or 121–170 absent new evidence. PR #80 remains Open / Draft / Unmerged; no merge or deployment; AdSense remains deferred.
 
+
+
+## Global Search Intent Research — Batch 4 complete (2026-12-01)
+
+- Source-backed review completed for **50/50 stable IDs, 171–220**, with no repeated IDs from Batches 1–3.
+- Actual runtime sources reviewed: education-lifestyle-tools.js, lifestyle-tools.js, health-activity-tools.js and health-wellness-tools.js. The per-ID notes and official references are in `SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md`.
+- Strongest content safeguards: pooled raw assignment marks; approximate concrete/mix/brick/roofing geometry; manual electricity and fuel prices; US mpg versus UK/Australian fuel terminology; institutional GPA differences; QR capacity/encoding constraints; sleep and hydration calculators remain neutral user-entered arithmetic/logging tools; pace, split and hiking outputs are estimates rather than prescriptions.
+- Research-only: no calculator logic, content, metadata, canonical, route, sitemap or registry changed; no new regional URLs.
+- Search volume, KD, CPC, country SERP positions, impressions, traffic and Search Console evidence remain Not verified.
+- All four 50-ID research batches are now documented: 021–070, 071–120, 121–170 and 171–220. Do not repeat absent new evidence. The primary inventory already contains IDs 001–220, but the four 50-ID research batches cover IDs 021–220; do not misstate this as 220/220 batch-reviewed.
+- PR #80 remains Open / Draft / Unmerged. No merge or deployment; AdSense deferred.
