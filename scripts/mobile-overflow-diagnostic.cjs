@@ -111,7 +111,8 @@ async function main() {
         );
         return {
           route: routeName,
-          viewport: innerWidth,
+          viewport: window.visualViewport?.width || innerWidth,
+          layoutViewportWidth: innerWidth,
           visualViewport: window.visualViewport ? { width: +visualViewport.width.toFixed(2), height: +visualViewport.height.toFixed(2), scale: +visualViewport.scale.toFixed(4), offsetLeft: +visualViewport.offsetLeft.toFixed(2) } : null,
           devicePixelRatio,
           screen: { width: screen.width, height: screen.height },
@@ -121,8 +122,8 @@ async function main() {
           body: describe(document.body),
           pseudo: { html: pseudo(document.documentElement), body: pseudo(document.body) },
           outside: outside.sort((a, b) =>
-            Math.max(Math.abs(b.rect.left), Math.abs(b.rect.right - innerWidth)) -
-            Math.max(Math.abs(a.rect.left), Math.abs(a.rect.right - innerWidth))
+            Math.max(Math.abs(b.rect.left), Math.abs(b.rect.right - (window.visualViewport?.width || innerWidth))) -
+            Math.max(Math.abs(a.rect.left), Math.abs(a.rect.right - (window.visualViewport?.width || innerWidth)))
           ).slice(0, 60),
           scrollContainers: scrollContainers.sort((a, b) => b.scrollDelta - a.scrollDelta).slice(0, 40),
           positioned: positioned.slice(0, 80),

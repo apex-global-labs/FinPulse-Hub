@@ -378,3 +378,19 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
 /* Keep the homepage quick-calculator disclosure clear of the mobile header controls. */
 @media(max-width:420px){header{height:auto;min-height:58px;padding:10px 14px}}
 @media(max-width:650px){.home-route #quick-calculator{margin-top:26px}}
+
+/* Prevent the legal footer's horizontal flex row from widening mobile pages. */
+@media(max-width:650px){
+  footer{
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+  }
+  footer nav{
+    max-width:100%;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+  footer span{text-align:center}
+}

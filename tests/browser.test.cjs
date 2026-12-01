@@ -30,12 +30,13 @@ const collect=async(route)=>page.evaluate(routeName=>{
  };
  const pseudo=el=>["::before","::after"].map(p=>{const s=getComputedStyle(el,p);return{pseudo:p,content:s.content,display:s.display,position:s.position,width:s.width,minWidth:s.minWidth,left:s.left,right:s.right,transform:s.transform};});
  const all=[...document.querySelectorAll("body *")];
- const outside=all.map(describe).filter(x=>x&&x.rect.width>0&&(x.rect.left< -1||x.rect.right>innerWidth+1));
+ const viewportWidth=window.visualViewport?.width||innerWidth;
+ const outside=all.map(describe).filter(x=>x&&x.rect.width>0&&(x.rect.left< -1||x.rect.right>viewportWidth+1));
  const scrollContainers=all.map(el=>({el,data:describe(el)})).filter(x=>x.data&&x.data.scrollWidth>x.data.clientWidth+1).map(x=>({...x.data,scrollDelta:x.data.scrollWidth-x.data.clientWidth}));
  const positioned=all.map(describe).filter(x=>x&&x.rect.width>0&&(["fixed","absolute"].includes(x.position)||x.transform!=="none"));
- const root={width:innerWidth,html:describe(document.documentElement),body:describe(document.body),pseudo:{html:pseudo(document.documentElement),body:pseudo(document.body)},outside:outside.sort((a,b)=>Math.max(Math.abs(b.rect.left),Math.abs(b.rect.right-innerWidth))-Math.max(Math.abs(a.rect.left),Math.abs(a.rect.right-innerWidth))).slice(0,40),scrollContainers:scrollContainers.sort((a,b)=>b.scrollDelta-a.scrollDelta).slice(0,30),positioned:positioned.slice(0,60)};
+ const root={width:viewportWidth,layoutViewportWidth:innerWidth,html:describe(document.documentElement),body:describe(document.body),pseudo:{html:pseudo(document.documentElement),body:pseudo(document.body)},outside:outside.sort((a,b)=>Math.max(Math.abs(b.rect.left),Math.abs(b.rect.right-viewportWidth))-Math.max(Math.abs(a.rect.left),Math.abs(a.rect.right-viewportWidth))).slice(0,40),scrollContainers:scrollContainers.sort((a,b)=>b.scrollDelta-a.scrollDelta).slice(0,30),positioned:positioned.slice(0,60)};
  console.log("[MOBILE_OVERFLOW_DIAGNOSTIC]",JSON.stringify({route:routeName,...root}));
- return {route:routeName,viewport:innerWidth,documentScrollWidth:document.documentElement.scrollWidth,bodyScrollWidth:document.body.scrollWidth,diagnostic:root};
+ return {route:routeName,viewport:viewportWidth,layoutViewportWidth:innerWidth,documentScrollWidth:document.documentElement.scrollWidth,bodyScrollWidth:document.body.scrollWidth,diagnostic:root};
 },route);
 await page.goto(base);
 await page.waitForLoadState("networkidle");
