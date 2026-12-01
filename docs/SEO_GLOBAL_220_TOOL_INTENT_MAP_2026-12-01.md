@@ -279,3 +279,23 @@
 - Google Search Central, SEO Starter Guide: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
 
 Google states that it can render JavaScript and index rendered HTML, but recommends making canonical signals clear in the original HTML where possible; server-side or pre-rendering can also improve performance and crawler compatibility. This map does not assume JavaScript rendering guarantees indexing.
+
+
+## Regional vocabulary spot-check — mortgage and EMI family (2026-12-01)
+
+Scope: a small official-source review to validate terminology and task boundaries in four English-language markets. This is not a controlled Google SERP capture, search-volume study, keyword-difficulty estimate or ranking report. The Demand evidence cells above therefore remain Not verified.
+
+| Market | Official-source terminology / task | Safe implication for FinPulse content |
+|---|---|---|
+| United States | CFPB describes the monthly mortgage principal-and-interest payment and notes that the total bill may also include property taxes and homeowners insurance. Source: https://www.consumerfinance.gov/ask-cfpb/how-do-mortgage-lenders-calculate-monthly-payments-en-1965/ | Keep the existing distinction between principal-and-interest output and excluded tax/insurance costs explicit. Use “monthly mortgage payment” as a natural supporting phrase. |
+| United Kingdom | MoneyHelper uses “mortgage repayment calculator” and “monthly mortgage repayments”; it distinguishes repayment and interest-only mortgages. Source: https://www.moneyhelper.org.uk/en/homes/buying-a-home/mortgage-repayment-calculator | “Mortgage repayment calculator” is a relevant secondary wording for the existing mortgage task. Do not imply the current FinPulse fixed-rate tool models interest-only loans unless the runtime supports it. |
+| Australia | Moneysmart uses both “mortgage calculator” and “home loan” language; its calculator distinguishes principal-and-interest / interest-only, repayment frequencies and fees. Source: https://moneysmart.gov.au/home-loans/mortgage-calculator | “Home loan repayment” is a useful regional synonym, but do not claim weekly/fortnightly schedules or fee inputs for FinPulse unless the current tool implements them. |
+| India | SBI labels the task “EMI Calculator” and exposes principal, annual rate and loan tenure. Source: https://sbi.bank.in/web/student-platform/emi-calculator | Preserve EMI as a distinct task page, with “equated monthly instalment” expanded and reducing-balance assumptions stated. The existing FinPulse EMI page already uses this terminology. |
+
+### Content disposition
+
+- Keep one canonical mortgage page and one EMI page; do not create near-duplicate regional URLs from synonyms alone.
+- Candidate wording for the existing mortgage page: “mortgage payment / mortgage repayment / home loan repayment” only where the supported fixed-rate, monthly principal-and-interest calculation is clear.
+- Keep taxes, insurance, fees, payment-frequency and interest-only limitations visible; do not mirror competitor feature claims that the FinPulse calculator does not implement.
+- No title or metadata change is made from this spot-check alone. Validate exact query demand and the current page's runtime capabilities before editing copy.
+- Search volume, KD, CPC, country share, rankings and live Google SERP positions remain Not verified.
