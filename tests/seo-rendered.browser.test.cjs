@@ -381,3 +381,78 @@ test("rendered SEO metadata and FAQPage JSON-LD for 220 routes across Batches 1â
     await new Promise(resolve => server.close(resolve));
   }
 });
+
+
+test("all 220 sitemap tool URLs render crawlable metadata and canonical output", { timeout: 240000 }, async () => {
+  const sitemap = await readFile(join(process.cwd(), "sitemap.xml"), "utf8");
+  const ids = [...sitemap.matchAll(/<loc>[^<]*[?&]tool=([^&#<]+)[^<]*<\\/loc>/g)]
+    .map(match => decodeURIComponent(match[1]));
+  assert.equal(ids.length, 220, "sitemap contains exactly 220 tool URLs");
+  assert.equal(new Set(ids).size, 220, "sitemap tool IDs are unique");
+
+  const server = createServer(async (req, res) => {
+    const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
+    const path = pathname.replace(/^\\/+/, "") || "index.html";
+    try {
+      const data = await readFile(join(process.cwd(), path));
+      const type = path.endsWith(".css") ? "text/css"
+        : path.endsWith(".js") ? "text/javascript"
+        : path.endsWith(".json") ? "application/json"
+        : path.endsWith(".svg") ? "image/svg+xml"
+        : "text/html";
+      res.writeHead(200, { "content-type": type });
+      res.end(data);
+    } catch {
+      res.writeHead(404);
+      res.end("not found");
+    }
+  });
+
+  await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  let browser;
+  try {
+    browser = await chromium.launch({ headless: true });
+    const base = "http://127.0.0.1:" + server.address().port;
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+
+    for (const id of ids) {
+      const response = await page.goto(base + "/?tool=" + encodeURIComponent(id), { waitUntil: "domcontentloaded" });
+      assert.equal(response?.status(), 200, id + " route HTTP status");
+      await page.locator(".seo-content details").first().waitFor({ state: "attached", timeout: 8000 });
+
+      const rendered = await page.evaluate(() => {
+        const canonical = document.querySelector('link[rel="canonical"]')?.href || "";
+        const description = document.querySelector('meta[name="description"]')?.content || "";
+        const robots = document.querySelector('meta[name="robots"]')?.content || "";
+        const structuredNode = document.getElementById("tool-structured-data");
+        let graph = [];
+        try { graph = JSON.parse(structuredNode?.textContent || "{}")["@graph"] || []; } catch {}
+        return {
+          title: document.title,
+          description,
+          canonical,
+          robots,
+          heading: document.querySelector(".heading h2")?.textContent?.trim() || "",
+          visibleFaqCount: document.querySelectorAll(".seo-content details").length,
+          hasSoftwareApplication: graph.some(item => item["@type"] === "SoftwareApplication"),
+          hasFaqPage: graph.some(item => item["@type"] === "FAQPage")
+        };
+      });
+
+      assert.ok(rendered.title && !rendered.title.startsWith("FinPulse Hub â€” Free Online"), id + " has a tool-specific rendered title");
+      assert.ok(rendered.description.length >= 50, id + " has a useful rendered meta description");
+      assert.ok(rendered.heading, id + " has a visible tool heading");
+      assert.ok(!/noindex/i.test(rendered.robots), id + " is not marked noindex");
+      const canonical = new URL(rendered.canonical);
+      assert.equal(canonical.searchParams.get("tool"), id, id + " canonical points to its own tool URL");
+      assert.equal(canonical.searchParams.has("v_example"), false, id + " canonical excludes calculator input-state parameters");
+      assert.ok(rendered.visibleFaqCount >= 1, id + " has visible SEO FAQ content");
+      assert.ok(rendered.hasSoftwareApplication, id + " has SoftwareApplication structured data");
+      assert.ok(rendered.hasFaqPage, id + " has FAQPage structured data");
+    }
+    await page.close();
+  } finally {
+    if (browser) await browser.close();
+    await new Promise(resolve => server.close(resolve));
+  }
+});
