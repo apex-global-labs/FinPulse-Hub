@@ -394,3 +394,6 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
   }
   footer span{text-align:center}
 }
+
+/* Keep the long tool directory below the initial mobile viewport so the primary calculator remains the first-fold content. */
+@media(max-width:700px){.home-route #tool-directory{margin-top:9rem}}
