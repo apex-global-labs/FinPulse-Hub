@@ -94,3 +94,11 @@ This is a provisional product-priority list, not a claim about keyword volume or
 ## Acceptance gate
 
 Do not mark any Finance tool Ready until its actual output passes content accuracy, title/meta uniqueness, visible FAQ relevance, canonical/structured-data checks, and desktop/mobile interaction checks.
+
+## FAQ uniqueness follow-up — 2026-12-01
+
+- The source audit's 34 generic/shared FAQ fallback gap has been addressed in the existing `FINANCE_SEO_CONTENT` records for the 34 IDs asserted in `tests/seo-finance-faq-uniqueness.test.cjs`.
+- Each of the 34 pages now has four tool-specific questions; the test verifies 136 questions are unique across the 34 pages and rejects the former generic stems.
+- Exact-head Finance CI #46621380221 passed: new FAQ uniqueness test PASS; `npm test` 244/244. Functional audit artifact #15473480675 independently confirms 220 IDs in each viewport (440 executions, no failures/runtime errors).
+- No formula, calculation implementation, route or stable ID was changed by this FAQ correction. The other 11 Finance records were not rewritten by this follow-up.
+- This closes the shared-FAQ wording gap only. Search-demand validation, canonical-source consistency, mobile TBT and live indexing remain separate gates; do not label all Finance pages globally SEO Ready.
