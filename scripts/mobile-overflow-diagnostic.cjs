@@ -111,6 +111,13 @@ async function main() {
         );
         return {
           route: routeName,
+          viewportHeight: innerHeight,
+          toolDirectory: (() => {
+            const el = document.querySelector("#tool-directory");
+            if (!el) return null;
+            const rect = el.getBoundingClientRect();
+            return { top: +((rect.top + scrollY).toFixed(2)), belowInitialViewport: rect.top >= innerHeight };
+          })(),
           viewport: window.visualViewport?.width || innerWidth,
           layoutViewportWidth: innerWidth,
           visualViewport: window.visualViewport ? { width: +visualViewport.width.toFixed(2), height: +visualViewport.height.toFixed(2), scale: +visualViewport.scale.toFixed(4), offsetLeft: +visualViewport.offsetLeft.toFixed(2) } : null,
@@ -148,6 +155,9 @@ async function main() {
         };
       }, route.name);
 
+      if (route.name === "homepage" && (!diagnostic.toolDirectory || !diagnostic.toolDirectory.belowInitialViewport)) {
+        throw new Error("Homepage tool directory must remain below the initial 375x812 mobile viewport: " + JSON.stringify(diagnostic.toolDirectory));
+      }
       results.push(diagnostic);
       console.log("[MOBILE_OVERFLOW_DIAGNOSTIC]", JSON.stringify(diagnostic));
     }
