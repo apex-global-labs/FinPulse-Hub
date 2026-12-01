@@ -191,3 +191,12 @@
 - **Next active task:** source-level canonical consistency fix: remove the conflict between the homepage canonical in original `index.html` and per-route canonical assignment in `app.js`; add a focused regression assertion before changing code. Then profile the known Mobile Tool TBT / Home LCP issues and validate global SERP demand country by country using dated evidence.
 - Reuse all completed 220-page editorial work and protected Batch 5/6 evidence. No broad re-audit or repeated QA without a new code change.
 - PR #80 stays Draft; no merge/deploy without explicit approval; AdSense application remains deferred.
+
+
+## 2026-12-01 next technical SEO patch — canonical consistency (QA pending)
+
+- Current PR #80 head: `c77ad13e404e6a20d28f43dc10c39ca3b1e1201d` (Open / Draft / Unmerged).
+- Removed the conflicting homepage canonical from original `index.html`; homepage JavaScript now creates one self-canonical with query/hash cleared. Calculator routes keep their existing per-tool canonical generation. Added source, homepage and per-tool single-canonical assertions.
+- This is a draft candidate only. No tests have been run on this head; historical PASS evidence is not transferable. Validation remains pending.
+- Next: validate this focused canonical patch when an approved test execution path is available; then continue measured mobile LCP/TBT profiling and country-level SERP demand research. Do not resume the retired CI-dispatch workaround.
+- IDs 146,149,158,165 remain Pending / Deferred; no merge/deployment; PR #80 Draft; AdSense deferred.
