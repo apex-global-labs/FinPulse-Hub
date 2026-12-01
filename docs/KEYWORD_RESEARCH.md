@@ -1,8 +1,8 @@
 # FinPulse Hub — Keyword Research & SEO Validation Plan
 
-- **Version:** 1.1
-- **Updated:** 2026-11-18
-- **Status:** Finance keyword evidence retained as a directional sample; 220-ID global English intent mapping and category-level demand validation remain required
+- **Version:** 1.2
+- **Updated:** 2026-12-01
+- **Status:** Global English intent map created for all 220 stable IDs; search-volume, competition, trend and SERP evidence remain unverified except for the small historical finance sample below.
 
 ## Scope note (2026-11-19)\n\nThe candidate portfolio contains 220 tools across finance, math/statistics, date/time, everyday life, developer/text, education, construction, health/wellness and health/activity. The keyword figures below remain a finance-focused directional sample; they do not validate demand or traffic potential for all 220 tools. Build a one-primary-intent-per-canonical-URL map and validate each family before making traffic forecasts.\n\n## 1. Target market assumption
 
@@ -93,3 +93,13 @@ After launch, measure actual Search Console impressions/clicks, index coverage, 
 - The 220-ID map must include primary intent, supporting variants, intent type, geo/unit sensitivity, overlap/cannibalization notes, evidence source/date and demand status.
 - Mark volume, difficulty, trend and SERP features as “not verified” until a dated source is recorded. No fabricated volumes, rankings, traffic forecasts or AdSense income estimates.
 - Priority global clusters for validation: financial calculators with jurisdiction sensitivity; common math/statistics utilities; date/time/time-zone tools; developer/text utilities; education tools; construction estimators with unit conversion; neutral health/activity time and distance calculators.
+
+
+## 8. Global 220-ID intent map created (2026-12-01)
+
+- Canonical first-pass map: [SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md](SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md).
+- Coverage: 220/220 stable IDs, sourced from `tool-category-mapping.json` and the 220-tool scorecard; exactly one draft primary task intent per ID.
+- The primary phrases are source/name-derived candidate intents, not validated keyword opportunities. Search volume, difficulty, trend, country share and SERP features remain **Not verified** until dated evidence is collected.
+- Use the map to prevent keyword cannibalization and to guide priority research; do not mass-edit titles or descriptions solely to insert these draft phrases.
+- Global priority remains worldwide English, with jurisdiction-specific research for tax/payroll and clear locale/unit handling for currency, date/time, construction and converters.
+- Google Search Central confirms Google can render JavaScript and index rendered HTML, while recommending clear canonical signals in the original HTML where possible and noting server/static rendering can improve speed and crawler compatibility. See the official references in the intent map.
