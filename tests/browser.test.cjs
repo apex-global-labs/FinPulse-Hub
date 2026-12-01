@@ -40,9 +40,9 @@ const collect=async(route)=>page.evaluate(routeName=>{
 await page.goto(base);
 await page.waitForLoadState("networkidle");
 const home=await collect("homepage");
-await page.goto(base+"?tool=savings-goal");
+await page.goto(base+"?tool=savings");
 await page.getByRole("heading",{name:"Savings Goal Calculator",exact:true}).waitFor();
-const tool=await collect("calculator:savings-goal");
+const tool=await collect("calculator:savings");
 assert.ok(home.documentScrollWidth<=home.viewport+1,"homepage horizontal overflow: "+JSON.stringify(home));
 assert.ok(tool.documentScrollWidth<=tool.viewport+1,"calculator horizontal overflow: "+JSON.stringify(tool));
 await page.locator("#reset").click();

@@ -7,7 +7,7 @@ const { join, extname } = require("node:path");
 
 const routes = [
   { name: "homepage", path: "/" },
-  { name: "calculator:savings-goal", path: "/?tool=savings-goal" }
+  { name: "calculator:savings", path: "/?tool=savings" }
 ];
 
 const mime = {
@@ -112,6 +112,9 @@ async function main() {
         return {
           route: routeName,
           viewport: innerWidth,
+          visualViewport: window.visualViewport ? { width: +visualViewport.width.toFixed(2), height: +visualViewport.height.toFixed(2), scale: +visualViewport.scale.toFixed(4), offsetLeft: +visualViewport.offsetLeft.toFixed(2) } : null,
+          devicePixelRatio,
+          screen: { width: screen.width, height: screen.height },
           documentScrollWidth: document.documentElement.scrollWidth,
           bodyScrollWidth: document.body.scrollWidth,
           html: describe(document.documentElement),
@@ -122,7 +125,25 @@ async function main() {
             Math.max(Math.abs(a.rect.left), Math.abs(a.rect.right - innerWidth))
           ).slice(0, 60),
           scrollContainers: scrollContainers.sort((a, b) => b.scrollDelta - a.scrollDelta).slice(0, 40),
-          positioned: positioned.slice(0, 80)
+          positioned: positioned.slice(0, 80),
+          footerDescendants: [...(document.querySelector("footer")?.querySelectorAll("*") || [])].map(el => {
+            const rect = el.getBoundingClientRect();
+            const style = getComputedStyle(el);
+            return {
+              tag: el.tagName.toLowerCase(),
+              className: typeof el.className === "string" ? el.className : "",
+              text: (el.textContent || "").trim().replace(/\\s+/g, " ").slice(0, 100),
+              rect: { left: +rect.left.toFixed(2), right: +rect.right.toFixed(2), width: +rect.width.toFixed(2) },
+              scrollWidth: el.scrollWidth,
+              clientWidth: el.clientWidth,
+              minWidth: style.minWidth,
+              maxWidth: style.maxWidth,
+              whiteSpace: style.whiteSpace,
+              flex: style.flex,
+              flexShrink: style.flexShrink,
+              overflowX: style.overflowX
+            };
+          })
         };
       }, route.name);
 
