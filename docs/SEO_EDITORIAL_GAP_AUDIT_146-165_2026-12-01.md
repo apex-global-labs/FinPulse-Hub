@@ -21,20 +21,20 @@ Compared the current PR source in `app.js`, `developer-tools.js` and `education-
 
 | ID | Tool | Finding | Required minimal resolution |
 |---:|---|---|---|
-| 146 | Line Sorter | Assumptions imply blank-line behavior follows selected options, but there is no blank-line option. Blank lines remain as entries; numeric mode treats an empty string as numeric zero for comparison. | State exact blank-line behavior; add an edge-case assertion for blank lines in numeric and alphabetic modes. |
-| 149 | URL Encoder / Decoder | The formula says `decodeURIComponent(input)`, while runtime replaces `+` with `%20` before decoding. This is form-style plus-to-space handling, not pure URI-component decoding. | Either document the plus-to-space behavior and distinguish form-style data, or remove the replacement if strict component semantics are intended. Keep encode/decode behavior and copy consistent. |
-| 158 | Color Code Converter | Runtime accepts `rgba()` and `hsla()` forms with an optional alpha channel, but only RGB channels are converted and returned. Alpha is silently discarded although the page says opaque colors only. | Prefer rejecting alpha-bearing inputs if scope remains opaque-only; otherwise preserve alpha throughout output. Add RGBA/HSLA regression cases. |
-| 161 | GPA Calculator | Worked example uses B+, which exists in the illustrative US 4.0 map but not in the Bangladesh 5.0 map. The selected profile is not named and no computed result is given. | Explicitly say “US 4.0 profile”; calculate `(4×3 + 3.3×3 + 3.7×2) / 8 = 3.6625 ≈ 3.66`. |
-| 165 | Marks Required Calculator | SEO formula omits division by 100 even though target is entered as a percentage. The supplied example (320 earned, 200 remaining, 75% target) correctly yields 70, but the written formula does not. | Correct formula to `R = (T / 100) × (E + M) − E`; retain the example result of 70 marks. |
+| 146 | Line Sorter | The previous assumptions wording implied a blank-line option that does not exist. Blank lines remain as entries; numeric mode compares an empty string as zero. | Corrected the assumptions/FAQ wording and added blank-line regression assertions. Exact-head execution pending. |
+| 149 | URL Encoder / Decoder | Runtime replaces `+` with `%20` before `decodeURIComponent`, so plus decodes to a space. | Updated formula, introduction and FAQ to disclose this behavior and `%2B` for a literal plus; added regression assertions. Exact-head execution pending. |
+| 158 | Color Code Converter | Runtime previously accepted alpha-bearing RGBA/HSLA forms but discarded alpha. | Narrowed the parser to opaque `rgb()` and `hsl()` syntax; alpha-bearing forms are now rejected. Added regression cases. Exact-head execution pending. |
+| 161 | GPA Calculator | Initial audit concern was not valid on the current source: the example already explicitly identifies the illustrative US 4.0 profile and calculates 3.66. | False positive closed. Existing content retained; no rewrite. |
+| 165 | Marks Required Calculator | SEO formula omitted division by 100 although target is entered as a percentage; example (320 earned, 200 remaining, 75% target) correctly yields 70. | Corrected formula to `R = (T / 100) × (E + M) − E`; added SEO regression assertion. Exact-head execution pending. |
 
 ## Per-ID disposition
 
 | ID | Tool | Result |
 |---:|---|---|
-| 146 | Line Sorter | Reopened — wording/edge case |
+| 146 | Line Sorter | Correction implemented — regression validation pending |
 | 147 | Text-to-Slug Generator | Pass |
 | 148 | HTML Entity Encoder / Decoder | Pass |
-| 149 | URL Encoder / Decoder | Reopened — decode semantics |
+| 149 | URL Encoder / Decoder | Correction implemented — regression validation pending |
 | 150 | Base64 Encoder / Decoder | Pass |
 | 151 | JSON Formatter & Validator | Pass |
 | 152 | HTML Formatter | Pass |
@@ -43,22 +43,35 @@ Compared the current PR source in `app.js`, `developer-tools.js` and `education-
 | 155 | HTML/CSS/JS Minifier | Pass |
 | 156 | UUID Generator | Pass |
 | 157 | Regex Tester | Pass |
-| 158 | Color Code Converter | Reopened — alpha behavior mismatch |
+| 158 | Color Code Converter | Runtime correction implemented — regression validation pending |
 | 159 | Unix Timestamp Unit Helper | Pass |
 | 160 | Markdown Previewer | Pass |
-| 161 | GPA Calculator | Reopened — profile-specific example |
+| 161 | GPA Calculator | Pass — prior concern closed as false positive |
 | 162 | CGPA Calculator | Pass |
 | 163 | Grade Calculator | Pass |
 | 164 | Exam Percentage Calculator | Pass |
-| 165 | Marks Required Calculator | Reopened — formula wording |
+| 165 | Marks Required Calculator | Correction implemented — regression validation pending |
 
 ## QA boundary
 
-The current PR head is `a1672b1b07d046ac7166f613de440d197f8b01f4`. Current source blob for `app.js` is `8719bac6a7f44855184b052921ec8fd9ded85b1b`; the previously tested head's `app.js` blob was `83bba32f292ef3618a501541519a0709daabb54f`. Prior Cycle 2 CI/Lighthouse results therefore do not prove the current code head. Exact-head Finance CI, Browser Regression and Lighthouse must run after the five exceptions are resolved.
+The correction implementation is at PR #80 head `6d1e203c3f0be1a1d5d6ba4caae1f3c2982f6a3c`. Targeted tests have been added, but GitHub Actions lookup for this exact head returned no runs. The latest available successful Finance CI #46622522391, Lighthouse #46622522380 and Mobile Overflow #46622522463 tested prior code head `624adf3`; these results do not prove the current code head.
 
 ## Portfolio status and guardrails
 
-- Editorial status: 215 complete / 5 reopened-pending.
+- Editorial status: 216 complete / 4 correction validations pending (146, 149, 158, 165).
 - Do not repeat or rewrite the other 15 audited records.
-- No application code or calculation logic was changed in this audit.
+- Only the color parser was changed to reject unsupported alpha-bearing inputs; the core RGB/HSL conversion math was not changed. SEO metadata and regression tests were updated.
 - PR #80 remains Draft; no merge or production deployment. AdSense remains deferred.
+
+
+## Implemented corrections and validation boundary — 2026-12-01
+
+- Current PR #80 head: `6d1e203c3f0be1a1d5d6ba4caae1f3c2982f6a3c` (Open / Draft / Unmerged).
+- ID 146: content now says blank lines remain and numeric mode compares an empty line as zero; there is no blank-line removal option. Added alphabetic/numeric regression assertions.
+- ID 149: content now documents plus-to-space decoding and `%2B` for a literal plus. Added regression assertions.
+- ID 158: parser now accepts opaque `rgb()` / `hsl()` only; alpha-bearing `rgba()` / `hsla()` are rejected. Added regression assertions.
+- ID 161: false-positive closed; existing example already explicitly states the illustrative US 4.0 profile and correct 3.66 weighted result.
+- ID 165: formula corrected to `R=(T/100)×(E+M)−E`; added a content regression assertion.
+- Portfolio status: 216 complete / 4 awaiting execution of targeted regression tests and exact-head QA.
+- GitHub Actions query for current head returned zero runs. Latest available successful CI/Lighthouse/Mobile Overflow evidence remains on prior code head `624adf3`; current-head PASS is not claimed.
+- No merge or production deployment; PR #80 remains Draft.
