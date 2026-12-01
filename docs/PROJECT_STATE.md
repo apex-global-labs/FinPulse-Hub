@@ -667,7 +667,7 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 
 ## SEO source re-audit correction — 2026-12-01
 
-- The source audit inspected code at `a1672b1b07d046ac7166f613de440d197f8b01f4`. After the audit documentation commits, PR #80 current head is `bcb4efc22fbdf9d4ab6656374d3c5592cc8f0e9d` (Open / Draft / Unmerged); these commits only update audit/tracker documents and do not change application code.
+- The source audit inspected code at `a1672b1b07d046ac7166f613de440d197f8b01f4`. All commits after the audited code snapshot update audit/tracker documents only; they do not change application code. Query PR #80 for the live documentation head.
 - Correct portfolio status after supplemental audit: 215/220 editorial reviews complete; 5 reopened/pending (IDs 146, 149, 158, 161, 165). The earlier 80/220 and 140-pending figure was based on a stale register snapshot and is not current.
 - Supplemental ID 146–165 audit found 20/20 page-specific SEO records and four FAQs each; five exceptions are documented in `docs/SEO_EDITORIAL_GAP_AUDIT_146-165_2026-12-01.md`.
 - Current `app.js` source blob `8719bac6a7f44855184b052921ec8fd9ded85b1b` differs from the previously tested blob `83bba32f292ef3618a501541519a0709daabb54f`. Therefore current-code-head Finance CI, Browser Regression and Lighthouse are **PENDING**, even though historical Cycle 2 checks passed.
