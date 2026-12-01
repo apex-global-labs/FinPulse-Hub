@@ -742,3 +742,14 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - **Next resume:** Global Search Intent Research Batch 3, **IDs 121–170**. Do not repeat 021–070 or 071–120 absent new evidence.
 - PR #80 remains Open / Draft / Unmerged; no merge/deployment; canonical code candidate QA remains pending; IDs 146/149/158/165 remain Deferred validation; AdSense remains deferred.
 
+
+## 2026-12-01 Global Search Intent Research — Batch 3 complete
+
+- Completed **50/50 stable IDs, 121–170**, without repeating Batch 1 (021–070) or Batch 2 (071–120).
+- Research map includes per-ID international intent, regional terminology and source-backed capability boundaries. Source files reviewed: unit-converter-tools.js, unit-converter-core.js, developer-tools.js and education-lifestyle-tools.js. Standards/references include NIST, Unicode UAX #29, IETF RFCs 3986/4648/8259/9562, WHATWG HTML, ISO 216, CBSE, Australian Government and UK Office for Students.
+- Research-only: no app code, formula, title, meta description, FAQ, route, canonical or registry changed. No new regional URLs.
+- Strongest findings: Unicode word/sentence segmentation is not universally language-aware; HTML/Markdown/formatter tools implement subsets; URL/Base64 semantics need precise descriptions; UUID v4/regex/color tools have specific limits; grading scales differ by country and institution.
+- Search volume, KD, CPC, country SERP rank, impressions, traffic and Search Console evidence remain Not verified.
+- **Next resume:** Global Search Intent Research Batch 4, **IDs 171–220** (final 50). Do not repeat 021–070, 071–120 or 121–170 absent new evidence.
+- PR #80 remains Open / Draft / Unmerged; no merge/deployment; canonical code candidate QA remains pending; IDs 146/149/158/165 remain Deferred validation; AdSense remains deferred.
+
