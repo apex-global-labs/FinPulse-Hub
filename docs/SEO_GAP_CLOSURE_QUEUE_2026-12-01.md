@@ -2,6 +2,18 @@
 
 > **Status authority:** The single current per-ID status is in [SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md](SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md). This document is only the verified gap/action queue. Earlier sections below are historical audit notes and are superseded wherever they conflict with the reconciliation dated 2026-12-01.
 
+## Latest verified status — 2026-12-01
+
+- Last code-tested PR head: `5796d6a580862c0d5d0bb885c69d28d470d03d62`; subsequent docs/workflow-only commit does not change tested application code.
+- Mobile overflow source identified as the footer's single-row flex layout. Minimal mobile-only footer column/wrapping CSS is applied. Diagnostic #46603618344 PASS: both `/` and canonical Savings Goal route `?tool=savings` have document/body scrollWidth 375px at 375px visual viewport. `?tool=savings-goal` is not a stable route ID; the actual ID is `savings`.
+- Finance CI #46603618304 PASS: 393/393 Node tests; 244/244 browser tests; rendered SEO + FAQPage JSON-LD checks across 220 routes; all 220 sitemap tool URLs passed metadata/canonical checks; 220 desktop + 220 mobile functional executions, zero failures and zero runtime errors.
+- Lighthouse #46603618370 PASS on the same code head. Mobile Tool LCP 2.0s / TBT 80ms / CLS 0.028; Mobile Homepage 2.9s / 210ms / 0.000; Desktop Tool 0.5s / 0ms / 0.017; Desktop Homepage 0.7s / 0ms / 0.000. Compared with prior mobile tool baseline LCP 3.012s / TBT 89ms / CLS 0.028, LCP and TBT are lower; CLS unchanged. Do not attribute timing differences solely to the CSS change.
+- Canonical register remains 220/220 IDs: 80 editorial-complete, 140 editorial-pending. Existing content evidence remains; Batch 5/6 (086–125) protected from redo.
+- **Next work:** audit actual editorial gaps for the 140 pending IDs only; no new content batch until this reconciliation is complete. Then paired batches of 20, with existing work excluded.
+- PR #80 remains Draft/unmerged; no merge/deploy, no AdSense application and no unrelated upgrade work.
+
+---
+
 ## Current reconciliation — 2026-12-01 (supersedes conflicting earlier notes)
 
 - Current PR #80 head at reconciliation: `98986c92ceff261a2f9b6afbb03562700038c5bd`; PR remains Open/Draft/unmerged.

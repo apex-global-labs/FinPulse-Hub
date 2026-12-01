@@ -570,3 +570,15 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - **Other known gap:** `docs/KEYWORD_RESEARCH.md` still reflects a 115-tool scope and requires a 220-tool evidence-based refresh later. Search Console/GA4 owner verification is not established.
 - **Next sequence:** (1) reliable mobile diagnostic; (2) minimal evidence-based fix only if needed; (3) one consolidated exact-head Finance CI, Browser Regression/220-ID artifact and Lighthouse cycle; (4) gap-only editorial review; then paired batches of 20, with no duplicate implementation.
 - **Scope guard:** no Mathematical Logic Audit, Country Engine, Translation or other upgrades until SEO is complete. AdSense remains deferred. No merge/deploy without explicit approval.
+
+
+## SEO Phase 1 — Mobile overflow closure and consolidated QA (2026-12-01)
+
+- Last code-tested PR #80 head: `5796d6a580862c0d5d0bb885c69d28d470d03d62`; the later documentation/workflow-only reconciliation does not alter the tested application or test source.
+- Mobile diagnostic #46603618344 SUCCESS, artifact 15464427995: at a 375px visual viewport, homepage `/` and Savings Goal `?tool=savings` both have document/body scrollWidth 375px. The cause was the footer's single-row flex layout; a minimal mobile-only column/wrapping rule was added. The previous `?tool=savings-goal` target was not a stable tool ID; the actual stable ID is `savings`.
+- Finance CI #46603618304 SUCCESS: 393/393 Node tests, 244/244 browser tests, mobile overflow regression PASS, rendered SEO metadata + FAQPage JSON-LD for 220 routes, 220 sitemap tool URLs passing metadata/canonical checks, and 220 desktop + 220 mobile functional audit executions (440 total) with zero failures/runtime errors. Functional audit artifact 15464419345.
+- Lighthouse #46603618370 SUCCESS on the same code-tested head; artifact 15465415754. Mobile Tool LCP 2.0s / TBT 80ms / CLS 0.028; Mobile Homepage 2.9s / 210ms / 0; Desktop Tool 0.5s / 0ms / 0.017; Desktop Homepage 0.7s / 0ms / 0. CLS budgets passed.
+- Performance comparison to prior mobile tool baseline LCP 3.012s / TBT 89ms / CLS 0.028: LCP is 1.012s lower, TBT 9ms lower and CLS unchanged. These timing differences are not attributed solely to the footer CSS change.
+- Editorial status remains 80/220 complete and 140/220 pending. Batch 5/6 IDs 086–125 remain protected. No new content batch has started.
+- Next: audit actual editorial gaps and missing review evidence across the 140 pending IDs, preserving all existing drafts; only then proceed in paired 20-tool batches.
+- PR #80 remains Draft/unmerged. No production deployment, AdSense application, Mathematical Logic Audit, Country Engine, Translation or other upgrade work.

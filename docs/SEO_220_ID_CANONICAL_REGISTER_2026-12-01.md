@@ -2,7 +2,7 @@
 
 - **Authority:** This file is the single current status register for all 220 calculator IDs on PR #80.
 - **Branch:** `feat/seo-organic-growth-phase-1`
-- **Register baseline head:** `98986c92ceff261a2f9b6afbb03562700038c5bd`
+- **Last code-tested PR head:** `5796d6a580862c0d5d0bb885c69d28d470d03d62` (subsequent documentation-only reconciliation does not change tested code).
 - **PR:** [#80](https://github.com/apex-global-labs/FinPulse-Hub/pull/80) — Open, Draft, unmerged.
 - **Production baseline:** `main` at `240256f65f6cd69a154f1f81330d8f1002ef01d7`; production deployment remains unchanged.
 - **Inventory source:** `tool-category-mapping.json`; 220 unique stable IDs.
@@ -17,9 +17,9 @@
 | Editorial review | 80/220 complete; 140/220 pending | Completion means the Scorecard explicitly records “Editorial audit complete” or “Cycle 1 Editorial QA PASS”; pending rows are not assumed to lack draft content. |
 | Existing content work | Preserve and reuse | Batch/source/rendered evidence recorded per row below; do not rewrite merely because editorial review is pending. |
 | Batch 5 & 6 | Protected; no redo | IDs 086–125 contain existing Batch 5/6 content and QA evidence in the Scorecard. Reconcile only missing sign-off/evidence; no implementation redo. |
-| Current-head Finance CI / Browser Regression | **NOT VERIFIED** | Head `98986c92`; Finance CI #46592595959 ended during browser steps after runner shutdown; diagnostic output and audit artifact were not obtained. |
-| Current-head Lighthouse | **Historical result only; not a pass gate** | Lighthouse #46592596006 succeeded on the same head, but mobile tool LCP 3.275s, TBT 348ms, CLS 0.028; do not infer Browser Regression pass. |
-| Mobile overflow blocker | **OPEN — cause not identified** | Diagnostic target routes: `/` and `?tool=savings-goal`; no reliable `[MOBILE_OVERFLOW_DIAGNOSTIC]` evidence yet. |
+| Last code-tested Finance CI / Browser Regression | **PASS** | PR code head `5796d6a580862c0d5d0bb885c69d28d470d03d62`; Finance CI #46603618304 SUCCESS; Browser Regression 244/244; 220 rendered SEO routes and canonical checks passed; 220 desktop + 220 mobile functional audit, zero failures/runtime errors. |
+| Last code-tested Lighthouse | **PASS** | #46603618370 SUCCESS on `5796d6a580862c0d5d0bb885c69d28d470d03d62`; Mobile Tool LCP 2.0s / TBT 80ms / CLS 0.028; Mobile Home 2.9s / 210ms / 0; Desktop Tool 0.5s / 0ms / 0.017; Desktop Home 0.7s / 0ms / 0. |
+| Mobile overflow blocker | **CLOSED for verified 375px routes** | Diagnostic #46603618344 SUCCESS; `/` and `?tool=savings` both document/body scrollWidth 375px. Cause was footer single-row flex layout; mobile-only stacked/wrapped footer rule applied. |
 | Live 220-URL crawl / Search Console | **NOT VERIFIED** | Branch-local tests and sitemap presence do not prove live-host crawlability, indexing or Google selection. |
 | SEO-ready / AdSense-ready | **NOT CLAIMED** | No blanket readiness or indexing claim. AdSense remains deferred. |
 
@@ -28,11 +28,23 @@
 1. **Primary per-tool status is editorial status only:** “Editorial review complete” or “Editorial review pending.” It is not an overall SEO-ready verdict.
 2. **Existing content/source evidence** is copied from the current Scorecard row. A pending editorial status does not mean no draft or no technical work exists.
 3. **Historical technical evidence** is kept distinct from exact-head validation. Historical CI/Lighthouse references do not pass the current head.
-4. **Current-head QA is portfolio-level and currently blocked:** no current-head Browser Regression completion or 220-tool audit artifact is available. Do not mark individual routes current-head PASS based on older runs.
+4. **Exact code-head QA is verified:** use the run IDs and artifact references in the latest QA section below. These results do not establish live-host indexing or Search Console status.
 5. Do not re-implement IDs already covered by earlier batches. Batch 5 and Batch 6 (IDs 086–125) are explicitly protected.
 6. A future editorial batch must contain only real gaps discovered in this register's row notes and source review, in pairs of 20 tools per batch. No duplicate scope.
 7. QA dimensions remain separate: Finance CI, Browser Regression, Lighthouse, editorial review, live crawl/indexability. Record run ID, commit SHA and artifact for each.
 8. PR #80 stays Draft. No merge, production deployment, upgrade work or scope expansion without explicit user approval.
+
+## Latest exact-head diagnostic and QA — 2026-12-01
+
+- **Code-tested PR head:** `5796d6a580862c0d5d0bb885c69d28d470d03d62`. The later documentation reconciliation commit does not change application code, CSS, browser tests or diagnostic scripts; QA evidence below is for this exact code head.
+- **Mobile diagnostic:** dedicated run [#46603618344](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46603618344) SUCCESS; artifact `15464427995`. At a 375px visual viewport, homepage `/` and Savings Goal `?tool=savings` both report document/body `scrollWidth=375`. The earlier 502px document width came from the footer's single-row flex layout: the five-link footer navigation plus copyright extended beyond the viewport. The minimal mobile-only footer column/wrapping rule closes this blocker.
+- **Route correction:** `savings-goal` is not a stable tool ID. The registered ID and homepage link are `savings`; the browser regression and diagnostic now use `?tool=savings`.
+- **Finance CI / Browser Regression:** run [#46603618304](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46603618304) SUCCESS on the code-tested PR head. `npm run check`, `npm test` (393/393), Frankfurter API, Browser Regression (244/244), and the mobile overflow subtest passed. Rendered SEO metadata + FAQPage JSON-LD tests passed for all 220 routes; all 220 sitemap tool URLs passed crawlable metadata/canonical checks.
+- **220-tool functional audit:** artifact `15464419345`; 220 desktop + 220 mobile executions (440 total), 220/220 representative handlers passed in each viewport, zero functional/layout failures and zero browser runtime/console errors. The artifact's `sourceCommit` is GitHub's synthetic PR merge ref `10f89362b6f9d5f92eab0abe7ed4a9dd36baa0ae`; the workflow run's PR head is `5796d6a580862c0d5d0bb885c69d28d470d03d62`.
+- **Lighthouse / CLS:** run [#46603618370](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46603618370) SUCCESS on the same code-tested PR head; artifact `15465415754`. Mobile Tool LCP 2.0s, TBT 80ms, CLS 0.028; Mobile Homepage 2.9s / 210ms / 0.000; Desktop Tool 0.5s / 0ms / 0.017; Desktop Homepage 0.7s / 0ms / 0.000. Against the prior Mobile Tool baseline (LCP 3.012s, TBT 89ms, CLS 0.028), LCP is 1.012s lower, TBT 9ms lower, CLS unchanged. Do not attribute these timing differences solely to the footer CSS patch.
+- **Editorial status unchanged:** 80/220 complete; 140/220 pending. No content batch was started. IDs 086–125 (Batch 5/6) remain protected.
+- **Next:** inspect all 140 pending IDs for actual editorial gaps and missing sign-off/evidence, reusing existing drafts. Only then begin paired 20-tool batches. No new work on already-covered IDs.
+- PR #80 remains Open/Draft/unmerged. No production deploy, no AdSense application, and no unrelated upgrades.
 
 ## Per-ID register
 
@@ -261,11 +273,11 @@
 
 ## Canonical resume point
 
-1. Keep this register authoritative; reconcile Scorecard and `PROJECT_STATE.md` to it. Gap Queue is a task queue, not a competing status register.
-2. Obtain a reliable Mobile Browser Regression diagnostic for `/` and `?tool=savings-goal`; do not patch CSS or `app.js` before the offending element is evidenced.
-3. If and only if a real overflow source is proven, make the smallest targeted patch.
-4. Run one consolidated exact-head QA cycle on the resulting commit: Finance CI, Browser Regression + 220-tool audit artifact, and Lighthouse. Record each result separately.
-5. Only after the blocker is closed, inspect the 140 editorial-pending IDs for actual content gaps and proceed in two 20-tool batches at a time, reusing evidence and never redoing Batch 5/6.
+1. Preserve this register as the single per-ID status authority.
+2. Mobile overflow blocker is closed for the verified 375px homepage and Savings Goal routes; the route uses stable ID `savings`.
+3. Exact code-head Finance CI, Browser Regression, 220-tool audit artifact, rendered 220-route SEO checks and Lighthouse have passed; see the latest QA evidence section below.
+4. Next task is an audit-only editorial gap reconciliation for IDs 081–220, with special care to preserve Batch 5/6 (086–125). Do not start implementation until real content gaps are identified.
+5. After that audit, continue in paired batches of 20 tools, reusing evidence and excluding already-completed work.
 
 ## Known documentation reconciliation items
 
