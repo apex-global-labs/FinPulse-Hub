@@ -2,8 +2,8 @@
 
 - **Checkpoint:** 2026-12-01
 - **Authority:** `docs/SEO_220_ID_CANONICAL_REGISTER_2026-12-01.md` is the single source of per-ID editorial status and evidence.
-- **Branch history:** commits after the last code-tested head are documentation reconciliation and workflow-trigger filtering only; no application or browser-test code changed.
-- **Last code-tested head:** `5796d6a580862c0d5d0bb885c69d28d470d03d62`.
+- **Last successful code-tested head:** `624adf3e9b5835a238a22e8db172c70ed8c03dd3` (historical QA only).
+- **Correction code head:** `6d1e203c3f0be1a1d5d6ba4caae1f3c2982f6a3c`; subsequent commits only reconciled audit/tracker documents. Current PR head: `e516048ae9491649bda573061c456831794e57d2`.
 - **Release state:** PR #80 Open / Draft / Unmerged. Production remains on `main`; no merge or deployment.
 
 ## Verified current status
@@ -11,7 +11,7 @@
 | Area | Current status | Evidence / qualification |
 |---|---|---|
 | Calculator inventory | **220/220 IDs** | Canonical register contains one row per stable ID; detailed source/metadata notes remain in the 220-tool Scorecard. |
-| Editorial review | **216 complete / 4 correction validations pending** | Supplemental source re-audit reopened IDs 146, 149, 158, 161 and 165; see the dedicated audit report. Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
+| Editorial review | **216 complete / 4 correction validations pending** | IDs 146, 149, 158 and 165 have implemented corrections with regression assertions added; execution on the current code head is pending. ID 161 is confirmed correct and remains complete. |
 | Batch 5 and Batch 6 | **Evidence reconciliation complete; no redo** | IDs 086–125. Existing source audits and QA were reused; no content/code rewritten. |
 | Mobile overflow | **Closed for tested 375px routes** | Diagnostic #46622522463 SUCCESS. Homepage `/` and Savings `?tool=savings` both have document/body scrollWidth 375px. Footer single-row flex layout was the cause; a minimal mobile stacking/wrapping rule was applied. |
 | Finance CI / Browser Regression | **PASS on latest tested code** | #46622522391 SUCCESS: 244/244 tests; rendered SEO 220/220; 34-page Finance FAQ uniqueness and single-registry guards passed; 440/440 desktop/mobile functional executions, zero failures/runtime errors. Artifact 15473846251. |
@@ -166,9 +166,18 @@
 
 ## Correction implementation checkpoint — 2026-12-01
 
-- Current PR #80 head: `6d1e203c3f0be1a1d5d6ba4caae1f3c2982f6a3c` (Open / Draft / Unmerged).
+- Current PR #80 head: `e516048ae9491649bda573061c456831794e57d2` (Open / Draft / Unmerged). Correction code/tests are in code-updated head `6d1e203c3f0be1a1d5d6ba4caae1f3c2982f6a3c`; later commits only update audit/tracker documents.
 - Implemented: ID 146 blank-line behavior clarified; ID 149 plus-to-space decode behavior documented; ID 158 alpha-bearing RGBA/HSLA syntax rejected rather than silently discarding alpha; ID 165 percentage formula corrected with `/100`.
 - ID 161 is confirmed already correct in source: the example explicitly states the illustrative US 4.0 profile and gives the weighted result 3.66. It remains editorial complete; no rewrite.
 - Added regression assertions in `tests/developer-tools.test.cjs` and `tests/education-lifestyle.test.cjs` for these behaviors and SEO text.
 - GitHub Actions query for current head returned no workflow runs. The last available successful runs (#46622522391, #46622522380, #46622522463) tested prior code head `624adf3`; they cannot certify these changes. Exact-head Finance CI / Browser Regression / Lighthouse remain **PENDING**.
 - No merge or deployment. PR #80 remains Draft.
+
+
+## Current exact-head QA gate — 2026-12-01
+
+- Current PR #80 head: `e516048ae9491649bda573061c456831794e57d2` (Draft / Unmerged). Code and targeted tests were last changed at `6d1e203c3f0be1a1d5d6ba4caae1f3c2982f6a3c`; later commits are documentation-only.
+- Current code changes: IDs 146/149/165 SEO copy corrections, ID 158 opaque-only parser behavior, and targeted regression assertions in developer/education test files. ID 161 remains complete without rewrite.
+- Exact-head Actions lookup returned zero runs. Last available successful CI/Lighthouse/Mobile Overflow runs (#46622522391, #46622522380, #46622522463) are on prior tested head `624adf3`.
+- The CI workflow listens to pull_request changes but ignores docs/Markdown/workflow-only changes; the correction commits include application/test file changes, yet no current-head run is present. The Lighthouse manual workflow checks out `main`, so it is not evidence for draft PR code. Do not claim PASS.
+- Next: obtain a Finance CI run for the code-updated PR revision, then run candidate/draft-head browser regression and Lighthouse using a workflow that checks out the PR head. Keep all four correction statuses pending until evidence is available.
