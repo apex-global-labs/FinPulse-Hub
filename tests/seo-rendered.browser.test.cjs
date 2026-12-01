@@ -462,5 +462,5 @@ test("all 220 sitemap tool URLs render crawlable metadata and canonical output",
 
 test("original HTML leaves canonical selection to the route-aware runtime", async () => {
   const html = await readFile(join(process.cwd(), "index.html"), "utf8");
-  assert.doesNotMatch(html, /<link\\b[^>]*\\brel=["\']canonical["\']/i, "source HTML must not conflict with per-route JavaScript canonical URLs");
+  assert.doesNotMatch(html, /<link\b[^>]*\brel=["\']canonical["\']/i, "source HTML must not conflict with per-route JavaScript canonical URLs");
 });
