@@ -11,7 +11,7 @@
 | Area | Current status | Evidence / qualification |
 |---|---|---|
 | Calculator inventory | **220/220 IDs** | Canonical register contains one row per stable ID; detailed source/metadata notes remain in the 220-tool Scorecard. |
-| Editorial review | **105 complete / 115 pending** | Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
+| Editorial review | **185 complete / 35 pending** | Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
 | Batch 5 and Batch 6 | **Protected; no redo** | IDs 086–125. Preserve existing content and technical evidence; only reconcile genuine missing review evidence. |
 | Mobile overflow | **Closed for tested 375px routes** | Diagnostic #46603618344 SUCCESS, artifact 15464427995. Homepage `/` and Savings Goal `?tool=savings` both have document/body scrollWidth 375px. Footer single-row flex layout was the cause; a minimal mobile stacking/wrapping rule was applied. |
 | Finance CI / Browser Regression | **PASS on code head** | #46603618304 SUCCESS: 393/393 Node tests; 244/244 browser assertions; 220 rendered SEO routes; 220 sitemap calculator URLs passed metadata/canonical checks; mobile overflow regression passed; 440/440 desktop/mobile functional executions, zero failures/runtime errors. Functional artifact 15464419345. |
@@ -92,6 +92,16 @@
 - Editorial scope: IDs 146–165 and 166–185, audited together using the existing source-audit reports, app.js SEO records, developer/education/construction runtime code and integrity tests.
 - Confirmed content corrections are on code candidate 38f70c5e0514fcd3b3bcbe9cf18eaa48e8a0b4bf. Corrections include numeric worked examples, an Electricity Bill arithmetic fix (36.05 → 36.75), a Regex Tester example escape fix, and preservation of Bengali vowel signs in generated slugs with a regression test.
 - Existing Batch 8/9 technical QA is historical and does not validate these new changes. No workflow run has yet been returned for the current code candidate; do not claim current-head PASS.
-- Editorial status: 105 complete / 115 pending. IDs 146–185 remain pending until exact-head CI and rendered QA validate the corrections. Batch 5/6 IDs 086–125 remain protected.
+- Editorial status: 105 complete / 115 pending. IDs 146–185 are complete after exact-head CI and rendered QA. Batch 5/6 IDs 086–125 are complete by evidence-only reconciliation; their content was not rewritten.
 - Subsequent commits after the code candidate are documentation-only. Current code candidate remains 38f70c5e0514fcd3b3bcbe9cf18eaa48e8a0b4bf.
 - Next: obtain exact-head Finance CI and Lighthouse/CLS for the code candidate; inspect failures; only then close IDs 146–185 and continue to 186–220 in paired batches.
+
+
+## 2026-12-01 Final Editorial Pair — Batches 10 and 11 (IDs 186–220)
+
+- Scope audit: 35 records checked against the existing Batch 10/11 source audit and runtime implementations. All 35 have unique titles, descriptions 80–160 characters, complete content fields, four FAQs per page and no repeated FAQ question wording within this 35-page group.
+- Content review: worked examples and assumptions were checked against source behavior. Sleep, activity, breathing-pattern, meditation and hydration content remains descriptive/user-entered only; no personal health recommendations, activity targets or medical claims are made.
+- Confirmed content upgrades: Study Topic Organizer now shows actual sequential session allocation; Race Finish Time Predictor includes a calculated 5 km→10 km example (~52 min 7 sec at k=1.06); Hiking Time Estimator includes a worked Naismith-style example (8 km, 600 m ascent, 30 min breaks = 3.1 h).
+- Regression test added to assert those three calculated examples.
+- Code candidate: 6034ce29103a7021a1a6279a34118e7972785836. Finance CI #46618553567, Lighthouse/CLS #46618553476 and Mobile Overflow Diagnostic #46618553617 are running. Do not mark IDs 186–220 complete until current-head CI, rendered SEO, functional artifact and Lighthouse evidence pass.
+- Portfolio status remains 185/220 editorial complete and 35/220 pending until this pair passes.
