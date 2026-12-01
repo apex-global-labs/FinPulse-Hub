@@ -385,14 +385,14 @@ test("rendered SEO metadata and FAQPage JSON-LD for 220 routes across Batches 1â
 
 test("all 220 sitemap tool URLs render crawlable metadata and canonical output", { timeout: 240000 }, async () => {
   const sitemap = await readFile(join(process.cwd(), "sitemap.xml"), "utf8");
-  const ids = [...sitemap.matchAll(/<loc>[^<]*[?&]tool=([^&#<]+)[^<]*<\\/loc>/g)]
+  const ids = [...sitemap.matchAll(/<loc>[^<]*[?&]tool=([^&#<]+)[^<]*<\/loc>/g)]
     .map(match => decodeURIComponent(match[1]));
   assert.equal(ids.length, 220, "sitemap contains exactly 220 tool URLs");
   assert.equal(new Set(ids).size, 220, "sitemap tool IDs are unique");
 
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
-    const path = pathname.replace(/^\\/+/, "") || "index.html";
+    const path = pathname.replace(/^\/+/, "") || "index.html";
     try {
       const data = await readFile(join(process.cwd(), path));
       const type = path.endsWith(".css") ? "text/css"
