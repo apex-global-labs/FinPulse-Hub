@@ -53,3 +53,9 @@
 - Candidate Lighthouse/CLS: mobile and desktop audits passed; CLS budget enforced successfully.
 - Merge/deployment: not performed; PR #80 remains Draft-only.
 - Editorial content/intent review remains pending; technical rendered-QA success does not mean editorially Ready.
+
+
+## Protected editorial evidence reconciliation — 2026-12-01
+
+- Batch 6 IDs 106–125 were reviewed without modifying existing content or code. Current-head Finance CI #46616425728 passed 244/244 tests and rendered SEO 220/220 routes; functional audit artifact 15470811953 passed 220 desktop + 220 mobile executions with zero failures/runtime errors. Lighthouse/CLS #46616425809 passed.
+- Editorial status: complete by evidence reconciliation. Existing source-grounded conversion factors, formulas, examples, assumptions and exclusions remain unchanged.
