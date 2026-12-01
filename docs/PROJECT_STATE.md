@@ -707,3 +707,11 @@ The dedicated branch adds five Developer wrap-up tools, twelve Education & Study
 - Four correction validations (IDs 146, 149, 158, 165) remain Pending / Deferred. Their source corrections and tests are retained; they are not declared complete and will not block independent SEO work or be re-audited.
 - Resume active SEO at canonical source/runtime consistency: original HTML currently declares the homepage canonical while `app.js` changes it for calculator routes. Add a targeted test, then make the minimal standards-aligned change. Next investigate measured mobile LCP/TBT and validate global SERP demand with dated country-specific evidence.
 - Preserve the 220/220 editorial work and Batch 5/6. PR #80 remains Draft; no merge/deploy without explicit approval; AdSense deferred.
+
+
+## 2026-12-01 canonical SEO patch candidate
+
+- Current PR #80 head: `c77ad13e404e6a20d28f43dc10c39ca3b1e1201d` (Open / Draft / Unmerged).
+- Removed the static homepage canonical that conflicted with per-tool canonical values injected by `app.js`. Homepage now receives one runtime self-canonical; calculator routes keep route-specific canonical generation. Added regression assertions for original source HTML, homepage canonical and one canonical per calculator route.
+- QA has not run on this head. Treat as an unvalidated Draft candidate; do not claim PASS or merge/deploy. Historical CI evidence is not applicable to this SHA.
+- Four correction validations (146,149,158,165) remain Pending / Deferred and outside active work. CI dispatch workaround retired. Next active work: canonical patch validation when possible, then evidence-led mobile LCP/TBT profiling and global country-level SERP demand research.
