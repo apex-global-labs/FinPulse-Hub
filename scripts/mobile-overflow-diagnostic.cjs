@@ -24,7 +24,7 @@ const mime = {
 async function main() {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
-    const relative = pathname.replace(/^\\/+/, "") || "index.html";
+    const relative = pathname.replace(/^\/+/, "") || "index.html";
     try {
       const data = await readFile(join(process.cwd(), relative));
       res.writeHead(200, { "content-type": mime[extname(relative)] || "application/octet-stream" });
@@ -135,7 +135,7 @@ async function main() {
       sourceCommit: process.env.GITHUB_SHA || "local",
       viewport: { width: 375, height: 812, isMobile: true },
       results
-    }, null, 2) + "\\n");
+    }, null, 2) + "\n");
     console.log("MOBILE_OVERFLOW_DIAGNOSTIC_COMPLETE " + JSON.stringify({
       routes: results.map(x => x.route),
       widths: results.map(x => ({ route: x.route, viewport: x.viewport, documentScrollWidth: x.documentScrollWidth, bodyScrollWidth: x.bodyScrollWidth }))
