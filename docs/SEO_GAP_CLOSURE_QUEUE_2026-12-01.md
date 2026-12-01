@@ -181,3 +181,13 @@
 - Exact-head Actions lookup returned zero runs. Last available successful CI/Lighthouse/Mobile Overflow runs (#46622522391, #46622522380, #46622522463) are on prior tested head `624adf3`.
 - The CI workflow listens to pull_request changes but ignores docs/Markdown/workflow-only changes; the correction commits include application/test file changes, yet no current-head run is present. The Lighthouse manual workflow checks out `main`, so it is not evidence for draft PR code. Do not claim PASS.
 - Next: obtain a Finance CI run for the code-updated PR revision, then run candidate/draft-head browser regression and Lighthouse using a workflow that checks out the PR head. Keep all four correction statuses pending until evidence is available.
+
+
+## 2026-12-01 workflow-blocker retirement — active queue supersedes older resume notes
+
+- Current PR #80 head after CI-workaround cleanup: `28ca4527f38e32fa6fb2faba87a0923b0c5f05e1` (Open / Draft / Unmerged).
+- `.github/workflows/ci.yml` on the Draft branch is restored to the same trigger configuration as `main`; the ineffective `workflow_dispatch` workaround has been removed. No main change, merge or deployment. Stop pursuing dispatch through the current connector.
+- IDs 146, 149, 158 and 165 retain their correction code/tests but remain **Pending / Deferred validation**. Do not mark complete and do not redo their source audit. They are outside the active work queue for now.
+- **Next active task:** source-level canonical consistency fix: remove the conflict between the homepage canonical in original `index.html` and per-route canonical assignment in `app.js`; add a focused regression assertion before changing code. Then profile the known Mobile Tool TBT / Home LCP issues and validate global SERP demand country by country using dated evidence.
+- Reuse all completed 220-page editorial work and protected Batch 5/6 evidence. No broad re-audit or repeated QA without a new code change.
+- PR #80 stays Draft; no merge/deploy without explicit approval; AdSense application remains deferred.
