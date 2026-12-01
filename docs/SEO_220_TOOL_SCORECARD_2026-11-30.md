@@ -494,3 +494,11 @@ No keyword stuffing, copied content, fabricated reviews/ratings, or guaranteed r
 - Latest successful QA run #46622522391 / Lighthouse #46622522380 / Mobile Diagnostic #46622522463 applies to tested branch head 624adf3, not the current PR head.
 - Current PR head 862ebb897622cb12fe23b57682ae4e5f63625db4 includes the 34-page Finance FAQ replacements, single-source app.js cleanup, and mobile first-fold CSS/diagnostic assertion. Static content checks pass, but exact-head CI/Lighthouse/diagnostic have not yet run on these changes.
 - Do not mark the current draft head QA PASS until all three workflows have run against it. The 220/220 editorial content review remains complete; QA status for the latest technical/content refinements is pending.
+
+
+## Current PR-head QA boundary — 2026-12-01
+
+- Last successful Finance CI #46622522391, Lighthouse #46622522380 and Mobile Overflow #46622522463 tested branch head `624adf3` (synthetic merge `3a773775`); these results do not cover the latest PR-head changes.
+- Current PR head at this reconciliation: `7962a503d3df0992a7b7b24e34c7ea3f6f6a8fd9` (Draft). It includes 34 Finance FAQ rewrites, single-source app.js cleanup, mobile directory first-fold CSS spacing and a new 375×812 diagnostic assertion.
+- Static audit: 34 Finance pages have 136/136 unique FAQ questions; 220 canonical SEO records remain with four FAQs each. Regression guard is added. Current-head CI/browser/Lighthouse is still pending.
+- Do not claim current-head PASS or merge/deploy until Finance CI, Candidate Lighthouse and Mobile Overflow Diagnostic run against the current head.
