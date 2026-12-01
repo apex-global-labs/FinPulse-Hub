@@ -67,3 +67,10 @@ Remaining evidence gates:
 - Lighthouse/CLS #46474278345: SUCCESS — SEO 100 on all four audited routes; CLS all below 0.10. Mobile performance 86/90 and homepage accessibility 92 remain optimization opportunities.
 - PR #80 remains Open + Draft + Unmerged. No merge or production deployment.
 - No AdSense application is part of this batch.
+
+
+## Final FAQ uniqueness follow-up — 2026-12-01
+
+- The later portfolio-wide FAQ audit found shared generic question stems across 34 Finance records. The 34 IDs explicitly listed in `tests/seo-finance-faq-uniqueness.test.cjs` were corrected in the existing SEO content map.
+- Current code head `9dad06f` replaces generic prompts with tool-specific questions and answers. Automated test passed in Finance CI #46621380221; total `npm test` result 244/244.
+- The test asserts four FAQs per record and uniqueness of all 136 question strings across the 34-page set. No calculator formulas or engine logic were changed.
