@@ -326,6 +326,7 @@ test("rendered SEO metadata and FAQPage JSON-LD for 220 routes across Batches 1â
         );
 
         const expectedCanonical = base + "/?tool=" + encodeURIComponent(id);
+        assert.equal(await page.locator('link[rel="canonical"]').count(), 1, id + " has exactly one canonical link");
         assert.equal(
           await page.locator('link[rel="canonical"]').getAttribute("href"),
           expectedCanonical,
