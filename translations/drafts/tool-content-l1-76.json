@@ -1,0 +1,2291 @@
+{
+  "schemaVersion": 1,
+  "kind": "tool-content-locale-drafts",
+  "batch": "L1-76",
+  "sourceCommit": "e8dcb2e97d7ceda4869c9c7d1eb9ad84622df64e",
+  "supportedLocales": [
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "records": [
+    {
+      "toolId": "matrix-operations",
+      "locale": "hi",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "मैट्रिक्स ऑपरेशन कैलकुलेटर",
+          "description": "A × B क्रम में दो 2×2 मैट्रिक्स को जोड़ें, घटाएँ या गुणा करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "बीजगणित और रैखिक बीजगणित"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "क्रिया",
+            "helpText": "मैट्रिक्स A और B के लिए क्रिया चुनें।",
+            "placeholder": "क्रिया चुनें",
+            "validationMessage": "जोड़, घटाव या गुणा चुनें।",
+            "options": [
+              {
+                "key": "add",
+                "label": "जोड़"
+              },
+              {
+                "key": "subtract",
+                "label": "घटाव"
+              },
+              {
+                "key": "multiply",
+                "label": "गुणा"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "A11 दर्ज करें।",
+            "placeholder": "A11",
+            "validationMessage": "A11 सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "A12 दर्ज करें।",
+            "placeholder": "A12",
+            "validationMessage": "A12 सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "A21 दर्ज करें।",
+            "placeholder": "A21",
+            "validationMessage": "A21 सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "A22 दर्ज करें।",
+            "placeholder": "A22",
+            "validationMessage": "A22 सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "e",
+            "label": "B11",
+            "helpText": "B11 दर्ज करें।",
+            "placeholder": "B11",
+            "validationMessage": "B11 सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "g",
+            "label": "B12",
+            "helpText": "B12 दर्ज करें।",
+            "placeholder": "B12",
+            "validationMessage": "B12 सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "h",
+            "label": "B21",
+            "helpText": "B21 दर्ज करें।",
+            "placeholder": "B21",
+            "validationMessage": "B21 सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "j",
+            "label": "B22",
+            "helpText": "B22 दर्ज करें।",
+            "placeholder": "B22",
+            "validationMessage": "B22 सीमित और मान्य संख्या होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "फिर से गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "परिणाम मैट्रिक्स",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "पंक्ति 1"
+            },
+            {
+              "key": "metric-2",
+              "label": "पंक्ति 2"
+            },
+            {
+              "key": "metric-3",
+              "label": "क्रिया"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "पंक्ति 1"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "पंक्ति 2"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "क्रिया"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "परिणाम मैट्रिक्स",
+          "formulaDescription": "A ± B = element-wise operation; AB uses row-by-column products",
+          "steps": [
+            "दोनों 2×2 मैट्रिक्स और चुनी गई क्रिया पढ़ें।",
+            "जोड़ या घटाव के लिए समान स्थानों के तत्वों पर क्रिया करें।",
+            "गुणा के लिए A की प्रत्येक पंक्ति को B के प्रत्येक स्तंभ से गुणा करें।",
+            "गुणा का क्रम A × B रखें और जाँचें कि हर परिणाम सीमित है।"
+          ],
+          "assumptions": [
+            "दोनों मैट्रिक्स 2×2 हैं; गुणा A*B क्रम में होता है; प्रत्येक परिणाम प्रविष्टि सीमित होनी चाहिए।",
+            "जब तक कोई अधिक विशिष्ट क्षेत्र-सीमा न दी गई हो, इनपुट सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "आपके दर्ज किए गए मानों से गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "दोनों मैट्रिक्स 2×2 हैं; गुणा A*B क्रम में होता है; प्रत्येक परिणाम प्रविष्टि सीमित होनी चाहिए।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "मैट्रिक्स की सभी प्रविष्टियाँ सीमित होनी चाहिए।",
+            "recoveryHint": "सभी आठ कोशिकाओं में सीमित संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "मान्य मैट्रिक्स क्रिया चुनें।",
+            "recoveryHint": "जोड़, घटाव या गुणा चुनें।"
+          },
+          {
+            "key": "range",
+            "message": "परिणाम की कोई प्रविष्टि संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसी प्रविष्टियाँ दर्ज करें जिनसे सीमित परिणाम मिलें।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-operations-1",
+            "question": "कौन-सा मैट्रिक्स आकार समर्थित है?",
+            "answer": "दो 2×2 मैट्रिक्स।"
+          },
+          {
+            "key": "faq-matrix-operations-2",
+            "question": "क्या गुणा का क्रम महत्वपूर्ण है?",
+            "answer": "हाँ। परिणाम A × B होता है।"
+          },
+          {
+            "key": "faq-matrix-operations-3",
+            "question": "कौन-सी क्रियाएँ उपलब्ध हैं?",
+            "answer": "जोड़, घटाव और गुणा।"
+          }
+        ],
+        "guide": {
+          "title": "मैट्रिक्स ऑपरेशन कैलकुलेटर मार्गदर्शिका",
+          "introduction": "A × B क्रम में दो 2×2 मैट्रिक्स को जोड़ें, घटाएँ या गुणा करें।",
+          "steps": [
+            {
+              "key": "matrix-operations-guide-step-1",
+              "title": "चरण 1",
+              "body": "दोनों 2×2 मैट्रिक्स और चुनी गई क्रिया पढ़ें।"
+            },
+            {
+              "key": "matrix-operations-guide-step-2",
+              "title": "चरण 2",
+              "body": "जोड़ या घटाव के लिए समान स्थानों के तत्वों पर क्रिया करें।"
+            },
+            {
+              "key": "matrix-operations-guide-step-3",
+              "title": "चरण 3",
+              "body": "गुणा के लिए A की प्रत्येक पंक्ति को B के प्रत्येक स्तंभ से गुणा करें।"
+            },
+            {
+              "key": "matrix-operations-guide-step-4",
+              "title": "चरण 4",
+              "body": "गुणा का क्रम A × B रखें और जाँचें कि हर परिणाम सीमित है।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-operations-guide-section-1",
+              "heading": "गणना विधि",
+              "body": "A ± B = element-wise operation; AB uses row-by-column products"
+            },
+            {
+              "key": "matrix-operations-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "दोनों मैट्रिक्स 2×2 हैं; गुणा A*B क्रम में होता है; प्रत्येक परिणाम प्रविष्टि सीमित होनी चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "मैट्रिक्स ऑपरेशन कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "A × B क्रम में दो 2×2 मैट्रिक्स को जोड़ें, घटाएँ या गुणा करें।",
+          "h1": "मैट्रिक्स ऑपरेशन कैलकुलेटर",
+          "introduction": "A × B क्रम में दो 2×2 मैट्रिक्स को जोड़ें, घटाएँ या गुणा करें।",
+          "faq": [
+            {
+              "key": "faq-matrix-operations-1",
+              "question": "कौन-सा मैट्रिक्स आकार समर्थित है?",
+              "answer": "दो 2×2 मैट्रिक्स।"
+            },
+            {
+              "key": "faq-matrix-operations-2",
+              "question": "क्या गुणा का क्रम महत्वपूर्ण है?",
+              "answer": "हाँ। परिणाम A × B होता है।"
+            },
+            {
+              "key": "faq-matrix-operations-3",
+              "question": "कौन-सी क्रियाएँ उपलब्ध हैं?",
+              "answer": "जोड़, घटाव और गुणा।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "मैट्रिक्स ऑपरेशन कैलकुलेटर",
+          "formLabel": "मैट्रिक्स ऑपरेशन कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "मैट्रिक्स ऑपरेशन कैलकुलेटर का परिणाम",
+          "chartLabel": "मैट्रिक्स परिणाम का दृश्य",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "क्रिया"
+            },
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            },
+            {
+              "key": "e",
+              "label": "B11"
+            },
+            {
+              "key": "g",
+              "label": "B12"
+            },
+            {
+              "key": "h",
+              "label": "B21"
+            },
+            {
+              "key": "j",
+              "label": "B22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A ± B = element-wise operation; AB uses row-by-column products",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "h": {
+            "type": "finite-real"
+          },
+          "j": {
+            "type": "finite-real"
+          },
+          "rule": "Both matrices are 2x2; multiply A*B; every result entry finite."
+        },
+        "inputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g",
+          "h",
+          "j"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-matrix-operations-1",
+          "faq-matrix-operations-2",
+          "faq-matrix-operations-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-operations-guide-step-1",
+          "matrix-operations-guide-step-2",
+          "matrix-operations-guide-step-3",
+          "matrix-operations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-operations-guide-section-1",
+          "matrix-operations-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "matrix-operations",
+      "locale": "ar",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة عمليات المصفوفات",
+          "description": "اجمع مصفوفتين 2×2 أو اطرح إحداهما من الأخرى أو اضربهما بترتيب A × B.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الجبر والجبر الخطي"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "العملية",
+            "helpText": "اختر العملية للمصفوفتين A وB.",
+            "placeholder": "اختر العملية",
+            "validationMessage": "اختر الجمع أو الطرح أو الضرب.",
+            "options": [
+              {
+                "key": "add",
+                "label": "جمع"
+              },
+              {
+                "key": "subtract",
+                "label": "طرح"
+              },
+              {
+                "key": "multiply",
+                "label": "ضرب"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "أدخل A11.",
+            "placeholder": "A11",
+            "validationMessage": "يجب أن تكون A11 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "أدخل A12.",
+            "placeholder": "A12",
+            "validationMessage": "يجب أن تكون A12 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "أدخل A21.",
+            "placeholder": "A21",
+            "validationMessage": "يجب أن تكون A21 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "أدخل A22.",
+            "placeholder": "A22",
+            "validationMessage": "يجب أن تكون A22 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "e",
+            "label": "B11",
+            "helpText": "أدخل B11.",
+            "placeholder": "B11",
+            "validationMessage": "يجب أن تكون B11 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "g",
+            "label": "B12",
+            "helpText": "أدخل B12.",
+            "placeholder": "B12",
+            "validationMessage": "يجب أن تكون B12 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "h",
+            "label": "B21",
+            "helpText": "أدخل B21.",
+            "placeholder": "B21",
+            "validationMessage": "يجب أن تكون B21 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "j",
+            "label": "B22",
+            "helpText": "أدخل B22.",
+            "placeholder": "B22",
+            "validationMessage": "يجب أن تكون B22 قيمة محدودة وصالحة."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "مصفوفة النتيجة",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "الصف 1"
+            },
+            {
+              "key": "metric-2",
+              "label": "الصف 2"
+            },
+            {
+              "key": "metric-3",
+              "label": "العملية"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "الصف 1"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الصف 2"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "العملية"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "مصفوفة النتيجة",
+          "formulaDescription": "A ± B = element-wise operation; AB uses row-by-column products",
+          "steps": [
+            "اقرأ المصفوفتين 2×2 والعملية المحددة.",
+            "في الجمع أو الطرح، نفّذ العملية على العناصر المتناظرة.",
+            "في الضرب، اضرب كل صف من A في كل عمود من B.",
+            "حافظ على ترتيب الضرب A × B وتحقق من أن كل نتيجة محدودة."
+          ],
+          "assumptions": [
+            "كلتا المصفوفتين 2×2؛ يتم الضرب بالترتيب A*B؛ ويجب أن تكون كل خانة في النتيجة محدودة.",
+            "تُعد المدخلات أعدادًا حقيقية محدودة ما لم يُذكر قيد مجال أكثر تحديدًا."
+          ],
+          "notes": [
+            "تُجرى الحسابات محليًا في متصفحك باستخدام القيم التي تدخلها."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض معلوماتية ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "كلتا المصفوفتين 2×2؛ يتم الضرب بالترتيب A*B؛ ويجب أن تكون كل خانة في النتيجة محدودة."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون جميع خانات المصفوفة محدودة.",
+            "recoveryHint": "أدخل أعدادًا محدودة في الخانات الثماني."
+          },
+          {
+            "key": "invalid-operation",
+            "message": "اختر عملية مصفوفات صالحة.",
+            "recoveryHint": "اختر الجمع أو الطرح أو الضرب."
+          },
+          {
+            "key": "range",
+            "message": "إحدى خانات النتيجة خارج النطاق العددي.",
+            "recoveryHint": "استخدم مدخلات تنتج نتائج محدودة."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-operations-1",
+            "question": "ما حجم المصفوفات المدعوم؟",
+            "answer": "مصفوفتان بحجم 2×2."
+          },
+          {
+            "key": "faq-matrix-operations-2",
+            "question": "هل يؤثر ترتيب الضرب؟",
+            "answer": "نعم. النتيجة هي A × B."
+          },
+          {
+            "key": "faq-matrix-operations-3",
+            "question": "ما العمليات المتاحة؟",
+            "answer": "الجمع والطرح والضرب."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة عمليات المصفوفات",
+          "introduction": "اجمع مصفوفتين 2×2 أو اطرح إحداهما من الأخرى أو اضربهما بترتيب A × B.",
+          "steps": [
+            {
+              "key": "matrix-operations-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "اقرأ المصفوفتين 2×2 والعملية المحددة."
+            },
+            {
+              "key": "matrix-operations-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "في الجمع أو الطرح، نفّذ العملية على العناصر المتناظرة."
+            },
+            {
+              "key": "matrix-operations-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "في الضرب، اضرب كل صف من A في كل عمود من B."
+            },
+            {
+              "key": "matrix-operations-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "حافظ على ترتيب الضرب A × B وتحقق من أن كل نتيجة محدودة."
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-operations-guide-section-1",
+              "heading": "طريقة الحساب",
+              "body": "A ± B = element-wise operation; AB uses row-by-column products"
+            },
+            {
+              "key": "matrix-operations-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "كلتا المصفوفتين 2×2؛ يتم الضرب بالترتيب A*B؛ ويجب أن تكون كل خانة في النتيجة محدودة."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة عمليات المصفوفات | FinPulse Hub",
+          "metaDescription": "اجمع مصفوفتين 2×2 أو اطرح إحداهما من الأخرى أو اضربهما بترتيب A × B.",
+          "h1": "حاسبة عمليات المصفوفات",
+          "introduction": "اجمع مصفوفتين 2×2 أو اطرح إحداهما من الأخرى أو اضربهما بترتيب A × B.",
+          "faq": [
+            {
+              "key": "faq-matrix-operations-1",
+              "question": "ما حجم المصفوفات المدعوم؟",
+              "answer": "مصفوفتان بحجم 2×2."
+            },
+            {
+              "key": "faq-matrix-operations-2",
+              "question": "هل يؤثر ترتيب الضرب؟",
+              "answer": "نعم. النتيجة هي A × B."
+            },
+            {
+              "key": "faq-matrix-operations-3",
+              "question": "ما العمليات المتاحة؟",
+              "answer": "الجمع والطرح والضرب."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة عمليات المصفوفات",
+          "formLabel": "نموذج حاسبة عمليات المصفوفات",
+          "resultAnnouncement": "نتيجة حساب عمليات المصفوفات",
+          "chartLabel": "تصور نتيجة المصفوفة",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "العملية"
+            },
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            },
+            {
+              "key": "e",
+              "label": "B11"
+            },
+            {
+              "key": "g",
+              "label": "B12"
+            },
+            {
+              "key": "h",
+              "label": "B21"
+            },
+            {
+              "key": "j",
+              "label": "B22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A ± B = element-wise operation; AB uses row-by-column products",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "h": {
+            "type": "finite-real"
+          },
+          "j": {
+            "type": "finite-real"
+          },
+          "rule": "Both matrices are 2x2; multiply A*B; every result entry finite."
+        },
+        "inputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g",
+          "h",
+          "j"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-matrix-operations-1",
+          "faq-matrix-operations-2",
+          "faq-matrix-operations-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-operations-guide-step-1",
+          "matrix-operations-guide-step-2",
+          "matrix-operations-guide-step-3",
+          "matrix-operations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-operations-guide-section-1",
+          "matrix-operations-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "matrix-operations",
+      "locale": "ur",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "میٹرکس آپریشنز کیلکولیٹر",
+          "description": "A × B ترتیب میں دو 2×2 میٹرکس جمع، تفریق یا ضرب کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "الجبر اور خطی الجبر"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "عمل",
+            "helpText": "میٹرکس A اور B کے لیے عمل منتخب کریں۔",
+            "placeholder": "عمل منتخب کریں",
+            "validationMessage": "جمع، تفریق یا ضرب منتخب کریں۔",
+            "options": [
+              {
+                "key": "add",
+                "label": "جمع"
+              },
+              {
+                "key": "subtract",
+                "label": "تفریق"
+              },
+              {
+                "key": "multiply",
+                "label": "ضرب"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "A11 درج کریں۔",
+            "placeholder": "A11",
+            "validationMessage": "A11 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "A12 درج کریں۔",
+            "placeholder": "A12",
+            "validationMessage": "A12 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "A21 درج کریں۔",
+            "placeholder": "A21",
+            "validationMessage": "A21 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "A22 درج کریں۔",
+            "placeholder": "A22",
+            "validationMessage": "A22 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "e",
+            "label": "B11",
+            "helpText": "B11 درج کریں۔",
+            "placeholder": "B11",
+            "validationMessage": "B11 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "g",
+            "label": "B12",
+            "helpText": "B12 درج کریں۔",
+            "placeholder": "B12",
+            "validationMessage": "B12 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "h",
+            "label": "B21",
+            "helpText": "B21 درج کریں۔",
+            "placeholder": "B21",
+            "validationMessage": "B21 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "j",
+            "label": "B22",
+            "helpText": "B22 درج کریں۔",
+            "placeholder": "B22",
+            "validationMessage": "B22 محدود اور درست عدد ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "نتیجے کا میٹرکس",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "قطار 1"
+            },
+            {
+              "key": "metric-2",
+              "label": "قطار 2"
+            },
+            {
+              "key": "metric-3",
+              "label": "عمل"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "قطار 1"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "قطار 2"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "عمل"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "نتیجے کا میٹرکس",
+          "formulaDescription": "A ± B = element-wise operation; AB uses row-by-column products",
+          "steps": [
+            "دونوں 2×2 میٹرکس اور منتخب عمل پڑھیں۔",
+            "جمع یا تفریق کے لیے ایک ہی مقام کے عناصر پر عمل کریں۔",
+            "ضرب کے لیے A کی ہر قطار کو B کے ہر کالم سے ضرب دیں۔",
+            "ضرب کی ترتیب A × B برقرار رکھیں اور ہر نتیجے کے محدود ہونے کی تصدیق کریں۔"
+          ],
+          "assumptions": [
+            "دونوں میٹرکس 2×2 ہیں؛ ضرب A*B ترتیب میں ہوتی ہے؛ نتیجے کی ہر قدر محدود ہونی چاہیے۔",
+            "جب تک کوئی زیادہ مخصوص دائرہ مقرر نہ ہو، ان پٹ محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "آپ کی درج کردہ قدروں سے حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر صرف معلومات کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "دونوں میٹرکس 2×2 ہیں؛ ضرب A*B ترتیب میں ہوتی ہے؛ نتیجے کی ہر قدر محدود ہونی چاہیے۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "میٹرکس کی تمام قدریں محدود ہونی چاہییں۔",
+            "recoveryHint": "آٹھوں خانوں میں محدود اعداد درج کریں۔"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "درست میٹرکس عمل منتخب کریں۔",
+            "recoveryHint": "جمع، تفریق یا ضرب منتخب کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "نتیجے کی کوئی قدر عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی قدریں درج کریں جن سے محدود نتائج حاصل ہوں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-operations-1",
+            "question": "کون سا میٹرکس سائز معاون ہے؟",
+            "answer": "دو 2×2 میٹرکس۔"
+          },
+          {
+            "key": "faq-matrix-operations-2",
+            "question": "کیا ضرب کی ترتیب اہم ہے؟",
+            "answer": "جی ہاں۔ نتیجہ A × B ہے۔"
+          },
+          {
+            "key": "faq-matrix-operations-3",
+            "question": "کون سے اعمال دستیاب ہیں؟",
+            "answer": "جمع، تفریق اور ضرب۔"
+          }
+        ],
+        "guide": {
+          "title": "میٹرکس آپریشنز کیلکولیٹر رہنما",
+          "introduction": "A × B ترتیب میں دو 2×2 میٹرکس جمع، تفریق یا ضرب کریں۔",
+          "steps": [
+            {
+              "key": "matrix-operations-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "دونوں 2×2 میٹرکس اور منتخب عمل پڑھیں۔"
+            },
+            {
+              "key": "matrix-operations-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "جمع یا تفریق کے لیے ایک ہی مقام کے عناصر پر عمل کریں۔"
+            },
+            {
+              "key": "matrix-operations-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "ضرب کے لیے A کی ہر قطار کو B کے ہر کالم سے ضرب دیں۔"
+            },
+            {
+              "key": "matrix-operations-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "ضرب کی ترتیب A × B برقرار رکھیں اور ہر نتیجے کے محدود ہونے کی تصدیق کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-operations-guide-section-1",
+              "heading": "حساب کا طریقہ",
+              "body": "A ± B = element-wise operation; AB uses row-by-column products"
+            },
+            {
+              "key": "matrix-operations-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "دونوں میٹرکس 2×2 ہیں؛ ضرب A*B ترتیب میں ہوتی ہے؛ نتیجے کی ہر قدر محدود ہونی چاہیے۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "میٹرکس آپریشنز کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "A × B ترتیب میں دو 2×2 میٹرکس جمع، تفریق یا ضرب کریں۔",
+          "h1": "میٹرکس آپریشنز کیلکولیٹر",
+          "introduction": "A × B ترتیب میں دو 2×2 میٹرکس جمع، تفریق یا ضرب کریں۔",
+          "faq": [
+            {
+              "key": "faq-matrix-operations-1",
+              "question": "کون سا میٹرکس سائز معاون ہے؟",
+              "answer": "دو 2×2 میٹرکس۔"
+            },
+            {
+              "key": "faq-matrix-operations-2",
+              "question": "کیا ضرب کی ترتیب اہم ہے؟",
+              "answer": "جی ہاں۔ نتیجہ A × B ہے۔"
+            },
+            {
+              "key": "faq-matrix-operations-3",
+              "question": "کون سے اعمال دستیاب ہیں؟",
+              "answer": "جمع، تفریق اور ضرب۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "میٹرکس آپریشنز کیلکولیٹر",
+          "formLabel": "میٹرکس آپریشنز کیلکولیٹر فارم",
+          "resultAnnouncement": "میٹرکس آپریشنز کیلکولیٹر کا نتیجہ",
+          "chartLabel": "میٹرکس کے نتیجے کا منظر",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "عمل"
+            },
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            },
+            {
+              "key": "e",
+              "label": "B11"
+            },
+            {
+              "key": "g",
+              "label": "B12"
+            },
+            {
+              "key": "h",
+              "label": "B21"
+            },
+            {
+              "key": "j",
+              "label": "B22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A ± B = element-wise operation; AB uses row-by-column products",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "h": {
+            "type": "finite-real"
+          },
+          "j": {
+            "type": "finite-real"
+          },
+          "rule": "Both matrices are 2x2; multiply A*B; every result entry finite."
+        },
+        "inputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g",
+          "h",
+          "j"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-matrix-operations-1",
+          "faq-matrix-operations-2",
+          "faq-matrix-operations-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-operations-guide-step-1",
+          "matrix-operations-guide-step-2",
+          "matrix-operations-guide-step-3",
+          "matrix-operations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-operations-guide-section-1",
+          "matrix-operations-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "matrix-operations",
+      "locale": "zh-CN",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "矩阵运算计算器",
+          "description": "按照 A × B 的顺序对两个 2×2 矩阵进行加、减或乘法运算。",
+          "category": "数学与统计",
+          "subcategory": "代数与线性代数"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "运算",
+            "helpText": "选择矩阵 A 和 B 的运算方式。",
+            "placeholder": "选择运算",
+            "validationMessage": "请选择加法、减法或乘法。",
+            "options": [
+              {
+                "key": "add",
+                "label": "加法"
+              },
+              {
+                "key": "subtract",
+                "label": "减法"
+              },
+              {
+                "key": "multiply",
+                "label": "乘法"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "请输入 A11。",
+            "placeholder": "A11",
+            "validationMessage": "A11 必须是有限且有效的数字。"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "请输入 A12。",
+            "placeholder": "A12",
+            "validationMessage": "A12 必须是有限且有效的数字。"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "请输入 A21。",
+            "placeholder": "A21",
+            "validationMessage": "A21 必须是有限且有效的数字。"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "请输入 A22。",
+            "placeholder": "A22",
+            "validationMessage": "A22 必须是有限且有效的数字。"
+          },
+          {
+            "key": "e",
+            "label": "B11",
+            "helpText": "请输入 B11。",
+            "placeholder": "B11",
+            "validationMessage": "B11 必须是有限且有效的数字。"
+          },
+          {
+            "key": "g",
+            "label": "B12",
+            "helpText": "请输入 B12。",
+            "placeholder": "B12",
+            "validationMessage": "B12 必须是有限且有效的数字。"
+          },
+          {
+            "key": "h",
+            "label": "B21",
+            "helpText": "请输入 B21。",
+            "placeholder": "B21",
+            "validationMessage": "B21 必须是有限且有效的数字。"
+          },
+          {
+            "key": "j",
+            "label": "B22",
+            "helpText": "请输入 B22。",
+            "placeholder": "B22",
+            "validationMessage": "B22 必须是有限且有效的数字。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "结果矩阵",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "第 1 行"
+            },
+            {
+              "key": "metric-2",
+              "label": "第 2 行"
+            },
+            {
+              "key": "metric-3",
+              "label": "运算"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "第 1 行"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "第 2 行"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "运算"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "结果矩阵",
+          "formulaDescription": "A ± B = element-wise operation; AB uses row-by-column products",
+          "steps": [
+            "读取两个 2×2 矩阵和所选运算。",
+            "进行加法或减法时，对应位置的元素分别运算。",
+            "进行乘法时，将 A 的每一行与 B 的每一列相乘。",
+            "保持乘法顺序为 A × B，并确认每个结果均为有限值。"
+          ],
+          "assumptions": [
+            "两个矩阵均为 2×2；乘法顺序为 A*B；每个结果元素都必须是有限值。",
+            "除非另有更具体的定义域限制，输入均为有限实数。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成，使用你输入的数值。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "两个矩阵均为 2×2；乘法顺序为 A*B；每个结果元素都必须是有限值。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "所有矩阵元素都必须是有限值。",
+            "recoveryHint": "请在八个单元格中输入有限数字。"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "请选择有效的矩阵运算。",
+            "recoveryHint": "请选择加法、减法或乘法。"
+          },
+          {
+            "key": "range",
+            "message": "某个结果元素超出数值范围。",
+            "recoveryHint": "请使用能够产生有限结果的输入值。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-operations-1",
+            "question": "支持哪种矩阵尺寸？",
+            "answer": "两个 2×2 矩阵。"
+          },
+          {
+            "key": "faq-matrix-operations-2",
+            "question": "矩阵乘法顺序重要吗？",
+            "answer": "重要。结果按 A × B 计算。"
+          },
+          {
+            "key": "faq-matrix-operations-3",
+            "question": "支持哪些运算？",
+            "answer": "加法、减法和乘法。"
+          }
+        ],
+        "guide": {
+          "title": "矩阵运算计算器指南",
+          "introduction": "按照 A × B 的顺序对两个 2×2 矩阵进行加、减或乘法运算。",
+          "steps": [
+            {
+              "key": "matrix-operations-guide-step-1",
+              "title": "步骤 1",
+              "body": "读取两个 2×2 矩阵和所选运算。"
+            },
+            {
+              "key": "matrix-operations-guide-step-2",
+              "title": "步骤 2",
+              "body": "进行加法或减法时，对应位置的元素分别运算。"
+            },
+            {
+              "key": "matrix-operations-guide-step-3",
+              "title": "步骤 3",
+              "body": "进行乘法时，将 A 的每一行与 B 的每一列相乘。"
+            },
+            {
+              "key": "matrix-operations-guide-step-4",
+              "title": "步骤 4",
+              "body": "保持乘法顺序为 A × B，并确认每个结果均为有限值。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-operations-guide-section-1",
+              "heading": "计算方法",
+              "body": "A ± B = element-wise operation; AB uses row-by-column products"
+            },
+            {
+              "key": "matrix-operations-guide-section-2",
+              "heading": "约束与限制",
+              "body": "两个矩阵均为 2×2；乘法顺序为 A*B；每个结果元素都必须是有限值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "矩阵运算计算器 | FinPulse Hub",
+          "metaDescription": "按照 A × B 的顺序对两个 2×2 矩阵进行加、减或乘法运算。",
+          "h1": "矩阵运算计算器",
+          "introduction": "按照 A × B 的顺序对两个 2×2 矩阵进行加、减或乘法运算。",
+          "faq": [
+            {
+              "key": "faq-matrix-operations-1",
+              "question": "支持哪种矩阵尺寸？",
+              "answer": "两个 2×2 矩阵。"
+            },
+            {
+              "key": "faq-matrix-operations-2",
+              "question": "矩阵乘法顺序重要吗？",
+              "answer": "重要。结果按 A × B 计算。"
+            },
+            {
+              "key": "faq-matrix-operations-3",
+              "question": "支持哪些运算？",
+              "answer": "加法、减法和乘法。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "矩阵运算计算器",
+          "formLabel": "矩阵运算计算器表单",
+          "resultAnnouncement": "矩阵运算计算结果",
+          "chartLabel": "矩阵结果可视化",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "运算"
+            },
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            },
+            {
+              "key": "e",
+              "label": "B11"
+            },
+            {
+              "key": "g",
+              "label": "B12"
+            },
+            {
+              "key": "h",
+              "label": "B21"
+            },
+            {
+              "key": "j",
+              "label": "B22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A ± B = element-wise operation; AB uses row-by-column products",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "h": {
+            "type": "finite-real"
+          },
+          "j": {
+            "type": "finite-real"
+          },
+          "rule": "Both matrices are 2x2; multiply A*B; every result entry finite."
+        },
+        "inputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g",
+          "h",
+          "j"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-matrix-operations-1",
+          "faq-matrix-operations-2",
+          "faq-matrix-operations-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-operations-guide-step-1",
+          "matrix-operations-guide-step-2",
+          "matrix-operations-guide-step-3",
+          "matrix-operations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-operations-guide-section-1",
+          "matrix-operations-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "matrix-operations",
+      "locale": "ja",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "行列演算計算機",
+          "description": "2つの2×2行列をA × Bの順序で加算、減算、乗算します。",
+          "category": "数学・統計",
+          "subcategory": "代数・線形代数"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "演算",
+            "helpText": "行列AとBに対する演算を選択してください。",
+            "placeholder": "演算を選択",
+            "validationMessage": "加算、減算、乗算のいずれかを選択してください。",
+            "options": [
+              {
+                "key": "add",
+                "label": "加算"
+              },
+              {
+                "key": "subtract",
+                "label": "減算"
+              },
+              {
+                "key": "multiply",
+                "label": "乗算"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "A11を入力してください。",
+            "placeholder": "A11",
+            "validationMessage": "A11は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "A12を入力してください。",
+            "placeholder": "A12",
+            "validationMessage": "A12は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "A21を入力してください。",
+            "placeholder": "A21",
+            "validationMessage": "A21は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "A22を入力してください。",
+            "placeholder": "A22",
+            "validationMessage": "A22は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "e",
+            "label": "B11",
+            "helpText": "B11を入力してください。",
+            "placeholder": "B11",
+            "validationMessage": "B11は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "g",
+            "label": "B12",
+            "helpText": "B12を入力してください。",
+            "placeholder": "B12",
+            "validationMessage": "B12は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "h",
+            "label": "B21",
+            "helpText": "B21を入力してください。",
+            "placeholder": "B21",
+            "validationMessage": "B21は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "j",
+            "label": "B22",
+            "helpText": "B22を入力してください。",
+            "placeholder": "B22",
+            "validationMessage": "B22は有限の有効な数値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "結果行列",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "1行目"
+            },
+            {
+              "key": "metric-2",
+              "label": "2行目"
+            },
+            {
+              "key": "metric-3",
+              "label": "演算"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "1行目"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "2行目"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "演算"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "結果行列",
+          "formulaDescription": "A ± B = element-wise operation; AB uses row-by-column products",
+          "steps": [
+            "2つの2×2行列と選択した演算を読み取ります。",
+            "加算または減算では、対応する位置の要素同士を演算します。",
+            "乗算では、Aの各行とBの各列の積を求めます。",
+            "乗算の順序をA × Bに保ち、すべての結果が有限値であることを確認します。"
+          ],
+          "assumptions": [
+            "両方の行列は2×2で、乗算順序はA*Bです。すべての結果要素は有限値である必要があります。",
+            "より具体的な定義域の制限が指定されていない限り、入力は有限の実数です。"
+          ],
+          "notes": [
+            "入力した値を使用して、計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "両方の行列は2×2で、乗算順序はA*Bです。すべての結果要素は有限値である必要があります。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "すべての行列要素は有限値である必要があります。",
+            "recoveryHint": "8つすべてのセルに有限の数値を入力してください。"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "有効な行列演算を選択してください。",
+            "recoveryHint": "加算、減算、乗算のいずれかを選択してください。"
+          },
+          {
+            "key": "range",
+            "message": "結果の要素が数値範囲を超えています。",
+            "recoveryHint": "有限の結果になる値を入力してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-operations-1",
+            "question": "対応している行列のサイズは？",
+            "answer": "2×2行列を2つ使用します。"
+          },
+          {
+            "key": "faq-matrix-operations-2",
+            "question": "乗算の順序は重要ですか？",
+            "answer": "はい。結果はA × Bです。"
+          },
+          {
+            "key": "faq-matrix-operations-3",
+            "question": "どの演算を使用できますか？",
+            "answer": "加算、減算、乗算です。"
+          }
+        ],
+        "guide": {
+          "title": "行列演算計算機ガイド",
+          "introduction": "2つの2×2行列をA × Bの順序で加算、減算、乗算します。",
+          "steps": [
+            {
+              "key": "matrix-operations-guide-step-1",
+              "title": "ステップ 1",
+              "body": "2つの2×2行列と選択した演算を読み取ります。"
+            },
+            {
+              "key": "matrix-operations-guide-step-2",
+              "title": "ステップ 2",
+              "body": "加算または減算では、対応する位置の要素同士を演算します。"
+            },
+            {
+              "key": "matrix-operations-guide-step-3",
+              "title": "ステップ 3",
+              "body": "乗算では、Aの各行とBの各列の積を求めます。"
+            },
+            {
+              "key": "matrix-operations-guide-step-4",
+              "title": "ステップ 4",
+              "body": "乗算の順序をA × Bに保ち、すべての結果が有限値であることを確認します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-operations-guide-section-1",
+              "heading": "計算方法",
+              "body": "A ± B = element-wise operation; AB uses row-by-column products"
+            },
+            {
+              "key": "matrix-operations-guide-section-2",
+              "heading": "制約と制限",
+              "body": "両方の行列は2×2で、乗算順序はA*Bです。すべての結果要素は有限値である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "行列演算計算機 | FinPulse Hub",
+          "metaDescription": "2つの2×2行列をA × Bの順序で加算、減算、乗算します。",
+          "h1": "行列演算計算機",
+          "introduction": "2つの2×2行列をA × Bの順序で加算、減算、乗算します。",
+          "faq": [
+            {
+              "key": "faq-matrix-operations-1",
+              "question": "対応している行列のサイズは？",
+              "answer": "2×2行列を2つ使用します。"
+            },
+            {
+              "key": "faq-matrix-operations-2",
+              "question": "乗算の順序は重要ですか？",
+              "answer": "はい。結果はA × Bです。"
+            },
+            {
+              "key": "faq-matrix-operations-3",
+              "question": "どの演算を使用できますか？",
+              "answer": "加算、減算、乗算です。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "行列演算計算機",
+          "formLabel": "行列演算計算機フォーム",
+          "resultAnnouncement": "行列演算計算結果",
+          "chartLabel": "行列結果の可視化",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "演算"
+            },
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            },
+            {
+              "key": "e",
+              "label": "B11"
+            },
+            {
+              "key": "g",
+              "label": "B12"
+            },
+            {
+              "key": "h",
+              "label": "B21"
+            },
+            {
+              "key": "j",
+              "label": "B22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A ± B = element-wise operation; AB uses row-by-column products",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "h": {
+            "type": "finite-real"
+          },
+          "j": {
+            "type": "finite-real"
+          },
+          "rule": "Both matrices are 2x2; multiply A*B; every result entry finite."
+        },
+        "inputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g",
+          "h",
+          "j"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-matrix-operations-1",
+          "faq-matrix-operations-2",
+          "faq-matrix-operations-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-operations-guide-step-1",
+          "matrix-operations-guide-step-2",
+          "matrix-operations-guide-step-3",
+          "matrix-operations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-operations-guide-section-1",
+          "matrix-operations-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "matrix-operations",
+      "locale": "ru",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор операций с матрицами",
+          "description": "Складывайте, вычитайте или умножайте две матрицы 2×2 в порядке A × B.",
+          "category": "Математика и статистика",
+          "subcategory": "Алгебра и линейная алгебра"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "Операция",
+            "helpText": "Выберите операцию для матриц A и B.",
+            "placeholder": "Выберите операцию",
+            "validationMessage": "Выберите сложение, вычитание или умножение.",
+            "options": [
+              {
+                "key": "add",
+                "label": "Сложение"
+              },
+              {
+                "key": "subtract",
+                "label": "Вычитание"
+              },
+              {
+                "key": "multiply",
+                "label": "Умножение"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "Введите A11.",
+            "placeholder": "A11",
+            "validationMessage": "A11 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "Введите A12.",
+            "placeholder": "A12",
+            "validationMessage": "A12 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "Введите A21.",
+            "placeholder": "A21",
+            "validationMessage": "A21 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "Введите A22.",
+            "placeholder": "A22",
+            "validationMessage": "A22 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "e",
+            "label": "B11",
+            "helpText": "Введите B11.",
+            "placeholder": "B11",
+            "validationMessage": "B11 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "g",
+            "label": "B12",
+            "helpText": "Введите B12.",
+            "placeholder": "B12",
+            "validationMessage": "B12 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "h",
+            "label": "B21",
+            "helpText": "Введите B21.",
+            "placeholder": "B21",
+            "validationMessage": "B21 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "j",
+            "label": "B22",
+            "helpText": "Введите B22.",
+            "placeholder": "B22",
+            "validationMessage": "B22 должно быть конечным допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Матрица результата",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Строка 1"
+            },
+            {
+              "key": "metric-2",
+              "label": "Строка 2"
+            },
+            {
+              "key": "metric-3",
+              "label": "Операция"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Строка 1"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Строка 2"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Операция"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Матрица результата",
+          "formulaDescription": "A ± B = element-wise operation; AB uses row-by-column products",
+          "steps": [
+            "Прочитайте две матрицы 2×2 и выбранную операцию.",
+            "При сложении или вычитании выполните операцию над соответствующими элементами.",
+            "При умножении умножьте каждую строку A на каждый столбец B.",
+            "Соблюдайте порядок умножения A × B и проверьте, что каждый результат конечен."
+          ],
+          "assumptions": [
+            "Обе матрицы имеют размер 2×2; умножение выполняется в порядке A*B; каждый элемент результата должен быть конечным.",
+            "Если не задано более конкретное ограничение области определения, входные данные являются конечными действительными числами."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере на основе введённых вами значений."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен только для информации и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Обе матрицы имеют размер 2×2; умножение выполняется в порядке A*B; каждый элемент результата должен быть конечным."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Все элементы матриц должны быть конечными числами.",
+            "recoveryHint": "Введите конечные числа во все восемь ячеек."
+          },
+          {
+            "key": "invalid-operation",
+            "message": "Выберите допустимую операцию с матрицами.",
+            "recoveryHint": "Выберите сложение, вычитание или умножение."
+          },
+          {
+            "key": "range",
+            "message": "Элемент результата выходит за числовой диапазон.",
+            "recoveryHint": "Используйте значения, дающие конечные результаты."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-operations-1",
+            "question": "Какой размер матриц поддерживается?",
+            "answer": "Две матрицы 2×2."
+          },
+          {
+            "key": "faq-matrix-operations-2",
+            "question": "Имеет ли значение порядок умножения?",
+            "answer": "Да. Результат вычисляется как A × B."
+          },
+          {
+            "key": "faq-matrix-operations-3",
+            "question": "Какие операции доступны?",
+            "answer": "Сложение, вычитание и умножение."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору операций с матрицами",
+          "introduction": "Складывайте, вычитайте или умножайте две матрицы 2×2 в порядке A × B.",
+          "steps": [
+            {
+              "key": "matrix-operations-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Прочитайте две матрицы 2×2 и выбранную операцию."
+            },
+            {
+              "key": "matrix-operations-guide-step-2",
+              "title": "Шаг 2",
+              "body": "При сложении или вычитании выполните операцию над соответствующими элементами."
+            },
+            {
+              "key": "matrix-operations-guide-step-3",
+              "title": "Шаг 3",
+              "body": "При умножении умножьте каждую строку A на каждый столбец B."
+            },
+            {
+              "key": "matrix-operations-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Соблюдайте порядок умножения A × B и проверьте, что каждый результат конечен."
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-operations-guide-section-1",
+              "heading": "Метод вычисления",
+              "body": "A ± B = element-wise operation; AB uses row-by-column products"
+            },
+            {
+              "key": "matrix-operations-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "Обе матрицы имеют размер 2×2; умножение выполняется в порядке A*B; каждый элемент результата должен быть конечным."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор операций с матрицами | FinPulse Hub",
+          "metaDescription": "Складывайте, вычитайте или умножайте две матрицы 2×2 в порядке A × B.",
+          "h1": "Калькулятор операций с матрицами",
+          "introduction": "Складывайте, вычитайте или умножайте две матрицы 2×2 в порядке A × B.",
+          "faq": [
+            {
+              "key": "faq-matrix-operations-1",
+              "question": "Какой размер матриц поддерживается?",
+              "answer": "Две матрицы 2×2."
+            },
+            {
+              "key": "faq-matrix-operations-2",
+              "question": "Имеет ли значение порядок умножения?",
+              "answer": "Да. Результат вычисляется как A × B."
+            },
+            {
+              "key": "faq-matrix-operations-3",
+              "question": "Какие операции доступны?",
+              "answer": "Сложение, вычитание и умножение."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор операций с матрицами",
+          "formLabel": "Форма калькулятора операций с матрицами",
+          "resultAnnouncement": "Результат вычисления операций с матрицами",
+          "chartLabel": "Визуализация результата матрицы",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "Операция"
+            },
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            },
+            {
+              "key": "e",
+              "label": "B11"
+            },
+            {
+              "key": "g",
+              "label": "B12"
+            },
+            {
+              "key": "h",
+              "label": "B21"
+            },
+            {
+              "key": "j",
+              "label": "B22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A ± B = element-wise operation; AB uses row-by-column products",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "h": {
+            "type": "finite-real"
+          },
+          "j": {
+            "type": "finite-real"
+          },
+          "rule": "Both matrices are 2x2; multiply A*B; every result entry finite."
+        },
+        "inputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g",
+          "h",
+          "j"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-matrix-operations-1",
+          "faq-matrix-operations-2",
+          "faq-matrix-operations-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-operations-guide-step-1",
+          "matrix-operations-guide-step-2",
+          "matrix-operations-guide-step-3",
+          "matrix-operations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-operations-guide-section-1",
+          "matrix-operations-guide-section-2"
+        ]
+      }
+    }
+  ],
+  "notice": "AI-generated full-field translation drafts pending native-speaker and domain review; formulas, operation IDs, stable keys and numeric constraints remain unchanged; not activated."
+}

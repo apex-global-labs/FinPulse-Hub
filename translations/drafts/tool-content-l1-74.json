@@ -1,0 +1,1751 @@
+{
+  "schemaVersion": 1,
+  "kind": "tool-content-locale-drafts",
+  "batch": "L1-74",
+  "sourceCommit": "e5cee09d7e64b07181e9cf5d022c5b97b84dbb03",
+  "supportedLocales": [
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "records": [
+    {
+      "toolId": "polynomial-calculator",
+      "locale": "hi",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "बहुपद कैलकुलेटर",
+          "description": "x पर घन या उससे कम घात वाले बहुपद और उसके प्रथम अवकलज का मान निकालें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "बीजगणित और रैखिक बीजगणित"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "x³ का गुणांक",
+            "helpText": "x³ का गुणांक दर्ज करें।",
+            "placeholder": "x³ का गुणांक",
+            "validationMessage": "x³ का गुणांक सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "b",
+            "label": "x² का गुणांक",
+            "helpText": "x² का गुणांक दर्ज करें।",
+            "placeholder": "x² का गुणांक",
+            "validationMessage": "x² का गुणांक सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "c",
+            "label": "x का गुणांक",
+            "helpText": "x का गुणांक दर्ज करें।",
+            "placeholder": "x का गुणांक",
+            "validationMessage": "x का गुणांक सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "d",
+            "label": "स्थिर पद",
+            "helpText": "स्थिर पद दर्ज करें।",
+            "placeholder": "स्थिर पद",
+            "validationMessage": "स्थिर पद सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "x",
+            "label": "x पर मान निकालें",
+            "helpText": "वह x मान दर्ज करें जहाँ बहुपद का मान निकालना है।",
+            "placeholder": "x पर मान निकालें",
+            "validationMessage": "x का मान सीमित और मान्य संख्या होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "फिर से गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "बहुपद का मान",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "अवकलज P′(x)"
+            },
+            {
+              "key": "metric-2",
+              "label": "इनपुट x"
+            },
+            {
+              "key": "metric-3",
+              "label": "सूत्र"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "अवकलज P′(x)"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "इनपुट x"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "सूत्र"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+          "steps": [
+            "जाँचें कि सभी गुणांक और x सीमित संख्याएँ हैं।",
+            "Horner विधि का उपयोग करके बहुपद का मान निकालें।",
+            "उसी x पर अवकलज का मान निकालें।",
+            "दोनों मान और उपयोग किया गया x लौटाएँ।"
+          ],
+          "assumptions": [
+            "a, b, c, d में कम से कम एक गुणांक शून्येतर होना चाहिए; P(x) और P′(x) सीमित होने चाहिए।",
+            "जब तक कोई अधिक विशिष्ट क्षेत्र-सीमा न दी गई हो, इनपुट सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "आपके दर्ज किए गए मानों से गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "a, b, c, d में कम से कम एक गुणांक शून्येतर होना चाहिए; P(x) और P′(x) सीमित होने चाहिए।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "सभी इनपुट सीमित संख्याएँ होने चाहिए।",
+            "recoveryHint": "हर फ़ील्ड में सीमित वास्तविक संख्या दर्ज करें।"
+          },
+          {
+            "key": "zero-polynomial",
+            "message": "एक शून्येतर गुणांक दर्ज करें।",
+            "recoveryHint": "बहुपद के कम से कम एक गुणांक को शून्य से अलग मान दें।"
+          },
+          {
+            "key": "range",
+            "message": "बहुपद का मान या अवकलज संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे मान दर्ज करें जिनसे सीमित परिणाम प्राप्त हों।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-polynomial-calculator-1",
+            "question": "क्या यह मूल (roots) निकालता है?",
+            "answer": "नहीं। यह x पर बहुपद और उसके प्रथम अवकलज का मान निकालता है।"
+          },
+          {
+            "key": "faq-polynomial-calculator-2",
+            "question": "क्या गुणांक ऋणात्मक हो सकते हैं?",
+            "answer": "हाँ। ऋणात्मक और दशमलव गुणांक समर्थित हैं।"
+          }
+        ],
+        "guide": {
+          "title": "बहुपद कैलकुलेटर मार्गदर्शिका",
+          "introduction": "x पर घन या उससे कम घात वाले बहुपद और उसके प्रथम अवकलज का मान निकालें।",
+          "steps": [
+            {
+              "key": "polynomial-calculator-guide-step-1",
+              "title": "चरण 1",
+              "body": "जाँचें कि सभी गुणांक और x सीमित संख्याएँ हैं।"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-2",
+              "title": "चरण 2",
+              "body": "Horner विधि का उपयोग करके बहुपद का मान निकालें।"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-3",
+              "title": "चरण 3",
+              "body": "उसी x पर अवकलज का मान निकालें।"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-4",
+              "title": "चरण 4",
+              "body": "दोनों मान और उपयोग किया गया x लौटाएँ।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "polynomial-calculator-guide-section-1",
+              "heading": "गणना विधि",
+              "body": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c"
+            },
+            {
+              "key": "polynomial-calculator-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "a, b, c, d में कम से कम एक गुणांक शून्येतर होना चाहिए; P(x) और P′(x) सीमित होने चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "बहुपद कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "x पर घन या उससे कम घात वाले बहुपद और उसके प्रथम अवकलज का मान निकालें।",
+          "h1": "बहुपद कैलकुलेटर",
+          "introduction": "x पर घन या उससे कम घात वाले बहुपद और उसके प्रथम अवकलज का मान निकालें।",
+          "faq": [
+            {
+              "key": "faq-polynomial-calculator-1",
+              "question": "क्या यह मूल (roots) निकालता है?",
+              "answer": "नहीं। यह x पर बहुपद और उसके प्रथम अवकलज का मान निकालता है।"
+            },
+            {
+              "key": "faq-polynomial-calculator-2",
+              "question": "क्या गुणांक ऋणात्मक हो सकते हैं?",
+              "answer": "हाँ। ऋणात्मक और दशमलव गुणांक समर्थित हैं।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "बहुपद कैलकुलेटर",
+          "formLabel": "बहुपद कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "बहुपद कैलकुलेटर की गणना का परिणाम",
+          "chartLabel": "बहुपद कैलकुलेटर के परिणाम का दृश्य",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "x³ का गुणांक"
+            },
+            {
+              "key": "b",
+              "label": "x² का गुणांक"
+            },
+            {
+              "key": "c",
+              "label": "x का गुणांक"
+            },
+            {
+              "key": "d",
+              "label": "स्थिर पद"
+            },
+            {
+              "key": "x",
+              "label": "x पर मान निकालें"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "x": {
+            "type": "finite-real"
+          },
+          "rule": "At least one of a,b,c,d must be non-zero; P(x) and P'(x) must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "x"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-polynomial-calculator-1",
+          "faq-polynomial-calculator-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-polynomial",
+          "range"
+        ],
+        "guideStepKeys": [
+          "polynomial-calculator-guide-step-1",
+          "polynomial-calculator-guide-step-2",
+          "polynomial-calculator-guide-step-3",
+          "polynomial-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "polynomial-calculator-guide-section-1",
+          "polynomial-calculator-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "polynomial-calculator",
+      "locale": "ar",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة كثيرات الحدود",
+          "description": "احسب قيمة كثيرة حدود من الدرجة الثالثة أو أقل ومشتقتها الأولى عند x.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الجبر والجبر الخطي"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "معامل x³",
+            "helpText": "أدخل معامل x³.",
+            "placeholder": "معامل x³",
+            "validationMessage": "يجب أن يكون معامل x³ عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "b",
+            "label": "معامل x²",
+            "helpText": "أدخل معامل x².",
+            "placeholder": "معامل x²",
+            "validationMessage": "يجب أن يكون معامل x² عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "c",
+            "label": "معامل x",
+            "helpText": "أدخل معامل x.",
+            "placeholder": "معامل x",
+            "validationMessage": "يجب أن يكون معامل x عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "d",
+            "label": "الحد الثابت",
+            "helpText": "أدخل الحد الثابت.",
+            "placeholder": "الحد الثابت",
+            "validationMessage": "يجب أن يكون الحد الثابت عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "x",
+            "label": "احسب عند x",
+            "helpText": "أدخل قيمة x التي تريد الحساب عندها.",
+            "placeholder": "احسب عند x",
+            "validationMessage": "يجب أن تكون قيمة x عددًا محدودًا وصالحًا."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "قيمة كثيرة الحدود",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "المشتقة P′(x)"
+            },
+            {
+              "key": "metric-2",
+              "label": "قيمة x المدخلة"
+            },
+            {
+              "key": "metric-3",
+              "label": "الصيغة"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "المشتقة P′(x)"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "قيمة x المدخلة"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "الصيغة"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+          "steps": [
+            "تحقق من أن جميع المعاملات وقيمة x أعداد محدودة.",
+            "احسب كثيرة الحدود باستخدام طريقة هورنر.",
+            "احسب المشتقة عند قيمة x نفسها.",
+            "اعرض القيمتين وقيمة x المستخدمة."
+          ],
+          "assumptions": [
+            "يجب أن يكون معامل واحد على الأقل من a وb وc وd غير صفري؛ ويجب أن تكون P(x) وP′(x) قيمتين محدودتين.",
+            "تُعد المدخلات أعدادًا حقيقية محدودة ما لم يُذكر قيد مجال أكثر تحديدًا."
+          ],
+          "notes": [
+            "تُجرى الحسابات محليًا في متصفحك باستخدام القيم التي تدخلها."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض معلوماتية ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن يكون معامل واحد على الأقل من a وb وc وd غير صفري؛ ويجب أن تكون P(x) وP′(x) قيمتين محدودتين."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون جميع المدخلات أعدادًا محدودة.",
+            "recoveryHint": "أدخل أعدادًا حقيقية محدودة في جميع الحقول."
+          },
+          {
+            "key": "zero-polynomial",
+            "message": "أدخل معاملًا غير صفري.",
+            "recoveryHint": "غيّر معاملًا واحدًا على الأقل من معاملات كثيرة الحدود ليكون غير صفري."
+          },
+          {
+            "key": "range",
+            "message": "قيمة كثيرة الحدود أو مشتقتها خارج النطاق العددي.",
+            "recoveryHint": "استخدم قيمًا تنتج عنها مخرجات محدودة."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-polynomial-calculator-1",
+            "question": "هل تحسب الجذور؟",
+            "answer": "لا. تحسب قيمة كثيرة الحدود ومشتقتها الأولى عند x."
+          },
+          {
+            "key": "faq-polynomial-calculator-2",
+            "question": "هل يمكن أن تكون المعاملات سالبة؟",
+            "answer": "نعم. المعاملات السالبة والعشرية مدعومة."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة كثيرات الحدود",
+          "introduction": "احسب قيمة كثيرة حدود من الدرجة الثالثة أو أقل ومشتقتها الأولى عند x.",
+          "steps": [
+            {
+              "key": "polynomial-calculator-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "تحقق من أن جميع المعاملات وقيمة x أعداد محدودة."
+            },
+            {
+              "key": "polynomial-calculator-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "احسب كثيرة الحدود باستخدام طريقة هورنر."
+            },
+            {
+              "key": "polynomial-calculator-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "احسب المشتقة عند قيمة x نفسها."
+            },
+            {
+              "key": "polynomial-calculator-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "اعرض القيمتين وقيمة x المستخدمة."
+            }
+          ],
+          "sections": [
+            {
+              "key": "polynomial-calculator-guide-section-1",
+              "heading": "طريقة الحساب",
+              "body": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c"
+            },
+            {
+              "key": "polynomial-calculator-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن يكون معامل واحد على الأقل من a وb وc وd غير صفري؛ ويجب أن تكون P(x) وP′(x) قيمتين محدودتين."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة كثيرات الحدود | FinPulse Hub",
+          "metaDescription": "احسب قيمة كثيرة حدود من الدرجة الثالثة أو أقل ومشتقتها الأولى عند x.",
+          "h1": "حاسبة كثيرات الحدود",
+          "introduction": "احسب قيمة كثيرة حدود من الدرجة الثالثة أو أقل ومشتقتها الأولى عند x.",
+          "faq": [
+            {
+              "key": "faq-polynomial-calculator-1",
+              "question": "هل تحسب الجذور؟",
+              "answer": "لا. تحسب قيمة كثيرة الحدود ومشتقتها الأولى عند x."
+            },
+            {
+              "key": "faq-polynomial-calculator-2",
+              "question": "هل يمكن أن تكون المعاملات سالبة؟",
+              "answer": "نعم. المعاملات السالبة والعشرية مدعومة."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة كثيرات الحدود",
+          "formLabel": "نموذج حاسبة كثيرات الحدود",
+          "resultAnnouncement": "نتيجة حساب حاسبة كثيرات الحدود",
+          "chartLabel": "تصور نتائج حاسبة كثيرات الحدود",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "معامل x³"
+            },
+            {
+              "key": "b",
+              "label": "معامل x²"
+            },
+            {
+              "key": "c",
+              "label": "معامل x"
+            },
+            {
+              "key": "d",
+              "label": "الحد الثابت"
+            },
+            {
+              "key": "x",
+              "label": "احسب عند x"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "x": {
+            "type": "finite-real"
+          },
+          "rule": "At least one of a,b,c,d must be non-zero; P(x) and P'(x) must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "x"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-polynomial-calculator-1",
+          "faq-polynomial-calculator-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-polynomial",
+          "range"
+        ],
+        "guideStepKeys": [
+          "polynomial-calculator-guide-step-1",
+          "polynomial-calculator-guide-step-2",
+          "polynomial-calculator-guide-step-3",
+          "polynomial-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "polynomial-calculator-guide-section-1",
+          "polynomial-calculator-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "polynomial-calculator",
+      "locale": "ur",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "کثیر رقمی مساواتوں کا کیلکولیٹر",
+          "description": "x پر تیسری یا اس سے کم ڈگری کے کثیر رقمی اظہار اور اس کے پہلے مشتق کی قدر معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "الجبر اور خطی الجبر"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "x³ کا عددی سر",
+            "helpText": "x³ کا عددی سر درج کریں۔",
+            "placeholder": "x³ کا عددی سر",
+            "validationMessage": "x³ کا عددی سر محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "b",
+            "label": "x² کا عددی سر",
+            "helpText": "x² کا عددی سر درج کریں۔",
+            "placeholder": "x² کا عددی سر",
+            "validationMessage": "x² کا عددی سر محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "c",
+            "label": "x کا عددی سر",
+            "helpText": "x کا عددی سر درج کریں۔",
+            "placeholder": "x کا عددی سر",
+            "validationMessage": "x کا عددی سر محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "d",
+            "label": "مستقل حد",
+            "helpText": "مستقل حد درج کریں۔",
+            "placeholder": "مستقل حد",
+            "validationMessage": "مستقل حد محدود اور درست عدد ہونی چاہیے۔"
+          },
+          {
+            "key": "x",
+            "label": "x پر قدر معلوم کریں",
+            "helpText": "وہ x درج کریں جس پر اظہار کی قدر معلوم کرنی ہے۔",
+            "placeholder": "x پر قدر معلوم کریں",
+            "validationMessage": "x کی قدر محدود اور درست عدد ہونی چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "کثیر رقمی قدر",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "مشتق P′(x)"
+            },
+            {
+              "key": "metric-2",
+              "label": "درج کردہ x"
+            },
+            {
+              "key": "metric-3",
+              "label": "فارمولا"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "مشتق P′(x)"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "درج کردہ x"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "فارمولا"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+          "steps": [
+            "یقینی بنائیں کہ تمام عددی سر اور x محدود اعداد ہیں۔",
+            "Horner طریقے سے کثیر رقمی اظہار کی قدر معلوم کریں۔",
+            "اسی x پر مشتق کی قدر معلوم کریں۔",
+            "دونوں قدریں اور استعمال شدہ x واپس دکھائیں۔"
+          ],
+          "assumptions": [
+            "a، b، c، d میں کم از کم ایک عددی سر صفر سے مختلف ہونا چاہیے؛ P(x) اور P′(x) محدود ہونے چاہییں۔",
+            "جب تک کوئی زیادہ مخصوص دائرہ مقرر نہ ہو، ان پٹ محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "آپ کی درج کردہ قدروں سے حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر صرف معلومات کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "a، b، c، d میں کم از کم ایک عددی سر صفر سے مختلف ہونا چاہیے؛ P(x) اور P′(x) محدود ہونے چاہییں۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "تمام ان پٹ محدود اعداد ہونے چاہییں۔",
+            "recoveryHint": "ہر خانے میں محدود حقیقی عدد درج کریں۔"
+          },
+          {
+            "key": "zero-polynomial",
+            "message": "صفر سے مختلف عددی سر درج کریں۔",
+            "recoveryHint": "کثیر رقمی اظہار کے کم از کم ایک عددی سر کو صفر سے مختلف کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "کثیر رقمی قدر یا مشتق عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی قدریں استعمال کریں جن سے محدود نتائج حاصل ہوں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-polynomial-calculator-1",
+            "question": "کیا یہ جذر معلوم کرتا ہے؟",
+            "answer": "نہیں۔ یہ x پر کثیر رقمی اظہار اور اس کے پہلے مشتق کی قدر معلوم کرتا ہے۔"
+          },
+          {
+            "key": "faq-polynomial-calculator-2",
+            "question": "کیا عددی سر منفی ہو سکتے ہیں؟",
+            "answer": "جی ہاں۔ منفی اور اعشاری عددی سر معاون ہیں۔"
+          }
+        ],
+        "guide": {
+          "title": "کثیر رقمی کیلکولیٹر رہنما",
+          "introduction": "x پر تیسری یا اس سے کم ڈگری کے کثیر رقمی اظہار اور اس کے پہلے مشتق کی قدر معلوم کریں۔",
+          "steps": [
+            {
+              "key": "polynomial-calculator-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "یقینی بنائیں کہ تمام عددی سر اور x محدود اعداد ہیں۔"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "Horner طریقے سے کثیر رقمی اظہار کی قدر معلوم کریں۔"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "اسی x پر مشتق کی قدر معلوم کریں۔"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "دونوں قدریں اور استعمال شدہ x واپس دکھائیں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "polynomial-calculator-guide-section-1",
+              "heading": "حساب کا طریقہ",
+              "body": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c"
+            },
+            {
+              "key": "polynomial-calculator-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "a، b، c، d میں کم از کم ایک عددی سر صفر سے مختلف ہونا چاہیے؛ P(x) اور P′(x) محدود ہونے چاہییں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "کثیر رقمی کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "x پر تیسری یا اس سے کم ڈگری کے کثیر رقمی اظہار اور اس کے پہلے مشتق کی قدر معلوم کریں۔",
+          "h1": "کثیر رقمی کیلکولیٹر",
+          "introduction": "x پر تیسری یا اس سے کم ڈگری کے کثیر رقمی اظہار اور اس کے پہلے مشتق کی قدر معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-polynomial-calculator-1",
+              "question": "کیا یہ جذر معلوم کرتا ہے؟",
+              "answer": "نہیں۔ یہ x پر کثیر رقمی اظہار اور اس کے پہلے مشتق کی قدر معلوم کرتا ہے۔"
+            },
+            {
+              "key": "faq-polynomial-calculator-2",
+              "question": "کیا عددی سر منفی ہو سکتے ہیں؟",
+              "answer": "جی ہاں۔ منفی اور اعشاری عددی سر معاون ہیں۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "کثیر رقمی کیلکولیٹر",
+          "formLabel": "کثیر رقمی کیلکولیٹر فارم",
+          "resultAnnouncement": "کثیر رقمی کیلکولیٹر کے حساب کا نتیجہ",
+          "chartLabel": "کثیر رقمی کیلکولیٹر کے نتائج کا منظر",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "x³ کا عددی سر"
+            },
+            {
+              "key": "b",
+              "label": "x² کا عددی سر"
+            },
+            {
+              "key": "c",
+              "label": "x کا عددی سر"
+            },
+            {
+              "key": "d",
+              "label": "مستقل حد"
+            },
+            {
+              "key": "x",
+              "label": "x پر قدر معلوم کریں"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "x": {
+            "type": "finite-real"
+          },
+          "rule": "At least one of a,b,c,d must be non-zero; P(x) and P'(x) must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "x"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-polynomial-calculator-1",
+          "faq-polynomial-calculator-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-polynomial",
+          "range"
+        ],
+        "guideStepKeys": [
+          "polynomial-calculator-guide-step-1",
+          "polynomial-calculator-guide-step-2",
+          "polynomial-calculator-guide-step-3",
+          "polynomial-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "polynomial-calculator-guide-section-1",
+          "polynomial-calculator-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "polynomial-calculator",
+      "locale": "zh-CN",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "多项式计算器",
+          "description": "计算三次或更低次数多项式在 x 处的值及其一阶导数。",
+          "category": "数学与统计",
+          "subcategory": "代数与线性代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "x³ 系数",
+            "helpText": "输入 x³ 的系数。",
+            "placeholder": "x³ 系数",
+            "validationMessage": "x³ 系数必须是有限且有效的数字。"
+          },
+          {
+            "key": "b",
+            "label": "x² 系数",
+            "helpText": "输入 x² 的系数。",
+            "placeholder": "x² 系数",
+            "validationMessage": "x² 系数必须是有限且有效的数字。"
+          },
+          {
+            "key": "c",
+            "label": "x 系数",
+            "helpText": "输入 x 的系数。",
+            "placeholder": "x 系数",
+            "validationMessage": "x 系数必须是有限且有效的数字。"
+          },
+          {
+            "key": "d",
+            "label": "常数项",
+            "helpText": "输入常数项。",
+            "placeholder": "常数项",
+            "validationMessage": "常数项必须是有限且有效的数字。"
+          },
+          {
+            "key": "x",
+            "label": "计算 x 处的值",
+            "helpText": "输入要计算多项式值的 x。",
+            "placeholder": "计算 x 处的值",
+            "validationMessage": "x 必须是有限且有效的数字。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "多项式值",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "导数 P′(x)"
+            },
+            {
+              "key": "metric-2",
+              "label": "输入 x"
+            },
+            {
+              "key": "metric-3",
+              "label": "公式"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "导数 P′(x)"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "输入 x"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "公式"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+          "steps": [
+            "检查所有系数和 x 是否均为有限数值。",
+            "使用霍纳方法计算多项式的值。",
+            "在同一个 x 值处计算导数。",
+            "返回两个计算结果以及所使用的 x 值。"
+          ],
+          "assumptions": [
+            "a、b、c、d 中至少有一个系数必须非零；P(x) 和 P′(x) 必须为有限值。",
+            "除非另有更具体的定义域限制，输入均为有限实数。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成，使用你输入的数值。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "a、b、c、d 中至少有一个系数必须非零；P(x) 和 P′(x) 必须为有限值。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "所有输入都必须是有限数值。",
+            "recoveryHint": "请在每个字段中输入有限实数。"
+          },
+          {
+            "key": "zero-polynomial",
+            "message": "请输入一个非零系数。",
+            "recoveryHint": "请将至少一个多项式系数设置为非零值。"
+          },
+          {
+            "key": "range",
+            "message": "多项式值或导数超出数值范围。",
+            "recoveryHint": "请使用能够产生有限结果的数值。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-polynomial-calculator-1",
+            "question": "它会求根吗？",
+            "answer": "不会。它计算多项式及其一阶导数在 x 处的值。"
+          },
+          {
+            "key": "faq-polynomial-calculator-2",
+            "question": "系数可以是负数吗？",
+            "answer": "可以。支持负系数和小数系数。"
+          }
+        ],
+        "guide": {
+          "title": "多项式计算器指南",
+          "introduction": "计算三次或更低次数多项式在 x 处的值及其一阶导数。",
+          "steps": [
+            {
+              "key": "polynomial-calculator-guide-step-1",
+              "title": "步骤 1",
+              "body": "检查所有系数和 x 是否均为有限数值。"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-2",
+              "title": "步骤 2",
+              "body": "使用霍纳方法计算多项式的值。"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-3",
+              "title": "步骤 3",
+              "body": "在同一个 x 值处计算导数。"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-4",
+              "title": "步骤 4",
+              "body": "返回两个计算结果以及所使用的 x 值。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "polynomial-calculator-guide-section-1",
+              "heading": "计算方法",
+              "body": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c"
+            },
+            {
+              "key": "polynomial-calculator-guide-section-2",
+              "heading": "约束与限制",
+              "body": "a、b、c、d 中至少有一个系数必须非零；P(x) 和 P′(x) 必须为有限值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "多项式计算器 | FinPulse Hub",
+          "metaDescription": "计算三次或更低次数多项式在 x 处的值及其一阶导数。",
+          "h1": "多项式计算器",
+          "introduction": "计算三次或更低次数多项式在 x 处的值及其一阶导数。",
+          "faq": [
+            {
+              "key": "faq-polynomial-calculator-1",
+              "question": "它会求根吗？",
+              "answer": "不会。它计算多项式及其一阶导数在 x 处的值。"
+            },
+            {
+              "key": "faq-polynomial-calculator-2",
+              "question": "系数可以是负数吗？",
+              "answer": "可以。支持负系数和小数系数。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "多项式计算器",
+          "formLabel": "多项式计算器表单",
+          "resultAnnouncement": "多项式计算器的计算结果",
+          "chartLabel": "多项式计算器结果可视化",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "x³ 系数"
+            },
+            {
+              "key": "b",
+              "label": "x² 系数"
+            },
+            {
+              "key": "c",
+              "label": "x 系数"
+            },
+            {
+              "key": "d",
+              "label": "常数项"
+            },
+            {
+              "key": "x",
+              "label": "计算 x 处的值"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "x": {
+            "type": "finite-real"
+          },
+          "rule": "At least one of a,b,c,d must be non-zero; P(x) and P'(x) must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "x"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-polynomial-calculator-1",
+          "faq-polynomial-calculator-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-polynomial",
+          "range"
+        ],
+        "guideStepKeys": [
+          "polynomial-calculator-guide-step-1",
+          "polynomial-calculator-guide-step-2",
+          "polynomial-calculator-guide-step-3",
+          "polynomial-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "polynomial-calculator-guide-section-1",
+          "polynomial-calculator-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "polynomial-calculator",
+      "locale": "ja",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "多項式計算機",
+          "description": "x における3次以下の多項式の値と1階導関数を計算します。",
+          "category": "数学・統計",
+          "subcategory": "代数・線形代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "x³ の係数",
+            "helpText": "x³ の係数を入力してください。",
+            "placeholder": "x³ の係数",
+            "validationMessage": "x³ の係数は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "b",
+            "label": "x² の係数",
+            "helpText": "x² の係数を入力してください。",
+            "placeholder": "x² の係数",
+            "validationMessage": "x² の係数は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "c",
+            "label": "x の係数",
+            "helpText": "x の係数を入力してください。",
+            "placeholder": "x の係数",
+            "validationMessage": "x の係数は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "d",
+            "label": "定数項",
+            "helpText": "定数項を入力してください。",
+            "placeholder": "定数項",
+            "validationMessage": "定数項は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "x",
+            "label": "x における値を計算",
+            "helpText": "計算する x の値を入力してください。",
+            "placeholder": "x における値を計算",
+            "validationMessage": "x は有限の有効な数値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "多項式の値",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "導関数 P′(x)"
+            },
+            {
+              "key": "metric-2",
+              "label": "入力した x"
+            },
+            {
+              "key": "metric-3",
+              "label": "数式"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "導関数 P′(x)"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "入力した x"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "数式"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "数式",
+          "formulaDescription": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+          "steps": [
+            "すべての係数と x が有限値であることを確認します。",
+            "ホーナー法を使用して多項式の値を計算します。",
+            "同じ x における導関数の値を計算します。",
+            "2つの値と使用した x を返します。"
+          ],
+          "assumptions": [
+            "a、b、c、d のうち少なくとも1つの係数は0以外である必要があります。P(x) と P′(x) は有限値である必要があります。",
+            "より具体的な定義域の制限が指定されていない限り、入力は有限の実数です。"
+          ],
+          "notes": [
+            "入力した値を使用して、計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "a、b、c、d のうち少なくとも1つの係数は0以外である必要があります。P(x) と P′(x) は有限値である必要があります。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "すべての入力は有限値である必要があります。",
+            "recoveryHint": "すべての欄に有限の実数を入力してください。"
+          },
+          {
+            "key": "zero-polynomial",
+            "message": "0以外の係数を入力してください。",
+            "recoveryHint": "少なくとも1つの多項式係数を0以外に変更してください。"
+          },
+          {
+            "key": "range",
+            "message": "多項式の値または導関数が数値範囲を超えています。",
+            "recoveryHint": "有限の結果になる値を使用してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-polynomial-calculator-1",
+            "question": "根を求めますか？",
+            "answer": "いいえ。x における多項式の値と1階導関数を計算します。"
+          },
+          {
+            "key": "faq-polynomial-calculator-2",
+            "question": "係数に負の値を使用できますか？",
+            "answer": "はい。負の係数と小数係数に対応しています。"
+          }
+        ],
+        "guide": {
+          "title": "多項式計算機ガイド",
+          "introduction": "x における3次以下の多項式の値と1階導関数を計算します。",
+          "steps": [
+            {
+              "key": "polynomial-calculator-guide-step-1",
+              "title": "ステップ 1",
+              "body": "すべての係数と x が有限値であることを確認します。"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-2",
+              "title": "ステップ 2",
+              "body": "ホーナー法を使用して多項式の値を計算します。"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-3",
+              "title": "ステップ 3",
+              "body": "同じ x における導関数の値を計算します。"
+            },
+            {
+              "key": "polynomial-calculator-guide-step-4",
+              "title": "ステップ 4",
+              "body": "2つの値と使用した x を返します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "polynomial-calculator-guide-section-1",
+              "heading": "計算方法",
+              "body": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c"
+            },
+            {
+              "key": "polynomial-calculator-guide-section-2",
+              "heading": "制約と制限",
+              "body": "a、b、c、d のうち少なくとも1つの係数は0以外である必要があります。P(x) と P′(x) は有限値である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "多項式計算機 | FinPulse Hub",
+          "metaDescription": "x における3次以下の多項式の値と1階導関数を計算します。",
+          "h1": "多項式計算機",
+          "introduction": "x における3次以下の多項式の値と1階導関数を計算します。",
+          "faq": [
+            {
+              "key": "faq-polynomial-calculator-1",
+              "question": "根を求めますか？",
+              "answer": "いいえ。x における多項式の値と1階導関数を計算します。"
+            },
+            {
+              "key": "faq-polynomial-calculator-2",
+              "question": "係数に負の値を使用できますか？",
+              "answer": "はい。負の係数と小数係数に対応しています。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "多項式計算機",
+          "formLabel": "多項式計算機フォーム",
+          "resultAnnouncement": "多項式計算機の計算結果",
+          "chartLabel": "多項式計算機の結果の可視化",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "x³ の係数"
+            },
+            {
+              "key": "b",
+              "label": "x² の係数"
+            },
+            {
+              "key": "c",
+              "label": "x の係数"
+            },
+            {
+              "key": "d",
+              "label": "定数項"
+            },
+            {
+              "key": "x",
+              "label": "x における値を計算"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "x": {
+            "type": "finite-real"
+          },
+          "rule": "At least one of a,b,c,d must be non-zero; P(x) and P'(x) must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "x"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-polynomial-calculator-1",
+          "faq-polynomial-calculator-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-polynomial",
+          "range"
+        ],
+        "guideStepKeys": [
+          "polynomial-calculator-guide-step-1",
+          "polynomial-calculator-guide-step-2",
+          "polynomial-calculator-guide-step-3",
+          "polynomial-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "polynomial-calculator-guide-section-1",
+          "polynomial-calculator-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "polynomial-calculator",
+      "locale": "ru",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор многочленов",
+          "description": "Вычислите значение многочлена не выше третьей степени и его первой производной в точке x.",
+          "category": "Математика и статистика",
+          "subcategory": "Алгебра и линейная алгебра"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "Коэффициент при x³",
+            "helpText": "Введите коэффициент при x³.",
+            "placeholder": "Коэффициент при x³",
+            "validationMessage": "Коэффициент при x³ должен быть конечным допустимым числом."
+          },
+          {
+            "key": "b",
+            "label": "Коэффициент при x²",
+            "helpText": "Введите коэффициент при x².",
+            "placeholder": "Коэффициент при x²",
+            "validationMessage": "Коэффициент при x² должен быть конечным допустимым числом."
+          },
+          {
+            "key": "c",
+            "label": "Коэффициент при x",
+            "helpText": "Введите коэффициент при x.",
+            "placeholder": "Коэффициент при x",
+            "validationMessage": "Коэффициент при x должен быть конечным допустимым числом."
+          },
+          {
+            "key": "d",
+            "label": "Свободный член",
+            "helpText": "Введите свободный член.",
+            "placeholder": "Свободный член",
+            "validationMessage": "Свободный член должен быть конечным допустимым числом."
+          },
+          {
+            "key": "x",
+            "label": "Вычислить при x",
+            "helpText": "Введите значение x, в котором нужно выполнить вычисление.",
+            "placeholder": "Вычислить при x",
+            "validationMessage": "Значение x должно быть конечным допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Значение многочлена",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Производная P′(x)"
+            },
+            {
+              "key": "metric-2",
+              "label": "Введённое x"
+            },
+            {
+              "key": "metric-3",
+              "label": "Формула"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Производная P′(x)"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Введённое x"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Формула"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+          "steps": [
+            "Убедитесь, что все коэффициенты и x являются конечными числами.",
+            "Вычислите значение многочлена методом Горнера.",
+            "Вычислите производную при том же значении x.",
+            "Верните оба значения и использованное значение x."
+          ],
+          "assumptions": [
+            "Хотя бы один из коэффициентов a, b, c, d должен быть ненулевым; P(x) и P′(x) должны быть конечными.",
+            "Если не задано более конкретное ограничение области определения, входные данные являются конечными действительными числами."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере на основе введённых вами значений."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен только для информации и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Хотя бы один из коэффициентов a, b, c, d должен быть ненулевым; P(x) и P′(x) должны быть конечными."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Все входные значения должны быть конечными числами.",
+            "recoveryHint": "Введите конечные действительные числа во все поля."
+          },
+          {
+            "key": "zero-polynomial",
+            "message": "Введите ненулевой коэффициент.",
+            "recoveryHint": "Измените хотя бы один коэффициент многочлена так, чтобы он не был равен нулю."
+          },
+          {
+            "key": "range",
+            "message": "Значение многочлена или производная выходит за числовой диапазон.",
+            "recoveryHint": "Используйте значения, при которых результаты остаются конечными."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-polynomial-calculator-1",
+            "question": "Находит ли он корни?",
+            "answer": "Нет. Он вычисляет значение многочлена и его первой производной в точке x."
+          },
+          {
+            "key": "faq-polynomial-calculator-2",
+            "question": "Могут ли коэффициенты быть отрицательными?",
+            "answer": "Да. Поддерживаются отрицательные и десятичные коэффициенты."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору многочленов",
+          "introduction": "Вычислите значение многочлена не выше третьей степени и его первой производной в точке x.",
+          "steps": [
+            {
+              "key": "polynomial-calculator-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Убедитесь, что все коэффициенты и x являются конечными числами."
+            },
+            {
+              "key": "polynomial-calculator-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Вычислите значение многочлена методом Горнера."
+            },
+            {
+              "key": "polynomial-calculator-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Вычислите производную при том же значении x."
+            },
+            {
+              "key": "polynomial-calculator-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Верните оба значения и использованное значение x."
+            }
+          ],
+          "sections": [
+            {
+              "key": "polynomial-calculator-guide-section-1",
+              "heading": "Метод вычисления",
+              "body": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c"
+            },
+            {
+              "key": "polynomial-calculator-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "Хотя бы один из коэффициентов a, b, c, d должен быть ненулевым; P(x) и P′(x) должны быть конечными."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор многочленов | FinPulse Hub",
+          "metaDescription": "Вычислите значение многочлена не выше третьей степени и его первой производной в точке x.",
+          "h1": "Калькулятор многочленов",
+          "introduction": "Вычислите значение многочлена не выше третьей степени и его первой производной в точке x.",
+          "faq": [
+            {
+              "key": "faq-polynomial-calculator-1",
+              "question": "Находит ли он корни?",
+              "answer": "Нет. Он вычисляет значение многочлена и его первой производной в точке x."
+            },
+            {
+              "key": "faq-polynomial-calculator-2",
+              "question": "Могут ли коэффициенты быть отрицательными?",
+              "answer": "Да. Поддерживаются отрицательные и десятичные коэффициенты."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор многочленов",
+          "formLabel": "Форма калькулятора многочленов",
+          "resultAnnouncement": "Результат вычисления калькулятора многочленов",
+          "chartLabel": "Визуализация результатов калькулятора многочленов",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "Коэффициент при x³"
+            },
+            {
+              "key": "b",
+              "label": "Коэффициент при x²"
+            },
+            {
+              "key": "c",
+              "label": "Коэффициент при x"
+            },
+            {
+              "key": "d",
+              "label": "Свободный член"
+            },
+            {
+              "key": "x",
+              "label": "Вычислить при x"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "P(x) = ax³ + bx² + cx + d; P′(x) = 3ax² + 2bx + c",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "x": {
+            "type": "finite-real"
+          },
+          "rule": "At least one of a,b,c,d must be non-zero; P(x) and P'(x) must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "x"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-polynomial-calculator-1",
+          "faq-polynomial-calculator-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-polynomial",
+          "range"
+        ],
+        "guideStepKeys": [
+          "polynomial-calculator-guide-step-1",
+          "polynomial-calculator-guide-step-2",
+          "polynomial-calculator-guide-step-3",
+          "polynomial-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "polynomial-calculator-guide-section-1",
+          "polynomial-calculator-guide-section-2"
+        ]
+      }
+    }
+  ],
+  "notice": "AI-generated full-field translation drafts. All records remain draft pending native-speaker and subject-domain review. Formula text, calculation logic, stable keys, and numeric constraints are preserved exactly; these records are not activated."
+}

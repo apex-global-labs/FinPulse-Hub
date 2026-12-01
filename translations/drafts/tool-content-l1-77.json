@@ -1,0 +1,1565 @@
+{
+  "schemaVersion": 1,
+  "kind": "tool-content-locale-drafts",
+  "batch": "L1-77",
+  "sourceCommit": "e8dcb2e97d7ceda4869c9c7d1eb9ad84622df64e",
+  "supportedLocales": [
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "records": [
+    {
+      "toolId": "matrix-determinant",
+      "locale": "hi",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "मैट्रिक्स निर्धारक कैलकुलेटर",
+          "description": "2×2 मैट्रिक्स का निर्धारक निकालें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "बीजगणित और रैखिक बीजगणित"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "A11 दर्ज करें।",
+            "placeholder": "A11",
+            "validationMessage": "A11 सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "A12 दर्ज करें।",
+            "placeholder": "A12",
+            "validationMessage": "A12 सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "A21 दर्ज करें।",
+            "placeholder": "A21",
+            "validationMessage": "A21 सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "A22 दर्ज करें।",
+            "placeholder": "A22",
+            "validationMessage": "A22 सीमित और मान्य संख्या होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "फिर से गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "निर्धारक",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "metric-2",
+              "label": "मैट्रिक्स"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "सूत्र"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "मैट्रिक्स"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+          "steps": [
+            "मैट्रिक्स की चारों सीमित प्रविष्टियाँ पढ़ें।",
+            "मुख्य विकर्ण की प्रविष्टियों a × d का गुणा करें।",
+            "दूसरे विकर्ण की प्रविष्टियों b × c का गुणा करें।",
+            "दूसरे गुणनफल को पहले गुणनफल से घटाएँ।"
+          ],
+          "assumptions": [
+            "det(A)=a*d-b*c का परिणाम सीमित होना चाहिए।",
+            "जब तक कोई अधिक विशिष्ट क्षेत्र-सीमा न दी गई हो, इनपुट सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "आपके दर्ज किए गए मानों से गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "det(A)=a*d-b*c का परिणाम सीमित होना चाहिए।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "मैट्रिक्स की सभी प्रविष्टियाँ सीमित होनी चाहिए।",
+            "recoveryHint": "चारों कोशिकाओं में सीमित संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "range",
+            "message": "निर्धारक संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसी प्रविष्टियाँ दर्ज करें जिनसे सीमित निर्धारक मिले।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-determinant-1",
+            "question": "शून्य निर्धारक का क्या अर्थ है?",
+            "answer": "मैट्रिक्स एकवचन है और उसका व्युत्क्रम नहीं होता।"
+          },
+          {
+            "key": "faq-matrix-determinant-2",
+            "question": "क्या प्रविष्टियाँ ऋणात्मक हो सकती हैं?",
+            "answer": "हाँ। ऋणात्मक और दशमलव प्रविष्टियाँ समर्थित हैं।"
+          }
+        ],
+        "guide": {
+          "title": "मैट्रिक्स निर्धारक कैलकुलेटर मार्गदर्शिका",
+          "introduction": "2×2 मैट्रिक्स का निर्धारक निकालें।",
+          "steps": [
+            {
+              "key": "matrix-determinant-guide-step-1",
+              "title": "चरण 1",
+              "body": "मैट्रिक्स की चारों सीमित प्रविष्टियाँ पढ़ें।"
+            },
+            {
+              "key": "matrix-determinant-guide-step-2",
+              "title": "चरण 2",
+              "body": "मुख्य विकर्ण की प्रविष्टियों a × d का गुणा करें।"
+            },
+            {
+              "key": "matrix-determinant-guide-step-3",
+              "title": "चरण 3",
+              "body": "दूसरे विकर्ण की प्रविष्टियों b × c का गुणा करें।"
+            },
+            {
+              "key": "matrix-determinant-guide-step-4",
+              "title": "चरण 4",
+              "body": "दूसरे गुणनफल को पहले गुणनफल से घटाएँ।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-determinant-guide-section-1",
+              "heading": "गणना विधि",
+              "body": "det(A) = ad − bc for A = [[a,b],[c,d]]"
+            },
+            {
+              "key": "matrix-determinant-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "det(A)=a*d-b*c का परिणाम सीमित होना चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "मैट्रिक्स निर्धारक कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "2×2 मैट्रिक्स का निर्धारक निकालें।",
+          "h1": "मैट्रिक्स निर्धारक कैलकुलेटर",
+          "introduction": "2×2 मैट्रिक्स का निर्धारक निकालें।",
+          "faq": [
+            {
+              "key": "faq-matrix-determinant-1",
+              "question": "शून्य निर्धारक का क्या अर्थ है?",
+              "answer": "मैट्रिक्स एकवचन है और उसका व्युत्क्रम नहीं होता।"
+            },
+            {
+              "key": "faq-matrix-determinant-2",
+              "question": "क्या प्रविष्टियाँ ऋणात्मक हो सकती हैं?",
+              "answer": "हाँ। ऋणात्मक और दशमलव प्रविष्टियाँ समर्थित हैं।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "मैट्रिक्स निर्धारक कैलकुलेटर",
+          "formLabel": "मैट्रिक्स निर्धारक कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "मैट्रिक्स निर्धारक की गणना का परिणाम",
+          "chartLabel": "मैट्रिक्स निर्धारक का दृश्य",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "det(A)=a*d-b*c must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "faqKeys": [
+          "faq-matrix-determinant-1",
+          "faq-matrix-determinant-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-determinant-guide-step-1",
+          "matrix-determinant-guide-step-2",
+          "matrix-determinant-guide-step-3",
+          "matrix-determinant-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-determinant-guide-section-1",
+          "matrix-determinant-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "matrix-determinant",
+      "locale": "ar",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة محدد المصفوفة",
+          "description": "احسب محدد مصفوفة 2×2.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الجبر والجبر الخطي"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "أدخل A11.",
+            "placeholder": "A11",
+            "validationMessage": "يجب أن تكون A11 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "أدخل A12.",
+            "placeholder": "A12",
+            "validationMessage": "يجب أن تكون A12 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "أدخل A21.",
+            "placeholder": "A21",
+            "validationMessage": "يجب أن تكون A21 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "أدخل A22.",
+            "placeholder": "A22",
+            "validationMessage": "يجب أن تكون A22 قيمة محدودة وصالحة."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "المحدد",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "الصيغة"
+            },
+            {
+              "key": "metric-2",
+              "label": "المصفوفة"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "الصيغة"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "المصفوفة"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+          "steps": [
+            "اقرأ خانات المصفوفة الأربع المحدودة.",
+            "اضرب عنصري القطر الرئيسي a × d.",
+            "اضرب عنصري القطر الآخر b × c.",
+            "اطرح حاصل الضرب الثاني من الأول."
+          ],
+          "assumptions": [
+            "يجب أن تكون قيمة det(A)=a*d-b*c محدودة.",
+            "تُعد المدخلات أعدادًا حقيقية محدودة ما لم يُذكر قيد مجال أكثر تحديدًا."
+          ],
+          "notes": [
+            "تُجرى الحسابات محليًا في متصفحك باستخدام القيم التي تدخلها."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض معلوماتية ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن تكون قيمة det(A)=a*d-b*c محدودة."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون جميع خانات المصفوفة محدودة.",
+            "recoveryHint": "أدخل أعدادًا محدودة في الخانات الأربع."
+          },
+          {
+            "key": "range",
+            "message": "المحدد خارج النطاق العددي.",
+            "recoveryHint": "استخدم مدخلات تنتج محددًا محدودًا."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-determinant-1",
+            "question": "ماذا يعني أن يكون المحدد صفرًا؟",
+            "answer": "المصفوفة منفردة وليس لها معكوس."
+          },
+          {
+            "key": "faq-matrix-determinant-2",
+            "question": "هل يمكن أن تكون العناصر سالبة؟",
+            "answer": "نعم. القيم السالبة والعشرية مدعومة."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة محدد المصفوفة",
+          "introduction": "احسب محدد مصفوفة 2×2.",
+          "steps": [
+            {
+              "key": "matrix-determinant-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "اقرأ خانات المصفوفة الأربع المحدودة."
+            },
+            {
+              "key": "matrix-determinant-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "اضرب عنصري القطر الرئيسي a × d."
+            },
+            {
+              "key": "matrix-determinant-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "اضرب عنصري القطر الآخر b × c."
+            },
+            {
+              "key": "matrix-determinant-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "اطرح حاصل الضرب الثاني من الأول."
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-determinant-guide-section-1",
+              "heading": "طريقة الحساب",
+              "body": "det(A) = ad − bc for A = [[a,b],[c,d]]"
+            },
+            {
+              "key": "matrix-determinant-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن تكون قيمة det(A)=a*d-b*c محدودة."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة محدد المصفوفة | FinPulse Hub",
+          "metaDescription": "احسب محدد مصفوفة 2×2.",
+          "h1": "حاسبة محدد المصفوفة",
+          "introduction": "احسب محدد مصفوفة 2×2.",
+          "faq": [
+            {
+              "key": "faq-matrix-determinant-1",
+              "question": "ماذا يعني أن يكون المحدد صفرًا؟",
+              "answer": "المصفوفة منفردة وليس لها معكوس."
+            },
+            {
+              "key": "faq-matrix-determinant-2",
+              "question": "هل يمكن أن تكون العناصر سالبة؟",
+              "answer": "نعم. القيم السالبة والعشرية مدعومة."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة محدد المصفوفة",
+          "formLabel": "نموذج حاسبة محدد المصفوفة",
+          "resultAnnouncement": "نتيجة حساب محدد المصفوفة",
+          "chartLabel": "تصور محدد المصفوفة",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "det(A)=a*d-b*c must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "faqKeys": [
+          "faq-matrix-determinant-1",
+          "faq-matrix-determinant-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-determinant-guide-step-1",
+          "matrix-determinant-guide-step-2",
+          "matrix-determinant-guide-step-3",
+          "matrix-determinant-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-determinant-guide-section-1",
+          "matrix-determinant-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "matrix-determinant",
+      "locale": "ur",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "میٹرکس ڈیٹرمننٹ کیلکولیٹر",
+          "description": "2×2 میٹرکس کا ڈیٹرمننٹ معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "الجبر اور خطی الجبر"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "A11 درج کریں۔",
+            "placeholder": "A11",
+            "validationMessage": "A11 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "A12 درج کریں۔",
+            "placeholder": "A12",
+            "validationMessage": "A12 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "A21 درج کریں۔",
+            "placeholder": "A21",
+            "validationMessage": "A21 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "A22 درج کریں۔",
+            "placeholder": "A22",
+            "validationMessage": "A22 محدود اور درست عدد ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "ڈیٹرمننٹ",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "فارمولا"
+            },
+            {
+              "key": "metric-2",
+              "label": "میٹرکس"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "فارمولا"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "میٹرکس"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+          "steps": [
+            "میٹرکس کی چاروں محدود قدریں پڑھیں۔",
+            "مرکزی قطر کی قدروں a × d کو ضرب دیں۔",
+            "دوسرے قطر کی قدروں b × c کو ضرب دیں۔",
+            "دوسرے حاصل ضرب کو پہلے حاصل ضرب سے منہا کریں۔"
+          ],
+          "assumptions": [
+            "det(A)=a*d-b*c کا نتیجہ محدود ہونا چاہیے۔",
+            "جب تک کوئی زیادہ مخصوص دائرہ مقرر نہ ہو، ان پٹ محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "آپ کی درج کردہ قدروں سے حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر صرف معلومات کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "det(A)=a*d-b*c کا نتیجہ محدود ہونا چاہیے۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "میٹرکس کی تمام قدریں محدود ہونی چاہییں۔",
+            "recoveryHint": "چاروں خانوں میں محدود اعداد درج کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "ڈیٹرمننٹ عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی قدریں استعمال کریں جن سے محدود ڈیٹرمننٹ حاصل ہو۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-determinant-1",
+            "question": "صفر ڈیٹرمننٹ کا کیا مطلب ہے؟",
+            "answer": "میٹرکس سنگولر ہے اور اس کا معکوس موجود نہیں۔"
+          },
+          {
+            "key": "faq-matrix-determinant-2",
+            "question": "کیا اندراجات منفی ہو سکتے ہیں؟",
+            "answer": "جی ہاں۔ منفی اور اعشاری اندراجات معاون ہیں۔"
+          }
+        ],
+        "guide": {
+          "title": "میٹرکس ڈیٹرمننٹ کیلکولیٹر رہنما",
+          "introduction": "2×2 میٹرکس کا ڈیٹرمننٹ معلوم کریں۔",
+          "steps": [
+            {
+              "key": "matrix-determinant-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "میٹرکس کی چاروں محدود قدریں پڑھیں۔"
+            },
+            {
+              "key": "matrix-determinant-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "مرکزی قطر کی قدروں a × d کو ضرب دیں۔"
+            },
+            {
+              "key": "matrix-determinant-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "دوسرے قطر کی قدروں b × c کو ضرب دیں۔"
+            },
+            {
+              "key": "matrix-determinant-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "دوسرے حاصل ضرب کو پہلے حاصل ضرب سے منہا کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-determinant-guide-section-1",
+              "heading": "حساب کا طریقہ",
+              "body": "det(A) = ad − bc for A = [[a,b],[c,d]]"
+            },
+            {
+              "key": "matrix-determinant-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "det(A)=a*d-b*c کا نتیجہ محدود ہونا چاہیے۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "میٹرکس ڈیٹرمننٹ کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "2×2 میٹرکس کا ڈیٹرمننٹ معلوم کریں۔",
+          "h1": "میٹرکس ڈیٹرمننٹ کیلکولیٹر",
+          "introduction": "2×2 میٹرکس کا ڈیٹرمننٹ معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-matrix-determinant-1",
+              "question": "صفر ڈیٹرمننٹ کا کیا مطلب ہے؟",
+              "answer": "میٹرکس سنگولر ہے اور اس کا معکوس موجود نہیں۔"
+            },
+            {
+              "key": "faq-matrix-determinant-2",
+              "question": "کیا اندراجات منفی ہو سکتے ہیں؟",
+              "answer": "جی ہاں۔ منفی اور اعشاری اندراجات معاون ہیں۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "میٹرکس ڈیٹرمننٹ کیلکولیٹر",
+          "formLabel": "میٹرکس ڈیٹرمننٹ کیلکولیٹر فارم",
+          "resultAnnouncement": "میٹرکس ڈیٹرمننٹ کے حساب کا نتیجہ",
+          "chartLabel": "میٹرکس ڈیٹرمننٹ کا منظر",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "det(A)=a*d-b*c must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "faqKeys": [
+          "faq-matrix-determinant-1",
+          "faq-matrix-determinant-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-determinant-guide-step-1",
+          "matrix-determinant-guide-step-2",
+          "matrix-determinant-guide-step-3",
+          "matrix-determinant-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-determinant-guide-section-1",
+          "matrix-determinant-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "matrix-determinant",
+      "locale": "zh-CN",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "矩阵行列式计算器",
+          "description": "计算一个 2×2 矩阵的行列式。",
+          "category": "数学与统计",
+          "subcategory": "代数与线性代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "请输入 A11。",
+            "placeholder": "A11",
+            "validationMessage": "A11 必须是有限且有效的数字。"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "请输入 A12。",
+            "placeholder": "A12",
+            "validationMessage": "A12 必须是有限且有效的数字。"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "请输入 A21。",
+            "placeholder": "A21",
+            "validationMessage": "A21 必须是有限且有效的数字。"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "请输入 A22。",
+            "placeholder": "A22",
+            "validationMessage": "A22 必须是有限且有效的数字。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "行列式",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "公式"
+            },
+            {
+              "key": "metric-2",
+              "label": "矩阵"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "公式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "矩阵"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+          "steps": [
+            "读取矩阵的四个有限元素。",
+            "将主对角线元素 a × d 相乘。",
+            "将另一条对角线元素 b × c 相乘。",
+            "用第一个乘积减去第二个乘积。"
+          ],
+          "assumptions": [
+            "det(A)=a*d-b*c 的结果必须是有限值。",
+            "除非另有更具体的定义域限制，输入均为有限实数。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成，使用你输入的数值。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "det(A)=a*d-b*c 的结果必须是有限值。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "所有矩阵元素都必须是有限值。",
+            "recoveryHint": "请在四个单元格中输入有限数字。"
+          },
+          {
+            "key": "range",
+            "message": "行列式超出数值范围。",
+            "recoveryHint": "请使用能够得到有限行列式的输入值。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-determinant-1",
+            "question": "行列式为零意味着什么？",
+            "answer": "矩阵是奇异矩阵，不存在逆矩阵。"
+          },
+          {
+            "key": "faq-matrix-determinant-2",
+            "question": "矩阵元素可以为负数吗？",
+            "answer": "可以。支持负数和小数。"
+          }
+        ],
+        "guide": {
+          "title": "矩阵行列式计算器指南",
+          "introduction": "计算一个 2×2 矩阵的行列式。",
+          "steps": [
+            {
+              "key": "matrix-determinant-guide-step-1",
+              "title": "步骤 1",
+              "body": "读取矩阵的四个有限元素。"
+            },
+            {
+              "key": "matrix-determinant-guide-step-2",
+              "title": "步骤 2",
+              "body": "将主对角线元素 a × d 相乘。"
+            },
+            {
+              "key": "matrix-determinant-guide-step-3",
+              "title": "步骤 3",
+              "body": "将另一条对角线元素 b × c 相乘。"
+            },
+            {
+              "key": "matrix-determinant-guide-step-4",
+              "title": "步骤 4",
+              "body": "用第一个乘积减去第二个乘积。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-determinant-guide-section-1",
+              "heading": "计算方法",
+              "body": "det(A) = ad − bc for A = [[a,b],[c,d]]"
+            },
+            {
+              "key": "matrix-determinant-guide-section-2",
+              "heading": "约束与限制",
+              "body": "det(A)=a*d-b*c 的结果必须是有限值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "矩阵行列式计算器 | FinPulse Hub",
+          "metaDescription": "计算一个 2×2 矩阵的行列式。",
+          "h1": "矩阵行列式计算器",
+          "introduction": "计算一个 2×2 矩阵的行列式。",
+          "faq": [
+            {
+              "key": "faq-matrix-determinant-1",
+              "question": "行列式为零意味着什么？",
+              "answer": "矩阵是奇异矩阵，不存在逆矩阵。"
+            },
+            {
+              "key": "faq-matrix-determinant-2",
+              "question": "矩阵元素可以为负数吗？",
+              "answer": "可以。支持负数和小数。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "矩阵行列式计算器",
+          "formLabel": "矩阵行列式计算器表单",
+          "resultAnnouncement": "矩阵行列式计算结果",
+          "chartLabel": "矩阵行列式可视化",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "det(A)=a*d-b*c must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "faqKeys": [
+          "faq-matrix-determinant-1",
+          "faq-matrix-determinant-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-determinant-guide-step-1",
+          "matrix-determinant-guide-step-2",
+          "matrix-determinant-guide-step-3",
+          "matrix-determinant-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-determinant-guide-section-1",
+          "matrix-determinant-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "matrix-determinant",
+      "locale": "ja",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "行列式計算機",
+          "description": "2×2行列の行列式を計算します。",
+          "category": "数学・統計",
+          "subcategory": "代数・線形代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "A11を入力してください。",
+            "placeholder": "A11",
+            "validationMessage": "A11は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "A12を入力してください。",
+            "placeholder": "A12",
+            "validationMessage": "A12は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "A21を入力してください。",
+            "placeholder": "A21",
+            "validationMessage": "A21は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "A22を入力してください。",
+            "placeholder": "A22",
+            "validationMessage": "A22は有限の有効な数値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "行列式",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "数式"
+            },
+            {
+              "key": "metric-2",
+              "label": "行列"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "数式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "行列"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "数式",
+          "formulaDescription": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+          "steps": [
+            "行列の4つの有限な要素を読み取ります。",
+            "主対角線の要素a × dを乗算します。",
+            "もう一方の対角線の要素b × cを乗算します。",
+            "2つ目の積を1つ目の積から引きます。"
+          ],
+          "assumptions": [
+            "det(A)=a*d-b*cの結果は有限値である必要があります。",
+            "より具体的な定義域の制限が指定されていない限り、入力は有限の実数です。"
+          ],
+          "notes": [
+            "入力した値を使用して、計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "det(A)=a*d-b*cの結果は有限値である必要があります。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "すべての行列要素は有限値である必要があります。",
+            "recoveryHint": "4つすべてのセルに有限の数値を入力してください。"
+          },
+          {
+            "key": "range",
+            "message": "行列式が数値範囲を超えています。",
+            "recoveryHint": "有限の行列式になる値を入力してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-determinant-1",
+            "question": "行列式がゼロの場合はどうなりますか？",
+            "answer": "行列は特異行列となり、逆行列は存在しません。"
+          },
+          {
+            "key": "faq-matrix-determinant-2",
+            "question": "要素に負の値を使用できますか？",
+            "answer": "はい。負の値と小数に対応しています。"
+          }
+        ],
+        "guide": {
+          "title": "行列式計算機ガイド",
+          "introduction": "2×2行列の行列式を計算します。",
+          "steps": [
+            {
+              "key": "matrix-determinant-guide-step-1",
+              "title": "ステップ 1",
+              "body": "行列の4つの有限な要素を読み取ります。"
+            },
+            {
+              "key": "matrix-determinant-guide-step-2",
+              "title": "ステップ 2",
+              "body": "主対角線の要素a × dを乗算します。"
+            },
+            {
+              "key": "matrix-determinant-guide-step-3",
+              "title": "ステップ 3",
+              "body": "もう一方の対角線の要素b × cを乗算します。"
+            },
+            {
+              "key": "matrix-determinant-guide-step-4",
+              "title": "ステップ 4",
+              "body": "2つ目の積を1つ目の積から引きます。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-determinant-guide-section-1",
+              "heading": "計算方法",
+              "body": "det(A) = ad − bc for A = [[a,b],[c,d]]"
+            },
+            {
+              "key": "matrix-determinant-guide-section-2",
+              "heading": "制約と制限",
+              "body": "det(A)=a*d-b*cの結果は有限値である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "行列式計算機 | FinPulse Hub",
+          "metaDescription": "2×2行列の行列式を計算します。",
+          "h1": "行列式計算機",
+          "introduction": "2×2行列の行列式を計算します。",
+          "faq": [
+            {
+              "key": "faq-matrix-determinant-1",
+              "question": "行列式がゼロの場合はどうなりますか？",
+              "answer": "行列は特異行列となり、逆行列は存在しません。"
+            },
+            {
+              "key": "faq-matrix-determinant-2",
+              "question": "要素に負の値を使用できますか？",
+              "answer": "はい。負の値と小数に対応しています。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "行列式計算機",
+          "formLabel": "行列式計算機フォーム",
+          "resultAnnouncement": "行列式の計算結果",
+          "chartLabel": "行列式の可視化",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "det(A)=a*d-b*c must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "faqKeys": [
+          "faq-matrix-determinant-1",
+          "faq-matrix-determinant-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-determinant-guide-step-1",
+          "matrix-determinant-guide-step-2",
+          "matrix-determinant-guide-step-3",
+          "matrix-determinant-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-determinant-guide-section-1",
+          "matrix-determinant-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "matrix-determinant",
+      "locale": "ru",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор определителя матрицы",
+          "description": "Вычислите определитель матрицы 2×2.",
+          "category": "Математика и статистика",
+          "subcategory": "Алгебра и линейная алгебра"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "Введите A11.",
+            "placeholder": "A11",
+            "validationMessage": "A11 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "Введите A12.",
+            "placeholder": "A12",
+            "validationMessage": "A12 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "Введите A21.",
+            "placeholder": "A21",
+            "validationMessage": "A21 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "Введите A22.",
+            "placeholder": "A22",
+            "validationMessage": "A22 должно быть конечным допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Определитель",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Формула"
+            },
+            {
+              "key": "metric-2",
+              "label": "Матрица"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Формула"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Матрица"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+          "steps": [
+            "Прочитайте четыре конечных элемента матрицы.",
+            "Перемножьте элементы главной диагонали a × d.",
+            "Перемножьте элементы другой диагонали b × c.",
+            "Вычтите второе произведение из первого."
+          ],
+          "assumptions": [
+            "Значение det(A)=a*d-b*c должно быть конечным.",
+            "Если не задано более конкретное ограничение области определения, входные данные являются конечными действительными числами."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере на основе введённых вами значений."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен только для информации и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Значение det(A)=a*d-b*c должно быть конечным."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Все элементы матрицы должны быть конечными числами.",
+            "recoveryHint": "Введите конечные числа во все четыре ячейки."
+          },
+          {
+            "key": "range",
+            "message": "Определитель выходит за числовой диапазон.",
+            "recoveryHint": "Используйте значения, дающие конечный определитель."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-determinant-1",
+            "question": "Что означает нулевой определитель?",
+            "answer": "Матрица вырождена и не имеет обратной матрицы."
+          },
+          {
+            "key": "faq-matrix-determinant-2",
+            "question": "Могут ли элементы быть отрицательными?",
+            "answer": "Да. Поддерживаются отрицательные и десятичные значения."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору определителя матрицы",
+          "introduction": "Вычислите определитель матрицы 2×2.",
+          "steps": [
+            {
+              "key": "matrix-determinant-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Прочитайте четыре конечных элемента матрицы."
+            },
+            {
+              "key": "matrix-determinant-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Перемножьте элементы главной диагонали a × d."
+            },
+            {
+              "key": "matrix-determinant-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Перемножьте элементы другой диагонали b × c."
+            },
+            {
+              "key": "matrix-determinant-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Вычтите второе произведение из первого."
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-determinant-guide-section-1",
+              "heading": "Метод вычисления",
+              "body": "det(A) = ad − bc for A = [[a,b],[c,d]]"
+            },
+            {
+              "key": "matrix-determinant-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "Значение det(A)=a*d-b*c должно быть конечным."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор определителя матрицы | FinPulse Hub",
+          "metaDescription": "Вычислите определитель матрицы 2×2.",
+          "h1": "Калькулятор определителя матрицы",
+          "introduction": "Вычислите определитель матрицы 2×2.",
+          "faq": [
+            {
+              "key": "faq-matrix-determinant-1",
+              "question": "Что означает нулевой определитель?",
+              "answer": "Матрица вырождена и не имеет обратной матрицы."
+            },
+            {
+              "key": "faq-matrix-determinant-2",
+              "question": "Могут ли элементы быть отрицательными?",
+              "answer": "Да. Поддерживаются отрицательные и десятичные значения."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор определителя матрицы",
+          "formLabel": "Форма калькулятора определителя матрицы",
+          "resultAnnouncement": "Результат вычисления определителя матрицы",
+          "chartLabel": "Визуализация определителя матрицы",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "det(A) = ad − bc for A = [[a,b],[c,d]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "det(A)=a*d-b*c must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2"
+        ],
+        "faqKeys": [
+          "faq-matrix-determinant-1",
+          "faq-matrix-determinant-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "range"
+        ],
+        "guideStepKeys": [
+          "matrix-determinant-guide-step-1",
+          "matrix-determinant-guide-step-2",
+          "matrix-determinant-guide-step-3",
+          "matrix-determinant-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-determinant-guide-section-1",
+          "matrix-determinant-guide-section-2"
+        ]
+      }
+    }
+  ],
+  "notice": "AI-generated full-field translation drafts pending native-speaker and domain review; exact determinant formula, stable keys and numeric constraints are preserved; not activated."
+}

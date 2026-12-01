@@ -1,0 +1,1840 @@
+{
+  "schemaVersion": 1,
+  "kind": "non-runtime-localization-drafts",
+  "batch": "L1-73",
+  "sourceCommit": "150c8b1d1a4446221b333e5ae1951f3875d97ceb",
+  "supportedLocales": [
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "records": [
+    {
+      "toolId": "simultaneous-equations",
+      "locale": "hi",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "युगपत समीकरण हलकर्ता",
+          "description": "x और y में दो युगपत रैखिक समीकरण हल करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "बीजगणित और रैखिक बीजगणित"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "समीकरण 1 — X गुणांक",
+            "helpText": "समीकरण 1 का x गुणांक दर्ज करें।",
+            "placeholder": "समीकरण 1 — X गुणांक",
+            "validationMessage": "इस फ़ील्ड का मान सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "b",
+            "label": "समीकरण 1 — Y गुणांक",
+            "helpText": "समीकरण 1 का y गुणांक दर्ज करें।",
+            "placeholder": "समीकरण 1 — Y गुणांक",
+            "validationMessage": "इस फ़ील्ड का मान सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "c",
+            "label": "समीकरण 1 — परिणाम",
+            "helpText": "समीकरण 1 का दायाँ पक्ष दर्ज करें।",
+            "placeholder": "समीकरण 1 — परिणाम",
+            "validationMessage": "इस फ़ील्ड का मान सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "d",
+            "label": "समीकरण 2 — X गुणांक",
+            "helpText": "समीकरण 2 का x गुणांक दर्ज करें।",
+            "placeholder": "समीकरण 2 — X गुणांक",
+            "validationMessage": "इस फ़ील्ड का मान सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "e",
+            "label": "समीकरण 2 — Y गुणांक",
+            "helpText": "समीकरण 2 का y गुणांक दर्ज करें।",
+            "placeholder": "समीकरण 2 — Y गुणांक",
+            "validationMessage": "इस फ़ील्ड का मान सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "g",
+            "label": "समीकरण 2 — परिणाम",
+            "helpText": "समीकरण 2 का दायाँ पक्ष दर्ज करें।",
+            "placeholder": "समीकरण 2 — परिणाम",
+            "validationMessage": "इस फ़ील्ड का मान सीमित और मान्य संख्या होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "फिर से गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "हल",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "सारणिक"
+            },
+            {
+              "key": "metric-2",
+              "label": "समीकरण 1 की जाँच"
+            },
+            {
+              "key": "metric-3",
+              "label": "समीकरण 2 की जाँच"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "सारणिक"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "समीकरण 1 की जाँच"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "समीकरण 2 की जाँच"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+          "steps": [
+            "दोनों समीकरणों की गुणांक पंक्तियाँ और उनके दाएँ पक्ष पहचानें।",
+            "सारणिक D = ae − bd की गणना करें।",
+            "यदि D = 0 है, तो इस प्रणाली का कोई अद्वितीय हल नहीं है।",
+            "अन्यथा क्रैमर नियम से x और y की गणना करें और दोनों समीकरणों की जाँच करें।"
+          ],
+          "assumptions": [
+            "D=a*e-d*b शून्येतर होना चाहिए; D, x और y सीमित होने चाहिए।",
+            "जब तक अधिक विशिष्ट डोमेन सीमा न दी गई हो, इनपुट सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "आपके दर्ज किए गए मानों से गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है."
+          ],
+          "limitations": [
+            "D=a*e-d*b शून्येतर होना चाहिए; D, x और y सीमित होने चाहिए।"
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-simultaneous-equations-1",
+            "question": "अद्वितीय हल कब नहीं होता?",
+            "answer": "जब गुणांक सारणिक शून्य होता है।"
+          },
+          {
+            "key": "faq-simultaneous-equations-2",
+            "question": "क्या ऋणात्मक गुणांक स्वीकार्य हैं?",
+            "answer": "हाँ। ऋणात्मक और दशमलव गुणांक समर्थित हैं।"
+          }
+        ],
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "सभी इनपुट सीमित संख्याएँ होने चाहिए।",
+            "recoveryHint": "सभी छह फ़ील्ड में सीमित वास्तविक संख्याएँ दर्ज करें।"
+          },
+          {
+            "key": "zero-determinant",
+            "message": "अद्वितीय हल नहीं है: सारणिक शून्य है।",
+            "recoveryHint": "ऐसे गुणांक चुनें जिनसे सारणिक शून्य न हो।"
+          },
+          {
+            "key": "range",
+            "message": "हल या सारणिक संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे मान दर्ज करें जिनसे सीमित परिणाम प्राप्त हों।"
+          }
+        ],
+        "seo": {
+          "title": "युगपत समीकरण हलकर्ता | FinPulse Hub",
+          "metaDescription": "x और y में दो युगपत रैखिक समीकरण हल करें।",
+          "h1": "युगपत समीकरण हलकर्ता",
+          "introduction": "x और y में दो युगपत रैखिक समीकरण हल करें।",
+          "faq": [
+            {
+              "key": "faq-simultaneous-equations-1",
+              "question": "अद्वितीय हल कब नहीं होता?",
+              "answer": "जब गुणांक सारणिक शून्य होता है।"
+            },
+            {
+              "key": "faq-simultaneous-equations-2",
+              "question": "क्या ऋणात्मक गुणांक स्वीकार्य हैं?",
+              "answer": "हाँ। ऋणात्मक और दशमलव गुणांक समर्थित हैं।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "युगपत समीकरण हलकर्ता",
+          "formLabel": "युगपत समीकरण हलकर्ता कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "युगपत समीकरण हलकर्ता की गणना का परिणाम",
+          "chartLabel": "युगपत समीकरण हलकर्ता के परिणाम का दृश्य",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "समीकरण 1 — X गुणांक"
+            },
+            {
+              "key": "b",
+              "label": "समीकरण 1 — Y गुणांक"
+            },
+            {
+              "key": "c",
+              "label": "समीकरण 1 — परिणाम"
+            },
+            {
+              "key": "d",
+              "label": "समीकरण 2 — X गुणांक"
+            },
+            {
+              "key": "e",
+              "label": "समीकरण 2 — Y गुणांक"
+            },
+            {
+              "key": "g",
+              "label": "समीकरण 2 — परिणाम"
+            }
+          ]
+        },
+        "guide": {
+          "title": "युगपत समीकरण हलकर्ता मार्गदर्शिका",
+          "introduction": "x और y में दो युगपत रैखिक समीकरण हल करें।",
+          "steps": [
+            {
+              "key": "simultaneous-equations-guide-step-1",
+              "title": "चरण 1",
+              "body": "दोनों समीकरणों की गुणांक पंक्तियाँ और उनके दाएँ पक्ष पहचानें।"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-2",
+              "title": "चरण 2",
+              "body": "सारणिक D = ae − bd की गणना करें।"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-3",
+              "title": "चरण 3",
+              "body": "यदि D = 0 है, तो इस प्रणाली का कोई अद्वितीय हल नहीं है।"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-4",
+              "title": "चरण 4",
+              "body": "अन्यथा क्रैमर नियम से x और y की गणना करें और दोनों समीकरणों की जाँच करें।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "simultaneous-equations-guide-section-1",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D"
+            },
+            {
+              "key": "simultaneous-equations-guide-section-2",
+              "body": "D=a*e-d*b शून्येतर होना चाहिए; D, x और y सीमित होने चाहिए।",
+              "heading": "सीमाएँ और प्रतिबंध"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "rule": "D=a*e-d*b must be non-zero; D, x and y must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-simultaneous-equations-1",
+          "faq-simultaneous-equations-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-determinant",
+          "range"
+        ],
+        "guideStepKeys": [
+          "simultaneous-equations-guide-step-1",
+          "simultaneous-equations-guide-step-2",
+          "simultaneous-equations-guide-step-3",
+          "simultaneous-equations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "simultaneous-equations-guide-section-1",
+          "simultaneous-equations-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "simultaneous-equations",
+      "locale": "ar",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "حل المعادلات المتزامنة",
+          "description": "حل معادلتين خطيتين متزامنتين في x وy.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الجبر والجبر الخطي"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "المعادلة 1 — معامل X",
+            "helpText": "أدخل معامل x في المعادلة 1.",
+            "placeholder": "المعادلة 1 — معامل X",
+            "validationMessage": "يجب أن تكون قيمة هذا الحقل عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "b",
+            "label": "المعادلة 1 — معامل Y",
+            "helpText": "أدخل معامل y في المعادلة 1.",
+            "placeholder": "المعادلة 1 — معامل Y",
+            "validationMessage": "يجب أن تكون قيمة هذا الحقل عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "c",
+            "label": "المعادلة 1 — الطرف الأيمن",
+            "helpText": "أدخل الطرف الأيمن للمعادلة 1.",
+            "placeholder": "المعادلة 1 — النتيجة",
+            "validationMessage": "يجب أن تكون قيمة هذا الحقل عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "d",
+            "label": "المعادلة 2 — معامل X",
+            "helpText": "أدخل معامل x في المعادلة 2.",
+            "placeholder": "المعادلة 2 — معامل X",
+            "validationMessage": "يجب أن تكون قيمة هذا الحقل عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "e",
+            "label": "المعادلة 2 — معامل Y",
+            "helpText": "أدخل معامل y في المعادلة 2.",
+            "placeholder": "المعادلة 2 — معامل Y",
+            "validationMessage": "يجب أن تكون قيمة هذا الحقل عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "g",
+            "label": "المعادلة 2 — الطرف الأيمن",
+            "helpText": "أدخل الطرف الأيمن للمعادلة 2.",
+            "placeholder": "المعادلة 2 — النتيجة",
+            "validationMessage": "يجب أن تكون قيمة هذا الحقل عددًا محدودًا وصالحًا."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة تعيين",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "الحل",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "المحدد"
+            },
+            {
+              "key": "metric-2",
+              "label": "التحقق من المعادلة 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "التحقق من المعادلة 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "المحدد"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "التحقق من المعادلة 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "التحقق من المعادلة 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+          "steps": [
+            "حدد صفّي المعاملات والطرف الأيمن لكل معادلة.",
+            "احسب المحدد D = ae − bd.",
+            "إذا كان D = 0، فلا يوجد حل وحيد للنظام.",
+            "وإلا فاحسب x وy باستخدام قاعدة كرامر، ثم تحقق من المعادلتين."
+          ],
+          "assumptions": [
+            "يجب أن يكون D=a*e-d*b غير صفري، وأن تكون قيم D وx وy محدودة.",
+            "المدخلات أعداد حقيقية محدودة ما لم يُذكر قيد مجال أكثر تحديدًا."
+          ],
+          "notes": [
+            "تُجرى الحسابات محليًا في متصفحك باستخدام القيم التي تدخلها."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض معلوماتية ولا تغني عن الاستشارة المتخصصة."
+          ],
+          "limitations": [
+            "يجب أن يكون D=a*e-d*b غير صفري، وأن تكون قيم D وx وy محدودة."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-simultaneous-equations-1",
+            "question": "متى لا يوجد حل وحيد؟",
+            "answer": "عندما يكون محدد مصفوفة المعاملات صفرًا."
+          },
+          {
+            "key": "faq-simultaneous-equations-2",
+            "question": "هل يُسمح بالمعاملات السالبة؟",
+            "answer": "نعم. المعاملات السالبة والعشرية مدعومة."
+          }
+        ],
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون جميع المدخلات أعدادًا محدودة.",
+            "recoveryHint": "أدخل أعدادًا حقيقية محدودة في الحقول الستة."
+          },
+          {
+            "key": "zero-determinant",
+            "message": "لا يوجد حل وحيد: المحدد يساوي صفرًا.",
+            "recoveryHint": "استخدم معاملات تنتج محددًا غير صفري."
+          },
+          {
+            "key": "range",
+            "message": "الحل أو المحدد خارج النطاق العددي.",
+            "recoveryHint": "استخدم قيمًا تنتج نتائج محدودة."
+          }
+        ],
+        "seo": {
+          "title": "حل المعادلات المتزامنة | FinPulse Hub",
+          "metaDescription": "حل معادلتين خطيتين متزامنتين في x وy.",
+          "h1": "حل المعادلات المتزامنة",
+          "introduction": "حل معادلتين خطيتين متزامنتين في x وy.",
+          "faq": [
+            {
+              "key": "faq-simultaneous-equations-1",
+              "question": "متى لا يوجد حل وحيد؟",
+              "answer": "عندما يكون محدد مصفوفة المعاملات صفرًا."
+            },
+            {
+              "key": "faq-simultaneous-equations-2",
+              "question": "هل يُسمح بالمعاملات السالبة؟",
+              "answer": "نعم. المعاملات السالبة والعشرية مدعومة."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حل المعادلات المتزامنة",
+          "formLabel": "نموذج حاسبة المعادلات المتزامنة",
+          "resultAnnouncement": "نتيجة حساب المعادلات المتزامنة",
+          "chartLabel": "تصور نتيجة المعادلات المتزامنة",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "المعادلة 1 — معامل X"
+            },
+            {
+              "key": "b",
+              "label": "المعادلة 1 — معامل Y"
+            },
+            {
+              "key": "c",
+              "label": "المعادلة 1 — الطرف الأيمن"
+            },
+            {
+              "key": "d",
+              "label": "المعادلة 2 — معامل X"
+            },
+            {
+              "key": "e",
+              "label": "المعادلة 2 — معامل Y"
+            },
+            {
+              "key": "g",
+              "label": "المعادلة 2 — الطرف الأيمن"
+            }
+          ]
+        },
+        "guide": {
+          "title": "دليل حل المعادلات المتزامنة",
+          "introduction": "حل معادلتين خطيتين متزامنتين في x وy.",
+          "steps": [
+            {
+              "key": "simultaneous-equations-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "حدد صفّي المعاملات والطرف الأيمن لكل معادلة."
+            },
+            {
+              "key": "simultaneous-equations-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "احسب المحدد D = ae − bd."
+            },
+            {
+              "key": "simultaneous-equations-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "إذا كان D = 0، فلا يوجد حل وحيد للنظام."
+            },
+            {
+              "key": "simultaneous-equations-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "وإلا فاحسب x وy باستخدام قاعدة كرامر، ثم تحقق من المعادلتين."
+            }
+          ],
+          "sections": [
+            {
+              "key": "simultaneous-equations-guide-section-1",
+              "heading": "القيود والحدود",
+              "body": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D"
+            },
+            {
+              "key": "simultaneous-equations-guide-section-2",
+              "body": "يجب أن تكون D=a*e-d*b غير صفرية، وأن تكون D وx وy قيمًا محدودة.",
+              "heading": "القيود والحدود"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "rule": "D=a*e-d*b must be non-zero; D, x and y must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-simultaneous-equations-1",
+          "faq-simultaneous-equations-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-determinant",
+          "range"
+        ],
+        "guideStepKeys": [
+          "simultaneous-equations-guide-step-1",
+          "simultaneous-equations-guide-step-2",
+          "simultaneous-equations-guide-step-3",
+          "simultaneous-equations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "simultaneous-equations-guide-section-1",
+          "simultaneous-equations-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "simultaneous-equations",
+      "locale": "ur",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "بیک وقت مساوات حل کرنے والا",
+          "description": "x اور y میں دو بیک وقت خطی مساوات حل کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "الجبرا اور خطی الجبرا"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "مساوات 1 — X کا ضریب",
+            "helpText": "مساوات 1 کا x ضریب درج کریں۔",
+            "placeholder": "مساوات 1 — X کا ضریب",
+            "validationMessage": "اس خانے کی قدر ایک محدود اور درست عدد ہونی چاہیے۔"
+          },
+          {
+            "key": "b",
+            "label": "مساوات 1 — Y کا ضریب",
+            "helpText": "مساوات 1 کا y ضریب درج کریں۔",
+            "placeholder": "مساوات 1 — Y کا ضریب",
+            "validationMessage": "اس خانے کی قدر ایک محدود اور درست عدد ہونی چاہیے۔"
+          },
+          {
+            "key": "c",
+            "label": "مساوات 1 — نتیجہ",
+            "helpText": "مساوات 1 کا دایاں رخ درج کریں۔",
+            "placeholder": "مساوات 1 — نتیجہ",
+            "validationMessage": "اس خانے کی قدر ایک محدود اور درست عدد ہونی چاہیے۔"
+          },
+          {
+            "key": "d",
+            "label": "مساوات 2 — X کا ضریب",
+            "helpText": "مساوات 2 کا x ضریب درج کریں۔",
+            "placeholder": "مساوات 2 — X کا ضریب",
+            "validationMessage": "اس خانے کی قدر ایک محدود اور درست عدد ہونی چاہیے۔"
+          },
+          {
+            "key": "e",
+            "label": "مساوات 2 — Y کا ضریب",
+            "helpText": "مساوات 2 کا y ضریب درج کریں۔",
+            "placeholder": "مساوات 2 — Y کا ضریب",
+            "validationMessage": "اس خانے کی قدر ایک محدود اور درست عدد ہونی چاہیے۔"
+          },
+          {
+            "key": "g",
+            "label": "مساوات 2 — نتیجہ",
+            "helpText": "مساوات 2 کا دایاں رخ درج کریں۔",
+            "placeholder": "مساوات 2 — نتیجہ",
+            "validationMessage": "اس خانے کی قدر ایک محدود اور درست عدد ہونی چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "حل",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "ڈیٹرمننٹ"
+            },
+            {
+              "key": "metric-2",
+              "label": "مساوات 1 کی جانچ"
+            },
+            {
+              "key": "metric-3",
+              "label": "مساوات 2 کی جانچ"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "ڈیٹرمننٹ"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "مساوات 1 کی جانچ"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "مساوات 2 کی جانچ"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+          "steps": [
+            "دونوں مساوات کی ضریبی قطاریں اور ان کے دائیں رخ شناخت کریں۔",
+            "ڈیٹرمننٹ D = ae − bd حساب کریں۔",
+            "اگر D = 0 ہو تو نظام کا کوئی منفرد حل نہیں ہے۔",
+            "ورنہ کرامر کے اصول سے x اور y حساب کریں اور دونوں مساوات کی تصدیق کریں۔"
+          ],
+          "assumptions": [
+            "D=a*e-d*b صفر سے مختلف ہونا چاہیے؛ D، x اور y محدود ہونے چاہییں۔",
+            "جب تک زیادہ مخصوص دائرۂ کار کی پابندی نہ دی جائے، ان پٹس محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "آپ کی درج کردہ اقدار سے حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلوماتی مقاصد کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "D=a*e-d*b صفر سے مختلف ہونا چاہیے؛ D، x اور y محدود ہونے چاہییں۔"
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-simultaneous-equations-1",
+            "question": "منفرد حل کب موجود نہیں ہوتا؟",
+            "answer": "جب ضریبی میٹرکس کا ڈیٹرمننٹ صفر ہو۔"
+          },
+          {
+            "key": "faq-simultaneous-equations-2",
+            "question": "کیا منفی ضرائب کی اجازت ہے؟",
+            "answer": "جی ہاں۔ منفی اور اعشاری ضرائب معاون ہیں۔"
+          }
+        ],
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "تمام ان پٹس محدود اعداد ہونے چاہییں۔",
+            "recoveryHint": "تمام چھ خانوں میں محدود حقیقی اعداد درج کریں۔"
+          },
+          {
+            "key": "zero-determinant",
+            "message": "منفرد حل نہیں: ڈیٹرمننٹ صفر ہے۔",
+            "recoveryHint": "ایسے ضرائب استعمال کریں جن سے ڈیٹرمننٹ صفر نہ ہو۔"
+          },
+          {
+            "key": "range",
+            "message": "حل یا ڈیٹرمننٹ عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی اقدار درج کریں جن سے محدود نتائج حاصل ہوں۔"
+          }
+        ],
+        "seo": {
+          "title": "بیک وقت مساوات حل کرنے والا | FinPulse Hub",
+          "metaDescription": "x اور y میں دو بیک وقت خطی مساوات حل کریں۔",
+          "h1": "بیک وقت مساوات حل کرنے والا",
+          "introduction": "x اور y میں دو بیک وقت خطی مساوات حل کریں۔",
+          "faq": [
+            {
+              "key": "faq-simultaneous-equations-1",
+              "question": "منفرد حل کب موجود نہیں ہوتا؟",
+              "answer": "جب ضریبی میٹرکس کا ڈیٹرمننٹ صفر ہو۔"
+            },
+            {
+              "key": "faq-simultaneous-equations-2",
+              "question": "کیا منفی ضرائب کی اجازت ہے؟",
+              "answer": "جی ہاں۔ منفی اور اعشاری ضرائب معاون ہیں۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "بیک وقت مساوات حل کرنے والا",
+          "formLabel": "بیک وقت مساوات کیلکولیٹر فارم",
+          "resultAnnouncement": "بیک وقت مساوات کے حساب کا نتیجہ",
+          "chartLabel": "بیک وقت مساوات کے نتیجے کا خاکہ",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "مساوات 1 — X کا ضریب"
+            },
+            {
+              "key": "b",
+              "label": "مساوات 1 — Y کا ضریب"
+            },
+            {
+              "key": "c",
+              "label": "مساوات 1 — نتیجہ"
+            },
+            {
+              "key": "d",
+              "label": "مساوات 2 — X کا ضریب"
+            },
+            {
+              "key": "e",
+              "label": "مساوات 2 — Y کا ضریب"
+            },
+            {
+              "key": "g",
+              "label": "مساوات 2 — نتیجہ"
+            }
+          ]
+        },
+        "guide": {
+          "title": "بیک وقت مساوات حل کرنے کی رہنما",
+          "introduction": "x اور y میں دو بیک وقت خطی مساوات حل کریں۔",
+          "steps": [
+            {
+              "key": "simultaneous-equations-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "دونوں مساوات کی ضریبی قطاریں اور ان کے دائیں رخ شناخت کریں۔"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "ڈیٹرمننٹ D = ae − bd حساب کریں۔"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "اگر D = 0 ہو تو نظام کا کوئی منفرد حل نہیں ہے۔"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "ورنہ کرامر کے اصول سے x اور y حساب کریں اور دونوں مساوات کی تصدیق کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "simultaneous-equations-guide-section-1",
+              "heading": "پابندیاں اور حدود",
+              "body": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D"
+            },
+            {
+              "key": "simultaneous-equations-guide-section-2",
+              "body": "D=a*e-d*b صفر سے مختلف ہونا چاہیے؛ D، x اور y محدود ہونے چاہییں۔",
+              "heading": "حدود اور پابندیاں"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "rule": "D=a*e-d*b must be non-zero; D, x and y must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-simultaneous-equations-1",
+          "faq-simultaneous-equations-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-determinant",
+          "range"
+        ],
+        "guideStepKeys": [
+          "simultaneous-equations-guide-step-1",
+          "simultaneous-equations-guide-step-2",
+          "simultaneous-equations-guide-step-3",
+          "simultaneous-equations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "simultaneous-equations-guide-section-1",
+          "simultaneous-equations-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "simultaneous-equations",
+      "locale": "zh-CN",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "二元一次方程组求解器",
+          "description": "求解关于 x 和 y 的两个联立线性方程。",
+          "category": "数学与统计",
+          "subcategory": "代数与线性代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "方程 1 — X 系数",
+            "helpText": "输入方程 1 中 x 的系数。",
+            "placeholder": "方程 1 — X 系数",
+            "validationMessage": "此字段必须是有限且有效的数值。"
+          },
+          {
+            "key": "b",
+            "label": "方程 1 — Y 系数",
+            "helpText": "输入方程 1 中 y 的系数。",
+            "placeholder": "方程 1 — Y 系数",
+            "validationMessage": "此字段必须是有限且有效的数值。"
+          },
+          {
+            "key": "c",
+            "label": "方程 1 — 结果",
+            "helpText": "输入方程 1 的右侧数值。",
+            "placeholder": "方程 1 — 结果",
+            "validationMessage": "此字段必须是有限且有效的数值。"
+          },
+          {
+            "key": "d",
+            "label": "方程 2 — X 系数",
+            "helpText": "输入方程 2 中 x 的系数。",
+            "placeholder": "方程 2 — X 系数",
+            "validationMessage": "此字段必须是有限且有效的数值。"
+          },
+          {
+            "key": "e",
+            "label": "方程 2 — Y 系数",
+            "helpText": "输入方程 2 中 y 的系数。",
+            "placeholder": "方程 2 — Y 系数",
+            "validationMessage": "此字段必须是有限且有效的数值。"
+          },
+          {
+            "key": "g",
+            "label": "方程 2 — 结果",
+            "helpText": "输入方程 2 的右侧数值。",
+            "placeholder": "方程 2 — 结果",
+            "validationMessage": "此字段必须是有限且有效的数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "解",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "行列式"
+            },
+            {
+              "key": "metric-2",
+              "label": "方程 1 校验"
+            },
+            {
+              "key": "metric-3",
+              "label": "方程 2 校验"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "行列式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "方程 1 校验"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "方程 2 校验"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+          "steps": [
+            "确定两个方程的系数行及其右侧常数。",
+            "计算行列式 D = ae − bd。",
+            "如果 D = 0，则该方程组没有唯一解。",
+            "否则使用克рам法则计算 x 和 y，并验证两个方程。"
+          ],
+          "assumptions": [
+            "D=a*e-d*b 必须非零；D、x 和 y 必须是有限值。",
+            "除非另有更具体的定义域限制，否则输入必须是有限实数。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成，使用你输入的数值。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "D=a*e-d*b 必须非零；D、x 和 y 必须是有限值。"
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-simultaneous-equations-1",
+            "question": "什么时候没有唯一解？",
+            "answer": "当系数矩阵的行列式为零时。"
+          },
+          {
+            "key": "faq-simultaneous-equations-2",
+            "question": "可以使用负系数吗？",
+            "answer": "可以。支持负数和小数系数。"
+          }
+        ],
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "所有输入都必须是有限数值。",
+            "recoveryHint": "请在全部六个字段中输入有限实数。"
+          },
+          {
+            "key": "zero-determinant",
+            "message": "没有唯一解：行列式为零。",
+            "recoveryHint": "请使用能产生非零行列式的系数。"
+          },
+          {
+            "key": "range",
+            "message": "解或行列式超出数值范围。",
+            "recoveryHint": "请使用能够产生有限结果的数值。"
+          }
+        ],
+        "seo": {
+          "title": "二元一次方程组求解器 | FinPulse Hub",
+          "metaDescription": "求解关于 x 和 y 的两个联立线性方程。",
+          "h1": "二元一次方程组求解器",
+          "introduction": "求解关于 x 和 y 的两个联立线性方程。",
+          "faq": [
+            {
+              "key": "faq-simultaneous-equations-1",
+              "question": "什么时候没有唯一解？",
+              "answer": "当系数矩阵的行列式为零时。"
+            },
+            {
+              "key": "faq-simultaneous-equations-2",
+              "question": "可以使用负系数吗？",
+              "answer": "可以。支持负数和小数系数。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "二元一次方程组求解器",
+          "formLabel": "二元一次方程组计算器表单",
+          "resultAnnouncement": "二元一次方程组计算结果",
+          "chartLabel": "二元一次方程组结果可视化",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "方程 1 — X 系数"
+            },
+            {
+              "key": "b",
+              "label": "方程 1 — Y 系数"
+            },
+            {
+              "key": "c",
+              "label": "方程 1 — 结果"
+            },
+            {
+              "key": "d",
+              "label": "方程 2 — X 系数"
+            },
+            {
+              "key": "e",
+              "label": "方程 2 — Y 系数"
+            },
+            {
+              "key": "g",
+              "label": "方程 2 — 结果"
+            }
+          ]
+        },
+        "guide": {
+          "title": "二元一次方程组求解指南",
+          "introduction": "求解关于 x 和 y 的两个联立线性方程。",
+          "steps": [
+            {
+              "key": "simultaneous-equations-guide-step-1",
+              "title": "步骤 1",
+              "body": "确定两个方程的系数行及其右侧常数。"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-2",
+              "title": "步骤 2",
+              "body": "计算行列式 D = ae − bd。"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-3",
+              "title": "步骤 3",
+              "body": "如果 D = 0，则该方程组没有唯一解。"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-4",
+              "title": "步骤 4",
+              "body": "否则使用克рам法则计算 x 和 y，并验证两个方程。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "simultaneous-equations-guide-section-1",
+              "heading": "约束与限制",
+              "body": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D"
+            },
+            {
+              "key": "simultaneous-equations-guide-section-2",
+              "body": "D=a*e-d*b 必须非零；D、x 和 y 都必须是有限值。",
+              "heading": "约束与限制"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "rule": "D=a*e-d*b must be non-zero; D, x and y must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-simultaneous-equations-1",
+          "faq-simultaneous-equations-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-determinant",
+          "range"
+        ],
+        "guideStepKeys": [
+          "simultaneous-equations-guide-step-1",
+          "simultaneous-equations-guide-step-2",
+          "simultaneous-equations-guide-step-3",
+          "simultaneous-equations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "simultaneous-equations-guide-section-1",
+          "simultaneous-equations-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "simultaneous-equations",
+      "locale": "ja",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "連立方程式ソルバー",
+          "description": "x と y に関する 2 つの連立一次方程式を解きます。",
+          "category": "数学・統計",
+          "subcategory": "代数・線形代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "方程式 1 — X の係数",
+            "helpText": "方程式 1 の x の係数を入力してください。",
+            "placeholder": "方程式 1 — X の係数",
+            "validationMessage": "この欄には有限の有効な数値を入力してください。"
+          },
+          {
+            "key": "b",
+            "label": "方程式 1 — Y の係数",
+            "helpText": "方程式 1 の y の係数を入力してください。",
+            "placeholder": "方程式 1 — Y の係数",
+            "validationMessage": "この欄には有限の有効な数値を入力してください。"
+          },
+          {
+            "key": "c",
+            "label": "方程式 1 — 右辺",
+            "helpText": "方程式 1 の右辺の値を入力してください。",
+            "placeholder": "方程式 1 — 右辺",
+            "validationMessage": "この欄には有限の有効な数値を入力してください。"
+          },
+          {
+            "key": "d",
+            "label": "方程式 2 — X の係数",
+            "helpText": "方程式 2 の x の係数を入力してください。",
+            "placeholder": "方程式 2 — X の係数",
+            "validationMessage": "この欄には有限の有効な数値を入力してください。"
+          },
+          {
+            "key": "e",
+            "label": "方程式 2 — Y の係数",
+            "helpText": "方程式 2 の y の係数を入力してください。",
+            "placeholder": "方程式 2 — Y の係数",
+            "validationMessage": "この欄には有限の有効な数値を入力してください。"
+          },
+          {
+            "key": "g",
+            "label": "方程式 2 — 右辺",
+            "helpText": "方程式 2 の右辺の値を入力してください。",
+            "placeholder": "方程式 2 — 右辺",
+            "validationMessage": "この欄には有限の有効な数値を入力してください。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "解",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "行列式"
+            },
+            {
+              "key": "metric-2",
+              "label": "方程式 1 の検算"
+            },
+            {
+              "key": "metric-3",
+              "label": "方程式 2 の検算"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "行列式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "方程式 1 の検算"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "方程式 2 の検算"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+          "steps": [
+            "2 つの方程式の係数行と右辺を確認します。",
+            "行列式 D = ae − bd を計算します。",
+            "D = 0 の場合、この連立方程式には一意の解がありません。",
+            "それ以外の場合はクラメルの公式で x と y を求め、両方の方程式を検算します。"
+          ],
+          "assumptions": [
+            "D=a*e-d*b はゼロ以外である必要があり、D、x、y は有限値である必要があります。",
+            "より具体的な定義域の制約が指定されない限り、入力は有限の実数です。"
+          ],
+          "notes": [
+            "入力した値を使い、計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算ツールは情報提供を目的としており、専門家の助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "D=a*e-d*b はゼロ以外である必要があり、D、x、y は有限値である必要があります。"
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-simultaneous-equations-1",
+            "question": "一意の解がないのはいつですか？",
+            "answer": "係数行列の行列式がゼロのときです。"
+          },
+          {
+            "key": "faq-simultaneous-equations-2",
+            "question": "負の係数を使用できますか？",
+            "answer": "はい。負数と小数の係数に対応しています。"
+          }
+        ],
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "すべての入力は有限値である必要があります。",
+            "recoveryHint": "6 つすべての欄に有限の実数を入力してください。"
+          },
+          {
+            "key": "zero-determinant",
+            "message": "一意の解がありません：行列式がゼロです。",
+            "recoveryHint": "行列式がゼロ以外になる係数を使用してください。"
+          },
+          {
+            "key": "range",
+            "message": "解または行列式が数値範囲を超えています。",
+            "recoveryHint": "有限の結果になる値を使用してください。"
+          }
+        ],
+        "seo": {
+          "title": "連立方程式ソルバー | FinPulse Hub",
+          "metaDescription": "x と y に関する 2 つの連立一次方程式を解きます。",
+          "h1": "連立方程式ソルバー",
+          "introduction": "x と y に関する 2 つの連立一次方程式を解きます。",
+          "faq": [
+            {
+              "key": "faq-simultaneous-equations-1",
+              "question": "一意の解がないのはいつですか？",
+              "answer": "係数行列の行列式がゼロのときです。"
+            },
+            {
+              "key": "faq-simultaneous-equations-2",
+              "question": "負の係数を使用できますか？",
+              "answer": "はい。負数と小数の係数に対応しています。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "連立方程式ソルバー",
+          "formLabel": "連立方程式ソルバーの入力フォーム",
+          "resultAnnouncement": "連立方程式の計算結果",
+          "chartLabel": "連立方程式の結果表示",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "方程式 1 — X の係数"
+            },
+            {
+              "key": "b",
+              "label": "方程式 1 — Y の係数"
+            },
+            {
+              "key": "c",
+              "label": "方程式 1 — 右辺"
+            },
+            {
+              "key": "d",
+              "label": "方程式 2 — X の係数"
+            },
+            {
+              "key": "e",
+              "label": "方程式 2 — Y の係数"
+            },
+            {
+              "key": "g",
+              "label": "方程式 2 — 右辺"
+            }
+          ]
+        },
+        "guide": {
+          "title": "連立方程式ソルバーガイド",
+          "introduction": "x と y に関する 2 つの連立一次方程式を解きます。",
+          "steps": [
+            {
+              "key": "simultaneous-equations-guide-step-1",
+              "title": "ステップ 1",
+              "body": "2 つの方程式の係数行と右辺を確認します。"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-2",
+              "title": "ステップ 2",
+              "body": "行列式 D = ae − bd を計算します。"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-3",
+              "title": "ステップ 3",
+              "body": "D = 0 の場合、この連立方程式には一意の解がありません。"
+            },
+            {
+              "key": "simultaneous-equations-guide-step-4",
+              "title": "ステップ 4",
+              "body": "それ以外の場合はクラメルの公式で x と y を求め、両方の方程式を検算します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "simultaneous-equations-guide-section-1",
+              "heading": "制約と制限",
+              "body": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D"
+            },
+            {
+              "key": "simultaneous-equations-guide-section-2",
+              "body": "D=a*e-d*b は 0 以外である必要があり、D、x、y は有限値でなければなりません。",
+              "heading": "制約と制限"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "rule": "D=a*e-d*b must be non-zero; D, x and y must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-simultaneous-equations-1",
+          "faq-simultaneous-equations-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-determinant",
+          "range"
+        ],
+        "guideStepKeys": [
+          "simultaneous-equations-guide-step-1",
+          "simultaneous-equations-guide-step-2",
+          "simultaneous-equations-guide-step-3",
+          "simultaneous-equations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "simultaneous-equations-guide-section-1",
+          "simultaneous-equations-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "simultaneous-equations",
+      "locale": "ru",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "Решатель системы уравнений",
+          "description": "Решите систему из двух линейных уравнений с переменными x и y.",
+          "category": "Математика и статистика",
+          "subcategory": "Алгебра и линейная алгебра"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "Уравнение 1 — коэффициент X",
+            "helpText": "Введите коэффициент x в уравнении 1.",
+            "placeholder": "Уравнение 1 — коэффициент X",
+            "validationMessage": "В этом поле должно быть указано конечное допустимое число."
+          },
+          {
+            "key": "b",
+            "label": "Уравнение 1 — коэффициент Y",
+            "helpText": "Введите коэффициент y в уравнении 1.",
+            "placeholder": "Уравнение 1 — коэффициент Y",
+            "validationMessage": "В этом поле должно быть указано конечное допустимое число."
+          },
+          {
+            "key": "c",
+            "label": "Уравнение 1 — правая часть",
+            "helpText": "Введите правую часть уравнения 1.",
+            "placeholder": "Уравнение 1 — результат",
+            "validationMessage": "В этом поле должно быть указано конечное допустимое число."
+          },
+          {
+            "key": "d",
+            "label": "Уравнение 2 — коэффициент X",
+            "helpText": "Введите коэффициент x в уравнении 2.",
+            "placeholder": "Уравнение 2 — коэффициент X",
+            "validationMessage": "В этом поле должно быть указано конечное допустимое число."
+          },
+          {
+            "key": "e",
+            "label": "Уравнение 2 — коэффициент Y",
+            "helpText": "Введите коэффициент y в уравнении 2.",
+            "placeholder": "Уравнение 2 — коэффициент Y",
+            "validationMessage": "В этом поле должно быть указано конечное допустимое число."
+          },
+          {
+            "key": "g",
+            "label": "Уравнение 2 — правая часть",
+            "helpText": "Введите правую часть уравнения 2.",
+            "placeholder": "Уравнение 2 — результат",
+            "validationMessage": "В этом поле должно быть указано конечное допустимое число."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Решение",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Определитель"
+            },
+            {
+              "key": "metric-2",
+              "label": "Проверка уравнения 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "Проверка уравнения 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Определитель"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Проверка уравнения 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Проверка уравнения 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+          "steps": [
+            "Определите строки коэффициентов и правые части обоих уравнений.",
+            "Вычислите определитель D = ae − bd.",
+            "Если D = 0, система не имеет единственного решения.",
+            "В противном случае вычислите x и y по правилу Крамера и проверьте оба уравнения."
+          ],
+          "assumptions": [
+            "D=a*e-d*b должен быть отличен от нуля; D, x и y должны быть конечными.",
+            "Входные данные должны быть конечными действительными числами, если не задано более конкретное ограничение области определения."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере с использованием введённых вами значений."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен для справки и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "D=a*e-d*b должен быть отличен от нуля; D, x и y должны быть конечными."
+          ]
+        },
+        "faqs": [
+          {
+            "key": "faq-simultaneous-equations-1",
+            "question": "Когда единственного решения нет?",
+            "answer": "Когда определитель матрицы коэффициентов равен нулю."
+          },
+          {
+            "key": "faq-simultaneous-equations-2",
+            "question": "Допускаются ли отрицательные коэффициенты?",
+            "answer": "Да. Поддерживаются отрицательные и десятичные коэффициенты."
+          }
+        ],
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Все входные данные должны быть конечными числами.",
+            "recoveryHint": "Введите конечные действительные числа во все шесть полей."
+          },
+          {
+            "key": "zero-determinant",
+            "message": "Единственного решения нет: определитель равен нулю.",
+            "recoveryHint": "Используйте коэффициенты, при которых определитель не равен нулю."
+          },
+          {
+            "key": "range",
+            "message": "Решение или определитель выходит за числовой диапазон.",
+            "recoveryHint": "Используйте значения, при которых результаты остаются конечными."
+          }
+        ],
+        "seo": {
+          "title": "Решатель системы уравнений | FinPulse Hub",
+          "metaDescription": "Решите систему из двух линейных уравнений с переменными x и y.",
+          "h1": "Решатель системы уравнений",
+          "introduction": "Решите систему из двух линейных уравнений с переменными x и y.",
+          "faq": [
+            {
+              "key": "faq-simultaneous-equations-1",
+              "question": "Когда единственного решения нет?",
+              "answer": "Когда определитель матрицы коэффициентов равен нулю."
+            },
+            {
+              "key": "faq-simultaneous-equations-2",
+              "question": "Допускаются ли отрицательные коэффициенты?",
+              "answer": "Да. Поддерживаются отрицательные и десятичные коэффициенты."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Решатель системы уравнений",
+          "formLabel": "Форма калькулятора системы уравнений",
+          "resultAnnouncement": "Результат вычисления системы уравнений",
+          "chartLabel": "Визуализация результата системы уравнений",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "Уравнение 1 — коэффициент X"
+            },
+            {
+              "key": "b",
+              "label": "Уравнение 1 — коэффициент Y"
+            },
+            {
+              "key": "c",
+              "label": "Уравнение 1 — правая часть"
+            },
+            {
+              "key": "d",
+              "label": "Уравнение 2 — коэффициент X"
+            },
+            {
+              "key": "e",
+              "label": "Уравнение 2 — коэффициент Y"
+            },
+            {
+              "key": "g",
+              "label": "Уравнение 2 — правая часть"
+            }
+          ]
+        },
+        "guide": {
+          "title": "Руководство по решению системы уравнений",
+          "introduction": "Решите систему из двух линейных уравнений с переменными x и y.",
+          "steps": [
+            {
+              "key": "simultaneous-equations-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Определите строки коэффициентов и правые части обоих уравнений."
+            },
+            {
+              "key": "simultaneous-equations-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Вычислите определитель D = ae − bd."
+            },
+            {
+              "key": "simultaneous-equations-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Если D = 0, система не имеет единственного решения."
+            },
+            {
+              "key": "simultaneous-equations-guide-step-4",
+              "title": "Шаг 4",
+              "body": "В противном случае вычислите x и y по правилу Крамера и проверьте оба уравнения."
+            }
+          ],
+          "sections": [
+            {
+              "key": "simultaneous-equations-guide-section-1",
+              "heading": "Ограничения и особенности",
+              "body": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D"
+            },
+            {
+              "key": "simultaneous-equations-guide-section-2",
+              "body": "D=a*e-d*b должно быть ненулевым; D, x и y должны быть конечными.",
+              "heading": "Ограничения и условия"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "D = ae − bd; x = (ce − bg)/D; y = (ag − cd)/D",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "e": {
+            "type": "finite-real"
+          },
+          "g": {
+            "type": "finite-real"
+          },
+          "rule": "D=a*e-d*b must be non-zero; D, x and y must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "faqKeys": [
+          "faq-simultaneous-equations-1",
+          "faq-simultaneous-equations-2"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "zero-determinant",
+          "range"
+        ],
+        "guideStepKeys": [
+          "simultaneous-equations-guide-step-1",
+          "simultaneous-equations-guide-step-2",
+          "simultaneous-equations-guide-step-3",
+          "simultaneous-equations-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "simultaneous-equations-guide-section-1",
+          "simultaneous-equations-guide-section-2"
+        ]
+      }
+    }
+  ]
+}

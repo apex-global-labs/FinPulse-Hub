@@ -1,0 +1,1570 @@
+{
+  "schemaVersion": 1,
+  "kind": "non-runtime-localization-drafts",
+  "batch": "L1-72",
+  "sourceCommit": "78fecfd8dd156db75031885760adf5cc2bd3eccd",
+  "supportedLocales": [
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "records": [
+    {
+      "toolId": "quadratic-equation",
+      "locale": "hi",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "द्विघात समीकरण हलकर्ता",
+          "description": "ax² + bx + c = 0 के वास्तविक या सम्मिश्र मूल ज्ञात करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "बीजगणित और रैखिक बीजगणित"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "गुणांक A",
+            "helpText": "गुणांक a दर्ज करें।",
+            "placeholder": "गुणांक A",
+            "validationMessage": "गुणांक A सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "b",
+            "label": "गुणांक B",
+            "helpText": "गुणांक b दर्ज करें।",
+            "placeholder": "गुणांक B",
+            "validationMessage": "गुणांक B सीमित और मान्य संख्या होना चाहिए।"
+          },
+          {
+            "key": "c",
+            "label": "गुणांक C",
+            "helpText": "गुणांक c दर्ज करें।",
+            "placeholder": "गुणांक C",
+            "validationMessage": "गुणांक C सीमित और मान्य संख्या होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "फिर से गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "मूल",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "विविक्तकर"
+            },
+            {
+              "key": "metric-2",
+              "label": "मूल 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "मूल 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "विविक्तकर"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "मूल 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "मूल 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+          "steps": [
+            "जाँचें कि सभी गुणांक सीमित संख्याएँ हैं।",
+            "यदि a = 0 है, तो इसके बजाय प्राप्त रैखिक समीकरण हल करें।",
+            "विविक्तकर Δ की गणना करें।",
+            "Δ > 0 होने पर दो वास्तविक मूल दें; Δ = 0 होने पर दोहराया हुआ मूल दें; Δ < 0 होने पर सम्मिश्र संयुग्मी मूलों का युग्म दें।"
+          ],
+          "assumptions": [
+            "a=0 होने पर linear(b,c) को सौंपा जाता है; विविक्तकर और लौटाए गए मूल सीमित होने चाहिए।",
+            "जब तक कोई अधिक विशिष्ट डोमेन सीमा न दी गई हो, इनपुट सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "आपके दर्ज किए गए मानों से गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर केवल जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "a=0 होने पर linear(b,c) को सौंपा जाता है; विविक्तकर और लौटाए गए मूल सीमित होने चाहिए।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "सभी गुणांक सीमित संख्याएँ होने चाहिए।",
+            "recoveryHint": "A, B और C के लिए सीमित वास्तविक मान दर्ज करें।"
+          },
+          {
+            "key": "discriminant-range",
+            "message": "विविक्तकर संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे गुणांक दें जिनका विविक्तकर सीमित रहे।"
+          },
+          {
+            "key": "range",
+            "message": "एक मूल समर्थित संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे गुणांक दें जिनसे सीमित मूल प्राप्त हों।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-quadratic-equation-1",
+            "question": "ऋणात्मक विविक्तकर का क्या अर्थ है?",
+            "answer": "दो सम्मिश्र संयुग्मी मूल प्राप्त होते हैं।"
+          },
+          {
+            "key": "faq-quadratic-equation-2",
+            "question": "क्या A शून्य हो सकता है?",
+            "answer": "हाँ। कैलकुलेटर रैखिक समीकरण वाले मामले पर स्विच करता है।"
+          }
+        ],
+        "guide": {
+          "title": "द्विघात समीकरण हलकर्ता मार्गदर्शिका",
+          "introduction": "ax² + bx + c = 0 के वास्तविक या सम्मिश्र मूल ज्ञात करें.",
+          "steps": [
+            {
+              "key": "quadratic-equation-guide-step-1",
+              "title": "चरण 1",
+              "body": "जाँचें कि सभी गुणांक सीमित संख्याएँ हैं।"
+            },
+            {
+              "key": "quadratic-equation-guide-step-2",
+              "title": "चरण 2",
+              "body": "यदि a = 0 है, तो इसके बजाय प्राप्त रैखिक समीकरण हल करें।"
+            },
+            {
+              "key": "quadratic-equation-guide-step-3",
+              "title": "चरण 3",
+              "body": "विविक्तकर Δ की गणना करें।"
+            },
+            {
+              "key": "quadratic-equation-guide-step-4",
+              "title": "चरण 4",
+              "body": "Δ > 0 होने पर दो वास्तविक मूल दें; Δ = 0 होने पर दोहराया हुआ मूल दें; Δ < 0 होने पर सम्मिश्र संयुग्मी मूलों का युग्म दें।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "quadratic-equation-guide-section-1",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)"
+            },
+            {
+              "key": "quadratic-equation-guide-section-2",
+              "body": "यदि a=0 है, तो गणना linear(b,c) को सौंपी जाती है; विविक्तकर और प्राप्त मूल सीमित होने चाहिए।",
+              "heading": "सीमाएँ और प्रतिबंध"
+            }
+          ]
+        },
+        "seo": {
+          "title": "द्विघात समीकरण हलकर्ता | FinPulse Hub",
+          "metaDescription": "ax² + bx + c = 0 के वास्तविक या सम्मिश्र मूल ज्ञात करें।",
+          "h1": "द्विघात समीकरण हलकर्ता",
+          "introduction": "ax² + bx + c = 0 के वास्तविक या सम्मिश्र मूल ज्ञात करें।",
+          "faq": [
+            {
+              "key": "faq-quadratic-equation-1",
+              "question": "ऋणात्मक विविक्तकर का क्या अर्थ है?",
+              "answer": "दो सम्मिश्र संयुग्मी मूल प्राप्त होते हैं।"
+            },
+            {
+              "key": "faq-quadratic-equation-2",
+              "question": "क्या A शून्य हो सकता है?",
+              "answer": "हाँ। कैलकुलेटर रैखिक समीकरण वाले मामले पर स्विच करता है।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "द्विघात समीकरण हलकर्ता",
+          "formLabel": "द्विघात समीकरण हलकर्ता कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "द्विघात समीकरण हलकर्ता का गणना परिणाम",
+          "chartLabel": "द्विघात समीकरण के परिणाम का दृश्य",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "गुणांक A"
+            },
+            {
+              "key": "b",
+              "label": "गुणांक B"
+            },
+            {
+              "key": "c",
+              "label": "गुणांक C"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "rule": "a=0 delegates to linear(b,c); discriminant and returned roots must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "discriminant-range",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-quadratic-equation-1",
+          "faq-quadratic-equation-2"
+        ],
+        "guideStepKeys": [
+          "quadratic-equation-guide-step-1",
+          "quadratic-equation-guide-step-2",
+          "quadratic-equation-guide-step-3",
+          "quadratic-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "quadratic-equation-guide-section-1",
+          "quadratic-equation-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "quadratic-equation",
+      "locale": "ar",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "حل المعادلة التربيعية",
+          "description": "أوجد الجذور الحقيقية أو المركبة للمعادلة ax² + bx + c = 0.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الجبر والجبر الخطي"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "المعامل A",
+            "helpText": "أدخل المعامل a.",
+            "placeholder": "المعامل A",
+            "validationMessage": "يجب أن يكون المعامل A عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "b",
+            "label": "المعامل B",
+            "helpText": "أدخل المعامل b.",
+            "placeholder": "المعامل B",
+            "validationMessage": "يجب أن يكون المعامل B عددًا محدودًا وصالحًا."
+          },
+          {
+            "key": "c",
+            "label": "المعامل C",
+            "helpText": "أدخل المعامل c.",
+            "placeholder": "المعامل C",
+            "validationMessage": "يجب أن يكون المعامل C عددًا محدودًا وصالحًا."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة تعيين",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "الجذور",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "المميّز"
+            },
+            {
+              "key": "metric-2",
+              "label": "الجذر 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "الجذر 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "المميّز"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الجذر 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "الجذر 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+          "steps": [
+            "تحقق من أن جميع المعاملات أعداد محدودة.",
+            "إذا كان a = 0، فحل المعادلة الخطية الناتجة بدلًا من ذلك.",
+            "احسب المميّز Δ.",
+            "إذا كان Δ > 0 فأعد جذرين حقيقيين؛ وإذا كان Δ = 0 فأعد الجذر المكرر؛ وإذا كان Δ < 0 فأعد زوجًا من الجذور المركبة المترافقة."
+          ],
+          "assumptions": [
+            "عندما يكون a=0، تُحال المسألة إلى linear(b,c)؛ ويجب أن يكون المميّز والجذور المعادة أعدادًا محدودة.",
+            "المدخلات أعداد حقيقية محدودة ما لم يُذكر قيد مجال أكثر تحديدًا."
+          ],
+          "notes": [
+            "تُجرى الحسابات محليًا في متصفحك باستخدام القيم التي تدخلها."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة لأغراض معلوماتية ولا تغني عن الاستشارة المتخصصة."
+          ],
+          "limitations": [
+            "عندما يكون a=0، تُحال المسألة إلى linear(b,c)؛ ويجب أن يكون المميّز والجذور المعادة أعدادًا محدودة."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون جميع المعاملات أعدادًا محدودة.",
+            "recoveryHint": "أدخل قيمًا حقيقية محدودة لكل من A وB وC."
+          },
+          {
+            "key": "discriminant-range",
+            "message": "المميّز يتجاوز النطاق العددي.",
+            "recoveryHint": "استخدم معاملات يبقى معها المميّز محدودًا."
+          },
+          {
+            "key": "range",
+            "message": "أحد الجذور خارج النطاق العددي المدعوم.",
+            "recoveryHint": "استخدم معاملات تنتج جذورًا محدودة."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-quadratic-equation-1",
+            "question": "ماذا يعني أن يكون المميّز سالبًا؟",
+            "answer": "يوجد جذران مركبان مترافقان."
+          },
+          {
+            "key": "faq-quadratic-equation-2",
+            "question": "هل يمكن أن تكون A صفرًا؟",
+            "answer": "نعم. تنتقل الحاسبة إلى حالة المعادلة الخطية."
+          }
+        ],
+        "guide": {
+          "title": "دليل حل المعادلة التربيعية",
+          "introduction": "أوجد الجذور الحقيقية أو المركبة للمعادلة ax² + bx + c = 0.",
+          "steps": [
+            {
+              "key": "quadratic-equation-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "تحقق من أن جميع المعاملات أعداد محدودة."
+            },
+            {
+              "key": "quadratic-equation-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "إذا كان a = 0، فحل المعادلة الخطية الناتجة بدلًا من ذلك."
+            },
+            {
+              "key": "quadratic-equation-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "احسب المميّز Δ."
+            },
+            {
+              "key": "quadratic-equation-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "إذا كان Δ > 0 فأعد جذرين حقيقيين؛ وإذا كان Δ = 0 فأعد الجذر المكرر؛ وإذا كان Δ < 0 فأعد زوجًا من الجذور المركبة المترافقة."
+            }
+          ],
+          "sections": [
+            {
+              "key": "quadratic-equation-guide-section-1",
+              "heading": "القيود والحدود",
+              "body": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)"
+            },
+            {
+              "key": "quadratic-equation-guide-section-2",
+              "body": "إذا كانت a=0، تُحال العملية إلى linear(b,c)؛ ويجب أن يكون المميز والجذران الناتجان قيمًا محدودة.",
+              "heading": "القيود والحدود"
+            }
+          ]
+        },
+        "seo": {
+          "title": "حل المعادلة التربيعية | FinPulse Hub",
+          "metaDescription": "أوجد الجذور الحقيقية أو المركبة للمعادلة ax² + bx + c = 0.",
+          "h1": "حل المعادلة التربيعية",
+          "introduction": "أوجد الجذور الحقيقية أو المركبة للمعادلة ax² + bx + c = 0.",
+          "faq": [
+            {
+              "key": "faq-quadratic-equation-1",
+              "question": "ماذا يعني أن يكون المميّز سالبًا؟",
+              "answer": "يوجد جذران مركبان مترافقان."
+            },
+            {
+              "key": "faq-quadratic-equation-2",
+              "question": "هل يمكن أن تكون A صفرًا؟",
+              "answer": "نعم. تنتقل الحاسبة إلى حالة المعادلة الخطية."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حل المعادلة التربيعية",
+          "formLabel": "نموذج حاسبة المعادلة التربيعية",
+          "resultAnnouncement": "نتيجة حساب المعادلة التربيعية",
+          "chartLabel": "تصور نتيجة المعادلة التربيعية",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "المعامل A"
+            },
+            {
+              "key": "b",
+              "label": "المعامل B"
+            },
+            {
+              "key": "c",
+              "label": "المعامل C"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "rule": "a=0 delegates to linear(b,c); discriminant and returned roots must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "discriminant-range",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-quadratic-equation-1",
+          "faq-quadratic-equation-2"
+        ],
+        "guideStepKeys": [
+          "quadratic-equation-guide-step-1",
+          "quadratic-equation-guide-step-2",
+          "quadratic-equation-guide-step-3",
+          "quadratic-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "quadratic-equation-guide-section-1",
+          "quadratic-equation-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "quadratic-equation",
+      "locale": "ur",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "مربع مساوات حل کرنے والا",
+          "description": "ax² + bx + c = 0 کے حقیقی یا مختلط جذر معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "الجبرا اور خطی الجبرا"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "ضریب A",
+            "helpText": "ضریب a درج کریں۔",
+            "placeholder": "ضریب A",
+            "validationMessage": "ضریب A ایک محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "b",
+            "label": "ضریب B",
+            "helpText": "ضریب b درج کریں۔",
+            "placeholder": "ضریب B",
+            "validationMessage": "ضریب B ایک محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "c",
+            "label": "ضریب C",
+            "helpText": "ضریب c درج کریں۔",
+            "placeholder": "ضریب C",
+            "validationMessage": "ضریب C ایک محدود اور درست عدد ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "جذر",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "امتیازی مقدار"
+            },
+            {
+              "key": "metric-2",
+              "label": "جذر 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "جذر 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "امتیازی مقدار"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "جذر 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "جذر 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+          "steps": [
+            "جانچیں کہ تمام ضرائب محدود اعداد ہیں۔",
+            "اگر a = 0 ہو تو اس کے بجائے حاصل ہونے والی خطی مساوات حل کریں۔",
+            "امتیازی مقدار Δ حساب کریں۔",
+            "اگر Δ > 0 ہو تو دو حقیقی جذر دیں؛ اگر Δ = 0 ہو تو دہرایا گیا جذر دیں؛ اگر Δ < 0 ہو تو مختلط مزدوج جذر دیں۔"
+          ],
+          "assumptions": [
+            "a=0 ہونے پر معاملہ linear(b,c) کو منتقل کیا جاتا ہے؛ امتیازی مقدار اور واپس کیے گئے جذر محدود ہونے چاہییں۔",
+            "جب تک زیادہ مخصوص دائرۂ کار کی پابندی نہ دی جائے، ان پٹس محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "آپ کی درج کردہ اقدار سے حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلوماتی مقاصد کے لیے ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "a=0 ہونے پر معاملہ linear(b,c) کو منتقل کیا جاتا ہے؛ امتیازی مقدار اور واپس کیے گئے جذر محدود ہونے چاہییں۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "تمام ضرائب محدود اعداد ہونے چاہییں۔",
+            "recoveryHint": "A، B اور C کے لیے محدود حقیقی اقدار درج کریں۔"
+          },
+          {
+            "key": "discriminant-range",
+            "message": "امتیازی مقدار عددی حد سے بڑھ گئی ہے۔",
+            "recoveryHint": "ایسے ضرائب استعمال کریں جن کی امتیازی مقدار محدود رہے۔"
+          },
+          {
+            "key": "range",
+            "message": "ایک جذر معاون عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسے ضرائب استعمال کریں جن سے محدود جذر حاصل ہوں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-quadratic-equation-1",
+            "question": "منفی امتیازی مقدار کا کیا مطلب ہے؟",
+            "answer": "دو مختلط مزدوج جذر موجود ہوتے ہیں۔"
+          },
+          {
+            "key": "faq-quadratic-equation-2",
+            "question": "کیا A صفر ہو سکتا ہے؟",
+            "answer": "جی ہاں۔ کیلکولیٹر خطی مساوات والے معاملے پر منتقل ہو جاتا ہے۔"
+          }
+        ],
+        "guide": {
+          "title": "مربع مساوات حل کرنے کی رہنما",
+          "introduction": "ax² + bx + c = 0 کے حقیقی یا مختلط جذر معلوم کریں۔",
+          "steps": [
+            {
+              "key": "quadratic-equation-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "جانچیں کہ تمام ضرائب محدود اعداد ہیں۔"
+            },
+            {
+              "key": "quadratic-equation-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "اگر a = 0 ہو تو اس کے بجائے حاصل ہونے والی خطی مساوات حل کریں۔"
+            },
+            {
+              "key": "quadratic-equation-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "امتیازی مقدار Δ حساب کریں۔"
+            },
+            {
+              "key": "quadratic-equation-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "اگر Δ > 0 ہو تو دو حقیقی جذر دیں؛ اگر Δ = 0 ہو تو دہرایا گیا جذر دیں؛ اگر Δ < 0 ہو تو مختلط مزدوج جذر دیں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "quadratic-equation-guide-section-1",
+              "heading": "پابندیاں اور حدود",
+              "body": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)"
+            },
+            {
+              "key": "quadratic-equation-guide-section-2",
+              "body": "اگر a=0 ہو تو حساب linear(b,c) کو منتقل کیا جاتا ہے؛ امتیازی مقدار اور حاصل شدہ جڑیں محدود ہونی چاہییں۔",
+              "heading": "حدود اور پابندیاں"
+            }
+          ]
+        },
+        "seo": {
+          "title": "مربع مساوات حل کرنے والا | FinPulse Hub",
+          "metaDescription": "ax² + bx + c = 0 کے حقیقی یا مختلط جذر معلوم کریں۔",
+          "h1": "مربع مساوات حل کرنے والا",
+          "introduction": "ax² + bx + c = 0 کے حقیقی یا مختلط جذر معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-quadratic-equation-1",
+              "question": "منفی امتیازی مقدار کا کیا مطلب ہے؟",
+              "answer": "دو مختلط مزدوج جذر موجود ہوتے ہیں۔"
+            },
+            {
+              "key": "faq-quadratic-equation-2",
+              "question": "کیا A صفر ہو سکتا ہے؟",
+              "answer": "جی ہاں۔ کیلکولیٹر خطی مساوات والے معاملے پر منتقل ہو جاتا ہے۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "مربع مساوات حل کرنے والا",
+          "formLabel": "مربع مساوات کیلکولیٹر فارم",
+          "resultAnnouncement": "مربع مساوات کے حساب کا نتیجہ",
+          "chartLabel": "مربع مساوات کے نتیجے کا خاکہ",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "ضریب A"
+            },
+            {
+              "key": "b",
+              "label": "ضریب B"
+            },
+            {
+              "key": "c",
+              "label": "ضریب C"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "rule": "a=0 delegates to linear(b,c); discriminant and returned roots must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "discriminant-range",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-quadratic-equation-1",
+          "faq-quadratic-equation-2"
+        ],
+        "guideStepKeys": [
+          "quadratic-equation-guide-step-1",
+          "quadratic-equation-guide-step-2",
+          "quadratic-equation-guide-step-3",
+          "quadratic-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "quadratic-equation-guide-section-1",
+          "quadratic-equation-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "quadratic-equation",
+      "locale": "zh-CN",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "一元二次方程求解器",
+          "description": "求解 ax² + bx + c = 0 的实数根或复数根。",
+          "category": "数学与统计",
+          "subcategory": "代数与线性代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "系数 A",
+            "helpText": "输入系数 a。",
+            "placeholder": "系数 A",
+            "validationMessage": "系数 A 必须是有限且有效的数值。"
+          },
+          {
+            "key": "b",
+            "label": "系数 B",
+            "helpText": "输入系数 b。",
+            "placeholder": "系数 B",
+            "validationMessage": "系数 B 必须是有限且有效的数值。"
+          },
+          {
+            "key": "c",
+            "label": "系数 C",
+            "helpText": "输入系数 c。",
+            "placeholder": "系数 C",
+            "validationMessage": "系数 C 必须是有限且有效的数值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "根",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "判别式"
+            },
+            {
+              "key": "metric-2",
+              "label": "根 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "根 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "判别式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "根 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "根 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+          "steps": [
+            "检查所有系数是否都是有限数值。",
+            "如果 a = 0，则改为求解所得的一次方程。",
+            "计算判别式 Δ。",
+            "当 Δ > 0 时返回两个实数根；当 Δ = 0 时返回重根；当 Δ < 0 时返回一对共轭复数根。"
+          ],
+          "assumptions": [
+            "当 a=0 时，转交给 linear(b,c) 处理；判别式和返回的根都必须是有限数值。",
+            "除非另有更具体的定义域限制，否则输入必须是有限实数。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成，使用你输入的数值。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "当 a=0 时，转交给 linear(b,c) 处理；判别式和返回的根都必须是有限数值。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "所有系数都必须是有限数值。",
+            "recoveryHint": "请为 A、B 和 C 输入有限实数。"
+          },
+          {
+            "key": "discriminant-range",
+            "message": "判别式超出数值范围。",
+            "recoveryHint": "请使用能使判别式保持有限的系数。"
+          },
+          {
+            "key": "range",
+            "message": "某个根超出支持的数值范围。",
+            "recoveryHint": "请使用能够产生有限根的系数。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-quadratic-equation-1",
+            "question": "判别式为负数意味着什么？",
+            "answer": "方程有两个共轭复数根。"
+          },
+          {
+            "key": "faq-quadratic-equation-2",
+            "question": "A 可以为零吗？",
+            "answer": "可以。计算器会切换到一次方程的处理方式。"
+          }
+        ],
+        "guide": {
+          "title": "一元二次方程求解指南",
+          "introduction": "求解 ax² + bx + c = 0 的实数根或复数根。",
+          "steps": [
+            {
+              "key": "quadratic-equation-guide-step-1",
+              "title": "步骤 1",
+              "body": "检查所有系数是否都是有限数值。"
+            },
+            {
+              "key": "quadratic-equation-guide-step-2",
+              "title": "步骤 2",
+              "body": "如果 a = 0，则改为求解所得的一次方程。"
+            },
+            {
+              "key": "quadratic-equation-guide-step-3",
+              "title": "步骤 3",
+              "body": "计算判别式 Δ。"
+            },
+            {
+              "key": "quadratic-equation-guide-step-4",
+              "title": "步骤 4",
+              "body": "当 Δ > 0 时返回两个实数根；当 Δ = 0 时返回重根；当 Δ < 0 时返回一对共轭复数根。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "quadratic-equation-guide-section-1",
+              "heading": "约束与限制",
+              "body": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)"
+            },
+            {
+              "key": "quadratic-equation-guide-section-2",
+              "body": "当 a=0 时，计算转交给 linear(b,c)；判别式和返回的根都必须是有限值。",
+              "heading": "约束与限制"
+            }
+          ]
+        },
+        "seo": {
+          "title": "一元二次方程求解器 | FinPulse Hub",
+          "metaDescription": "求解 ax² + bx + c = 0 的实数根或复数根。",
+          "h1": "一元二次方程求解器",
+          "introduction": "求解 ax² + bx + c = 0 的实数根或复数根。",
+          "faq": [
+            {
+              "key": "faq-quadratic-equation-1",
+              "question": "判别式为负数意味着什么？",
+              "answer": "方程有两个共轭复数根。"
+            },
+            {
+              "key": "faq-quadratic-equation-2",
+              "question": "A 可以为零吗？",
+              "answer": "可以。计算器会切换到一次方程的处理方式。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "一元二次方程求解器",
+          "formLabel": "一元二次方程计算器表单",
+          "resultAnnouncement": "一元二次方程计算结果",
+          "chartLabel": "一元二次方程结果可视化",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "系数 A"
+            },
+            {
+              "key": "b",
+              "label": "系数 B"
+            },
+            {
+              "key": "c",
+              "label": "系数 C"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "rule": "a=0 delegates to linear(b,c); discriminant and returned roots must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "discriminant-range",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-quadratic-equation-1",
+          "faq-quadratic-equation-2"
+        ],
+        "guideStepKeys": [
+          "quadratic-equation-guide-step-1",
+          "quadratic-equation-guide-step-2",
+          "quadratic-equation-guide-step-3",
+          "quadratic-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "quadratic-equation-guide-section-1",
+          "quadratic-equation-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "quadratic-equation",
+      "locale": "ja",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "二次方程ソルバー",
+          "description": "ax² + bx + c = 0 の実数解または複素数解を求めます。",
+          "category": "数学・統計",
+          "subcategory": "代数・線形代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "係数 A",
+            "helpText": "係数 a を入力してください。",
+            "placeholder": "係数 A",
+            "validationMessage": "係数 A は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "b",
+            "label": "係数 B",
+            "helpText": "係数 b を入力してください。",
+            "placeholder": "係数 B",
+            "validationMessage": "係数 B は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "c",
+            "label": "係数 C",
+            "helpText": "係数 c を入力してください。",
+            "placeholder": "係数 C",
+            "validationMessage": "係数 C は有限の有効な数値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "解",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "判別式"
+            },
+            {
+              "key": "metric-2",
+              "label": "解 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "解 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "判別式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "解 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "解 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+          "steps": [
+            "すべての係数が有限値であることを確認します。",
+            "a = 0 の場合は、得られる一次方程式を代わりに解きます。",
+            "判別式 Δ を計算します。",
+            "Δ > 0 なら 2 つの実数解、Δ = 0 なら重解、Δ < 0 なら共役な複素数解の組を返します。"
+          ],
+          "assumptions": [
+            "a=0 の場合は linear(b,c) に処理を引き継ぎます。判別式と返される解は有限値である必要があります。",
+            "より具体的な定義域の制約が指定されない限り、入力は有限の実数です。"
+          ],
+          "notes": [
+            "入力した値を使い、計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算ツールは情報提供を目的としており、専門家の助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "a=0 の場合は linear(b,c) に処理を引き継ぎます。判別式と返される解は有限値である必要があります。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "すべての係数は有限値である必要があります。",
+            "recoveryHint": "A、B、C に有限の実数を入力してください。"
+          },
+          {
+            "key": "discriminant-range",
+            "message": "判別式が数値範囲を超えています。",
+            "recoveryHint": "判別式が有限になる係数を使用してください。"
+          },
+          {
+            "key": "range",
+            "message": "解がサポートされる数値範囲を超えています。",
+            "recoveryHint": "有限の解になる係数を使用してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-quadratic-equation-1",
+            "question": "判別式が負の場合はどうなりますか？",
+            "answer": "共役な複素数解が 2 つあります。"
+          },
+          {
+            "key": "faq-quadratic-equation-2",
+            "question": "A を 0 にできますか？",
+            "answer": "はい。計算ツールは一次方程式の場合に切り替えます。"
+          }
+        ],
+        "guide": {
+          "title": "二次方程式ソルバーガイド",
+          "introduction": "ax² + bx + c = 0 の実数解または複素数解を求めます。",
+          "steps": [
+            {
+              "key": "quadratic-equation-guide-step-1",
+              "title": "ステップ 1",
+              "body": "すべての係数が有限値であることを確認します。"
+            },
+            {
+              "key": "quadratic-equation-guide-step-2",
+              "title": "ステップ 2",
+              "body": "a = 0 の場合は、得られる一次方程式を代わりに解きます。"
+            },
+            {
+              "key": "quadratic-equation-guide-step-3",
+              "title": "ステップ 3",
+              "body": "判別式 Δ を計算します。"
+            },
+            {
+              "key": "quadratic-equation-guide-step-4",
+              "title": "ステップ 4",
+              "body": "Δ > 0 なら 2 つの実数解、Δ = 0 なら重解、Δ < 0 なら共役な複素数解の組を返します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "quadratic-equation-guide-section-1",
+              "heading": "制約と制限",
+              "body": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)"
+            },
+            {
+              "key": "quadratic-equation-guide-section-2",
+              "body": "a=0 の場合は linear(b,c) に処理を委ねます。判別式と返される解は有限値でなければなりません。",
+              "heading": "制約と制限"
+            }
+          ]
+        },
+        "seo": {
+          "title": "二次方程式ソルバー | FinPulse Hub",
+          "metaDescription": "ax² + bx + c = 0 の実数解または複素数解を求めます。",
+          "h1": "二次方程式ソルバー",
+          "introduction": "ax² + bx + c = 0 の実数解または複素数解を求めます。",
+          "faq": [
+            {
+              "key": "faq-quadratic-equation-1",
+              "question": "判別式が負の場合はどうなりますか？",
+              "answer": "共役な複素数解が 2 つあります。"
+            },
+            {
+              "key": "faq-quadratic-equation-2",
+              "question": "A を 0 にできますか？",
+              "answer": "はい。計算ツールは一次方程式の場合に切り替えます。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "二次方程式ソルバー",
+          "formLabel": "二次方程式ソルバーの計算フォーム",
+          "resultAnnouncement": "二次方程式の計算結果",
+          "chartLabel": "二次方程式の結果表示",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "係数 A"
+            },
+            {
+              "key": "b",
+              "label": "係数 B"
+            },
+            {
+              "key": "c",
+              "label": "係数 C"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "rule": "a=0 delegates to linear(b,c); discriminant and returned roots must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "discriminant-range",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-quadratic-equation-1",
+          "faq-quadratic-equation-2"
+        ],
+        "guideStepKeys": [
+          "quadratic-equation-guide-step-1",
+          "quadratic-equation-guide-step-2",
+          "quadratic-equation-guide-step-3",
+          "quadratic-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "quadratic-equation-guide-section-1",
+          "quadratic-equation-guide-section-2"
+        ]
+      }
+    },
+    {
+      "toolId": "quadratic-equation",
+      "locale": "ru",
+      "status": "draft",
+      "translationCoverage": "full-field-draft-native-review-required",
+      "fields": {
+        "metadata": {
+          "title": "Решатель квадратных уравнений",
+          "description": "Найдите действительные или комплексные корни уравнения ax² + bx + c = 0.",
+          "category": "Математика и статистика",
+          "subcategory": "Алгебра и линейная алгебра"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "Коэффициент A",
+            "helpText": "Введите коэффициент a.",
+            "placeholder": "Коэффициент A",
+            "validationMessage": "Коэффициент A должен быть конечным допустимым числом."
+          },
+          {
+            "key": "b",
+            "label": "Коэффициент B",
+            "helpText": "Введите коэффициент b.",
+            "placeholder": "Коэффициент B",
+            "validationMessage": "Коэффициент B должен быть конечным допустимым числом."
+          },
+          {
+            "key": "c",
+            "label": "Коэффициент C",
+            "helpText": "Введите коэффициент c.",
+            "placeholder": "Коэффициент C",
+            "validationMessage": "Коэффициент C должен быть конечным допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Корни",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Дискриминант"
+            },
+            {
+              "key": "metric-2",
+              "label": "Корень 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "Корень 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Дискриминант"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Корень 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Корень 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+          "steps": [
+            "Убедитесь, что все коэффициенты являются конечными числами.",
+            "Если a = 0, вместо этого решите получившееся линейное уравнение.",
+            "Вычислите дискриминант Δ.",
+            "При Δ > 0 верните два действительных корня; при Δ = 0 — совпадающий корень; при Δ < 0 — пару комплексно-сопряжённых корней."
+          ],
+          "assumptions": [
+            "При a=0 задача передаётся в linear(b,c); дискриминант и возвращаемые корни должны быть конечными.",
+            "Входные данные должны быть конечными действительными числами, если не задано более конкретное ограничение области определения."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере с использованием введённых вами значений."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен для справки и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "При a=0 задача передаётся в linear(b,c); дискриминант и возвращаемые корни должны быть конечными."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Все коэффициенты должны быть конечными числами.",
+            "recoveryHint": "Введите конечные действительные значения для A, B и C."
+          },
+          {
+            "key": "discriminant-range",
+            "message": "Дискриминант выходит за числовой диапазон.",
+            "recoveryHint": "Используйте коэффициенты, при которых дискриминант остаётся конечным."
+          },
+          {
+            "key": "range",
+            "message": "Один из корней выходит за поддерживаемый числовой диапазон.",
+            "recoveryHint": "Используйте коэффициенты, при которых получаются конечные корни."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-quadratic-equation-1",
+            "question": "Что означает отрицательный дискриминант?",
+            "answer": "Уравнение имеет два комплексно-сопряжённых корня."
+          },
+          {
+            "key": "faq-quadratic-equation-2",
+            "question": "Может ли A быть равен нулю?",
+            "answer": "Да. Калькулятор переключается на случай линейного уравнения."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по решению квадратных уравнений",
+          "introduction": "Найдите действительные или комплексные корни уравнения ax² + bx + c = 0.",
+          "steps": [
+            {
+              "key": "quadratic-equation-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Убедитесь, что все коэффициенты являются конечными числами."
+            },
+            {
+              "key": "quadratic-equation-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Если a = 0, вместо этого решите получившееся линейное уравнение."
+            },
+            {
+              "key": "quadratic-equation-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Вычислите дискриминант Δ."
+            },
+            {
+              "key": "quadratic-equation-guide-step-4",
+              "title": "Шаг 4",
+              "body": "При Δ > 0 верните два действительных корня; при Δ = 0 — совпадающий корень; при Δ < 0 — пару комплексно-сопряжённых корней."
+            }
+          ],
+          "sections": [
+            {
+              "key": "quadratic-equation-guide-section-1",
+              "heading": "Ограничения и особенности",
+              "body": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)"
+            },
+            {
+              "key": "quadratic-equation-guide-section-2",
+              "body": "При a=0 вычисление передаётся функции linear(b,c); дискриминант и найденные корни должны быть конечными.",
+              "heading": "Ограничения и условия"
+            }
+          ]
+        },
+        "seo": {
+          "title": "Решатель квадратных уравнений | FinPulse Hub",
+          "metaDescription": "Найдите действительные или комплексные корни уравнения ax² + bx + c = 0.",
+          "h1": "Решатель квадратных уравнений",
+          "introduction": "Найдите действительные или комплексные корни уравнения ax² + bx + c = 0.",
+          "faq": [
+            {
+              "key": "faq-quadratic-equation-1",
+              "question": "Что означает отрицательный дискриминант?",
+              "answer": "Уравнение имеет два комплексно-сопряжённых корня."
+            },
+            {
+              "key": "faq-quadratic-equation-2",
+              "question": "Может ли A быть равен нулю?",
+              "answer": "Да. Калькулятор переключается на случай линейного уравнения."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Решатель квадратных уравнений",
+          "formLabel": "Форма калькулятора квадратных уравнений",
+          "resultAnnouncement": "Результат вычисления квадратного уравнения",
+          "chartLabel": "Визуализация результата квадратного уравнения",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "Коэффициент A"
+            },
+            {
+              "key": "b",
+              "label": "Коэффициент B"
+            },
+            {
+              "key": "c",
+              "label": "Коэффициент C"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Δ = b² − 4ac; x = (−b ± √Δ)/(2a)",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "rule": "a=0 delegates to linear(b,c); discriminant and returned roots must be finite."
+        },
+        "inputKeys": [
+          "a",
+          "b",
+          "c"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "discriminant-range",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-quadratic-equation-1",
+          "faq-quadratic-equation-2"
+        ],
+        "guideStepKeys": [
+          "quadratic-equation-guide-step-1",
+          "quadratic-equation-guide-step-2",
+          "quadratic-equation-guide-step-3",
+          "quadratic-equation-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "quadratic-equation-guide-section-1",
+          "quadratic-equation-guide-section-2"
+        ]
+      }
+    }
+  ]
+}

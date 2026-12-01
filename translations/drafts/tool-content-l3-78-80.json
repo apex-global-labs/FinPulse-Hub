@@ -1,0 +1,5507 @@
+{
+  "schemaVersion": 1,
+  "kind": "non-runtime-localization-drafts",
+  "batch": "L3-78-80",
+  "sourceCommit": "c44a059123cdee19f8b74bd73905b3de4e2656f3",
+  "supportedLocales": [
+    "hi",
+    "ar",
+    "ur",
+    "zh-CN",
+    "ja",
+    "ru"
+  ],
+  "records": [
+    {
+      "toolId": "matrix-inverse",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "मैट्रिक्स व्युत्क्रम कैलकुलेटर",
+          "description": "एक गैर-एकवचन 2×2 मैट्रिक्स का व्युत्क्रम ज्ञात करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "बीजगणित और रैखिक बीजगणित"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "मैट्रिक्स प्रविष्टि A11 दर्ज करें。",
+            "placeholder": "A11",
+            "validationMessage": "A11 सीमित और मान्य संख्या होनी चाहिए।"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "मैट्रिक्स प्रविष्टि A12 दर्ज करें。",
+            "placeholder": "A12",
+            "validationMessage": "A12 सीमित और मान्य संख्या होनी चाहिए।"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "मैट्रिक्स प्रविष्टि A21 दर्ज करें。",
+            "placeholder": "A21",
+            "validationMessage": "A21 सीमित और मान्य संख्या होनी चाहिए।"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "मैट्रिक्स प्रविष्टि A22 दर्ज करें。",
+            "placeholder": "A22",
+            "validationMessage": "A22 सीमित और मान्य संख्या होनी चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "फिर से गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "व्युत्क्रम मैट्रिक्स",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "निर्धारक"
+            },
+            {
+              "key": "metric-2",
+              "label": "पंक्ति 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "पंक्ति 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "निर्धारक"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "पंक्ति 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "पंक्ति 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "पहले ad − bc निर्धारक की गणना करें।",
+            "यदि निर्धारक शून्य है, तो मैट्रिक्स एकवचन है और उसका व्युत्क्रम नहीं होता।",
+            "विकर्ण प्रविष्टियों को बदलें और अन्य प्रविष्टियों के चिह्न बदलें।",
+            "एडजुगेट की प्रत्येक प्रविष्टि को निर्धारक से विभाजित करें और सीमित परिणामों की पुष्टि करें।"
+          ],
+          "assumptions": [
+            "इनपुट एक वास्तविक 2×2 मैट्रिक्स है।",
+            "व्युत्क्रम तभी मौजूद होता है जब निर्धारक शून्य न हो।"
+          ],
+          "notes": [
+            "गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर जानकारी के लिए है, पेशेवर सलाह का विकल्प नहीं।"
+          ],
+          "limitations": [
+            "केवल 2×2 मैट्रिक्स समर्थित हैं।",
+            "एकवचन मैट्रिक्स का व्युत्क्रम नहीं होता।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} सीमित होना चाहिए।",
+            "recoveryHint": "हर प्रविष्टि के लिए सीमित वास्तविक संख्या दर्ज करें।"
+          },
+          {
+            "key": "singular-matrix",
+            "message": "मैट्रिक्स एकवचन है और उसका व्युत्क्रम नहीं है।",
+            "recoveryHint": "निर्धारक को शून्येतर करने के लिए कोई प्रविष्टि बदलें।"
+          },
+          {
+            "key": "range",
+            "message": "व्युत्क्रम की प्रविष्टि संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसी संख्याएँ दें जिनसे व्युत्क्रम की सभी प्रविष्टियाँ सीमित हों।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "व्युत्क्रम कब मौजूद नहीं होता?",
+            "answer": "जब निर्धारक शून्य होता है; मैट्रिक्स एकवचन होता है।"
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "सूत्र क्या है?",
+            "answer": "[[d,−b],[−c,a]] को ad−bc से विभाजित करें।"
+          }
+        ],
+        "guide": {
+          "title": "मैट्रिक्स व्युत्क्रम कैलकुलेटर मार्गदर्शिका",
+          "introduction": "वास्तविक 2×2 मैट्रिक्स का व्युत्क्रम निकालें।",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "चरण 1",
+              "body": "निर्धारक ad − bc की गणना करें।"
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "चरण 2",
+              "body": "शून्य निर्धारक होने पर मैट्रिक्स एकवचन होता है और उसका व्युत्क्रम नहीं होता।"
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "चरण 3",
+              "body": "विकर्ण प्रविष्टियाँ बदलें और अन्य प्रविष्टियों के चिह्न बदलें।"
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "चरण 4",
+              "body": "एडजुगेट की प्रत्येक प्रविष्टि को निर्धारक से विभाजित करें और सीमित परिणाम जाँचें।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "व्युत्क्रम का सूत्र",
+              "body": "निर्धारक शून्येतर और सभी व्युत्क्रम प्रविष्टियाँ सीमित होनी चाहिए।"
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "केवल 2×2 मैट्रिक्स समर्थित हैं। एकवचन मैट्रिक्स का व्युत्क्रम नहीं होता और व्युत्क्रम की सभी प्रविष्टियाँ सीमित होनी चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "मैट्रिक्स व्युत्क्रम कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "गैर-एकवचन 2×2 मैट्रिक्स का व्युत्क्रम निकालें और निर्धारक तथा व्युत्क्रम की प्रविष्टियाँ देखें।",
+          "h1": "मैट्रिक्स व्युत्क्रम कैलकुलेटर",
+          "introduction": "निर्धारक का उपयोग करके वास्तविक 2×2 मैट्रिक्स का व्युत्क्रम ज्ञात करें।",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "व्युत्क्रम कब मौजूद नहीं होता?",
+              "answer": "जब निर्धारक शून्य होता है; मैट्रिक्स एकवचन होता है।"
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "सूत्र क्या है?",
+              "answer": "[[d,−b],[−c,a]] को ad−bc से विभाजित करें।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "मैट्रिक्स व्युत्क्रम कैलकुलेटर",
+          "formLabel": "मैट्रिक्स व्युत्क्रम कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "मैट्रिक्स व्युत्क्रम की गणना का परिणाम",
+          "chartLabel": "व्युत्क्रम मैट्रिक्स का परिणाम",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        },
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "matrix-inverse",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة معكوس المصفوفة",
+          "description": "أوجد معكوس مصفوفة 2×2 غير منفردة.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الجبر والجبر الخطي"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "أدخل عنصر المصفوفة A11.",
+            "placeholder": "A11",
+            "validationMessage": "يجب أن تكون A11 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "أدخل عنصر المصفوفة A12.",
+            "placeholder": "A12",
+            "validationMessage": "يجب أن تكون A12 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "أدخل عنصر المصفوفة A21.",
+            "placeholder": "A21",
+            "validationMessage": "يجب أن تكون A21 قيمة محدودة وصالحة."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "أدخل عنصر المصفوفة A22.",
+            "placeholder": "A22",
+            "validationMessage": "يجب أن تكون A22 قيمة محدودة وصالحة."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "المصفوفة العكسية",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "المحدد"
+            },
+            {
+              "key": "metric-2",
+              "label": "الصف 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "الصف 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "المحدد"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الصف 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "الصف 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "احسب المحدد ad − bc أولًا.",
+            "إذا كان المحدد صفرًا، فالمصفوفة منفردة ولا يوجد لها معكوس.",
+            "بدّل عنصري القطر وغيّر إشارة العنصرين خارج القطر.",
+            "اقسم كل عنصر في المصفوفة المرافقة على المحدد وتحقق من أن النتائج محدودة."
+          ],
+          "assumptions": [
+            "المدخلات مصفوفة حقيقية 2×2.",
+            "يوجد المعكوس فقط عندما لا يكون المحدد صفرًا."
+          ],
+          "notes": [
+            "تُجرى الحسابات محليًا في متصفحك."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة للمعلومات ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "تُدعم مصفوفات 2×2 فقط.",
+            "المصفوفة المنفردة ليس لها معكوس."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون {field} قيمة محدودة.",
+            "recoveryHint": "أدخل عددًا حقيقيًا محدودًا لكل عنصر."
+          },
+          {
+            "key": "singular-matrix",
+            "message": "المصفوفة منفردة وليس لها معكوس.",
+            "recoveryHint": "غيّر عنصرًا واحدًا على الأقل ليصبح المحدد غير صفري."
+          },
+          {
+            "key": "range",
+            "message": "عنصر المعكوس خارج النطاق العددي المدعوم.",
+            "recoveryHint": "استخدم قيمًا تنتج عناصر معكوس محدودة."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "متى لا يوجد معكوس؟",
+            "answer": "عندما يكون المحدد صفرًا؛ تكون المصفوفة منفردة."
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "ما الصيغة؟",
+            "answer": "اقسم [[d,−b],[−c,a]] على ad−bc."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة معكوس المصفوفة",
+          "introduction": "احسب معكوس مصفوفة حقيقية 2×2.",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "احسب المحدد ad − bc."
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "إذا كان المحدد صفرًا، فالمصفوفة منفردة ولا يوجد لها معكوس."
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "بدّل عنصري القطر وغيّر إشارة العنصرين خارج القطر."
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "اقسم عناصر المصفوفة المرافقة على المحدد وتحقق من محدودية النتائج."
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "صيغة المعكوس",
+              "body": "يجب أن يكون المحدد غير صفري وجميع عناصر المعكوس محدودة."
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "تُدعم مصفوفات 2×2 فقط. لا يوجد معكوس للمصفوفة المنفردة، ويجب أن تكون جميع عناصر المعكوس محدودة."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة معكوس المصفوفة | FinPulse Hub",
+          "metaDescription": "احسب معكوس مصفوفة 2×2 غير منفردة.",
+          "h1": "حاسبة معكوس المصفوفة",
+          "introduction": "أوجد معكوس مصفوفة حقيقية 2×2 باستخدام محددها.",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "متى لا يوجد معكوس؟",
+              "answer": "عندما يكون المحدد صفرًا؛ تكون المصفوفة منفردة."
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "ما الصيغة؟",
+              "answer": "اقسم [[d,−b],[−c,a]] على ad−bc."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة معكوس المصفوفة",
+          "formLabel": "نموذج حاسبة معكوس المصفوفة",
+          "resultAnnouncement": "نتيجة حساب معكوس المصفوفة",
+          "chartLabel": "نتيجة المصفوفة العكسية",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        },
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "matrix-inverse",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "میٹرکس اِنورس کیلکولیٹر",
+          "description": "ایک غیر سنگولر 2×2 میٹرکس کا اِنورس معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "الجبر اور خطی الجبر"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "میٹرکس کا اندراج A11 درج کریں۔",
+            "placeholder": "A11",
+            "validationMessage": "A11 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "میٹرکس کا اندراج A12 درج کریں۔",
+            "placeholder": "A12",
+            "validationMessage": "A12 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "میٹرکس کا اندراج A21 درج کریں۔",
+            "placeholder": "A21",
+            "validationMessage": "A21 محدود اور درست عدد ہونا چاہیے۔"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "میٹرکس کا اندراج A22 درج کریں۔",
+            "placeholder": "A22",
+            "validationMessage": "A22 محدود اور درست عدد ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "اِنورس میٹرکس",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "ڈیٹرمننٹ"
+            },
+            {
+              "key": "metric-2",
+              "label": "قطار 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "قطار 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "ڈیٹرمننٹ"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "قطار 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "قطار 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "پہلے ڈیٹرمننٹ ad − bc معلوم کریں۔",
+            "اگر ڈیٹرمننٹ صفر ہو تو میٹرکس سنگولر ہے اور اس کا اِنورس موجود نہیں۔",
+            "قطری عناصر بدلیں اور غیر قطری عناصر کے نشان تبدیل کریں۔",
+            "ایڈجوائنٹ کے ہر عنصر کو ڈیٹرمننٹ سے تقسیم کریں اور محدود نتائج کی تصدیق کریں۔"
+          ],
+          "assumptions": [
+            "ان پٹ ایک حقیقی 2×2 میٹرکس ہے۔",
+            "اِنورس صرف اسی وقت موجود ہوتا ہے جب ڈیٹرمننٹ صفر نہ ہو۔"
+          ],
+          "notes": [
+            "حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلومات کے لیے ہے، پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "صرف 2×2 میٹرکس معاون ہیں۔",
+            "سنگولر میٹرکس کا اِنورس نہیں ہوتا۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} محدود ہونا چاہیے۔",
+            "recoveryHint": "ہر اندراج کے لیے محدود حقیقی عدد درج کریں۔"
+          },
+          {
+            "key": "singular-matrix",
+            "message": "میٹرکس سنگولر ہے اور اس کا اِنورس موجود نہیں۔",
+            "recoveryHint": "ڈیٹرمننٹ کو غیر صفر بنانے کے لیے ایک اندراج تبدیل کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "اِنورس کا عنصر عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی قدریں استعمال کریں جن سے اِنورس کے تمام عناصر محدود رہیں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "اِنورس کب موجود نہیں ہوتا؟",
+            "answer": "جب ڈیٹرمننٹ صفر ہو؛ میٹرکس سنگولر ہوتا ہے۔"
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "فارمولا کیا ہے؟",
+            "answer": "[[d,−b],[−c,a]] کو ad−bc سے تقسیم کریں۔"
+          }
+        ],
+        "guide": {
+          "title": "میٹرکس اِنورس کیلکولیٹر رہنما",
+          "introduction": "حقیقی 2×2 میٹرکس کا اِنورس معلوم کریں۔",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "ڈیٹرمننٹ ad − bc معلوم کریں۔"
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "ڈیٹرمننٹ صفر ہو تو میٹرکس سنگولر ہے اور اس کا اِنورس نہیں۔"
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "قطری عناصر بدلیں اور غیر قطری عناصر کے نشان تبدیل کریں۔"
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "ایڈجوائنٹ کے ہر عنصر کو ڈیٹرمننٹ سے تقسیم کریں اور محدود نتائج چیک کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "اِنورس کا فارمولا",
+              "body": "ڈیٹرمننٹ غیر صفر اور اِنورس کے تمام عناصر محدود ہونے چاہییں۔"
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "صرف 2×2 میٹرکس معاون ہیں۔ سنگولر میٹرکس کا اِنورس نہیں ہوتا اور اِنورس کے تمام عناصر محدود ہونے چاہییں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "میٹرکس اِنورس کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "غیر سنگولر 2×2 میٹرکس کا اِنورس معلوم کریں۔",
+          "h1": "میٹرکس اِنورس کیلکولیٹر",
+          "introduction": "ڈیٹرمننٹ کی مدد سے حقیقی 2×2 میٹرکس کا اِنورس معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "اِنورس کب موجود نہیں ہوتا؟",
+              "answer": "جب ڈیٹرمننٹ صفر ہو؛ میٹرکس سنگولر ہوتا ہے۔"
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "فارمولا کیا ہے؟",
+              "answer": "[[d,−b],[−c,a]] کو ad−bc سے تقسیم کریں۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "میٹرکس اِنورس کیلکولیٹر",
+          "formLabel": "میٹرکس اِنورس کیلکولیٹر فارم",
+          "resultAnnouncement": "میٹرکس اِنورس کے حساب کا نتیجہ",
+          "chartLabel": "اِنورس میٹرکس کا نتیجہ",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        },
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "matrix-inverse",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "矩阵逆矩阵计算器",
+          "description": "求一个非奇异 2×2 矩阵的逆矩阵。",
+          "category": "数学与统计",
+          "subcategory": "代数与线性代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "请输入矩阵元素 A11。",
+            "placeholder": "A11",
+            "validationMessage": "A11 必须是有限且有效的数字。"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "请输入矩阵元素 A12。",
+            "placeholder": "A12",
+            "validationMessage": "A12 必须是有限且有效的数字。"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "请输入矩阵元素 A21。",
+            "placeholder": "A21",
+            "validationMessage": "A21 必须是有限且有效的数字。"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "请输入矩阵元素 A22。",
+            "placeholder": "A22",
+            "validationMessage": "A22 必须是有限且有效的数字。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "逆矩阵",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "行列式"
+            },
+            {
+              "key": "metric-2",
+              "label": "第 1 行"
+            },
+            {
+              "key": "metric-3",
+              "label": "第 2 行"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "行列式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "第 1 行"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "第 2 行"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "首先计算行列式 ad − bc。",
+            "如果行列式为零，则矩阵是奇异矩阵，不存在逆矩阵。",
+            "交换对角元素，并将非对角元素变号。",
+            "将伴随矩阵的每个元素除以行列式，并确认结果均为有限值。"
+          ],
+          "assumptions": [
+            "输入为实数 2×2 矩阵。",
+            "只有行列式非零时，逆矩阵才存在。"
+          ],
+          "notes": [
+            "计算在浏览器本地完成。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "仅支持 2×2 矩阵。",
+            "奇异矩阵不存在逆矩阵。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} 必须是有限值。",
+            "recoveryHint": "请为每个矩阵元素输入有限实数。"
+          },
+          {
+            "key": "singular-matrix",
+            "message": "矩阵是奇异矩阵，不存在逆矩阵。",
+            "recoveryHint": "至少更改一个元素，使行列式不为零。"
+          },
+          {
+            "key": "range",
+            "message": "逆矩阵元素超出支持的数值范围。",
+            "recoveryHint": "请输入能够产生有限逆矩阵元素的数值。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "什么时候不存在逆矩阵？",
+            "answer": "当行列式为零时，矩阵是奇异矩阵。"
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "公式是什么？",
+            "answer": "将 [[d,−b],[−c,a]] 除以 ad−bc。"
+          }
+        ],
+        "guide": {
+          "title": "矩阵逆矩阵计算器指南",
+          "introduction": "计算实数 2×2 矩阵的逆矩阵。",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "步骤 1",
+              "body": "计算行列式 ad − bc。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "步骤 2",
+              "body": "如果行列式为零，则矩阵是奇异矩阵，不存在逆矩阵。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "步骤 3",
+              "body": "交换对角元素，并将非对角元素变号。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "步骤 4",
+              "body": "将伴随矩阵的每个元素除以行列式，并确认结果有限。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "逆矩阵公式",
+              "body": "行列式必须非零，且所有逆矩阵元素都必须是有限值。"
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "约束与限制",
+              "body": "仅支持 2×2 矩阵。奇异矩阵不存在逆矩阵，并且所有逆矩阵元素都必须是有限值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "矩阵求逆计算器 | FinPulse Hub",
+          "metaDescription": "计算非奇异 2×2 矩阵的逆矩阵。",
+          "h1": "矩阵求逆计算器",
+          "introduction": "使用行列式求实数 2×2 矩阵的逆矩阵。",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "什么时候不存在逆矩阵？",
+              "answer": "当行列式为零时，矩阵是奇异矩阵。"
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "公式是什么？",
+              "answer": "将 [[d,−b],[−c,a]] 除以 ad−bc。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "矩阵逆矩阵计算器",
+          "formLabel": "矩阵逆矩阵计算器表单",
+          "resultAnnouncement": "矩阵逆矩阵计算结果",
+          "chartLabel": "逆矩阵结果",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        },
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "matrix-inverse",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "逆行列計算機",
+          "description": "正則な2×2行列の逆行列を求めます。",
+          "category": "数学・統計",
+          "subcategory": "代数・線形代数"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "行列の要素A11を入力してください。",
+            "placeholder": "A11",
+            "validationMessage": "A11は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "行列の要素A12を入力してください。",
+            "placeholder": "A12",
+            "validationMessage": "A12は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "行列の要素A21を入力してください。",
+            "placeholder": "A21",
+            "validationMessage": "A21は有限の有効な数値である必要があります。"
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "行列の要素A22を入力してください。",
+            "placeholder": "A22",
+            "validationMessage": "A22は有限の有効な数値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "逆行列",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "行列式"
+            },
+            {
+              "key": "metric-2",
+              "label": "第1行"
+            },
+            {
+              "key": "metric-3",
+              "label": "第2行"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "行列式"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "第1行"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "第2行"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "まず行列式 ad − bc を計算します。",
+            "行列式がゼロの場合、行列は特異行列であり、逆行列は存在しません。",
+            "対角要素を入れ替え、非対角要素の符号を反転します。",
+            "余因子行列の各要素を行列式で割り、結果が有限値であることを確認します。"
+          ],
+          "assumptions": [
+            "入力は実数の2×2行列です。",
+            "行列式がゼロでない場合に限り、逆行列が存在します。"
+          ],
+          "notes": [
+            "計算はブラウザー内でローカルに実行されます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門的な助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "対応するのは2×2行列のみです。",
+            "特異行列に逆行列はありません。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field}は有限値である必要があります。",
+            "recoveryHint": "各行列要素に有限の実数を入力してください。"
+          },
+          {
+            "key": "singular-matrix",
+            "message": "行列は特異行列のため、逆行列は存在しません。",
+            "recoveryHint": "行列式がゼロ以外になるよう、少なくとも1つの要素を変更してください。"
+          },
+          {
+            "key": "range",
+            "message": "逆行列の要素が対応する数値範囲を超えています。",
+            "recoveryHint": "逆行列のすべての要素が有限値になる入力を使用してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "逆行列が存在しないのはいつですか？",
+            "answer": "行列式がゼロのとき、行列は特異行列です。"
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "公式は何ですか？",
+            "answer": "[[d,−b],[−c,a]]をad−bcで割ります。"
+          }
+        ],
+        "guide": {
+          "title": "逆行列計算機ガイド",
+          "introduction": "実数の2×2行列の逆行列を計算します。",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "ステップ 1",
+              "body": "行列式 ad − bc を計算します。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "ステップ 2",
+              "body": "行列式がゼロの場合、行列は特異行列であり、逆行列は存在しません。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "ステップ 3",
+              "body": "対角要素を入れ替え、非対角要素の符号を反転します。"
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "ステップ 4",
+              "body": "余因子行列の各要素を行列式で割り、結果が有限値であることを確認します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "逆行列の公式",
+              "body": "行列式はゼロ以外であり、すべての逆行列要素は有限値である必要があります。"
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "制約と制限",
+              "body": "対応するのは 2×2 行列のみです。特異行列に逆行列はなく、逆行列のすべての成分は有限値である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "逆行列計算機 | FinPulse Hub",
+          "metaDescription": "正則な 2×2 行列の逆行列を計算します。",
+          "h1": "逆行列計算機",
+          "introduction": "行列式を使って実数の 2×2 行列の逆行列を求めます。",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "逆行列が存在しないのはいつですか？",
+              "answer": "行列式がゼロのとき、行列は特異行列です。"
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "公式は何ですか？",
+              "answer": "[[d,−b],[−c,a]]をad−bcで割ります。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "逆行列計算機",
+          "formLabel": "逆行列計算機フォーム",
+          "resultAnnouncement": "逆行列の計算結果",
+          "chartLabel": "逆行列の結果",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        },
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "matrix-inverse",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор обратной матрицы",
+          "description": "Найдите обратную матрицу невырожденной матрицы 2×2.",
+          "category": "Математика и статистика",
+          "subcategory": "Алгебра и линейная алгебра"
+        },
+        "inputs": [
+          {
+            "key": "a",
+            "label": "A11",
+            "helpText": "Введите элемент матрицы A11.",
+            "placeholder": "A11",
+            "validationMessage": "A11 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "b",
+            "label": "A12",
+            "helpText": "Введите элемент матрицы A12.",
+            "placeholder": "A12",
+            "validationMessage": "A12 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "c",
+            "label": "A21",
+            "helpText": "Введите элемент матрицы A21.",
+            "placeholder": "A21",
+            "validationMessage": "A21 должно быть конечным допустимым числом."
+          },
+          {
+            "key": "d",
+            "label": "A22",
+            "helpText": "Введите элемент матрицы A22.",
+            "placeholder": "A22",
+            "validationMessage": "A22 должно быть конечным допустимым числом."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Обратная матрица",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Определитель"
+            },
+            {
+              "key": "metric-2",
+              "label": "Строка 1"
+            },
+            {
+              "key": "metric-3",
+              "label": "Строка 2"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Определитель"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Строка 1"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Строка 2"
+            }
+          ],
+          "chart": {
+            "title": null,
+            "series": []
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+          "steps": [
+            "Сначала вычислите определитель ad − bc.",
+            "Если определитель равен нулю, матрица вырождена и обратной матрицы не существует.",
+            "Поменяйте местами диагональные элементы и измените знаки внедиагональных элементов.",
+            "Разделите каждый элемент присоединённой матрицы на определитель и проверьте конечность результатов."
+          ],
+          "assumptions": [
+            "На вход подаётся вещественная матрица 2×2.",
+            "Обратная матрица существует только при ненулевом определителе."
+          ],
+          "notes": [
+            "Вычисления выполняются локально в браузере."
+          ],
+          "disclaimers": [
+            "Этот калькулятор предназначен только для информации и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Поддерживаются только матрицы 2×2.",
+            "У вырожденной матрицы нет обратной."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Значение {field} должно быть конечным.",
+            "recoveryHint": "Введите конечное действительное число для каждого элемента матрицы."
+          },
+          {
+            "key": "singular-matrix",
+            "message": "Матрица вырождена, обратной матрицы не существует.",
+            "recoveryHint": "Измените хотя бы один элемент, чтобы определитель не был равен нулю."
+          },
+          {
+            "key": "range",
+            "message": "Элемент обратной матрицы выходит за поддерживаемый числовой диапазон.",
+            "recoveryHint": "Используйте конечные элементы, при которых все элементы обратной матрицы конечны."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-matrix-inverse-1",
+            "question": "Когда обратная матрица не существует?",
+            "answer": "Когда определитель равен нулю; матрица вырождена."
+          },
+          {
+            "key": "faq-matrix-inverse-2",
+            "question": "Какова формула?",
+            "answer": "Разделите [[d,−b],[−c,a]] на ad−bc."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору обратной матрицы",
+          "introduction": "Вычислите обратную матрицу вещественной матрицы 2×2.",
+          "steps": [
+            {
+              "key": "matrix-inverse-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Вычислите определитель ad − bc."
+            },
+            {
+              "key": "matrix-inverse-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Если определитель равен нулю, матрица вырождена и обратной матрицы не существует."
+            },
+            {
+              "key": "matrix-inverse-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Поменяйте местами диагональные элементы и измените знаки внедиагональных элементов."
+            },
+            {
+              "key": "matrix-inverse-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Разделите каждый элемент присоединённой матрицы на определитель и проверьте конечность результата."
+            }
+          ],
+          "sections": [
+            {
+              "key": "matrix-inverse-guide-section-1",
+              "heading": "Формула обратной матрицы",
+              "body": "Определитель должен быть ненулевым, а все элементы обратной матрицы — конечными."
+            },
+            {
+              "key": "matrix-inverse-guide-section-2",
+              "heading": "Ограничения и условия",
+              "body": "Поддерживаются только матрицы 2×2. У вырожденной матрицы нет обратной, а все элементы обратной матрицы должны быть конечными."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор обратной матрицы | FinPulse Hub",
+          "metaDescription": "Вычислите обратную матрицу для невырожденной матрицы 2×2.",
+          "h1": "Калькулятор обратной матрицы",
+          "introduction": "Найдите обратную матрицу 2×2 с помощью её определителя.",
+          "faq": [
+            {
+              "key": "faq-matrix-inverse-1",
+              "question": "Когда обратная матрица не существует?",
+              "answer": "Когда определитель равен нулю; матрица вырождена."
+            },
+            {
+              "key": "faq-matrix-inverse-2",
+              "question": "Какова формула?",
+              "answer": "Разделите [[d,−b],[−c,a]] на ad−bc."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор обратной матрицы",
+          "formLabel": "Форма калькулятора обратной матрицы",
+          "resultAnnouncement": "Результат вычисления обратной матрицы",
+          "chartLabel": "Результат обратной матрицы",
+          "controlLabels": [
+            {
+              "key": "a",
+              "label": "A11"
+            },
+            {
+              "key": "b",
+              "label": "A12"
+            },
+            {
+              "key": "c",
+              "label": "A21"
+            },
+            {
+              "key": "d",
+              "label": "A22"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "A⁻¹ = (1/(ad−bc)) × [[d,−b],[−c,a]]",
+        "numericConstraints": {
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "determinant": {
+            "type": "finite-real",
+            "rule": "ad−bc must be non-zero"
+          },
+          "inverseEntries": {
+            "type": "finite-real"
+          },
+          "rule": "Finite real entries; determinant ad−bc ≠ 0; all inverse entries must be finite."
+        },
+        "stableInputKeys": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "singular-matrix",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-matrix-inverse-1",
+          "faq-matrix-inverse-2"
+        ],
+        "guideStepKeys": [
+          "matrix-inverse-guide-step-1",
+          "matrix-inverse-guide-step-2",
+          "matrix-inverse-guide-step-3",
+          "matrix-inverse-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "matrix-inverse-guide-section-1",
+          "matrix-inverse-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "सम्मिश्र संख्या कैलकुलेटर",
+          "description": "दो सम्मिश्र संख्याओं को जोड़ें, घटाएँ, गुणा करें या भाग दें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "संक्रिया",
+            "helpText": "सम्मिश्र अंकगणित की संक्रिया चुनें।",
+            "placeholder": "संक्रिया",
+            "validationMessage": "कोई संक्रिया चुनें।",
+            "options": [
+              {
+                "key": "add",
+                "label": "जोड़ें"
+              },
+              {
+                "key": "subtract",
+                "label": "घटाएँ"
+              },
+              {
+                "key": "multiply",
+                "label": "गुणा करें"
+              },
+              {
+                "key": "divide",
+                "label": "भाग दें"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "पहला वास्तविक भाग",
+            "helpText": "पहली सम्मिश्र संख्या का वास्तविक भाग दर्ज करें।",
+            "placeholder": "पहला वास्तविक भाग",
+            "validationMessage": "पहला वास्तविक भाग: {field} सीमित होना चाहिए।"
+          },
+          {
+            "key": "b",
+            "label": "पहला काल्पनिक भाग",
+            "helpText": "पहली सम्मिश्र संख्या का काल्पनिक भाग दर्ज करें।",
+            "placeholder": "पहला काल्पनिक भाग",
+            "validationMessage": "पहला काल्पनिक भाग: {field} सीमित होना चाहिए।"
+          },
+          {
+            "key": "c",
+            "label": "दूसरा वास्तविक भाग",
+            "helpText": "दूसरी सम्मिश्र संख्या का वास्तविक भाग दर्ज करें।",
+            "placeholder": "दूसरा वास्तविक भाग",
+            "validationMessage": "दूसरा वास्तविक भाग: {field} सीमित होना चाहिए।"
+          },
+          {
+            "key": "d",
+            "label": "दूसरा काल्पनिक भाग",
+            "helpText": "दूसरी सम्मिश्र संख्या का काल्पनिक भाग दर्ज करें।",
+            "placeholder": "दूसरा काल्पनिक भाग",
+            "validationMessage": "दूसरा काल्पनिक भाग: {field} सीमित होना चाहिए।"
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "सम्मिश्र परिणाम",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "वास्तविक भाग"
+            },
+            {
+              "key": "metric-2",
+              "label": "काल्पनिक भाग"
+            },
+            {
+              "key": "metric-3",
+              "label": "संक्रिया"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "वास्तविक भाग"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "काल्पनिक भाग"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "संक्रिया"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "प्रत्येक सम्मिश्र इनपुट को वास्तविक और काल्पनिक भागों में बाँटें।",
+            "चुने गए जोड़, घटाव, गुणा या भाग के नियम का उपयोग करें।",
+            "भाग के लिए शून्य हर को अस्वीकार करें और स्केल किए गए संयुग्म अंकगणित का उपयोग करें।",
+            "जाँचें कि वास्तविक और काल्पनिक दोनों परिणाम सीमित हैं।"
+          ],
+          "assumptions": [
+            "दोनों इनपुट सम्मिश्र संख्याएँ हैं जिनके वास्तविक और काल्पनिक घटक सीमित हैं।",
+            "भाग तभी परिभाषित है जब दूसरी सम्मिश्र संख्या शून्य न हो।"
+          ],
+          "notes": [
+            "काल्पनिक इकाई i के लिए i² = −1 है।",
+            "गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "0+0i से भाग देना अस्वीकार किया जाता है।",
+            "समर्थित संख्यात्मक सीमा से बाहर के परिणाम अस्वीकार किए जाते हैं।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} सीमित होना चाहिए।",
+            "recoveryHint": "वास्तविक और काल्पनिक घटकों के लिए सीमित मान दर्ज करें।"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "कोई संक्रिया चुनें।",
+            "recoveryHint": "जोड़, घटाव, गुणा या भाग चुनें।"
+          },
+          {
+            "key": "zero-divisor",
+            "message": "शून्य सम्मिश्र संख्या से भाग नहीं दिया जा सकता।",
+            "recoveryHint": "ऐसी दूसरी सम्मिश्र संख्या दर्ज करें जिसका वास्तविक या काल्पनिक घटक शून्येतर हो।"
+          },
+          {
+            "key": "range",
+            "message": "सम्मिश्र परिणाम समर्थित संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे मान चुनें जिनसे वास्तविक और काल्पनिक परिणाम सीमित रहें।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "i क्या है?",
+            "answer": "काल्पनिक इकाई, जहाँ i² = −1।"
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "क्या शून्य से भाग दे सकते हैं?",
+            "answer": "नहीं। 0+0i से भाग देना अस्वीकार किया जाता है।"
+          }
+        ],
+        "guide": {
+          "title": "सम्मिश्र संख्या कैलकुलेटर मार्गदर्शिका",
+          "introduction": "दो सम्मिश्र संख्याओं पर अंकगणित करें।",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "चरण 1",
+              "body": "प्रत्येक सम्मिश्र इनपुट को वास्तविक और काल्पनिक भागों में बाँटें।"
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "चरण 2",
+              "body": "चुने गए जोड़, घटाव, गुणा या भाग के नियम का उपयोग करें।"
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "चरण 3",
+              "body": "भाग के लिए शून्य हर को अस्वीकार करें और स्केल किए गए संयुग्म अंकगणित का उपयोग करें।"
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "चरण 4",
+              "body": "जाँचें कि वास्तविक और काल्पनिक दोनों परिणाम सीमित हैं।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "सम्मिश्र अंकगणित",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "सभी घटक और परिणाम सीमित होने चाहिए; शून्य सम्मिश्र संख्या से भाग की अनुमति नहीं है।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "सम्मिश्र संख्या कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "दो सम्मिश्र संख्याओं को जोड़ें, घटाएँ, गुणा करें और भाग दें।",
+          "h1": "सम्मिश्र संख्या कैलकुलेटर",
+          "introduction": "दो सम्मिश्र संख्याओं की गणना करें और वास्तविक तथा काल्पनिक भाग देखें।",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "i क्या है?",
+              "answer": "काल्पनिक इकाई, जहाँ i² = −1।"
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "क्या शून्य से भाग दे सकते हैं?",
+              "answer": "नहीं। 0+0i से भाग देना अस्वीकार किया जाता है।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "सम्मिश्र संख्या कैलकुलेटर",
+          "formLabel": "सम्मिश्र संख्या कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "सम्मिश्र संख्या गणना का परिणाम",
+          "chartLabel": "सम्मिश्र संख्या का परिणाम",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "संक्रिया"
+            },
+            {
+              "key": "a",
+              "label": "पहला वास्तविक भाग"
+            },
+            {
+              "key": "b",
+              "label": "पहला काल्पनिक भाग"
+            },
+            {
+              "key": "c",
+              "label": "दूसरा वास्तविक भाग"
+            },
+            {
+              "key": "d",
+              "label": "दूसरा काल्पनिक भाग"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        },
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة الأعداد المركبة",
+          "description": "اجمع عددين مركبين أو اطرحهما أو اضربهما أو اقسمهما.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الرياضيات المتقدمة ونظرية الأعداد"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "العملية",
+            "helpText": "اختر عملية حسابية للأعداد المركبة.",
+            "placeholder": "العملية",
+            "validationMessage": "اختر عملية.",
+            "options": [
+              {
+                "key": "add",
+                "label": "جمع"
+              },
+              {
+                "key": "subtract",
+                "label": "طرح"
+              },
+              {
+                "key": "multiply",
+                "label": "ضرب"
+              },
+              {
+                "key": "divide",
+                "label": "قسمة"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "الجزء الحقيقي الأول",
+            "helpText": "أدخل الجزء الحقيقي للعدد المركب الأول.",
+            "placeholder": "الجزء الحقيقي الأول",
+            "validationMessage": "الجزء الحقيقي الأول: يجب أن تكون {field} قيمة محدودة."
+          },
+          {
+            "key": "b",
+            "label": "الجزء التخيلي الأول",
+            "helpText": "أدخل الجزء التخيلي للعدد المركب الأول.",
+            "placeholder": "الجزء التخيلي الأول",
+            "validationMessage": "الجزء التخيلي الأول: يجب أن تكون {field} قيمة محدودة."
+          },
+          {
+            "key": "c",
+            "label": "الجزء الحقيقي الثاني",
+            "helpText": "أدخل الجزء الحقيقي للعدد المركب الثاني.",
+            "placeholder": "الجزء الحقيقي الثاني",
+            "validationMessage": "الجزء الحقيقي الثاني: يجب أن تكون {field} قيمة محدودة."
+          },
+          {
+            "key": "d",
+            "label": "الجزء التخيلي الثاني",
+            "helpText": "أدخل الجزء التخيلي للعدد المركب الثاني.",
+            "placeholder": "الجزء التخيلي الثاني",
+            "validationMessage": "الجزء التخيلي الثاني: يجب أن تكون {field} قيمة محدودة."
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "الناتج المركب",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "الجزء الحقيقي"
+            },
+            {
+              "key": "metric-2",
+              "label": "الجزء التخيلي"
+            },
+            {
+              "key": "metric-3",
+              "label": "العملية"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "الجزء الحقيقي"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الجزء التخيلي"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "العملية"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "افصل كل عدد مركب إلى جزء حقيقي وآخر تخيلي.",
+            "طبّق قاعدة الجمع أو الطرح أو الضرب أو القسمة المحددة.",
+            "في القسمة، ارفض المقام المركب الصفري واستخدم حساب المرافق بطريقة مستقرة.",
+            "تحقق من أن الجزأين الحقيقي والتخيلي في الناتج محدودان."
+          ],
+          "assumptions": [
+            "كلا المدخلين عددان مركبان ومكوناهما الحقيقي والتخيلي محدودان.",
+            "لا تُعرّف القسمة إلا إذا كان العدد المركب الثاني غير صفري."
+          ],
+          "notes": [
+            "الوحدة التخيلية i تحقق i² = −1.",
+            "تُجرى الحسابات محليًا في متصفحك."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة للمعلومات ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يُرفض القسمة على 0+0i.",
+            "تُرفض النتائج التي تتجاوز النطاق العددي المحدود."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون {field} قيمة محدودة.",
+            "recoveryHint": "أدخل قيمًا محدودة للمكونين الحقيقي والتخيلي."
+          },
+          {
+            "key": "invalid-operation",
+            "message": "اختر عملية.",
+            "recoveryHint": "اختر الجمع أو الطرح أو الضرب أو القسمة."
+          },
+          {
+            "key": "zero-divisor",
+            "message": "لا يمكن القسمة على عدد مركب صفري.",
+            "recoveryHint": "أدخل عددًا مركبًا ثانيًا له جزء حقيقي أو تخيلي غير صفري."
+          },
+          {
+            "key": "range",
+            "message": "الناتج المركب خارج النطاق العددي المدعوم.",
+            "recoveryHint": "استخدم قيمًا تنتج جزأين حقيقيًا وتخيليًا محدودين."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "ما هي i؟",
+            "answer": "الوحدة التخيلية حيث i² = −1."
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "هل يمكنني القسمة على صفر؟",
+            "answer": "لا. تُرفض القسمة على 0+0i."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة الأعداد المركبة",
+          "introduction": "أجرِ العمليات الحسابية على عددين مركبين.",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "افصل كل عدد مركب إلى جزء حقيقي وآخر تخيلي."
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "طبّق قاعدة الجمع أو الطرح أو الضرب أو القسمة المحددة."
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "في القسمة، ارفض المقام المركب الصفري واستخدم حساب المرافق بطريقة مستقرة."
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "تحقق من أن الجزأين الحقيقي والتخيلي في الناتج محدودان."
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "الحساب بالأعداد المركبة",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن تكون جميع المكونات والنتائج محدودة؛ ولا يُسمح بالقسمة على عدد مركب صفري."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة الأعداد المركبة | FinPulse Hub",
+          "metaDescription": "اجمع عددين مركبين أو اطرحهما أو اضربهما أو اقسمهما.",
+          "h1": "حاسبة الأعداد المركبة",
+          "introduction": "احسب العمليات على عددين مركبين واعرض الجزأين الحقيقي والتخيلي.",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "ما هي i؟",
+              "answer": "الوحدة التخيلية حيث i² = −1."
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "هل يمكنني القسمة على صفر؟",
+              "answer": "لا. تُرفض القسمة على 0+0i."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة الأعداد المركبة",
+          "formLabel": "نموذج حاسبة الأعداد المركبة",
+          "resultAnnouncement": "نتيجة حساب الأعداد المركبة",
+          "chartLabel": "نتيجة العدد المركب",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "العملية"
+            },
+            {
+              "key": "a",
+              "label": "الجزء الحقيقي الأول"
+            },
+            {
+              "key": "b",
+              "label": "الجزء التخيلي الأول"
+            },
+            {
+              "key": "c",
+              "label": "الجزء الحقيقي الثاني"
+            },
+            {
+              "key": "d",
+              "label": "الجزء التخيلي الثاني"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        },
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "مختلط اعداد کیلکولیٹر",
+          "description": "دو مختلط اعداد کو جمع، تفریق، ضرب یا تقسیم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "اعلیٰ ریاضی اور نظریۂ اعداد"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "عمل",
+            "helpText": "مختلط اعداد کا حسابی عمل منتخب کریں۔",
+            "placeholder": "عمل",
+            "validationMessage": "کوئی عمل منتخب کریں۔",
+            "options": [
+              {
+                "key": "add",
+                "label": "جمع"
+              },
+              {
+                "key": "subtract",
+                "label": "تفریق"
+              },
+              {
+                "key": "multiply",
+                "label": "ضرب"
+              },
+              {
+                "key": "divide",
+                "label": "تقسیم"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "پہلا حقیقی حصہ",
+            "helpText": "پہلے مختلط عدد کا حقیقی حصہ درج کریں۔",
+            "placeholder": "پہلا حقیقی حصہ",
+            "validationMessage": "پہلا حقیقی حصہ: {field} محدود ہونا چاہیے۔"
+          },
+          {
+            "key": "b",
+            "label": "پہلا خیالی حصہ",
+            "helpText": "پہلے مختلط عدد کا خیالی حصہ درج کریں۔",
+            "placeholder": "پہلا خیالی حصہ",
+            "validationMessage": "پہلا خیالی حصہ: {field} محدود ہونا چاہیے۔"
+          },
+          {
+            "key": "c",
+            "label": "دوسرا حقیقی حصہ",
+            "helpText": "دوسرے مختلط عدد کا حقیقی حصہ درج کریں۔",
+            "placeholder": "دوسرا حقیقی حصہ",
+            "validationMessage": "دوسرا حقیقی حصہ: {field} محدود ہونا چاہیے۔"
+          },
+          {
+            "key": "d",
+            "label": "دوسرا خیالی حصہ",
+            "helpText": "دوسرے مختلط عدد کا خیالی حصہ درج کریں۔",
+            "placeholder": "دوسرا خیالی حصہ",
+            "validationMessage": "دوسرا خیالی حصہ: {field} محدود ہونا چاہیے۔"
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "مختلط نتیجہ",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "حقیقی حصہ"
+            },
+            {
+              "key": "metric-2",
+              "label": "خیالی حصہ"
+            },
+            {
+              "key": "metric-3",
+              "label": "عمل"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "حقیقی حصہ"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "خیالی حصہ"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "عمل"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "ہر مختلط عدد کو حقیقی اور خیالی حصوں میں تقسیم کریں۔",
+            "منتخب جمع، تفریق، ضرب یا تقسیم کا اصول لاگو کریں۔",
+            "تقسیم میں صفر مخرج مسترد کریں اور مستحکم مزدوجی حساب استعمال کریں۔",
+            "تصدیق کریں کہ حقیقی اور خیالی دونوں نتائج محدود ہیں۔"
+          ],
+          "assumptions": [
+            "دونوں ان پٹ مختلط اعداد ہیں جن کے حقیقی اور خیالی اجزا محدود ہیں۔",
+            "تقسیم صرف اس وقت ممکن ہے جب دوسرا مختلط عدد صفر نہ ہو۔"
+          ],
+          "notes": [
+            "خیالی اکائی i کے لیے i² = −1 ہے۔",
+            "حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلوماتی ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "0+0i سے تقسیم مسترد کی جاتی ہے۔",
+            "محدود عددی حد سے باہر نتائج مسترد کیے جاتے ہیں۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} محدود ہونا چاہیے۔",
+            "recoveryHint": "حقیقی اور خیالی اجزا کے لیے محدود اعداد درج کریں۔"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "کوئی عمل منتخب کریں۔",
+            "recoveryHint": "جمع، تفریق، ضرب یا تقسیم منتخب کریں۔"
+          },
+          {
+            "key": "zero-divisor",
+            "message": "صفر مختلط عدد سے تقسیم نہیں ہو سکتی۔",
+            "recoveryHint": "ایسا دوسرا مختلط عدد درج کریں جس کا حقیقی یا خیالی حصہ صفر نہ ہو۔"
+          },
+          {
+            "key": "range",
+            "message": "مختلط نتیجہ معاون عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی قدریں استعمال کریں جن سے دونوں نتائج محدود رہیں۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "i کیا ہے؟",
+            "answer": "خیالی اکائی، جہاں i² = −1۔"
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "کیا صفر سے تقسیم کر سکتے ہیں؟",
+            "answer": "نہیں۔ 0+0i سے تقسیم مسترد کی جاتی ہے۔"
+          }
+        ],
+        "guide": {
+          "title": "مختلط اعداد کیلکولیٹر رہنما",
+          "introduction": "دو مختلط اعداد پر حسابی عمل کریں۔",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "ہر مختلط عدد کو حقیقی اور خیالی حصوں میں تقسیم کریں۔"
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "منتخب جمع، تفریق، ضرب یا تقسیم کا اصول لاگو کریں۔"
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "تقسیم میں صفر مخرج مسترد کریں اور مستحکم مزدوجی حساب استعمال کریں۔"
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "تصدیق کریں کہ حقیقی اور خیالی دونوں نتائج محدود ہیں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "مختلط حساب",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "تمام اجزا اور نتائج محدود ہونے چاہییں؛ صفر مختلط عدد سے تقسیم کی اجازت نہیں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "مختلط اعداد کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "دو مختلط اعداد کو جمع، تفریق، ضرب اور تقسیم کریں۔",
+          "h1": "مختلط اعداد کیلکولیٹر",
+          "introduction": "دو مختلط اعداد کا حساب کریں اور حقیقی و خیالی حصے دیکھیں۔",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "i کیا ہے؟",
+              "answer": "خیالی اکائی، جہاں i² = −1۔"
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "کیا صفر سے تقسیم کر سکتے ہیں؟",
+              "answer": "نہیں۔ 0+0i سے تقسیم مسترد کی جاتی ہے۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "مختلط اعداد کیلکولیٹر",
+          "formLabel": "مختلط اعداد کیلکولیٹر فارم",
+          "resultAnnouncement": "مختلط اعداد کے حساب کا نتیجہ",
+          "chartLabel": "مختلط عدد کا نتیجہ",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "عمل"
+            },
+            {
+              "key": "a",
+              "label": "پہلا حقیقی حصہ"
+            },
+            {
+              "key": "b",
+              "label": "پہلا خیالی حصہ"
+            },
+            {
+              "key": "c",
+              "label": "دوسرا حقیقی حصہ"
+            },
+            {
+              "key": "d",
+              "label": "دوسرا خیالی حصہ"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        },
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "复数计算器",
+          "description": "对两个复数进行加、减、乘或除运算。",
+          "category": "数学与统计",
+          "subcategory": "高等数学与数论"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "运算",
+            "helpText": "选择一种复数运算。",
+            "placeholder": "运算",
+            "validationMessage": "请选择一种运算。",
+            "options": [
+              {
+                "key": "add",
+                "label": "加法"
+              },
+              {
+                "key": "subtract",
+                "label": "减法"
+              },
+              {
+                "key": "multiply",
+                "label": "乘法"
+              },
+              {
+                "key": "divide",
+                "label": "除法"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "第一个实部",
+            "helpText": "输入第一个复数的实部。",
+            "placeholder": "第一个实部",
+            "validationMessage": "第一个实部: {field} 必须为有限值。"
+          },
+          {
+            "key": "b",
+            "label": "第一个虚部",
+            "helpText": "输入第一个复数的虚部。",
+            "placeholder": "第一个虚部",
+            "validationMessage": "第一个虚部: {field} 必须为有限值。"
+          },
+          {
+            "key": "c",
+            "label": "第二个实部",
+            "helpText": "输入第二个复数的实部。",
+            "placeholder": "第二个实部",
+            "validationMessage": "第二个实部: {field} 必须为有限值。"
+          },
+          {
+            "key": "d",
+            "label": "第二个虚部",
+            "helpText": "输入第二个复数的虚部。",
+            "placeholder": "第二个虚部",
+            "validationMessage": "第二个虚部: {field} 必须为有限值。"
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "复数结果",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "实部"
+            },
+            {
+              "key": "metric-2",
+              "label": "虚部"
+            },
+            {
+              "key": "metric-3",
+              "label": "运算"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "实部"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "虚部"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "运算"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "将每个复数输入拆分为实部和虚部。",
+            "应用所选的加、减、乘或除法规则。",
+            "进行除法时拒绝零复数分母，并使用经过缩放的共轭数运算。",
+            "检查实部和虚部结果是否均为有限值。"
+          ],
+          "assumptions": [
+            "两个输入均为复数，其实部和虚部均为有限实数。",
+            "只有第二个复数不为零时，除法才有定义。"
+          ],
+          "notes": [
+            "虚数单位 i 满足 i² = −1。",
+            "计算在浏览器本地完成。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "不允许除以 0+0i。",
+            "超出有限数值范围的结果将被拒绝。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} 必须为有限值。",
+            "recoveryHint": "请输入有限的实部和虚部数值。"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "请选择一种运算。",
+            "recoveryHint": "请选择加、减、乘或除。"
+          },
+          {
+            "key": "zero-divisor",
+            "message": "不能除以零复数。",
+            "recoveryHint": "请输入实部或虚部至少有一个非零的第二个复数。"
+          },
+          {
+            "key": "range",
+            "message": "复数结果超出支持的数值范围。",
+            "recoveryHint": "请使用能产生有限实部和虚部结果的数值。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "i 是什么？",
+            "answer": "虚数单位，其中 i² = −1。"
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "可以除以零吗？",
+            "answer": "不可以。系统会拒绝除以 0+0i。"
+          }
+        ],
+        "guide": {
+          "title": "复数计算器指南",
+          "introduction": "对两个复数执行算术运算。",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "步骤 1",
+              "body": "将每个复数输入拆分为实部和虚部。"
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "步骤 2",
+              "body": "应用所选的加、减、乘或除法规则。"
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "步骤 3",
+              "body": "进行除法时拒绝零复数分母，并使用经过缩放的共轭数运算。"
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "步骤 4",
+              "body": "检查实部和虚部结果是否均为有限值。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "复数运算",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "约束与限制",
+              "body": "所有分量和结果都必须为有限值；不允许除以零复数。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "复数计算器 | FinPulse Hub",
+          "metaDescription": "对两个复数进行加、减、乘和除运算。",
+          "h1": "复数计算器",
+          "introduction": "计算两个复数并查看实部和虚部。",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "i 是什么？",
+              "answer": "虚数单位，其中 i² = −1。"
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "可以除以零吗？",
+              "answer": "不可以。系统会拒绝除以 0+0i。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "复数计算器",
+          "formLabel": "复数计算器表单",
+          "resultAnnouncement": "复数计算结果",
+          "chartLabel": "复数结果",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "运算"
+            },
+            {
+              "key": "a",
+              "label": "第一个实部"
+            },
+            {
+              "key": "b",
+              "label": "第一个虚部"
+            },
+            {
+              "key": "c",
+              "label": "第二个实部"
+            },
+            {
+              "key": "d",
+              "label": "第二个虚部"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        },
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "複素数計算機",
+          "description": "2つの複素数の加算、減算、乗算、除算を行います。",
+          "category": "数学・統計",
+          "subcategory": "高度な数学と数論"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "演算",
+            "helpText": "複素数の演算を選択します。",
+            "placeholder": "演算",
+            "validationMessage": "演算を選択してください。",
+            "options": [
+              {
+                "key": "add",
+                "label": "加算"
+              },
+              {
+                "key": "subtract",
+                "label": "減算"
+              },
+              {
+                "key": "multiply",
+                "label": "乗算"
+              },
+              {
+                "key": "divide",
+                "label": "除算"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "1つ目の実部",
+            "helpText": "1つ目の複素数の実部を入力します。",
+            "placeholder": "1つ目の実部",
+            "validationMessage": "1つ目の実部: {field} は有限値である必要があります。"
+          },
+          {
+            "key": "b",
+            "label": "1つ目の虚部",
+            "helpText": "1つ目の複素数の虚部を入力します。",
+            "placeholder": "1つ目の虚部",
+            "validationMessage": "1つ目の虚部: {field} は有限値である必要があります。"
+          },
+          {
+            "key": "c",
+            "label": "2つ目の実部",
+            "helpText": "2つ目の複素数の実部を入力します。",
+            "placeholder": "2つ目の実部",
+            "validationMessage": "2つ目の実部: {field} は有限値である必要があります。"
+          },
+          {
+            "key": "d",
+            "label": "2つ目の虚部",
+            "helpText": "2つ目の複素数の虚部を入力します。",
+            "placeholder": "2つ目の虚部",
+            "validationMessage": "2つ目の虚部: {field} は有限値である必要があります。"
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "複素数の結果",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "実部"
+            },
+            {
+              "key": "metric-2",
+              "label": "虚部"
+            },
+            {
+              "key": "metric-3",
+              "label": "演算"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "実部"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "虚部"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "演算"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "各複素数を実部と虚部に分けます。",
+            "選択した加算、減算、乗算、除算の規則を適用します。",
+            "除算ではゼロの複素数を分母として拒否し、スケーリングした共役数演算を使用します。",
+            "実部と虚部の両方の結果が有限であることを確認します。"
+          ],
+          "assumptions": [
+            "両方の入力は、実部と虚部が有限の複素数です。",
+            "2つ目の複素数がゼロでない場合にのみ除算できます。"
+          ],
+          "notes": [
+            "虚数単位 i は i² = −1 を満たします。",
+            "計算はブラウザー内でローカルに行われます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門家の助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "0+0i による除算は拒否されます。",
+            "有限範囲を超える結果は拒否されます。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} は有限値である必要があります。",
+            "recoveryHint": "実部と虚部に有限の数値を入力してください。"
+          },
+          {
+            "key": "invalid-operation",
+            "message": "演算を選択してください。",
+            "recoveryHint": "加算、減算、乗算、除算から選択してください。"
+          },
+          {
+            "key": "zero-divisor",
+            "message": "ゼロの複素数では除算できません。",
+            "recoveryHint": "実部または虚部がゼロでない2つ目の複素数を入力してください。"
+          },
+          {
+            "key": "range",
+            "message": "複素数の結果が対応する数値範囲を超えています。",
+            "recoveryHint": "実部と虚部の結果が有限になる値を使用してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "i とは何ですか？",
+            "answer": "i² = −1 となる虚数単位です。"
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "ゼロで割ることはできますか？",
+            "answer": "いいえ。0+0i による除算は拒否されます。"
+          }
+        ],
+        "guide": {
+          "title": "複素数計算機ガイド",
+          "introduction": "2つの複素数で四則演算を行います。",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "手順 1",
+              "body": "各複素数を実部と虚部に分けます。"
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "手順 2",
+              "body": "選択した加算、減算、乗算、除算の規則を適用します。"
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "手順 3",
+              "body": "除算ではゼロの複素数を分母として拒否し、スケーリングした共役数演算を使用します。"
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "手順 4",
+              "body": "実部と虚部の両方の結果が有限であることを確認します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "複素数の演算",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "制約と制限",
+              "body": "すべての成分と結果は有限である必要があり、ゼロの複素数による除算はできません。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "複素数計算機 | FinPulse Hub",
+          "metaDescription": "2つの複素数の加算、減算、乗算、除算を行います。",
+          "h1": "複素数計算機",
+          "introduction": "2つの複素数を計算し、実部と虚部を確認できます。",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "i とは何ですか？",
+              "answer": "i² = −1 となる虚数単位です。"
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "ゼロで割ることはできますか？",
+              "answer": "いいえ。0+0i による除算は拒否されます。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "複素数計算機",
+          "formLabel": "複素数計算機フォーム",
+          "resultAnnouncement": "複素数の計算結果",
+          "chartLabel": "複素数の結果",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "演算"
+            },
+            {
+              "key": "a",
+              "label": "1つ目の実部"
+            },
+            {
+              "key": "b",
+              "label": "1つ目の虚部"
+            },
+            {
+              "key": "c",
+              "label": "2つ目の実部"
+            },
+            {
+              "key": "d",
+              "label": "2つ目の虚部"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        },
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "complex-number",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор комплексных чисел",
+          "description": "Складывайте, вычитайте, умножайте или делите два комплексных числа.",
+          "category": "Математика и статистика",
+          "subcategory": "Продвинутая математика и теория чисел"
+        },
+        "inputs": [
+          {
+            "key": "operation",
+            "label": "Операция",
+            "helpText": "Выберите арифметическую операцию над комплексными числами。",
+            "placeholder": "Операция",
+            "validationMessage": "Выберите операцию.",
+            "options": [
+              {
+                "key": "add",
+                "label": "Сложение"
+              },
+              {
+                "key": "subtract",
+                "label": "Вычитание"
+              },
+              {
+                "key": "multiply",
+                "label": "Умножение"
+              },
+              {
+                "key": "divide",
+                "label": "Деление"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "Первая действительная часть",
+            "helpText": "Введите действительную часть первого комплексного числа.",
+            "placeholder": "Первая действительная часть",
+            "validationMessage": "Первая действительная часть: Значение {field} должно быть конечным."
+          },
+          {
+            "key": "b",
+            "label": "Первая мнимая часть",
+            "helpText": "Введите мнимую часть первого комплексного числа.",
+            "placeholder": "Первая мнимая часть",
+            "validationMessage": "Первая мнимая часть: Значение {field} должно быть конечным."
+          },
+          {
+            "key": "c",
+            "label": "Вторая действительная часть",
+            "helpText": "Введите действительную часть второго комплексного числа.",
+            "placeholder": "Вторая действительная часть",
+            "validationMessage": "Вторая действительная часть: Значение {field} должно быть конечным."
+          },
+          {
+            "key": "d",
+            "label": "Вторая мнимая часть",
+            "helpText": "Введите мнимую часть второго комплексного числа.",
+            "placeholder": "Вторая мнимая часть",
+            "validationMessage": "Вторая мнимая часть: Значение {field} должно быть конечным."
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "Комплексный результат",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Действительная часть"
+            },
+            {
+              "key": "metric-2",
+              "label": "Мнимая часть"
+            },
+            {
+              "key": "metric-3",
+              "label": "Операция"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Действительная часть"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Мнимая часть"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Операция"
+            }
+          ]
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+          "steps": [
+            "Разделите каждое комплексное число на действительную и мнимую части.",
+            "Примените правило выбранного сложения, вычитания, умножения или деления.",
+            "При делении отклоните нулевой комплексный знаменатель и используйте устойчивые вычисления через сопряжённое число.",
+            "Проверьте, что действительная и мнимая части результата конечны."
+          ],
+          "assumptions": [
+            "Оба входных значения — комплексные числа с конечными действительными и мнимыми компонентами.",
+            "Деление определено только тогда, когда второе комплексное число не равно нулю."
+          ],
+          "notes": [
+            "Мнимая единица i удовлетворяет равенству i² = −1.",
+            "Вычисления выполняются локально в браузере."
+          ],
+          "disclaimers": [
+            "Калькулятор предназначен для справки и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Деление на 0+0i отклоняется.",
+            "Результаты за пределами конечного числового диапазона отклоняются."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Значение {field} должно быть конечным.",
+            "recoveryHint": "Введите конечные значения действительной и мнимой частей."
+          },
+          {
+            "key": "invalid-operation",
+            "message": "Выберите операцию.",
+            "recoveryHint": "Выберите сложение, вычитание, умножение или деление."
+          },
+          {
+            "key": "zero-divisor",
+            "message": "Деление на нулевое комплексное число невозможно.",
+            "recoveryHint": "Введите второе комплексное число, у которого действительная или мнимая часть не равна нулю."
+          },
+          {
+            "key": "range",
+            "message": "Комплексный результат выходит за поддерживаемый числовой диапазон.",
+            "recoveryHint": "Используйте значения, дающие конечные действительную и мнимую части результата."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-complex-number-1",
+            "question": "Что такое i?",
+            "answer": "Мнимая единица, для которой i² = −1."
+          },
+          {
+            "key": "faq-complex-number-2",
+            "question": "Можно ли делить на ноль?",
+            "answer": "Нет. Деление на 0+0i отклоняется."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору комплексных чисел",
+          "introduction": "Выполняйте арифметические операции над двумя комплексными числами.",
+          "steps": [
+            {
+              "key": "complex-number-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Разделите каждое комплексное число на действительную и мнимую части."
+            },
+            {
+              "key": "complex-number-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Примените правило выбранного сложения, вычитания, умножения или деления."
+            },
+            {
+              "key": "complex-number-guide-step-3",
+              "title": "Шаг 3",
+              "body": "При делении отклоните нулевой комплексный знаменатель и используйте устойчивые вычисления через сопряжённое число."
+            },
+            {
+              "key": "complex-number-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Проверьте, что действительная и мнимая части результата конечны."
+            }
+          ],
+          "sections": [
+            {
+              "key": "complex-number-guide-section-1",
+              "heading": "Арифметика комплексных чисел",
+              "body": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate"
+            },
+            {
+              "key": "complex-number-guide-section-2",
+              "heading": "Ограничения",
+              "body": "Все компоненты и результаты должны быть конечными; деление на нулевое комплексное число запрещено."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор комплексных чисел | FinPulse Hub",
+          "metaDescription": "Складывайте, вычитайте, умножайте и делите два комплексных числа.",
+          "h1": "Калькулятор комплексных чисел",
+          "introduction": "Вычисляйте операции над двумя комплексными числами и просматривайте действительную и мнимую части.",
+          "faq": [
+            {
+              "key": "faq-complex-number-1",
+              "question": "Что такое i?",
+              "answer": "Мнимая единица, для которой i² = −1."
+            },
+            {
+              "key": "faq-complex-number-2",
+              "question": "Можно ли делить на ноль?",
+              "answer": "Нет. Деление на 0+0i отклоняется."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор комплексных чисел",
+          "formLabel": "Форма калькулятора комплексных чисел",
+          "resultAnnouncement": "Результат вычисления комплексного числа",
+          "chartLabel": "Результат комплексного числа",
+          "controlLabels": [
+            {
+              "key": "operation",
+              "label": "Операция"
+            },
+            {
+              "key": "a",
+              "label": "Первая действительная часть"
+            },
+            {
+              "key": "b",
+              "label": "Первая мнимая часть"
+            },
+            {
+              "key": "c",
+              "label": "Вторая действительная часть"
+            },
+            {
+              "key": "d",
+              "label": "Вторая мнимая часть"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "(a+bi)(c+di) = (ac−bd) + (ad+bc)i; division uses conjugate",
+        "numericConstraints": {
+          "operation": {
+            "type": "enum",
+            "values": [
+              "add",
+              "subtract",
+              "multiply",
+              "divide"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "b": {
+            "type": "finite-real"
+          },
+          "c": {
+            "type": "finite-real"
+          },
+          "d": {
+            "type": "finite-real"
+          },
+          "rule": "All components must be finite real numbers; operation must be supported; divisor c+di must not equal 0+0i for division; result components must be finite."
+        },
+        "stableInputKeys": [
+          "operation",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "invalid-operation",
+          "zero-divisor",
+          "range"
+        ],
+        "faqKeys": [
+          "faq-complex-number-1",
+          "faq-complex-number-2"
+        ],
+        "guideStepKeys": [
+          "complex-number-guide-step-1",
+          "complex-number-guide-step-2",
+          "complex-number-guide-step-3",
+          "complex-number-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "complex-number-guide-section-1",
+          "complex-number-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "hi",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर",
+          "description": "अंकगणितीय या ज्यामितीय श्रेणी का nवाँ पद ज्ञात करें।",
+          "category": "गणित और सांख्यिकी",
+          "subcategory": "उन्नत गणित और संख्या सिद्धांत"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "श्रेणी का प्रकार",
+            "helpText": "अंकगणितीय या ज्यामितीय श्रेणी चुनें।",
+            "placeholder": "श्रेणी का प्रकार",
+            "validationMessage": "श्रेणी का प्रकार: {field} सीमित होना चाहिए।",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "अंकगणितीय"
+              },
+              {
+                "key": "geometric",
+                "label": "ज्यामितीय"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "प्रथम पद",
+            "helpText": "प्रथम पद a दर्ज करें।",
+            "placeholder": "प्रथम पद",
+            "validationMessage": "प्रथम पद: {field} सीमित होना चाहिए।"
+          },
+          {
+            "key": "r",
+            "label": "समान अंतर / अनुपात",
+            "helpText": "समान अंतर d या समान अनुपात r दर्ज करें।",
+            "placeholder": "समान अंतर / अनुपात",
+            "validationMessage": "समान अंतर / अनुपात: {field} सीमित होना चाहिए।"
+          },
+          {
+            "key": "n",
+            "label": "पद संख्या",
+            "helpText": "1 से 100000 तक पूर्णांक दर्ज करें।",
+            "placeholder": "पद संख्या",
+            "validationMessage": "पूर्ण संख्या दर्ज करें।",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "गणना करें",
+          "recalculate": "पुनर्गणना करें",
+          "clear": "साफ़ करें",
+          "reset": "रीसेट करें",
+          "copy": "कॉपी करें",
+          "download": "डाउनलोड करें",
+          "print": "प्रिंट करें"
+        },
+        "results": {
+          "heading": "परिणाम",
+          "summary": "nवाँ पद",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "प्रथम पद"
+            },
+            {
+              "key": "metric-2",
+              "label": "समान अंतर / अनुपात"
+            },
+            {
+              "key": "metric-3",
+              "label": "पिछला पद"
+            },
+            {
+              "key": "metric-4",
+              "label": "पद संख्या"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "प्रथम पद"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "समान अंतर / अनुपात"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "पिछला पद"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "पद संख्या"
+            }
+          ],
+          "chart": {
+            "title": "श्रेणी के पद",
+            "series": [
+              {
+                "key": "series",
+                "label": "पद मान"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "सूत्र",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "अंकगणितीय या ज्यामितीय श्रेणी मोड चुनें।",
+            "जाँचें कि प्रथम पद और अंतर/अनुपात सीमित हैं।",
+            "1 से 100,000 तक पूर्णांक पद-सूचक आवश्यक है।",
+            "सूचक का उपयोग करके गणना करें और संख्यात्मक सीमा से बाहर परिणाम अस्वीकार करें।"
+          ],
+          "assumptions": [
+            "श्रेणी या तो स्थिर अंतर वाली अंकगणितीय है या स्थिर अनुपात वाली ज्यामितीय।",
+            "प्रथम पद और समान अंतर या अनुपात सीमित वास्तविक संख्याएँ हैं।"
+          ],
+          "notes": [
+            "चार्ट पूर्वावलोकन पहले 30 पदों तक सीमित है।",
+            "गणना आपके ब्राउज़र में स्थानीय रूप से होती है।"
+          ],
+          "disclaimers": [
+            "यह कैलकुलेटर जानकारी के लिए है और पेशेवर सलाह का विकल्प नहीं है।"
+          ],
+          "limitations": [
+            "पद संख्या 1 से 100000 तक होनी चाहिए।",
+            "सीमित संख्यात्मक सीमा से बाहर के पद अस्वीकार किए जाते हैं।"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} सीमित होना चाहिए।",
+            "recoveryHint": "प्रथम पद और अंतर या अनुपात के लिए सीमित मान दर्ज करें।"
+          },
+          {
+            "key": "integer",
+            "message": "पूर्ण संख्या दर्ज करें।",
+            "recoveryHint": "बिना दशमलव वाला पूर्णांक उपयोग करें।"
+          },
+          {
+            "key": "range",
+            "message": "पद संख्या 1–100000 के बीच होनी चाहिए।",
+            "recoveryHint": "1 से 100000 तक पद संख्या दर्ज करें।"
+          },
+          {
+            "key": "overflow",
+            "message": "पद संख्यात्मक सीमा से बाहर है।",
+            "recoveryHint": "ऐसे मान और पद संख्या चुनें जिनसे पद सीमित रहे।"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "अंकगणितीय श्रेणी क्या है?",
+            "answer": "ऐसी श्रेणी जिसमें लगातार पदों के बीच अंतर स्थिर होता है।"
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "ज्यामितीय श्रेणी क्या है?",
+            "answer": "ऐसी श्रेणी जिसमें लगातार पदों का अनुपात स्थिर होता है।"
+          }
+        ],
+        "guide": {
+          "title": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर मार्गदर्शिका",
+          "introduction": "अंकगणितीय या ज्यामितीय श्रेणी का चुना हुआ पद ज्ञात करें।",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "चरण 1",
+              "body": "अंकगणितीय या ज्यामितीय श्रेणी मोड चुनें।"
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "चरण 2",
+              "body": "जाँचें कि प्रथम पद और अंतर/अनुपात सीमित हैं।"
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "चरण 3",
+              "body": "1 से 100,000 तक पूर्णांक पद-सूचक आवश्यक है।"
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "चरण 4",
+              "body": "सूचक का उपयोग करके गणना करें और संख्यात्मक सीमा से बाहर परिणाम अस्वीकार करें।"
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "nवें पद के सूत्र",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "सीमाएँ और प्रतिबंध",
+              "body": "पद सूचक 1 से 100000 तक पूर्णांक होना चाहिए; गणना किए गए पद सीमित होने चाहिए।"
+            }
+          ]
+        },
+        "seo": {
+          "title": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर | FinPulse Hub",
+          "metaDescription": "अंकगणितीय या ज्यामितीय श्रेणी का चुना हुआ पद ज्ञात करें।",
+          "h1": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर",
+          "introduction": "अंकगणितीय या ज्यामितीय श्रेणी का nवाँ पद निकालें।",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "अंकगणितीय श्रेणी क्या है?",
+              "answer": "ऐसी श्रेणी जिसमें लगातार पदों के बीच अंतर स्थिर होता है।"
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "ज्यामितीय श्रेणी क्या है?",
+              "answer": "ऐसी श्रेणी जिसमें लगातार पदों का अनुपात स्थिर होता है।"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "अंकगणितीय और ज्यामितीय श्रेणी कैलकुलेटर",
+          "formLabel": "श्रेणी कैलकुलेटर फ़ॉर्म",
+          "resultAnnouncement": "श्रेणी पद की गणना का परिणाम",
+          "chartLabel": "पहले 30 पदों के श्रेणी मान",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "श्रेणी का प्रकार"
+            },
+            {
+              "key": "a",
+              "label": "प्रथम पद"
+            },
+            {
+              "key": "r",
+              "label": "समान अंतर / अनुपात"
+            },
+            {
+              "key": "n",
+              "label": "पद संख्या"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "ar",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حاسبة المتتاليات الحسابية والهندسية",
+          "description": "أوجد الحد النوني لمتتالية حسابية أو هندسية.",
+          "category": "الرياضيات والإحصاء",
+          "subcategory": "الرياضيات المتقدمة ونظرية الأعداد"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "نوع المتتالية",
+            "helpText": "اختر متتالية حسابية أو هندسية.",
+            "placeholder": "نوع المتتالية",
+            "validationMessage": "نوع المتتالية: يجب أن تكون {field} قيمة محدودة.",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "حسابية"
+              },
+              {
+                "key": "geometric",
+                "label": "هندسية"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "الحد الأول",
+            "helpText": "أدخل الحد الأول a.",
+            "placeholder": "الحد الأول",
+            "validationMessage": "الحد الأول: يجب أن تكون {field} قيمة محدودة."
+          },
+          {
+            "key": "r",
+            "label": "الفرق المشترك / النسبة",
+            "helpText": "أدخل الفرق المشترك d أو النسبة المشتركة r.",
+            "placeholder": "الفرق المشترك / النسبة",
+            "validationMessage": "الفرق المشترك / النسبة: يجب أن تكون {field} قيمة محدودة."
+          },
+          {
+            "key": "n",
+            "label": "رقم الحد",
+            "helpText": "أدخل عددًا صحيحًا من 1 إلى 100000.",
+            "placeholder": "رقم الحد",
+            "validationMessage": "أدخل عددًا صحيحًا.",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "احسب",
+          "recalculate": "أعد الحساب",
+          "clear": "مسح",
+          "reset": "إعادة ضبط",
+          "copy": "نسخ",
+          "download": "تنزيل",
+          "print": "طباعة"
+        },
+        "results": {
+          "heading": "النتيجة",
+          "summary": "الحد النوني",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "الحد الأول"
+            },
+            {
+              "key": "metric-2",
+              "label": "الفرق المشترك / النسبة"
+            },
+            {
+              "key": "metric-3",
+              "label": "الحد السابق"
+            },
+            {
+              "key": "metric-4",
+              "label": "رقم الحد"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "الحد الأول"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "الفرق المشترك / النسبة"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "الحد السابق"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "رقم الحد"
+            }
+          ],
+          "chart": {
+            "title": "حدود المتتالية",
+            "series": [
+              {
+                "key": "series",
+                "label": "قيم الحدود"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "الصيغة",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "اختر وضع المتتالية الحسابية أو الهندسية.",
+            "تحقق من أن الحد الأول والفرق أو النسبة قيم محدودة.",
+            "يجب أن يكون رقم الحد عددًا صحيحًا من 1 إلى 100000.",
+            "عوّض رقم الحد وارفض أي نتيجة تتجاوز النطاق العددي."
+          ],
+          "assumptions": [
+            "المتتالية إما حسابية ذات فرق ثابت أو هندسية ذات نسبة ثابتة.",
+            "الحد الأول والفرق أو النسبة المشتركة أعداد حقيقية محدودة."
+          ],
+          "notes": [
+            "تقتصر معاينة الرسم البياني على أول 30 حدًا.",
+            "تُجرى الحسابات محليًا في متصفحك."
+          ],
+          "disclaimers": [
+            "هذه الحاسبة للمعلومات ولا تُغني عن المشورة المهنية."
+          ],
+          "limitations": [
+            "يجب أن يكون رقم الحد بين 1 و100000.",
+            "تُرفض الحدود التي تتجاوز النطاق العددي المحدود."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "يجب أن تكون {field} قيمة محدودة.",
+            "recoveryHint": "أدخل قيمًا محدودة للحد الأول والفرق أو النسبة."
+          },
+          {
+            "key": "integer",
+            "message": "أدخل عددًا صحيحًا.",
+            "recoveryHint": "استخدم عددًا صحيحًا دون كسور."
+          },
+          {
+            "key": "range",
+            "message": "يجب أن يكون رقم الحد بين 1 و100000.",
+            "recoveryHint": "أدخل رقم حد من 1 إلى 100000."
+          },
+          {
+            "key": "overflow",
+            "message": "الحد يتجاوز النطاق العددي.",
+            "recoveryHint": "اختر قيمًا ورقم حد ينتجان حدًا محدودًا."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "ما المتتالية الحسابية؟",
+            "answer": "متتالية يكون الفرق بين حدودها المتتالية ثابتًا."
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "ما المتتالية الهندسية؟",
+            "answer": "متتالية تكون النسبة بين حدودها المتتالية ثابتة."
+          }
+        ],
+        "guide": {
+          "title": "دليل حاسبة المتتاليات الحسابية والهندسية",
+          "introduction": "أوجد حدًا محددًا من متتالية حسابية أو هندسية.",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "الخطوة 1",
+              "body": "اختر وضع المتتالية الحسابية أو الهندسية."
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "الخطوة 2",
+              "body": "تحقق من أن الحد الأول والفرق أو النسبة قيم محدودة."
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "الخطوة 3",
+              "body": "يجب أن يكون رقم الحد عددًا صحيحًا من 1 إلى 100000."
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "الخطوة 4",
+              "body": "عوّض رقم الحد وارفض أي نتيجة تتجاوز النطاق العددي."
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "صيغ الحد النوني",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "القيود والحدود",
+              "body": "يجب أن يكون رقم الحد عددًا صحيحًا من 1 إلى 100000، ويجب أن تكون الحدود المحسوبة محدودة."
+            }
+          ]
+        },
+        "seo": {
+          "title": "حاسبة المتتاليات الحسابية والهندسية | FinPulse Hub",
+          "metaDescription": "أوجد حدًا محددًا في متتالية حسابية أو هندسية.",
+          "h1": "حاسبة المتتاليات الحسابية والهندسية",
+          "introduction": "احسب الحد النوني لمتتالية حسابية أو هندسية.",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "ما المتتالية الحسابية؟",
+              "answer": "متتالية يكون الفرق بين حدودها المتتالية ثابتًا."
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "ما المتتالية الهندسية؟",
+              "answer": "متتالية تكون النسبة بين حدودها المتتالية ثابتة."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حاسبة المتتاليات الحسابية والهندسية",
+          "formLabel": "نموذج حاسبة المتتاليات",
+          "resultAnnouncement": "نتيجة حساب حد المتتالية",
+          "chartLabel": "قيم حدود المتتالية لأول 30 حدًا",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "نوع المتتالية"
+            },
+            {
+              "key": "a",
+              "label": "الحد الأول"
+            },
+            {
+              "key": "r",
+              "label": "الفرق المشترك / النسبة"
+            },
+            {
+              "key": "n",
+              "label": "رقم الحد"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "ur",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "حسابی اور ہندسی سلسلہ کیلکولیٹر",
+          "description": "حسابی یا ہندسی سلسلے کی nویں حد معلوم کریں۔",
+          "category": "ریاضی اور شماریات",
+          "subcategory": "اعلیٰ ریاضی اور نظریۂ اعداد"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "سلسلے کی قسم",
+            "helpText": "حسابی یا ہندسی سلسلہ منتخب کریں۔",
+            "placeholder": "سلسلے کی قسم",
+            "validationMessage": "سلسلے کی قسم: {field} محدود ہونا چاہیے۔",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "حسابی"
+              },
+              {
+                "key": "geometric",
+                "label": "ہندسی"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "پہلی حد",
+            "helpText": "پہلی حد a درج کریں۔",
+            "placeholder": "پہلی حد",
+            "validationMessage": "پہلی حد: {field} محدود ہونا چاہیے۔"
+          },
+          {
+            "key": "r",
+            "label": "مشترک فرق / نسبت",
+            "helpText": "مشترک فرق d یا مشترک نسبت r درج کریں۔",
+            "placeholder": "مشترک فرق / نسبت",
+            "validationMessage": "مشترک فرق / نسبت: {field} محدود ہونا چاہیے۔"
+          },
+          {
+            "key": "n",
+            "label": "حد کا نمبر",
+            "helpText": "1 سے 100000 تک صحیح عدد درج کریں۔",
+            "placeholder": "حد کا نمبر",
+            "validationMessage": "پورا عدد درج کریں۔",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "حساب کریں",
+          "recalculate": "دوبارہ حساب کریں",
+          "clear": "صاف کریں",
+          "reset": "ری سیٹ کریں",
+          "copy": "کاپی کریں",
+          "download": "ڈاؤن لوڈ کریں",
+          "print": "پرنٹ کریں"
+        },
+        "results": {
+          "heading": "نتیجہ",
+          "summary": "nویں حد",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "پہلی حد"
+            },
+            {
+              "key": "metric-2",
+              "label": "مشترک فرق / نسبت"
+            },
+            {
+              "key": "metric-3",
+              "label": "پچھلی حد"
+            },
+            {
+              "key": "metric-4",
+              "label": "حد کا نمبر"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "پہلی حد"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "مشترک فرق / نسبت"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "پچھلی حد"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "حد کا نمبر"
+            }
+          ],
+          "chart": {
+            "title": "سلسلے کی حدود",
+            "series": [
+              {
+                "key": "series",
+                "label": "حدوں کی قدریں"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "فارمولا",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "حسابی یا ہندسی سلسلے کا طریقہ منتخب کریں۔",
+            "یقینی بنائیں کہ پہلی حد اور فرق یا نسبت محدود ہیں۔",
+            "حد کا نمبر 1 سے 100000 تک صحیح عدد ہونا چاہیے۔",
+            "حد کے نمبر کو فارمولے میں رکھیں اور عددی حد سے باہر نتیجہ مسترد کریں۔"
+          ],
+          "assumptions": [
+            "سلسلہ یا تو مستقل فرق والا حسابی ہے یا مستقل نسبت والا ہندسی۔",
+            "پہلی حد اور مشترک فرق یا نسبت محدود حقیقی اعداد ہیں۔"
+          ],
+          "notes": [
+            "چارٹ کا پیش منظر صرف پہلی 30 حدود دکھاتا ہے۔",
+            "حساب آپ کے براؤزر میں مقامی طور پر ہوتا ہے۔"
+          ],
+          "disclaimers": [
+            "یہ کیلکولیٹر معلوماتی ہے اور پیشہ ورانہ مشورے کا متبادل نہیں۔"
+          ],
+          "limitations": [
+            "حد کا نمبر 1 سے 100000 کے درمیان ہونا چاہیے۔",
+            "محدود عددی حد سے باہر حدود مسترد کی جاتی ہیں۔"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} محدود ہونا چاہیے۔",
+            "recoveryHint": "پہلی حد اور فرق یا نسبت کے لیے محدود قدریں درج کریں۔"
+          },
+          {
+            "key": "integer",
+            "message": "پورا عدد درج کریں۔",
+            "recoveryHint": "بغیر اعشاریہ کے صحیح عدد استعمال کریں۔"
+          },
+          {
+            "key": "range",
+            "message": "حد کا نمبر 1 سے 100000 کے درمیان ہونا چاہیے۔",
+            "recoveryHint": "1 سے 100000 تک حد کا نمبر درج کریں۔"
+          },
+          {
+            "key": "overflow",
+            "message": "حد عددی حد سے باہر ہے۔",
+            "recoveryHint": "ایسی قدریں اور حد کا نمبر منتخب کریں جن سے نتیجہ محدود رہے۔"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "حسابی سلسلہ کیا ہے؟",
+            "answer": "ایسا سلسلہ جس میں مسلسل حدود کے درمیان فرق مستقل ہو۔"
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "ہندسی سلسلہ کیا ہے؟",
+            "answer": "ایسا سلسلہ جس میں مسلسل حدود کا تناسب مستقل ہو۔"
+          }
+        ],
+        "guide": {
+          "title": "حسابی اور ہندسی سلسلہ کیلکولیٹر رہنما",
+          "introduction": "حسابی یا ہندسی سلسلے کی منتخب حد معلوم کریں۔",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "مرحلہ 1",
+              "body": "حسابی یا ہندسی سلسلے کا طریقہ منتخب کریں۔"
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "مرحلہ 2",
+              "body": "یقینی بنائیں کہ پہلی حد اور فرق یا نسبت محدود ہیں۔"
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "مرحلہ 3",
+              "body": "حد کا نمبر 1 سے 100000 تک صحیح عدد ہونا چاہیے۔"
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "مرحلہ 4",
+              "body": "حد کے نمبر کو فارمولے میں رکھیں اور عددی حد سے باہر نتیجہ مسترد کریں۔"
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "nویں حد کے فارمولے",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "حدود اور پابندیاں",
+              "body": "حد کا نمبر 1 سے 100000 تک صحیح عدد ہونا چاہیے؛ حساب شدہ حدود محدود ہونی چاہییں۔"
+            }
+          ]
+        },
+        "seo": {
+          "title": "حسابی اور ہندسی سلسلہ کیلکولیٹر | FinPulse Hub",
+          "metaDescription": "حسابی یا ہندسی سلسلے کی منتخب حد معلوم کریں۔",
+          "h1": "حسابی اور ہندسی سلسلہ کیلکولیٹر",
+          "introduction": "حسابی یا ہندسی سلسلے کی nویں حد معلوم کریں۔",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "حسابی سلسلہ کیا ہے؟",
+              "answer": "ایسا سلسلہ جس میں مسلسل حدود کے درمیان فرق مستقل ہو۔"
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "ہندسی سلسلہ کیا ہے؟",
+              "answer": "ایسا سلسلہ جس میں مسلسل حدود کا تناسب مستقل ہو۔"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "حسابی اور ہندسی سلسلہ کیلکولیٹر",
+          "formLabel": "سلسلہ کیلکولیٹر فارم",
+          "resultAnnouncement": "سلسلے کی حد کے حساب کا نتیجہ",
+          "chartLabel": "پہلی 30 حدود کی قدریں",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "سلسلے کی قسم"
+            },
+            {
+              "key": "a",
+              "label": "پہلی حد"
+            },
+            {
+              "key": "r",
+              "label": "مشترک فرق / نسبت"
+            },
+            {
+              "key": "n",
+              "label": "حد کا نمبر"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "zh-CN",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "等差与等比数列计算器",
+          "description": "求等差数列或等比数列的第 n 项。",
+          "category": "数学与统计",
+          "subcategory": "高等数学与数论"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "数列类型",
+            "helpText": "选择等差数列或等比数列。",
+            "placeholder": "数列类型",
+            "validationMessage": "数列类型: {field} 必须为有限值。",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "等差数列"
+              },
+              {
+                "key": "geometric",
+                "label": "等比数列"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "首项",
+            "helpText": "输入首项 a。",
+            "placeholder": "首项",
+            "validationMessage": "首项: {field} 必须为有限值。"
+          },
+          {
+            "key": "r",
+            "label": "公差 / 公比",
+            "helpText": "输入公差 d 或公比 r。",
+            "placeholder": "公差 / 公比",
+            "validationMessage": "公差 / 公比: {field} 必须为有限值。"
+          },
+          {
+            "key": "n",
+            "label": "项数",
+            "helpText": "输入 1 到 100000 之间的整数。",
+            "placeholder": "项数",
+            "validationMessage": "请输入整数。",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "计算",
+          "recalculate": "重新计算",
+          "clear": "清除",
+          "reset": "重置",
+          "copy": "复制",
+          "download": "下载",
+          "print": "打印"
+        },
+        "results": {
+          "heading": "结果",
+          "summary": "第 n 项",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "首项"
+            },
+            {
+              "key": "metric-2",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "metric-3",
+              "label": "前一项"
+            },
+            {
+              "key": "metric-4",
+              "label": "项数"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "首项"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "前一项"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "项数"
+            }
+          ],
+          "chart": {
+            "title": "数列各项",
+            "series": [
+              {
+                "key": "series",
+                "label": "各项数值"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "选择等差数列或等比数列模式。",
+            "确认首项和公差/公比均为有限值。",
+            "项数必须是 1 到 100000 之间的整数。",
+            "代入项数进行计算，并拒绝超出数值范围的结果。"
+          ],
+          "assumptions": [
+            "数列为公差恒定的等差数列，或公比恒定的等比数列。",
+            "首项以及公差或公比均为有限实数。"
+          ],
+          "notes": [
+            "图表预览最多显示前 30 项。",
+            "计算在浏览器本地完成。"
+          ],
+          "disclaimers": [
+            "此计算器仅供参考，不能替代专业建议。"
+          ],
+          "limitations": [
+            "项数必须在 1 到 100000 之间。",
+            "超出有限数值范围的项将被拒绝。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} 必须为有限值。",
+            "recoveryHint": "请输入有限的首项和公差或公比。"
+          },
+          {
+            "key": "integer",
+            "message": "请输入整数。",
+            "recoveryHint": "请使用不含小数的整数。"
+          },
+          {
+            "key": "range",
+            "message": "项数必须为 1–100000。",
+            "recoveryHint": "请输入 1 到 100000 之间的项数。"
+          },
+          {
+            "key": "overflow",
+            "message": "该项超出数值范围。",
+            "recoveryHint": "请选择能产生有限项的数值和项数。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "什么是等差数列？",
+            "answer": "相邻两项之差保持不变的数列。"
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "什么是等比数列？",
+            "answer": "相邻两项之比保持不变的数列。"
+          }
+        ],
+        "guide": {
+          "title": "等差与等比数列计算器指南",
+          "introduction": "求等差或等比数列中的指定项。",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "步骤 1",
+              "body": "选择等差数列或等比数列模式。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "步骤 2",
+              "body": "确认首项和公差/公比均为有限值。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "步骤 3",
+              "body": "项数必须是 1 到 100000 之间的整数。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "步骤 4",
+              "body": "代入项数进行计算，并拒绝超出数值范围的结果。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "第 n 项公式",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "约束与限制",
+              "body": "项数必须是 1 到 100000 之间的整数；计算结果必须为有限值。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "等差与等比数列计算器 | FinPulse Hub",
+          "metaDescription": "求等差数列或等比数列中的指定项。",
+          "h1": "等差与等比数列计算器",
+          "introduction": "计算等差数列或等比数列的第 n 项。",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "什么是等差数列？",
+              "answer": "相邻两项之差保持不变的数列。"
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "什么是等比数列？",
+              "answer": "相邻两项之比保持不变的数列。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "等差与等比数列计算器",
+          "formLabel": "数列计算器表单",
+          "resultAnnouncement": "数列项计算结果",
+          "chartLabel": "前 30 项的数列值",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "数列类型"
+            },
+            {
+              "key": "a",
+              "label": "首项"
+            },
+            {
+              "key": "r",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "n",
+              "label": "项数"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "ja",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "等差・等比数列計算機",
+          "description": "等差数列または等比数列の第 n 項を求めます。",
+          "category": "数学・統計",
+          "subcategory": "高度な数学と数論"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "数列の種類",
+            "helpText": "等差数列または等比数列を選択します。",
+            "placeholder": "数列の種類",
+            "validationMessage": "数列の種類: {field} は有限値である必要があります。",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "等差数列"
+              },
+              {
+                "key": "geometric",
+                "label": "等比数列"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "初項",
+            "helpText": "初項 a を入力します。",
+            "placeholder": "初項",
+            "validationMessage": "初項: {field} は有限値である必要があります。"
+          },
+          {
+            "key": "r",
+            "label": "公差 / 公比",
+            "helpText": "公差 d または公比 r を入力します。",
+            "placeholder": "公差 / 公比",
+            "validationMessage": "公差 / 公比: {field} は有限値である必要があります。"
+          },
+          {
+            "key": "n",
+            "label": "項番号",
+            "helpText": "1 から 100000 までの整数を入力します。",
+            "placeholder": "項番号",
+            "validationMessage": "整数を入力してください。",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "計算",
+          "recalculate": "再計算",
+          "clear": "クリア",
+          "reset": "リセット",
+          "copy": "コピー",
+          "download": "ダウンロード",
+          "print": "印刷"
+        },
+        "results": {
+          "heading": "結果",
+          "summary": "第 n 項",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "初項"
+            },
+            {
+              "key": "metric-2",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "metric-3",
+              "label": "前の項"
+            },
+            {
+              "key": "metric-4",
+              "label": "項番号"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "初項"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "前の項"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "項番号"
+            }
+          ],
+          "chart": {
+            "title": "数列の各項",
+            "series": [
+              {
+                "key": "series",
+                "label": "各項の値"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "公式",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "等差数列または等比数列のモードを選択します。",
+            "初項と公差または公比が有限値であることを確認します。",
+            "項番号は 1 から 100000 までの整数である必要があります。",
+            "項番号を代入して計算し、数値範囲外の結果を拒否します。"
+          ],
+          "assumptions": [
+            "数列は、公差が一定の等差数列または公比が一定の等比数列です。",
+            "初項と公差または公比は有限の実数です。"
+          ],
+          "notes": [
+            "グラフのプレビューは最初の 30 項に制限されます。",
+            "計算はブラウザー内でローカルに行われます。"
+          ],
+          "disclaimers": [
+            "この計算機は情報提供を目的としており、専門家の助言に代わるものではありません。"
+          ],
+          "limitations": [
+            "項番号は 1 から 100000 までである必要があります。",
+            "有限の数値範囲を超える項は拒否されます。"
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "{field} は有限値である必要があります。",
+            "recoveryHint": "初項と公差または公比に有限値を入力してください。"
+          },
+          {
+            "key": "integer",
+            "message": "整数を入力してください。",
+            "recoveryHint": "小数を含まない整数を使用してください。"
+          },
+          {
+            "key": "range",
+            "message": "項番号は 1～100000 である必要があります。",
+            "recoveryHint": "1 から 100000 までの項番号を入力してください。"
+          },
+          {
+            "key": "overflow",
+            "message": "項が数値範囲を超えています。",
+            "recoveryHint": "有限の項になる値と項番号を選択してください。"
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "等差数列とは何ですか？",
+            "answer": "隣り合う項の差が一定の数列です。"
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "等比数列とは何ですか？",
+            "answer": "隣り合う項の比が一定の数列です。"
+          }
+        ],
+        "guide": {
+          "title": "等差・等比数列計算機ガイド",
+          "introduction": "等差数列または等比数列の指定した項を求めます。",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "手順 1",
+              "body": "等差数列または等比数列のモードを選択します。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "手順 2",
+              "body": "初項と公差または公比が有限値であることを確認します。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "手順 3",
+              "body": "項番号は 1 から 100000 までの整数である必要があります。"
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "手順 4",
+              "body": "項番号を代入して計算し、数値範囲外の結果を拒否します。"
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "第 n 項の公式",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "制約と制限",
+              "body": "項番号は 1 から 100000 までの整数であり、計算結果は有限値である必要があります。"
+            }
+          ]
+        },
+        "seo": {
+          "title": "等差・等比数列計算機 | FinPulse Hub",
+          "metaDescription": "等差数列または等比数列の指定した項を求めます。",
+          "h1": "等差・等比数列計算機",
+          "introduction": "等差数列または等比数列の第 n 項を計算します。",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "等差数列とは何ですか？",
+              "answer": "隣り合う項の差が一定の数列です。"
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "等比数列とは何ですか？",
+              "answer": "隣り合う項の比が一定の数列です。"
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "等差・等比数列計算機",
+          "formLabel": "数列計算機フォーム",
+          "resultAnnouncement": "数列項の計算結果",
+          "chartLabel": "最初の 30 項の数列値",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "数列の種類"
+            },
+            {
+              "key": "a",
+              "label": "初項"
+            },
+            {
+              "key": "r",
+              "label": "公差 / 公比"
+            },
+            {
+              "key": "n",
+              "label": "項番号"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    },
+    {
+      "toolId": "sequence-calculator",
+      "locale": "ru",
+      "status": "draft",
+      "fields": {
+        "metadata": {
+          "title": "Калькулятор арифметической и геометрической прогрессии",
+          "description": "Найдите n-й член арифметической или геометрической прогрессии.",
+          "category": "Математика и статистика",
+          "subcategory": "Продвинутая математика и теория чисел"
+        },
+        "inputs": [
+          {
+            "key": "kind",
+            "label": "Тип последовательности",
+            "helpText": "Выберите арифметическую или геометрическую прогрессию.",
+            "placeholder": "Тип последовательности",
+            "validationMessage": "Тип последовательности: Значение {field} должно быть конечным.",
+            "options": [
+              {
+                "key": "arithmetic",
+                "label": "Арифметическая"
+              },
+              {
+                "key": "geometric",
+                "label": "Геометрическая"
+              }
+            ]
+          },
+          {
+            "key": "a",
+            "label": "Первый член",
+            "helpText": "Введите первый член a.",
+            "placeholder": "Первый член",
+            "validationMessage": "Первый член: Значение {field} должно быть конечным."
+          },
+          {
+            "key": "r",
+            "label": "Разность / отношение",
+            "helpText": "Введите разность d или отношение r.",
+            "placeholder": "Разность / отношение",
+            "validationMessage": "Разность / отношение: Значение {field} должно быть конечным."
+          },
+          {
+            "key": "n",
+            "label": "Номер члена",
+            "helpText": "Введите целое число от 1 до 100000.",
+            "placeholder": "Номер члена",
+            "validationMessage": "Введите целое число.",
+            "type": "integer",
+            "min": 1,
+            "max": 100000
+          }
+        ],
+        "actions": {
+          "calculate": "Вычислить",
+          "recalculate": "Пересчитать",
+          "clear": "Очистить",
+          "reset": "Сбросить",
+          "copy": "Копировать",
+          "download": "Скачать",
+          "print": "Печать"
+        },
+        "results": {
+          "heading": "Результат",
+          "summary": "n-й член",
+          "metrics": [
+            {
+              "key": "metric-1",
+              "label": "Первый член"
+            },
+            {
+              "key": "metric-2",
+              "label": "Разность / отношение"
+            },
+            {
+              "key": "metric-3",
+              "label": "Предыдущий член"
+            },
+            {
+              "key": "metric-4",
+              "label": "Номер члена"
+            }
+          ],
+          "breakdown": [
+            {
+              "key": "breakdown-1",
+              "label": "Первый член"
+            },
+            {
+              "key": "breakdown-2",
+              "label": "Разность / отношение"
+            },
+            {
+              "key": "breakdown-3",
+              "label": "Предыдущий член"
+            },
+            {
+              "key": "breakdown-4",
+              "label": "Номер члена"
+            }
+          ],
+          "chart": {
+            "title": "Члены последовательности",
+            "series": [
+              {
+                "key": "series",
+                "label": "Значения членов"
+              }
+            ]
+          }
+        },
+        "explanations": {
+          "formulaTitle": "Формула",
+          "formulaDescription": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+          "steps": [
+            "Выберите режим арифметической или геометрической прогрессии.",
+            "Убедитесь, что первый член и разность/отношение конечны.",
+            "Номер члена должен быть целым числом от 1 до 100000.",
+            "Подставьте номер и отклоните результат за пределами числового диапазона."
+          ],
+          "assumptions": [
+            "Последовательность является арифметической с постоянной разностью или геометрической с постоянным отношением.",
+            "Первый член и общая разность или отношение — конечные действительные числа."
+          ],
+          "notes": [
+            "Предварительный просмотр графика ограничен первыми 30 членами.",
+            "Вычисления выполняются локально в браузере."
+          ],
+          "disclaimers": [
+            "Калькулятор предназначен для справки и не заменяет профессиональную консультацию."
+          ],
+          "limitations": [
+            "Номер члена должен быть от 1 до 100000.",
+            "Члены за пределами конечного числового диапазона отклоняются."
+          ]
+        },
+        "errors": [
+          {
+            "key": "invalid-number",
+            "message": "Значение {field} должно быть конечным.",
+            "recoveryHint": "Введите конечные значения первого члена и разности или отношения."
+          },
+          {
+            "key": "integer",
+            "message": "Введите целое число.",
+            "recoveryHint": "Используйте целое число без дробной части."
+          },
+          {
+            "key": "range",
+            "message": "Номер члена должен быть от 1 до 100000.",
+            "recoveryHint": "Введите номер члена от 1 до 100000."
+          },
+          {
+            "key": "overflow",
+            "message": "Член выходит за числовой диапазон.",
+            "recoveryHint": "Выберите значения и номер, при которых член будет конечным."
+          }
+        ],
+        "faqs": [
+          {
+            "key": "faq-sequence-calculator-1",
+            "question": "Что такое арифметическая прогрессия?",
+            "answer": "Последовательность с постоянной разностью между соседними членами."
+          },
+          {
+            "key": "faq-sequence-calculator-2",
+            "question": "Что такое геометрическая прогрессия?",
+            "answer": "Последовательность с постоянным отношением соседних членов."
+          }
+        ],
+        "guide": {
+          "title": "Руководство по калькулятору прогрессий",
+          "introduction": "Найдите заданный член арифметической или геометрической прогрессии.",
+          "steps": [
+            {
+              "key": "sequence-calculator-guide-step-1",
+              "title": "Шаг 1",
+              "body": "Выберите режим арифметической или геометрической прогрессии."
+            },
+            {
+              "key": "sequence-calculator-guide-step-2",
+              "title": "Шаг 2",
+              "body": "Убедитесь, что первый член и разность/отношение конечны."
+            },
+            {
+              "key": "sequence-calculator-guide-step-3",
+              "title": "Шаг 3",
+              "body": "Номер члена должен быть целым числом от 1 до 100000."
+            },
+            {
+              "key": "sequence-calculator-guide-step-4",
+              "title": "Шаг 4",
+              "body": "Подставьте номер и отклоните результат за пределами числового диапазона."
+            }
+          ],
+          "sections": [
+            {
+              "key": "sequence-calculator-guide-section-1",
+              "heading": "Формулы n-го члена",
+              "body": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹"
+            },
+            {
+              "key": "sequence-calculator-guide-section-2",
+              "heading": "Ограничения",
+              "body": "Номер члена должен быть целым числом от 1 до 100000; вычисленные члены должны быть конечными."
+            }
+          ]
+        },
+        "seo": {
+          "title": "Калькулятор арифметической и геометрической прогрессии | FinPulse Hub",
+          "metaDescription": "Найдите выбранный член арифметической или геометрической прогрессии.",
+          "h1": "Калькулятор арифметической и геометрической прогрессии",
+          "introduction": "Вычислите n-й член арифметической или геометрической прогрессии.",
+          "faq": [
+            {
+              "key": "faq-sequence-calculator-1",
+              "question": "Что такое арифметическая прогрессия?",
+              "answer": "Последовательность с постоянной разностью между соседними членами."
+            },
+            {
+              "key": "faq-sequence-calculator-2",
+              "question": "Что такое геометрическая прогрессия?",
+              "answer": "Последовательность с постоянным отношением соседних членов."
+            }
+          ]
+        },
+        "accessibility": {
+          "pageLabel": "Калькулятор арифметической и геометрической прогрессии",
+          "formLabel": "Форма калькулятора последовательности",
+          "resultAnnouncement": "Результат вычисления члена последовательности",
+          "chartLabel": "Значения первых 30 членов",
+          "controlLabels": [
+            {
+              "key": "kind",
+              "label": "Тип последовательности"
+            },
+            {
+              "key": "a",
+              "label": "Первый член"
+            },
+            {
+              "key": "r",
+              "label": "Разность / отношение"
+            },
+            {
+              "key": "n",
+              "label": "Номер члена"
+            }
+          ]
+        }
+      },
+      "sourceIntegrity": {
+        "formula": "Arithmetic: aₙ = a₁ + (n−1)d; geometric: aₙ = a₁rⁿ⁻¹",
+        "numericConstraints": {
+          "kind": {
+            "type": "enum",
+            "values": [
+              "arithmetic",
+              "geometric"
+            ]
+          },
+          "a": {
+            "type": "finite-real"
+          },
+          "r": {
+            "type": "finite-real"
+          },
+          "n": {
+            "type": "safe-integer",
+            "min": 1,
+            "max": 100000
+          },
+          "rule": "Sequence kind must be arithmetic or geometric; a and r must be finite; n must be a safe integer from 1 through 100000; the calculated term must be finite."
+        },
+        "stableInputKeys": [
+          "kind",
+          "a",
+          "r",
+          "n"
+        ],
+        "metricKeys": [
+          "metric-1",
+          "metric-2",
+          "metric-3",
+          "metric-4"
+        ],
+        "breakdownKeys": [
+          "breakdown-1",
+          "breakdown-2",
+          "breakdown-3",
+          "breakdown-4"
+        ],
+        "errorKeys": [
+          "invalid-number",
+          "integer",
+          "range",
+          "overflow"
+        ],
+        "faqKeys": [
+          "faq-sequence-calculator-1",
+          "faq-sequence-calculator-2"
+        ],
+        "guideStepKeys": [
+          "sequence-calculator-guide-step-1",
+          "sequence-calculator-guide-step-2",
+          "sequence-calculator-guide-step-3",
+          "sequence-calculator-guide-step-4"
+        ],
+        "guideSectionKeys": [
+          "sequence-calculator-guide-section-1",
+          "sequence-calculator-guide-section-2"
+        ]
+      },
+      "translationCoverage": "full-field-draft-native-review-required"
+    }
+  ],
+  "notice": "These are partial editorial drafts only. They are deliberately outside the runtime catalogue and must not be activated. Full field translation, placeholder and locale-specific QA remain required."
+}
