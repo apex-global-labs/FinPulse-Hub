@@ -217,3 +217,13 @@
 - **Priority risks recorded:** US-specific IRA/CD/APY terminology; jurisdiction/tax-year sensitivity for tax, payroll, salary and overtime; country/index specificity for inflation; math vocabulary variants (HCF/GCF, standard form, Pythagoras theorem).
 - **Next:** Batch 2, IDs 071–120. Preserve completed 021–070 findings; no re-audit without new evidence.
 - Canonical patch remains a draft candidate with QA pending; IDs 146/149/158/165 remain Deferred validation. PR #80 stays Draft/unmerged; no main/deployment changes; AdSense deferred.
+
+
+## 2026-12-01 — Global Intent Batch 2 completed
+
+- **Completed:** IDs 071–120, 50/50 unique stable IDs. Full source-backed per-ID findings are in the Global 220-Tool Intent Map.
+- **Research-only disposition:** no editorial rewrite, code change, formula change, URL creation or registry change.
+- **Priority capability gaps/safeguards:** polynomial evaluation is not root-solving (074); matrix tools are 2×2 (076–078); probability assumes independent events (084); correlation/regression/confidence interval have fixed input/method constraints (088–090); business/working-day tools use manual holiday lists, not country holiday data (095–096); countdown is not automatically running (108); timestamp interpretation is local-time sensitive (110–111); US customary and Imperial units must remain distinct (116–120).
+- **Demand metrics and country-level SERP rankings remain Not verified.**
+- **Next:** Batch 3 IDs 121–170. Preserve Batch 1 and Batch 2; no re-audit absent new evidence.
+
