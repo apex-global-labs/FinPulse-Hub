@@ -2174,7 +2174,7 @@ faqs:[
     "description": "Count words and unique words in pasted text using Unicode-aware letter and number tokens, with a quick overview of text length.",
     "intro": "Count words in text that includes letters, numbers and common contractions. The counter uses Unicode letter and number matching and also reports unique words.",
     "formula": "Word count = number of Unicode letter/number tokens; unique words = distinct tokens after case normalization.",
-    "example": "Example: “Don't stop—keep going; 123 items.” contains five counted tokens.",
+    "example": "Example: “Don't stop—keep going; 123 items.” contains six counted tokens.",
     "assumptions": "Paste non-empty text up to 50,000 characters. Tokens are sequences of Unicode letters or numbers and internal apostrophes are retained.",
     "exclusions": "The result is a rule-based token count, not a language-specific linguistic analysis. Hyphenated expressions and punctuation may be split into separate tokens.",
     "faqs": [
