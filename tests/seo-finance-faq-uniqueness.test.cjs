@@ -21,4 +21,7 @@ test("Finance SEO FAQ questions are specific and unique across the 34 audited pa
   assert.equal(occurrences,1,id+" must have exactly one literal SEO record");
  }
  assert.ok(!/const batchFaqs\\s*=/.test(app),"legacy duplicate FAQ registry must not be loaded in app.js");
+ const registry=JSON.parse(fs.readFileSync("tool-category-mapping.json","utf8"));
+ assert.equal(registry.tools.length,220,"canonical directory must contain 220 tools");
+ for(const tool of registry.tools)assert.equal(map[tool.id]?.faqs?.length,4,tool.id+" must have canonical SEO FAQs");
 });
