@@ -200,3 +200,11 @@
 - This is a draft candidate only. No tests have been run on this head; historical PASS evidence is not transferable. Validation remains pending.
 - Next: validate this focused canonical patch when an approved test execution path is available; then continue measured mobile LCP/TBT profiling and country-level SERP demand research. Do not resume the retired CI-dispatch workaround.
 - IDs 146,149,158,165 remain Pending / Deferred; no merge/deployment; PR #80 Draft; AdSense deferred.
+
+
+## 2026-12-01 global market-language research checkpoint
+
+- Latest PR branch head: `f69a98bb6e58c4615ea330fe642b9aa6cc5ef66c` (docs-only after code/test candidate `c77ad13e404e6a20d28f43dc10c39ca3b1e1201d`).
+- Completed a limited US / UK / Australia / India terminology spot-check for mortgage and EMI using official sources. Evidence and safe content implications are in the global intent map. This does not establish actual Google rank, search volume, KD, CPC or traffic; all remain unverified.
+- Continue global intent research in paired 20-ID groups. Do not create duplicate regional URLs or claim calculator features the runtime does not support. No new editorial rewrite is authorized by this sample alone.
+- Canonical consistency code candidate remains QA pending; the four correction validations 146/149/158/165 remain Deferred and outside active work. CI dispatch workaround remains retired; PR #80 remains Draft and unmerged.
