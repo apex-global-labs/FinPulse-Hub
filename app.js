@@ -2445,7 +2445,7 @@ faqs:[
     "description": "Sort pasted lines alphabetically or numerically with locale-aware ordering, optional de-duplication and preserved line content.",
     "intro": "Arrange one item per line for alphabetic or numeric review. Choose the sorting mode and whether exact duplicate lines should be removed; the first matching line is retained when de-duplication is enabled.",
     "formula": "Output = sort(input lines, selected locale-aware or numeric comparator); optional exact de-duplication keeps the first occurrence.",
-    "example": "Example: numeric sorting places 2 before 10, while alphabetical sorting follows locale-aware text order.",
+    "example": "Example: numeric input lines 10, 2 and 1 sort to 1, 2 and 10; alphabetical mode instead compares each line as locale-aware text.",
     "assumptions": "Enter non-empty text within the utility's 50,000-character limit. Each line is treated as one item; blank-line handling follows the selected options.",
     "exclusions": "Sorting is not semantic ranking. Numeric mode does not parse arbitrary units, dates or mixed natural-language values; de-duplication is based on the configured exact comparison rule.",
     "faqs": [
@@ -2490,7 +2490,7 @@ faqs:[
       ],
       [
         "Can it create a slug from Bangla text?",
-        "Unicode letters and numbers are retained by the transformation; exact URL support still depends on the destination platform."
+        "Unicode letters and script marks are retained, including Bengali vowel signs; confirm that the destination platform supports the resulting URL."
       ]
     ]
   },
@@ -2742,7 +2742,7 @@ faqs:[
     "description": "Test a bounded regular-expression pattern against short local text, with supported flags and conservative rejection of risky constructs.",
     "intro": "Check how a regular expression matches a short sample of text. Matching runs locally in the browser, with limits on pattern and sample size plus conservative checks that reject several commonly risky constructs.",
     "formula": "Matches = ECMAScript regular-expression results for the selected flags, subject to input limits and pre-checks.",
-    "example": "Example: the pattern “\\\\d+” finds digit sequences such as “123” in a sample string.",
+    "example": "Example: the pattern “\\d+” finds digit sequences such as “123” in a sample string.",
     "assumptions": "Use a pattern up to 128 characters and sample text up to 2,000 characters. Choose from the supported g, i and m flag combinations.",
     "exclusions": "Pattern checks are heuristic and are not a formal ReDoS guarantee. Unsupported constructs, browser regex behavior and catastrophic patterns are not exhaustively analyzed.",
     "faqs": [
@@ -2850,7 +2850,7 @@ faqs:[
     "description": "Calculate credit-weighted term GPA from grade rows using illustrative US 4.0 or Bangladesh 5.0 grade-point mappings.",
     "intro": "Estimate a term GPA by entering one grade and credit value per course. Select the illustrative US 4.0 or Bangladesh 5.0 mapping, then review the weighted grade-point total and credit sum.",
     "formula": "GPA = Σ(grade points × course credits) ÷ Σ(course credits).",
-    "example": "Example: courses with grades A for 3 credits, B+ for 3 credits and A− for 2 credits are averaged by credit weight, not as three equal grades.",
+    "example": "Example: on the illustrative US 4.0 profile, A (3 credits), B+ (3) and A− (2) give (4.0×3 + 3.3×3 + 3.7×2) ÷ 8 = 3.66 GPA.",
     "assumptions": "Enter rows in GRADE,CREDITS format, using supported grade labels and positive credits. Select one grade profile and use it consistently for every course.",
     "exclusions": "Grade mappings, plus/minus rules, repeat-course treatment, rounding and credit exclusions vary by institution. The built-in profiles are examples, not official determinations.",
     "faqs": [
@@ -2877,7 +2877,7 @@ faqs:[
     "description": "Update cumulative GPA using previous CGPA, completed credits, semester GPA and new credits on the same 4.0 or 5.0 scale.",
     "intro": "Combine an existing cumulative GPA with a new semester GPA using credit-weighted averaging. Both GPA values must use the same selected maximum scale, and the calculation assumes all credits count equally.",
     "formula": "New CGPA = (previous CGPA × completed credits + semester GPA × semester credits) ÷ (completed credits + semester credits).",
-    "example": "Example: a previous 3.2 CGPA over 45 credits combined with a 3.7 semester GPA over 15 credits produces a credit-weighted updated CGPA.",
+    "example": "Example: (3.2×45 + 3.7×15) ÷ 60 = 3.325 updated CGPA after a 3.7 semester across 15 new credits.",
     "assumptions": "Enter valid previous and semester GPA values within the selected 4.0 or 5.0 scale, plus positive completed and semester credits.",
     "exclusions": "Institution-specific grade replacement, excluded courses, transfer credits, pass/fail credits and rounding policies are not modeled.",
     "faqs": [
@@ -2904,7 +2904,7 @@ faqs:[
     "description": "Convert earned marks into a percentage and an illustrative US A–F or Bangladesh letter grade profile.",
     "intro": "Enter marks earned and maximum marks to calculate a percentage, then select an illustrative US or Bangladesh letter-grade profile. The result shows the numeric percentage and the profile's mapped grade.",
     "formula": "Percentage = earned marks ÷ maximum marks × 100; the selected example profile maps that percentage to a letter grade.",
-    "example": "Example: 76 marks out of 100 equals 76%; the displayed letter grade depends on the selected grading profile.",
+    "example": "Example: 76 marks out of 100 equals 76%; on the built-in Bangladesh example profile this maps to grade A, while other institutions may use different thresholds.",
     "assumptions": "Earned marks must be between zero and the positive maximum. The selected profile uses fixed example thresholds and does not apply a curve.",
     "exclusions": "The thresholds are not universal and may not match a school, examination board, university or course syllabus. No moderation, scaling or weighted components are applied.",
     "faqs": [
@@ -3039,7 +3039,7 @@ faqs:[
     "description": "Estimate the GPA required across upcoming credits to reach a target cumulative GPA on a selected 4.0 or 5.0 scale.",
     "intro": "Plan a future semester or group of credits by solving for the average GPA needed to reach a target cumulative GPA. The calculation uses the current CGPA, completed credits and upcoming credits on one selected scale.",
     "formula": "Required upcoming GPA = [target CGPA × (completed credits + upcoming credits) − current CGPA × completed credits] ÷ upcoming credits.",
-    "example": "Example: a current 3.2 CGPA over 45 credits with 15 upcoming credits can be used to calculate the average GPA needed for a 3.5 target.",
+    "example": "Example: with a 3.2 CGPA over 45 credits and 15 upcoming credits, reaching 3.5 overall requires a 4.40 GPA across those credits—above a 4.0 scale maximum.",
     "assumptions": "Enter a current CGPA and target within the selected scale, positive completed credits and positive upcoming credits. All credits are assumed to count equally.",
     "exclusions": "Course repeats, grade replacement, transfer-credit rules, variable credit weighting and institutional exclusions are not modeled.",
     "faqs": [
@@ -3201,7 +3201,7 @@ faqs:[
     "description": "Estimate brick count from net wall area, brick dimensions, mortar joint thickness and a user-entered waste allowance.",
     "intro": "Estimate the number of bricks for a uniform rectangular wall. The calculator subtracts openings, includes the entered mortar-joint dimensions in the brick module area and rounds the quantity up after waste.",
     "formula": "Net wall area = wall length × wall height − openings. Module area = (brick length + joint) × (brick height + joint). Quantity = ceil(net area ÷ module area × (1 + waste%)).",
-    "example": "Example: a 5 m × 3 m wall with 1.5 m² of openings has 13.5 m² net area before calculating the brick module count.",
+    "example": "Example: a 5 m × 3 m wall with 1.5 m² of openings has 13.5 m² net area; 19×9 cm bricks with 10 mm joints and 5% waste estimate 709 bricks.",
     "assumptions": "Enter positive wall and brick dimensions, openings smaller than gross wall area, joint thickness and a waste allowance within supported limits.",
     "exclusions": "The estimate does not calculate mortar volume, bond pattern, lintels, piers, cuts, breakage by location or structural requirements.",
     "faqs": [
@@ -3228,7 +3228,7 @@ faqs:[
     "description": "Estimate cement, sand and coarse aggregate quantities from wet volume, a user-entered mix ratio, dry-volume factor and bag mass.",
     "intro": "Estimate ingredient quantities for a nominal concrete mix by entering wet volume, cement:sand:aggregate parts, dry-volume factor and cement bag mass. The tool allocates dry volume by the selected parts and estimates cement bags.",
     "formula": "Dry volume = wet volume × dry-volume factor. Each material volume = dry volume × its ratio parts ÷ total parts. Cement mass uses the configured density before rounding bags up.",
-    "example": "Example: a 1:2:4 nominal ratio divides the dry volume into seven total parts: one cement part, two sand parts and four aggregate parts.",
+    "example": "Example: 1 m³ wet volume at a 1.54 dry factor and 1:2:4 ratio gives 1.54 m³ dry volume: 0.22 m³ cement, 0.44 m³ sand and 0.88 m³ aggregate; at 1,440 kg/m³, that is about 317 kg cement.",
     "assumptions": "Enter positive wet volume, valid positive mix parts, a dry-volume factor from the supported range and a positive cement bag mass.",
     "exclusions": "This is a nominal quantity estimate, not a structural mix design or a specification for strength, water-cement ratio, admixtures, grading, moisture correction or site quality control.",
     "faqs": [
@@ -3282,7 +3282,7 @@ faqs:[
     "description": "Estimate tile count from the area to cover, tile length and width, plus a cutting and breakage allowance.",
     "intro": "Estimate the number of tiles needed for a measured floor or wall area. The tool converts tile dimensions from centimetres to square metres, calculates the base count and rounds up after the selected waste allowance.",
     "formula": "Tile area (m²) = length (cm) ÷ 100 × width (cm) ÷ 100. Tile count = ceil(net area ÷ tile area × (1 + waste% ÷ 100)).",
-    "example": "Example: a 60 cm × 60 cm tile covers 0.36 m² before cutting waste and breakage allowance.",
+    "example": "Example: each 60 cm × 60 cm tile covers 0.36 m²; for 10 m² with 10% allowance, the estimate rounds up to 31 tiles.",
     "assumptions": "Enter positive net tiled area and tile dimensions, plus a waste percentage within the supported range.",
     "exclusions": "The estimate does not plan tile layout, grout joints, pattern offsets, room geometry, pack rounding or supplier-specific spare-tile recommendations.",
     "faqs": [
@@ -3336,7 +3336,7 @@ faqs:[
     "description": "Estimate sloped rectangular roof area from building dimensions, rise and run, overhang and a material allowance.",
     "intro": "Estimate a simple sloped roof surface from a rectangular building footprint. The tool applies a pitch slope factor to the footprint including overhang, then adds the entered material allowance.",
     "formula": "Slope factor = √(1 + (rise ÷ run)²). Adjusted roof area = (length + 2 × overhang) × (width + 2 × overhang) × slope factor × (1 + waste% ÷ 100).",
-    "example": "Example: a 12 m × 8 m footprint with a 4:12 pitch has a slope factor of √(1 + (4/12)²), before overhang and waste.",
+    "example": "Example: a 12 m × 8 m rectangular footprint with a 4:12 pitch has about 101.19 m² of sloped roof area before overhang and waste.",
     "assumptions": "Enter positive building dimensions, roof rise and horizontal run, non-negative overhang and a supported material allowance.",
     "exclusions": "The model assumes a simple rectangular roof plane and does not measure hips, valleys, dormers, multiple slopes, penetrations, structural capacity or safe installation requirements.",
     "faqs": [
@@ -3444,7 +3444,7 @@ faqs:[
     "description": "Estimate fence posts, rail length and picket count from total run, gate openings, post spacing and picket dimensions.",
     "intro": "Estimate basic material quantities for one straight fence run. Subtract gate openings, calculate sections from the maximum post spacing, then estimate posts, horizontal rails and pickets from the entered dimensions.",
     "formula": "Fence length = total run − gate openings. Sections = ceil(fence length ÷ post spacing). Posts = sections + 1. Rail length = fence length × rail rows. Pickets = ceil(fence length ÷ (picket width + gap)).",
-    "example": "Example: a 30 m run with 3 m of gate openings leaves 27 m of fence length before post, rail and picket estimates.",
+    "example": "Example: a 30 m straight run with 3 m of gate openings leaves 27 m; at 3 m maximum post spacing, that is 9 sections and 10 posts.",
     "assumptions": "Enter a positive total run, gate width no greater than the run, positive maximum post spacing, rail-row count and picket width and gap.",
     "exclusions": "The model assumes one straight run and does not design corner bracing, terminal posts, gate hardware, footing depth, wind loading or structural suitability.",
     "faqs": [
@@ -3471,7 +3471,7 @@ faqs:[
     "description": "Estimate trip fuel quantity and cost from distance, fuel economy and a manually entered price using metric or US mpg units.",
     "intro": "Estimate the fuel needed and its cost for a trip using a distance, vehicle fuel-economy figure and a price you enter. Select compatible distance and economy units; no current fuel price is fetched automatically.",
     "formula": "L/100 km: litres = distance in km × economy ÷ 100. km/L: litres = distance in km ÷ economy. US mpg: gallons = distance in miles ÷ mpg. Cost = fuel quantity × entered unit price.",
-    "example": "Example: a 250 km trip at 8 L/100 km uses an estimated 20 litres before multiplying by the entered price per litre.",
+    "example": "Example: a 250 km trip at 8 L/100 km uses 20 litres; at an entered price of 1.50 per litre, estimated fuel cost is 30 currency units.",
     "assumptions": "Enter positive trip distance, fuel economy and price. Use price per litre with L/100 km or km/L, and price per US gallon with US mpg.",
     "exclusions": "Actual consumption varies with traffic, vehicle condition, load, terrain, weather and driving style. The calculator does not fetch live fuel prices or include tolls and maintenance.",
     "faqs": [
@@ -3498,7 +3498,7 @@ faqs:[
     "description": "Estimate an electricity bill from entered kWh usage, a manual per-unit tariff, fixed charge and tax or surcharge percentage.",
     "intro": "Estimate an electricity bill from energy consumption and the tariff values you provide. Enter kWh usage, a manual tariff, any fixed charge and a tax or surcharge percentage; the displayed currency is a formatting choice.",
     "formula": "Energy charge = kWh × entered tariff. Subtotal = energy charge + fixed charge. Estimated total = subtotal × (1 + tax or surcharge percentage ÷ 100).",
-    "example": "Example: 250 kWh at a manually entered 0.12 per kWh plus a 5 fixed charge and 5% surcharge gives an estimated total of 36.05 currency units.",
+    "example": "Example: 250 kWh at 0.12 per kWh plus a 5 fixed charge gives 35 before a 5% surcharge, or 36.75 currency units total.",
     "assumptions": "Enter non-negative kWh usage, tariff, fixed charge and tax or surcharge values within supported ranges. Use a tariff and currency consistent with your bill.",
     "exclusions": "The estimate does not fetch official tariffs or model tiered slabs, time-of-use pricing, meter rent, fuel adjustments, subsidies or provider-specific taxes unless included manually.",
     "faqs": [
