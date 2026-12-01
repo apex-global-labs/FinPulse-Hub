@@ -2499,7 +2499,7 @@ faqs:[
     "description": "Encode reserved HTML characters or decode supported HTML entities in text, with local processing and no server upload.",
     "intro": "Convert text between literal characters and supported HTML entity references. Encoding is useful when displaying reserved characters as text; decoding converts recognized references back into characters.",
     "formula": "Encode maps reserved characters such as &, <, >, quotes and apostrophes to supported entity forms; decode reverses supported entity references.",
-    "example": "Example: “A & B” encodes the ampersand as an HTML entity so it can be displayed as text.",
+    "example": "Example: the text “A & B” becomes “A &amp; B” in encode mode so the ampersand is represented as an HTML entity.",
     "assumptions": "Paste non-empty text within the utility's size limit and choose encode or decode. Decoding recognizes the entity forms implemented by this utility.",
     "exclusions": "This is not a complete HTML sanitizer, parser or security boundary. Encoding selected characters does not make arbitrary markup safe in every output context.",
     "faqs": [
@@ -2526,7 +2526,7 @@ faqs:[
     "description": "Encode or decode URL components with percent-encoding validation, including Unicode text, without changing a full URL structure.",
     "intro": "Encode a value for use as a URL component or decode a percent-encoded component back into text. The tool uses the browser's component-level URI functions and reports malformed encoding rather than guessing.",
     "formula": "Encode = encodeURIComponent(input); Decode = decodeURIComponent(input).",
-    "example": "Example: a space in a query value is percent-encoded as %20 by component encoding.",
+    "example": "Example: encoding the query value “red shoes” as a component produces “red%20shoes”; the full URL separators are not encoded as part of this value.",
     "assumptions": "Enter a non-empty component value within the input limit. Decoding requires valid percent escapes and valid URI component encoding.",
     "exclusions": "Do not apply component encoding blindly to an entire URL containing separators such as : / ? # &. This tool does not validate destinations, domains or URL safety.",
     "faqs": [
@@ -2580,7 +2580,7 @@ faqs:[
     "description": "Validate JSON syntax, format it with indentation or compact it into one line, with clear errors for malformed input.",
     "intro": "Paste a JSON value to check whether it follows JSON syntax, then choose readable pretty output or compact output. The formatter parses the input before serializing it again.",
     "formula": "Parsed value = JSON.parse(input); output = JSON.stringify(parsed value, null, indentation) for pretty mode or compact JSON for compact mode.",
-    "example": "Example: a JSON object written on one line can be expanded into indented keys and array items for easier inspection.",
+    "example": "Example: {\"name\":\"Ada\",\"active\":true} can be pretty-printed with indentation while retaining the same JSON values.",
     "assumptions": "Provide non-empty JSON within the tool's 100,000-character input limit. Input must be valid JSON; choose pretty or compact output.",
     "exclusions": "This checks JSON syntax, not an application's schema, API contract, business rules or security. JavaScript object literals with comments or trailing commas are not JSON.",
     "faqs": [
@@ -2985,7 +2985,7 @@ faqs:[
     "description": "Calculate a course percentage from four component scores and weights, validating that all component weights total 100%.",
     "intro": "Combine up to four assessment component percentages using their course weights. Enter each component score and weight, then review the weighted contribution and overall grade; the weights must total 100%.",
     "formula": "Weighted grade = Σ(component score × component weight) ÷ 100, with total component weight = 100%.",
-    "example": "Example: a quiz score of 88% weighted at 20% contributes 17.6 percentage points to the final course result.",
+    "example": "Example: scores of 88%, 78%, 92% and 85% with weights of 20%, 20%, 30% and 30% produce a weighted course grade of 86.30%.",
     "assumptions": "Enter four component scores from 0% to 100% and non-negative weights from 0% to 100%. The four weights must total exactly 100% within the tool's validation tolerance.",
     "exclusions": "The tool does not convert raw marks into percentages, apply grade curves, handle bonus points or infer missing component weights.",
     "faqs": [
@@ -3066,7 +3066,7 @@ faqs:[
     "description": "Calculate current class attendance and estimate how many remaining classes must be attended to reach a target percentage.",
     "intro": "Calculate attendance from classes attended and held, then estimate the number of remaining classes that must be attended to reach a target rate. The model assumes each class has equal weight.",
     "formula": "Current attendance = attended ÷ held × 100. Future classes needed = ceil(target% × (held + remaining) − attended).",
-    "example": "Example: 32 attended out of 40 held is 80% current attendance; a higher target may require attending additional scheduled classes.",
+    "example": "Example: 32 of 40 classes attended is 80%; with 10 classes remaining, a 90% target would require 13 more attendances and is therefore unattainable.",
     "assumptions": "Enter a positive number of classes held, attended classes no greater than held, remaining classes and a target percentage from 0% to 100%.",
     "exclusions": "Institutional rules for excused absences, course sessions, late arrivals, weighted labs and minimum attendance exceptions are not represented.",
     "faqs": [
@@ -3120,7 +3120,7 @@ faqs:[
     "description": "Plan pages per day and estimated reading time from a total page count, available days, reading pace and daily sessions.",
     "intro": "Create a simple reading plan from a book or document's page count. Enter the days available, estimated pages per hour and sessions per day to calculate daily and per-session page targets and time.",
     "formula": "Pages per day = total pages ÷ days. Minutes per day = (pages per day ÷ pages per hour) × 60. Pages per session = pages per day ÷ sessions.",
-    "example": "Example: 240 pages across 12 days gives a target of 20 pages per day before splitting that target across sessions.",
+    "example": "Example: 240 pages over 12 days and 2 sessions per day gives 20 pages per day or 10 pages per session; at 30 pages per hour, that is about 40 minutes daily.",
     "assumptions": "Enter a positive page count, whole-number days and sessions per day, and a positive reading speed in pages per hour.",
     "exclusions": "The estimate assumes a constant average pace and does not account for page density, diagrams, note-taking, comprehension checks or review time.",
     "faqs": [
