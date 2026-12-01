@@ -11,7 +11,7 @@
 | Area | Current status | Evidence / qualification |
 |---|---|---|
 | Calculator inventory | **220/220 IDs** | Canonical register contains one row per stable ID; detailed source/metadata notes remain in the 220-tool Scorecard. |
-| Editorial review | **215 complete / 5 reopened/pending** | Supplemental source re-audit reopened IDs 146, 149, 158, 161 and 165; see the dedicated audit report. Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
+| Editorial review | **216 complete / 4 correction validations pending** | Supplemental source re-audit reopened IDs 146, 149, 158, 161 and 165; see the dedicated audit report. Pending means editorial review evidence is incomplete; it does not mean the page has no draft or prior QA. |
 | Batch 5 and Batch 6 | **Evidence reconciliation complete; no redo** | IDs 086–125. Existing source audits and QA were reused; no content/code rewritten. |
 | Mobile overflow | **Closed for tested 375px routes** | Diagnostic #46622522463 SUCCESS. Homepage `/` and Savings `?tool=savings` both have document/body scrollWidth 375px. Footer single-row flex layout was the cause; a minimal mobile stacking/wrapping rule was applied. |
 | Finance CI / Browser Regression | **PASS on latest tested code** | #46622522391 SUCCESS: 244/244 tests; rendered SEO 220/220; 34-page Finance FAQ uniqueness and single-registry guards passed; 440/440 desktop/mobile functional executions, zero failures/runtime errors. Artifact 15473846251. |
@@ -158,7 +158,17 @@
 ## Supplemental re-audit — IDs 146–165 (2026-12-01)
 
 - Current PR head: `a1672b1b07d046ac7166f613de440d197f8b01f4`; branch `feat/seo-organic-growth-phase-1`; PR #80 remains Open/Draft/Unmerged.
-- 20/20 source records contain page-specific SEO fields and four FAQs. Fifteen records pass this supplemental check; five exceptions require correction: 146 (blank-line behavior wording), 149 (plus-to-space decoding behavior), 158 (RGBA/HSLA alpha silently discarded), 161 (B+ example needs explicit US 4.0 profile and computed result), 165 (formula missing `/100`).
-- Reopened count: 5; portfolio editorial status is now 215 complete / 5 pending. Do not repeat completed content for the other 15 records.
+- 20/20 source records contain page-specific SEO fields and four FAQs. Fifteen records pass this supplemental check; four corrections were required: 146 (blank-line behavior wording), 149 (plus-to-space decoding behavior), 158 (reject alpha-bearing RGBA/HSLA inputs), and 165 (formula missing `/100`). ID 161 was a false-positive: its existing example already names the illustrative US 4.0 profile and shows 3.66.
+- Reopened correction-validation count: 4; portfolio status is now 216 complete / 4 pending validation. Do not repeat completed content for the other 15 records.
 - Current `app.js` blob `8719bac6...` differs from previously tested blob `83bba32f...`; latest exact-code-head Finance CI / Browser Regression / Lighthouse remains pending. Earlier PASS evidence is not transferable to this code head.
-- Next: resolve the five documented exceptions with minimal changes, then run consolidated exact-head QA. No merge or deployment without explicit approval.
+- Corrections and targeted regression assertions are committed. Next: run consolidated exact-head Finance CI, Browser Regression and Lighthouse; do not mark the four corrections complete until the tests pass. No merge or deployment without explicit approval.
+
+
+## Correction implementation checkpoint — 2026-12-01
+
+- Current PR #80 head: `6d1e203c3f0be1a1d5d6ba4caae1f3c2982f6a3c` (Open / Draft / Unmerged).
+- Implemented: ID 146 blank-line behavior clarified; ID 149 plus-to-space decode behavior documented; ID 158 alpha-bearing RGBA/HSLA syntax rejected rather than silently discarding alpha; ID 165 percentage formula corrected with `/100`.
+- ID 161 is confirmed already correct in source: the example explicitly states the illustrative US 4.0 profile and gives the weighted result 3.66. It remains editorial complete; no rewrite.
+- Added regression assertions in `tests/developer-tools.test.cjs` and `tests/education-lifestyle.test.cjs` for these behaviors and SEO text.
+- GitHub Actions query for current head returned no workflow runs. The last available successful runs (#46622522391, #46622522380, #46622522463) tested prior code head `624adf3`; they cannot certify these changes. Exact-head Finance CI / Browser Regression / Lighthouse remain **PENDING**.
+- No merge or deployment. PR #80 remains Draft.
