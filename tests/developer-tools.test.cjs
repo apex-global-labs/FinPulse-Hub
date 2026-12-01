@@ -31,3 +31,7 @@ test("remaining developer utilities have direct expected-value formula and trans
 });
 test("roadmap IDs do not overlap the existing date-time or converter registries",()=>{const date=fs.readFileSync("date-time-tools.js","utf8"),unit=fs.readFileSync("unit-converter-tools.js","utf8");for(const id of expected){assert.equal(date.includes('"'+id+'"'),false,id+" date-time overlap");assert.equal(unit.includes('"'+id+'"'),false,id+" converter overlap")}});
 test("homepage, sitemap and runtime module all declare the 220-tool final candidate",()=>{const html=fs.readFileSync("index.html","utf8"),app=fs.readFileSync("app.js","utf8"),sitemap=fs.readFileSync("sitemap.xml","utf8");assert.match(html,/tool-count">220/);assert.match(html,/developer-tools\.js/);assert.match(app,/FinPulseDeveloperTools\.registry/);assert.equal([...sitemap.matchAll(/<loc>[^<]*\\?tool=/g)].length,220);assert.equal(new Set([...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1])).size,225)});
+
+
+test("Line sorter preserves blank-line entries and treats them as zero in numeric mode",()=>{const t=registry.find(x=>x.id==="line-sorter");assert.equal(t.run({text:"10\n\n2",mode:"numeric-asc",unique:"no"}).main,"\n2\n10");assert.equal(t.run({text:"b\n\na",mode:"alpha-asc",unique:"no"}).main,"\na\nb");});
+test("URL component decoder treats plus as space and preserves encoded literal plus",()=>{const t=registry.find(x=>x.id==="url-encoder-decoder");assert.equal(t.run({text:"red+shoes",mode:"decode"}).main,"red shoes");assert.equal(t.run({text:"red%2Bshoes",mode:"decode"}).main,"red+shoes");});
