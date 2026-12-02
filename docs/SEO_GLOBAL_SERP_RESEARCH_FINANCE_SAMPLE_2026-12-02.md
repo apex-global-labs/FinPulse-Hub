@@ -725,3 +725,57 @@ This pass focused on the remaining first-20 P/NV cells. D means a direct competi
 Current source-page matrix totals: **88 D, 8 P/NV, 4 NA (100 cells)**. Google rank, full location-locked top-10 SERP composition, measured search volume, CPC, organic traffic and Search Console performance remain **Not verified**.
 
 **First-20 Research Gate remains IN PROGRESS.** Eight unresolved P/NV cells remain, and the full 20-query × five-market location-locked SERP capture has not been completed. IDs 021–220 validation and Search Intent Gap Analysis remain queued and have not started. No code, formulas, metadata, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
+
+
+## 19. Seventh targeted P/NV evidence pass and first-20 matrix reconciliation — 2026-12-03
+
+This pass investigated only the eight unresolved cells from Section 18. D requires a direct calculator page with matching calculation intent and credible market context. P is adjacent or narrower evidence; NV means no qualifying direct page was verified in this pass. A direct page observation is not equivalent to a location-locked Google SERP capture.
+
+| ID | Market | Newly observed evidence | Matrix action |
+|---:|---|---|---|
+| 003 | Australia | Moneysmart Australia Personal Loan Calculator estimates borrowing capacity, repayments, fees and repayment periods for Australian personal loans. This is a narrower personal-loan tool rather than a fully generic loan calculator. | Australia NV → P |
+| 004 | UK | SmallSEOTools UK Loan EMI Calculator accepts GBP loan amount, annual rate and term, calculates fixed monthly EMI, total interest and repayment, and explains the reducing-balance EMI formula. | UK NV → D |
+| 009 | Australia | Financial Services Online Australia Personal Loan Amortisation Calculator presents monthly amortisation graphs and principal/interest allocation for a personal loan. This is direct amortisation functionality in an Australian personal-loan context. | Australia P → D |
+| 018 | US | Finance Calc App US Simple Interest Calculator uses USD principal, annual interest rate and term, and explicitly identifies itself as a US simple-interest calculator. | US P → D |
+| 018 | Australia | MyCalculator Australia Simple Interest Calculator explicitly identifies Australian rules/data sources and calculates interest from principal, annual rate and time. | Australia NV → D |
+
+### Updated market-cell matrix — reconciled after seven targeted passes
+
+| ID | Stable ID / query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | D | D | D | D | D |
+| 002 | mortgage calculator | D | D | D | D | D |
+| 003 | loan calculator | D | D | NV | D | P |
+| 004 | EMI calculator | D | D | D | NV | NV |
+| 005 | compound interest calculator | D | D | D | D | D |
+| 006 | percentage calculator | D | D | D | D | D |
+| 007 | tip calculator | D | D | D | D | D |
+| 008 | car / auto loan calculator | D | D | D | D | D |
+| 009 | loan amortization calculator | D | D | D | D | D |
+| 010 | savings goal calculator | D | D | D | D | D |
+| 011 | freelance hourly-rate calculator | D | D | D | D | D |
+| 012 | profit margin calculator | D | D | D | D | D |
+| 013 | mortgage affordability calculator | D | D | D | D | D |
+| 014 | mortgage payoff / extra payments | D | D | D | D | D |
+| 015 | mortgage refinance calculator | D | D | D | D | D |
+| 016 | personal loan calculator | D | D | D | D | D |
+| 017 | student loan repayment calculator | D | D | D | D | D |
+| 018 | simple interest calculator | D | D | D | D | D |
+| 019 | retirement savings calculator | D | D | D | D | D |
+| 020 | 401(k) contribution calculator | D | NA | NA | NA | NA |
+
+### Evidence sources added
+
+- Moneysmart Australia Personal Loan Calculator: https://moneysmart.gov.au/Loans/personal-loan-calculator
+- SmallSEOTools UK Loan EMI Calculator: https://smallseotools.co.uk/loan-emi-calculator
+- Financial Services Online Australia Personal Loan Amortisation Calculator: https://financialservicesonline.com.au/Calculators/personal-loan-calculator.htm
+- Finance Calc App US Simple Interest Calculator: https://www.financecalcapp.com/calculators/simple-interest/us/
+- MyCalculator Australia Simple Interest Calculator: https://www.mycalculator.com.au/calculators/finance/simple-interest
+
+### Five-market reconciliation and gate status
+
+- The 20 × 5 source-page matrix now totals **92 D, 4 P/NV, 4 NA (100 cells)**. The four unresolved applicable cells are ID 003 India (NV), ID 003 Australia (P), ID 004 Canada (NV) and ID 004 Australia (NV).
+- ID 020 UK, India, Canada and Australia remain NA because the 401(k) contribution intent is US-specific; the four NA cells are not missing evidence.
+- This is a reconciliation of observed direct/partial competitor-page evidence across all five requested markets. It is **not** a completed location-locked Google SERP audit: the full top-10 result set for each of the 20 queries in each market, exact Google positions, and repeatable market/device/language capture evidence remain **Not verified**. Search volume, CPC, organic traffic and Search Console performance also remain **Not verified** unless separately measured.
+- Therefore the **First-20 Research Gate remains IN PROGRESS / NOT PASS**. Do not start IDs 021–220 validation or Search Intent Gap Analysis. Continue with direct evidence for the four P/NV cells and the separately required market-specific SERP captures.
+- No application code, formulas, metadata, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no merge or production deployment.
