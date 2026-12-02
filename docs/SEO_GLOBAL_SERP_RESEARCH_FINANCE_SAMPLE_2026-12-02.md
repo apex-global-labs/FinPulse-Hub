@@ -1647,3 +1647,50 @@ Batch 2 (IDs 004–008) was reconciled at 25/25 market-query captures and archiv
 All 25 requests were submitted with country locationCodes USA 2840, UK 2826, India 2356, Canada 2124, Australia 2036; languageCode=en; device=desktop; depth=10; finalUrls=true. Initial retrieval and one same-argument retry returned the provider's asynchronous final-URL processing message for all 25 pairs. No organic result positions or URLs are available yet; none are inferred or fabricated. The next task is to retry these same 25 requests, collect and archive each raw top-10 set, then reconcile the batch.
 
 Batch 3 status: 0/25 results retrieved; 25/25 requests submitted and pending. First-20 Research Gate remains NOT PASS until all applicable pairs are fully evidenced. IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; no merge/deploy or application-code changes.
+
+
+## 35. Batch 3 retrieval update — 2026-12-03
+
+Same-argument retrieval returned 23/25 completed provider result sets in this pass. The four previously pending pairs were retried:
+- ID 011 USA — completed and captured below.
+- ID 013 USA — completed and captured below.
+- ID 010 UK — still processing final URLs.
+- ID 011 Canada — still processing final URLs.
+
+Thus the reconciled status is now 23/25 market-query pairs available; do not mark Batch 3 complete or begin Batch 4 until the last two are retrieved and the full 23/25 raw result sets are preserved in the evidence archive.
+
+### ID 011 — Freelance Hourly Rate Calculator — USA (locationCode 2840)
+
+Query: `freelance hourly rate calculator`; English; desktop; depth 10.
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Freelance Rate Calculator | https://www.upwork.com/tools/freelance-rate-calculator |
+| 2 | Freelance Rate Calculator - How Much To Charge (2025 ...) | https://freelancehourlyrate.com/ |
+| 3 | Freelance Hourly Rate Calculator | https://allfreelancewriting.com/freelance-hourly-rate-calculator/ |
+| 4 | I made a free calculator to figure out your ideal freelance ... | https://www.reddit.com/r/freelancing/comments/1m3936c/i_made_a_free_calculator_to_figure_out_your_ideal/ |
+| 5 | Freelance Hourly Rate Calculator (2026) + Real Market ... | https://www.contractrates.fyi/incomecalculator |
+| 6 | The Freelance Hourly Rate Calculator | https://offers.hubspot.com/freelance-hourly-rate-calculator |
+| 7 | Hourly Rate Calculator for Freelancers and Small Teams | https://clockify.me/hourly-rate-calculator |
+| 8 | Freelance Rate Calculator: Find Your Sustainable Rate | https://freelanceratecalculator.com/ |
+| 9 | How to Set Your Freelance Rate (FREE Calculator Template) | https://www.youtube.com/watch?v=4gCCItukU4A |
+| 10 | Freelance Rate Calculator — Free Hourly Rate to Annual ... | https://rize.io/tools/rate-calculator |
+
+### ID 013 — Mortgage Affordability Calculator — USA (locationCode 2840)
+
+Query: `mortgage affordability calculator`; English; desktop; depth 10.
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Mortgage Affordability Calculator | https://yourhome.fanniemae.com/calculators-tools/mortgage-affordability-calculator |
+| 2 | Affordability Calculator - How Much House Can I Afford? | https://www.zillow.com/mortgage-calculator/house-affordability/ |
+| 3 | Mortgage affordability calculator: What house can I afford? | https://www.chase.com/personal/mortgage/calculators-resources/affordability-calculator |
+| 4 | How Much House Can I Afford? Affordability Calculator | https://www.nerdwallet.com/mortgages/calculators/how-much-house-can-i-afford |
+| 5 | How Much House Can I Afford? | https://www.wellsfargo.com/mortgage/calculators/home-affordability-calculator/ |
+| 6 | Calculate How Much House You Can Afford | https://www.umcu.org/learn/resources/calculators/home-affordability-calculator |
+| 7 | How Much House Can I Afford? | https://www.calculator.net/house-affordability-calculator.html |
+| 8 | Affordability calculator | https://www.usbank.com/home-loans/mortgage/mortgage-calculators/mortgage-affordability-calculator.html |
+| 9 | Mortgage Affordability Calculator | https://www.key.com/personal/calculators/mortgage-qualify-calculator.html |
+| 10 | How Much House Can I Afford? – Affordability Calculator | https://www.dcu.org/plan/home-financing/how-much-home-can-i-afford.html |
+
+Other 21/25 completed result sets were returned in this retrieval pass and remain to be transcribed into the report's raw-result tables; they are not counted as fully archived until those tables are committed. This ledger therefore distinguishes provider retrieval from evidence archival. The two remaining pairs (ID 010 UK and ID 011 Canada) remain pending. First-20 Research Gate remains NOT PASS; IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only.
