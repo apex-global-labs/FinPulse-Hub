@@ -1220,3 +1220,393 @@ Per user instruction, research proceeds in five-ID blocks. The next block is:
 For each query, five country requests were started: USA (2840), UK (2826), India (2356), Canada (2124), Australia (2036), all English (`en`), desktop, depth 10, direct final URLs. Total: 25 market-query pairs. The provider returned asynchronous "Reading final URLs takes a few minutes" responses for these requests; the repeated retrieval attempt for IDs 004–005 also remained pending. No positions or result URLs have been invented or archived as complete.
 
 The five-ID block is IN PROGRESS. Each market result must be collected and archived before marking its pair complete; each ID requires five market captures. ID 003 is archived in Section 26 (5/5 markets). First-20 Research Gate remains NOT PASS; IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; no code, formula, route, metadata, sitemap, registry, merge or deployment changes.
+
+
+## 29. ID 004 — EMI calculator — five-market SERP capture
+
+Query `EMI calculator`; English; desktop; depth 10; direct URLs. Organic rows only:
+
+### USA (2840)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | EMI Calculator | https://investor.sebi.gov.in/calc/emi.html |
+| 2 | Calculate EMI on Home, Car and Personal Loans | https://groww.in/calculators/emi-calculator |
+| 3 | Loan Calculator | https://www.calculator.net/loan-calculator.html |
+| 4 | Calculate EMI on Personal, Home, Car Loans | https://www.axis.bank.in/calculators/emi-calculator |
+| 5 | EMI Calculator for Home Loan, Car Loan & Personal Loan in ... | https://emicalculator.net/ |
+| 6 | Loan Calculator | https://www.bankrate.com/loans/loan-calculator/ |
+| 7 | Calculate EMI on Home, Car and Personal Loans | https://www.sbisecurities.in/calculators/loan-emi-calculator |
+| 8 | EMI Calculator - Apps on Google Play | https://play.google.com/store/apps/details?id=com.finance.emi.calculate&hl=en_US |
+| 9 | EMI Calculator - Home, Car, Personal Loan EMIs | https://www.globalimebank.com/emi-calculator/ |
+| 10 | EMI Calculator - Calculate EMI for Home Loan, Business ... | https://www.bajajfinserv.in/emi-calculator |
+
+### UK (2826)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Calculate EMI on Home, Car and Personal Loans | https://groww.in/calculators/emi-calculator |
+| 2 | EMI Calculator | https://investor.sebi.gov.in/calc/emi.html |
+| 3 | EMI Calculator for Home Loan, Car Loan & Personal Loan in ... | https://emicalculator.net/ |
+| 4 | Calculate EMI on Personal, Home, Car Loans | https://www.axis.bank.in/calculators/emi-calculator |
+| 5 | Loan APR Calculator UK | Monthly Repayments & Cost | https://moneyfactscompare.co.uk/loans/loan-calculator/ |
+| 6 | Online EMI Calculator - Calculate Your Loan EMI Instantly | https://www.bankofbarodauk.com/calculators/emi-calculator |
+| 7 | Calculate EMI on Home, Car and Personal Loans | https://www.sbisecurities.in/calculators/loan-emi-calculator |
+| 8 | Calculate EMI Interest Rate Calculator | https://www.hdfc.bank.in/calculators |
+| 9 | Loan EMI & Monthly Payment Calculator | https://www.icicidirect.com/calculators/emi-calculator |
+| 10 | Create EMI Calculator in Excel : No App Needed! (Easy & ...) | https://www.youtube.com/watch?v=jQR4j0nCpGY |
+
+### India (2356)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Home Loan EMI Calculator | https://homeloans.hdfc.bank.in/home-loan-emi-calculator |
+| 2 | EMI Calculator | https://investor.sebi.gov.in/calc/emi.html |
+| 3 | Calculate EMI on Home, Car and Personal Loans | https://groww.in/calculators/emi-calculator |
+| 4 | Calculate EMI on Personal, Home, Car Loans | https://www.axis.bank.in/calculators/emi-calculator |
+| 5 | EMI Calculator | https://bankofmaharashtra.bank.in/emi-calculator |
+| 6 | Calculate EMI on Home, Car and Personal Loans | https://www.sbisecurities.in/calculators/loan-emi-calculator |
+| 7 | Calculate EMI on Home, Car and Personal Loan | https://www.idfcfirst.bank.in/calculators/emi-calculator |
+| 8 | EMI Calculator: Calculate Loan – Apps on ... | https://play.google.com/store/apps/details?id=com.finance.loan.emicalculator&hl=en_IN |
+| 9 | https://bankofmaharashtra.in/emi-calculator | https://bankofmaharashtra.in/emi-calculator |
+| 10 | Personal Loan EMI Calculator | https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/emi-calculator.html |
+
+### Canada (2124)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Calculate EMI on Home, Car and Personal Loans | https://groww.in/calculators/emi-calculator |
+| 2 | EMI Calculator | https://investor.sebi.gov.in/calc/emi.html |
+| 3 | Loan Calculator | https://www.calculator.net/loan-calculator.html |
+| 4 | Personal Loan Calculator | https://www.scotiabank.com/ca/en/personal/loans-lines/personal-loan/personal-loan-calculator.html |
+| 5 | Loan Calculators and Tools | RBC Royal Bank of Canada | https://www.rbcroyalbank.com/loans-line-of-credit/loan-calculators.html |
+| 6 | Calculate EMI on Personal, Home, Car Loans | https://www.axis.bank.in/calculators/emi-calculator |
+| 7 | EMI Calculator - Home Loan / Housing ... | https://everestbankltd.com/emi-calculator/ |
+| 8 | EMI Calculator for Home Loan, Car Loan & Personal Loan in ... | https://emicalculator.net/ |
+| 9 | EMI Calculator - Home, Car, Personal Loan EMIs | https://www.globalimebank.com/emi-calculator/ |
+| 10 | Calculate EMI on Home, Car and Personal Loans | https://www.sbisecurities.in/calculators/loan-emi-calculator |
+
+### Australia (2036)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Mortgage Repayment Calculator | Home Loan Repayments | https://www.commbank.com.au/digital/home-loans/mortgage-repayment-calculator |
+| 2 | EMI Calculator | https://investor.sebi.gov.in/calc/emi.html |
+| 3 | Calculate EMI on Home, Car and Personal Loans | https://groww.in/calculators/emi-calculator |
+| 4 | Home loan repayment calculator | https://www.anz.com.au/personal/home-loans/calculators-tools/home-loan-repayment-calculator/ |
+| 5 | Mortgage calculator - Moneysmart.gov.au | https://moneysmart.gov.au/home-loans/mortgage-calculator |
+| 6 | Home Loan Repayment Calculator | https://www.nab.com.au/personal/home-loans/calculators/loan-repayments-calculator |
+| 7 | Calculate EMI on Personal, Home, Car Loans | https://www.axis.bank.in/calculators/emi-calculator |
+| 8 | EMI Calculator for Home Loan, Car Loan & Personal Loan in ... | https://emicalculator.net/ |
+| 9 | Mortgage Repayment Calculator | https://www.ing.com.au/home-loans/calculators/repayments.html |
+| 10 | EMI Calculator | https://www.bankofbaroda.com.au/calculators/emi-calculator |
+
+
+## 30. ID 005 — compound interest calculator — five-market SERP capture
+
+Query `compound interest calculator`; English; desktop; depth 10; direct URLs. Organic rows only:
+
+### USA (2840)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Compound Interest Calculator | https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator |
+| 2 | Compound Interest Calculator | https://www.nerdwallet.com/banking/calculators/compound-interest-calculator |
+| 3 | Compound Interest Calculator | http://www.moneychimp.com/calculator/compound_interest_calculator.htm |
+| 4 | Compound Interest Calculator | https://www.bankrate.com/banking/savings/compound-savings-calculator/ |
+| 5 | Compound Interest Calculator - Daily, Monthly, Yearly ... | https://www.thecalculatorsite.com/finance/calculators/compoundinterestcalculator.php |
+| 6 | Compounding interest calculator for your savings | https://www.bnc.bank/calculator/compound-interest |
+| 7 | Compound Interest Calculator: How Much Will My Savings ... | https://www.myfsbonline.com/calculator/compound-interest |
+| 8 | Compound Interest Calculator: How Money Can Grow | https://www.schwabmoneywise.com/compound-savings-calculator |
+| 9 | Compound interest calculator | https://myplan.johnhancock.com/us/en/calculators/compound-interest-calculator |
+| 10 | Compound Interest Calculator | https://www.acorns.com/learn/investing/compound-interest-calculator/ |
+
+### UK (2826)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Compound Interest Calculator - Daily, Monthly, Yearly ... | https://www.thecalculatorsite.com/finance/calculators/compoundinterestcalculator.php |
+| 2 | Compound Interest Calculator | https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator |
+| 3 | Compound interest calculator | Calculate investment returns | https://www.aviva.co.uk/investments/savings-accounts/compound-interest-calculator/ |
+| 4 | Compound Interest Calculator | http://www.moneychimp.com/calculator/compound_interest_calculator.htm |
+| 5 | Compound Interest Calculator | https://investinginsiders.co.uk/compound-interest-calculator/ |
+| 6 | Compound Growth Calculator | https://mdm.ca/learn/compound-growth-calculator |
+| 7 | Compound interest calculator - Moneysmart.gov.au | https://moneysmart.gov.au/saving/compound-interest-calculator |
+| 8 | Compound Calculator | https://killik.com/resources/calculator/ |
+| 9 | Compound Interest Calculator UK | https://www.personalinvesting.jpmorgan.com/compound-interest-calculator |
+| 10 | Compound Interest Calculator | https://www.bankrate.com/banking/savings/compound-savings-calculator/ |
+
+### India (2356)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Compound Interest Calculator | https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator |
+| 2 | Compound Interest Calculator - Daily, Monthly, Yearly ... | https://www.thecalculatorsite.com/finance/calculators/compoundinterestcalculator.php |
+| 3 | Compound Interest Calculator Online India | https://groww.in/calculators/compound-interest-calculator |
+| 4 | Compound Interest Calculator | https://www.hdfclife.com/financial-tools-calculators/compound-interest-calculator?srsltid=AY6E962KYOW_g8lDRUU0evFZT-6q2ylc0n3Z0MT6thwnQgIAoeDJSe3C |
+| 5 | Compound Interest Calculator - Nippon India Mutual Fund | https://mf.nipponindiaim.com/knowledge-center/tools/compound-interest-calculator |
+| 6 | Compound Interest Calculator Online in India | https://www.sbilife.co.in/tools-calculators/compound-interest-calculator |
+| 7 | Compound Interest Calculator | https://www.pnbmetlife.com/calculators/compound-interest-calculator.html |
+| 8 | Compound Interest Calculator Online in India 2026 | https://www.icicilife.com/insurance-guide/financial-planning-tools-calculators/power-compounding-calculator.html |
+| 9 | Compound interest calculator - Moneysmart.gov.au | https://moneysmart.gov.au/saving/compound-interest-calculator |
+| 10 | Compounding Calculator | https://www.dspim.com/investment-calculator/compounding-calculator |
+
+### Canada (2124)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Compound Interest Calculator | https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator |
+| 2 | Compound Interest Calculator | https://www.getsmarteraboutmoney.ca/calculators/compound-interest-calculator/ |
+| 3 | Compound Interest Calculator - Daily, Monthly, Yearly ... | https://www.thecalculatorsite.com/finance/calculators/compoundinterestcalculator.php |
+| 4 | Compound Interest Calculator | Saving & Investing | https://www.td.com/ca/en/personal-banking/personal-investing/compound-interest-calculator |
+| 5 | Compound Interest Calculator | http://www.moneychimp.com/calculator/compound_interest_calculator.htm |
+| 6 | Investment Calculator | https://www.bankofcanada.ca/rates/related/investment-calculator/ |
+| 7 | Compound Growth Calculator | https://mdm.ca/learn/compound-growth-calculator |
+| 8 | Compound Interest Calculator | https://www.ratehub.ca/investing/compound-interest-calculator |
+| 9 | Compound interest calculator - Moneysmart.gov.au | https://moneysmart.gov.au/saving/compound-interest-calculator |
+| 10 | Investment growth calculator | https://www.fidelity.ca/en/growthcalculator/ |
+
+### Australia (2036)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Compound interest calculator - Moneysmart.gov.au | https://moneysmart.gov.au/saving/compound-interest-calculator |
+| 2 | Compound Interest Calculator - Daily, Monthly, Yearly ... | https://www.thecalculatorsite.com/finance/calculators/compoundinterestcalculator.php |
+| 3 | Compound Interest Calculator | https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator |
+| 4 | Experience Pearler's Compound Interest Calculator | https://pearler.com/explore/tools/compound-interest-calculator |
+| 5 | Compound Interest Calculator | https://www.noelwhittaker.com.au/calculators/compound-interest-calculator/ |
+| 6 | Compound Interest Calculator | https://equitymates.com/compound-interest-calculator/ |
+| 7 | Compound Interest Calculator | https://www.getsmarteraboutmoney.ca/calculators/compound-interest-calculator/ |
+| 8 | Compound Interest Calculator | https://www.bankrate.com/banking/savings/compound-savings-calculator/ |
+| 9 | Investment & Compound Growth Calculator | https://www.stockspot.com.au/investment-calculator/ |
+| 10 | Compound Calculator | https://killik.com/resources/calculator/ |
+
+
+## 31. ID 006 — percentage calculator — five-market SERP capture
+
+Query `percentage calculator`; English; desktop; depth 10; direct URLs. Organic rows only:
+
+### USA (2840)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Percentage Calculator | https://percentagecalculator.net/ |
+| 2 | Percentage Calculator | https://www.calculator.net/percent-calculator.html |
+| 3 | Percentage Calculator | https://www.calculatorsoup.com/calculators/math/percentage.php |
+| 4 | Percentage of a Percentage Calculator — How to Find ... | https://www.youtube.com/watch?v=GCAVOltakII |
+| 5 | How to Calculate Percentages (2 Easy Methods!) | https://www.youtube.com/watch?v=mnSRiDmK21I |
+| 6 | Percentage Calculator | https://www.omnicalculator.com/math/percentage |
+| 7 | Percentage Calculator: Find %, Increases, and Decreases ... | https://statisticsfundamentals.com/calculators/percentage-calculator/ |
+| 8 | Percentage Calculator | https://www.postaffiliatepro.com/affiliate-tools/percentage-calculator/ |
+| 9 | Visual Percentage Calculator | https://www.dadsworksheets.com/percentage-calculator.html |
+| 10 | Calculate Percent (with a calculator) | Finding a Percentage | https://www.youtube.com/watch?v=GB1p4I0_ynE |
+
+### UK (2826)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Percentage Calculator | https://percentagecalculator.net/ |
+| 2 | Percentage Calculator | https://www.calculator.net/percent-calculator.html |
+| 3 | Percentage calculator | Experian Business Express | https://www.experian.co.uk/blogs/latest-thinking/small-business/percentage-calculator/ |
+| 4 | GCSE - Calculate a percentage of an amount using your ... | https://www.youtube.com/shorts/qDNERt5d4e4 |
+| 5 | Percentage Calculator | https://www.omnicalculator.com/math/percentage |
+| 6 | Percentage Calculator | https://www.calculatorsoup.com/calculators/math/percentage.php |
+| 7 | Percentage calculator: percent of a number - percent change | https://www.percentage-calculator.uk/ |
+| 8 | Percentage Calculator: Find %, Increases, and Decreases ... | https://statisticsfundamentals.com/calculators/percentage-calculator/ |
+| 9 | Calculate Percent (with a calculator) | Finding a Percentage | https://www.youtube.com/watch?v=GB1p4I0_ynE |
+| 10 | Online Percentage Calculator | https://centrepointschools.com/calculator/percentage.html |
+
+### Canada (2124)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Percentage Calculator | https://percentagecalculator.net/ |
+| 2 | Percentage Calculator | https://www.calculator.net/percent-calculator.html |
+| 3 | Percentage Calculator | https://www.calculatorsoup.com/calculators/math/percentage.php |
+| 4 | Calculate Percent (with a calculator) | Finding a Percentage | https://www.youtube.com/watch?v=GB1p4I0_ynE |
+| 5 | Percentage Calculator | https://www.omnicalculator.com/math/percentage |
+| 6 | Percentage Calculator: Find %, Increases, and Decreases ... | https://statisticsfundamentals.com/calculators/percentage-calculator/ |
+| 7 | Percentage Calculators | https://www.math.com/students/calculators/source/3percent.htm |
+| 8 | Percentage Calculator | https://www.postaffiliatepro.com/affiliate-tools/percentage-calculator/ |
+| 9 | Online Percentage Calculator | https://centrepointschools.com/calculator/percentage.html |
+| 10 | How to Calculate a Percentage of a Number | https://www.youtube.com/watch?v=Fr7JP8gAf-E |
+
+### Australia (2036)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Percentage Calculator | https://percentagecalculator.net/ |
+| 2 | Percentage Calculator | https://www.calculator.net/percent-calculator.html |
+| 3 | Percentage Calculator: % Of, Increase, Decrease & Discount | https://conta.com/au/percentage-calculator/ |
+| 4 | Percentage Calculator | https://www.calculatorsoup.com/calculators/math/percentage.php |
+| 5 | Calculate Percent (with a calculator) | Finding a Percentage | https://www.youtube.com/watch?v=GB1p4I0_ynE |
+| 6 | Percentage Calculator | https://www.omnicalculator.com/math/percentage |
+| 7 | Percentage calculator: Work out percentages | Swoop AU | https://swoopfunding.com/au/business-loan-calculator/percentage-calculator/ |
+| 8 | Percentage Calculator: Find %, Increases, and Decreases ... | https://statisticsfundamentals.com/calculators/percentage-calculator/ |
+| 9 | Percentage Calculator – Apps on Google Play | https://play.google.com/store/apps/details?id=air.com.intemodino.percentagecalculator&hl=en_AU |
+| 10 | Percentage Calculator | https://www.mathsisfun.com/percentage-calculator.html |
+
+
+## 32. ID 007 — tip calculator — five-market SERP capture
+
+Query `tip calculator`; English; desktop; depth 10; direct URLs. Organic rows only:
+
+### USA (2840)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Tip Calculator | https://www.calculator.net/tip-calculator.html |
+| 2 | Tip Calculator | https://www.omnicalculator.com/other/tip |
+| 3 | Tip Calculator & Bill Splitter | https://www.nerdwallet.com/finance/learn/tip-calculator |
+| 4 | Tip Calculator | https://www.calculatorsoup.com/calculators/financial/tip-calculator.php |
+| 5 | Tip Calculator — How to Calculate a Tip and Split the Bill | https://www.youtube.com/watch?v=OorJCVfUNuI |
+| 6 | Tip Calculator: How to calculate a tip? | https://wise.com/us/travel-money/tip-calculator |
+| 7 | Tip & Sales Tax Calculator | https://salecalc.com/tiptax |
+| 8 | Tip Calculator | https://www.calculatestuff.com/miscellaneous/tip-calculator |
+| 9 | Tip Calculator: Split the Bill and Tip per Person | https://www.ordio.com/en/tools/tip-calculator |
+| 10 | Tip Calculator | Split Bills, Add Tax & Calculate Total - Pearson | https://www.pearson.com/channels/calculators/tip-calculator |
+
+### UK (2826)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Tip Calculator | https://www.calculator.net/tip-calculator.html |
+| 2 | Tip Calculator | https://www.omnicalculator.com/other/tip |
+| 3 | Tip Calculator – Apps on Google Play | https://play.google.com/store/apps/details?id=com.abhgv.tipcalculator&hl=en_GB |
+| 4 | Tip Calculator — How to Calculate a Tip and Split the Bill | https://www.youtube.com/watch?v=OorJCVfUNuI |
+| 5 | Tip Calculator | https://www.calculatorsoup.com/calculators/financial/tip-calculator.php |
+| 6 | Tip Calculator UK | Split Bills & Add Gratuity | https://www.calcmymoney.co.uk/tip-calculator |
+| 7 | Tip Calculator: How to calculate a tip? | https://wise.com/us/travel-money/tip-calculator |
+| 8 | Tip Calculator UK 2026 — Restaurant Service | https://calks.uk/calculator/tip-calculator/ |
+| 9 | Tip & Split Tip Calculator – Apps on Google Play | https://play.google.com/store/apps/details?id=com.jedemm.tipcalculator&hl=en_GB |
+| 10 | How to Calculate Tip when Going Out with Group of ... | https://www.youtube.com/watch?v=gV7Nq5Y8K1s |
+
+### India (2356)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Tip Calculator | https://www.calculator.net/tip-calculator.html |
+| 2 | Tip Calculator | https://www.omnicalculator.com/other/tip |
+| 3 | Tip Calculator | https://www.calculatorsoup.com/calculators/financial/tip-calculator.php |
+| 4 | Tip Calculator – Apps on Google Play | https://play.google.com/store/apps/details?id=com.abhgv.tipcalculator&hl=en_IN |
+| 5 | Tip Calculator — How to Calculate a Tip and Split the Bill | https://www.youtube.com/watch?v=OorJCVfUNuI |
+| 6 | Tip Calculator | https://www.calculatestuff.com/miscellaneous/tip-calculator |
+| 7 | Tip Calculator: How to calculate a tip? | https://wise.com/us/travel-money/tip-calculator |
+| 8 | Tip Calculator – Apps on Google Play | https://play.google.com/store/apps/details?id=com.positivelymade.tipcalculator&hl=en_IN |
+| 9 | Financial Tip Calculator – Quick Tip & Split Calculation | https://www.vedantu.com/calculator/financial-tip |
+| 10 | best way to calculate tip | Sidneyraz | https://www.facebook.com/sidneyraz/videos/best-way-to-calculate-tip-tip-calculator-tipsandtricks-lifehacks-inmy30s/1603567188066490/ |
+
+### Canada (2124)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Tip Calculator | https://www.calculator.net/tip-calculator.html |
+| 2 | Tip Calculator | https://www.omnicalculator.com/other/tip |
+| 3 | Tip Calculator | https://www.calculatorsoup.com/calculators/financial/tip-calculator.php |
+| 4 | Tip Calculator with Tax (Canada 2026): Bill Split & Round-Up | https://chatgpt.ca/tools/calculators/tip-calculator |
+| 5 | Tip Calculator — How to Calculate a Tip and Split the Bill | https://www.youtube.com/watch?v=OorJCVfUNuI |
+| 6 | Tip Calculator | https://www.calculatestuff.com/miscellaneous/tip-calculator |
+| 7 | Tip Calculator - Apps on Google Play | https://play.google.com/store/apps/details?id=com.tipcalculator.free&hl=en_CA |
+| 8 | Tip Sharing Calculator: Tip Out Calculator | https://www.justthetipout.com/ |
+| 9 | Tip Calculator (Single or Shared Bill) | https://www.gigacalculator.com/calculators/tip-calculator.php |
+| 10 | Tip calculator in Canada | https://www.calculconversion.com/tip-calculator-canada.html |
+
+### Australia (2036)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Tip Calculator | https://www.calculator.net/tip-calculator.html |
+| 2 | Tip Calculator – Apps on Google Play | https://play.google.com/store/apps/details?id=com.abhgv.tipcalculator&hl=en_AU |
+| 3 | Tip Calculator | https://www.calculatestuff.com/miscellaneous/tip-calculator |
+| 4 | Tip & Split Tip Calculator – Apps on Google Play | https://play.google.com/store/apps/details?id=com.jedemm.tipcalculator&hl=en_AU |
+| 5 | Tip Calculator | https://www.calculatorsoup.com/calculators/financial/tip-calculator.php |
+| 6 | Tip Calculator — How to Calculate a Tip and Split the Bill | https://www.youtube.com/watch?v=OorJCVfUNuI |
+| 7 | Tip Calculator: How to calculate a tip? | https://wise.com/us/travel-money/tip-calculator |
+| 8 | Tip Calculator: Work Out a Tip and Split the Bill | https://www.cabfare.com/au/tip-calculator |
+| 9 | Tip Calculator | https://www.omnicalculator.com/other/tip |
+| 10 | best way to calculate tip | Sidneyraz | https://www.facebook.com/sidneyraz/videos/best-way-to-calculate-tip-tip-calculator-tipsandtricks-lifehacks-inmy30s/1603567188066490/ |
+
+
+## 33. ID 008 — car loan calculator — five-market SERP capture
+
+Query `car loan calculator`; English; desktop; depth 10; direct URLs. Organic rows only:
+
+### USA (2840)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Auto Loan Calculator | https://www.calculator.net/auto-loan-calculator.html |
+| 2 | Auto Loan Payment Calculator | https://www.cars.com/car-loan-calculator/ |
+| 3 | Auto Loan Calculator & Car Payment Tool at ... | https://www.bankofamerica.com/auto-loans/auto-loan-calculator/ |
+| 4 | Auto Loan Calculator | https://www.bankrate.com/loans/auto-loans/auto-loan-calculator/ |
+| 5 | Auto Loan Calculator | https://www.navyfederal.org/makingcents/tools/car-loan-calculator.html |
+| 6 | Car Loan Calculator | https://landmarkcu.com/calculators/auto-personal-loan/car-loan/ |
+| 7 | Car Loan Calculator | https://www.shellfcu.org/calculators/AutoLoan.html |
+| 8 | Car Payment Calculator | https://cars.usnews.com/cars-trucks/car-loans-and-leasing/car-payment-calculator |
+| 9 | Auto Loan Calculator - A Car Payment ... | https://www.kbb.com/auto-loan-calculator/ |
+| 10 | Auto Loan Payment Extra Calculator | https://www.myeecu.org/services/education/financial-resources/calculators/auto-loan-payment-extra |
+
+### UK (2826)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Car Loan | Car Finance Calculator | https://www.hsbc.co.uk/loans/products/car-loan/ |
+| 2 | Car Finance Calculator For New and Used | https://www.comparethemarket.com/loans/car-finance/calculator/ |
+| 3 | Car Loan | https://www.tescobank.com/loans/car-loan/ |
+| 4 | Car finance calculator | https://www.blackhorse.co.uk/financecalculator/car-finance-calculator.html |
+| 5 | Car finance calculator | https://www.bankofscotland.co.uk/carfinance/calculator.html |
+| 6 | Car Finance Calculator | PCP & HP | https://www.lloydsbank.com/car-finance/calculator.html |
+| 7 | Car Loan Calculator | Car Finance | https://www.firstdirect.com/loans/products/car/ |
+| 8 | Car finance | Car loan calculator | https://www.barclays.co.uk/loans/car-loans/ |
+| 9 | Car Loan Calculator | https://www.tsb.co.uk/personal-loans/car-loan.html |
+| 10 | Car finance calculator | https://www.confused.com/car-finance/car-finance-calculator |
+
+### India (2356)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Car Loan EMI Calculator | https://www.hdfc.bank.in/car-loan/emi-calculator |
+| 2 | Car Loan EMI Calculator | https://groww.in/calculators/car-loan-emi-calculator |
+| 3 | Car Loan EMI Calculator | https://www.axis.bank.in/calculators/car-loan-emi-calculator |
+| 4 | Car Loan EMI Calculator | https://www.icici.bank.in/personal-banking/loans/car-loan/emi-calculator |
+| 5 | Car or Vehicle Loan EMI Calculator | https://bankofmaharashtra.bank.in/carloan-emi-calculator |
+| 6 | Car Loan EMI Calculator | https://www.sbisecurities.in/calculators/car-loan-calculator |
+| 7 | Car Loan EMI Calculator Online | https://www.unionbankofindia.bank.in/en/calculator/car-loan-emi-calculator |
+| 8 | Car Loan EMI Calculator in India | https://bankofbaroda.bank.in/calculators/car-loan-emi-calculator |
+| 9 | EMI Calculator | https://investor.sebi.gov.in/calc/emi.html |
+| 10 | Car Loan EMI Calculator | https://www.au.bank.in/personal-banking/emi-calculator/car-loan-calculator |
+
+### Canada (2124)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Auto Loan Payment Calculator | https://www.scotiabank.com/ca/en/personal/loans-lines/auto-loan/auto-loan-payment-calculator.html |
+| 2 | Car Loan Calculator: Get Ready to Buy a Vehicle | https://www.cibc.com/en/personal-banking/loans-and-lines-of-credit/calculators/car-loan-calculator.html |
+| 3 | Car Loan Calculator Canada | https://www.goauto.ca/finance/payment-calculator |
+| 4 | Auto Loan Calculator | https://www.calculator.net/auto-loan-calculator.html |
+| 5 | Car Loan Calculator | TD Canada Trust | https://www.td.com/ca/en/personal-banking/products/borrowing/car-loan-calculator |
+| 6 | RBC Car Loan Payment Calculator Tool | https://www.rbcroyalbank.com/car-loans/car-loan-payment-calculator-tool.html |
+| 7 | Financing Calculator | https://www.apa.ca/en/infos-and-tools/financing-calculator/ |
+| 8 | Car Loan Calculator (Canada) | https://wowa.ca/car-loan-calculator |
+| 9 | Car Loan Payment Calculator | https://apps.royalbank.com/apps/car-loans/payment-calculator/ |
+| 10 | Auto Loan Calculator (Canadian) | https://www.dinkytown.net/java/auto-loan-calculator-canadian.html |
+
+### Australia (2036)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Car Loan Calculator | https://www.westpac.com.au/personal-banking/personal-loans/car-loan-calculator/ |
+| 2 | Car Loan Calculator | https://www.bankorange.com.au/help/calculators/car-loan-calculator/ |
+| 3 | Car Loan Calculator | https://www.strattonfinance.com.au/calculators/car-loan-calculator |
+| 4 | Car Loan Calculator | https://www.tmbank.com.au/calculators-and-tools/car-loan |
+| 5 | Personal loan calculator - Moneysmart.gov.au | https://moneysmart.gov.au/loans/personal-loan-calculator |
+| 6 | Car Loan Calculator | https://www.themutual.com.au/reusable-content/calculators/car-loan/ |
+| 7 | Car Loan Calculator | https://www.imb.com.au/help-centre/calculators/personal-loans/car-loan-calculator |
+| 8 | Car Loan Repayment Calculator | https://www.canstar.com.au/calculators/car-loan-repayment-calculator/ |
+| 9 | Car finance calculator | Estimate personal loan repayments | https://www.anz.com.au/personal/personal-loans/buying-a-car/car-finance-calculator/ |
+| 10 | Car Loan Repayments Calculator | https://www.policecu.com.au/calculators/car-loan-repayments/ |
+
+
+Capture limitations: provider supplied country locationCode, languageCode=en, device=desktop, organic positions, titles and direct URLs. Physical searcher location, separate Google interface-language setting, and precise timestamp/timezone were not independently supplied. These are provider-localized SERP results, not proof of stable rankings. SERP features such as AI Overview/PAA are excluded from the organic position list. Some results are generic or cross-market rather than clearly localized (notably EMI in UK/Australia and the global tip results); preserved exactly as returned, not reclassified as local demand.
+
+ID 006 India (locationCode 2356) remains pending direct-URL retrieval after repeated provider processing responses. Therefore Batch 2 status: 24/25 market-query captures archived; ID 006 India pending. IDs 004, 005, 007 and 008 have 5/5 captures each. Do not start Batch 3 until the remaining pair is collected and archived. First-20 Research Gate remains NOT PASS; IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; no source-code or production changes.
