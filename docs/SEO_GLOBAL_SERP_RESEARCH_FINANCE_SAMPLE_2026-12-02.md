@@ -2453,3 +2453,21 @@ Provider-localized Google desktop SERP capture; language=en; depth=10; finalUrls
 | 8 | Simple Interest Calculator Australia \| CalcAussie | calcaussie.com.au | https://calcaussie.com.au/simple-interest-calculator |
 | 9 | Simple Interest \| Finding Principal with a Calculator | www.youtube.com | https://www.youtube.com/watch?v=UDfeFrjjVNw |
 | 10 | Simple Interest Calculator and Formula I=Prt | www.vertex42.com | https://www.vertex42.com/Calculators/simple-interest.html |
+
+
+### Batch 4 — ID 014 interim retrieval (partial; not complete)
+
+The UK (locationCode 2826) provider-localized English desktop SERP returned 10/10 organic rows. USA (2840), India (2356), Canada (2124), and Australia (2036) remained in provider processing at this retrieval. This interim evidence is not counted as a completed ID or a completed Batch 4 set. The 10 UK rows are preserved below; the four remaining markets must be retrieved from the exact same request before ID 014 can be marked complete.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mortgage overpayment calculator | www.nationwide.co.uk | https://www.nationwide.co.uk/mortgages/mortgage-calculators/overpayment-calculator |
+| 2 | Mortgage Overpayment Calculator: Pay off your debt early?... | www.moneysavingexpert.com | https://www.moneysavingexpert.com/mortgages/mortgage-overpayment-calculator/ |
+| 3 | Mortgage Overpayment Calculator | www.natwest.com | https://www.natwest.com/mortgages/mortgage-calculators/mortgage-overpayment-tool.html |
+| 4 | Overpayment calculator | www.santander.co.uk | https://www.santander.co.uk/personal/mortgages/mortgage-calculators/overpayment-calculator |
+| 5 | Mortgage Overpayment Calculator | www.hsbc.co.uk | https://www.hsbc.co.uk/mortgages/mortgage-overpayment-calculator/ |
+| 6 | Mortgage Payoff Calculator | www.calculator.net | https://www.calculator.net/mortgage-payoff-calculator.html |
+| 7 | Mortgage overpayment calculator | www.halifax.co.uk | https://www.halifax.co.uk/mortgages/mortgage-calculator/overpayment-calculator.html |
+| 8 | Overpayment Calculator | www.whistletree.co.uk | https://www.whistletree.co.uk/helpful-tools/overpaying-mortgage |
+| 9 | Mortgage Repayment Calculator | www.moneysupermarket.com | https://www.moneysupermarket.com/mortgages/mortgage-repayment-calculator/ |
+| 10 | Overpayment calculator - Mortgages | uk.virginmoney.com | https://uk.virginmoney.com/mortgages/tools/overpayment-calculator/ |
