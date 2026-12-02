@@ -272,3 +272,86 @@ This pass prioritizes official public-authority pages. These are verified source
 - IDs 001–020 remain **In progress**. The evidence is still insufficient to mark the 20 × 5 market matrix complete.
 - IDs 021–220 validation remains queued; Search Intent Gap Analysis has not started.
 - No application code, SEO metadata, formulas, routes, canonicals, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
+
+
+## 12. Additional country evidence and first-20 coverage reconciliation — 2026-12-03
+
+### New observations in this pass
+
+| ID | Market | New observed page / result | Classification |
+|---:|---|---|---|
+| 005 | India | SEBI Investor Standard Compound Interest Calculator: years, monthly contribution, rate and accumulated corpus. | Direct calculator page |
+| 008 | Canada | Canada.ca financial tools directory lists a Vehicle Lease or Loan Calculator. | Official directory evidence; direct calculator SERP cell remains partial |
+| 010 | Canada | Canada.ca financial tools directory lists a Financial Goal Calculator. | Official directory evidence; adjacent to savings-goal intent |
+| 012 | Canada | Shopify Canada Profit Margin Calculator explains margin vs markup and advanced shipping/customer-acquisition costs. | Direct localized competitor page |
+| 014 | Canada | Canada.ca financial tools directory includes mortgage calculator/prepayment information. | Official directory evidence; direct extra-payment calculator SERP cell remains partial |
+| 015 | Australia | MFAA Refinance Calculator compares current/new loan repayments, switching costs, interest difference and break-even timing. | Direct calculator page |
+| 017 | UK | GOV.UK/HMRC student-loan repayment guidance describes plan-specific income thresholds and repayment percentages. | Official policy evidence only; not a calculator page |
+| 017 | Canada | CanLearn Loan Repayment Estimator compares monthly Canada Student Loan repayment scenarios. | Direct official estimator |
+| 017 | India | SBI Student Platform exposes student-loan, repayment, prepayment and EMI calculator tools. | Direct lender calculator pages |
+| 019 | UK | MoneyHelper Pension Calculator estimates State, workplace and personal pension income and compares it with a target. | Direct public-authority calculator page |
+| 019 | Australia | Moneysmart Superannuation Calculator models projected super balance and fund fees; its Super and Pension Age Calculator covers access/eligibility timing. | Direct public-authority calculator pages |
+| 001 | UK | Bank of England daily spot exchange-rate database provides sterling cross-rates and historical high/low context. | Official rate-data source, not a currency-converter competitor page |
+
+### Sources added in this pass
+
+- SEBI Standard Compound Interest Calculator: https://investor.sebi.gov.in/calculators/Standard_Compound_Interest.html
+- Canada.ca financial tools directory: https://www.canada.ca/en/services/finance/tools.html
+- Shopify Canada Profit Margin Calculator: https://www.shopify.com/ca/tools/profit-margin-calculator
+- MFAA Australia Refinance Calculator: https://findabroker.mfaa.com.au/refinance-calculator/
+- GOV.UK student-loan repayment: https://www.gov.uk/repaying-your-student-loan
+- CanLearn Canada Student Loan Repayment Estimator: https://tools.canlearn.ca/cslgs-scpse/cln-cln/crp-lrc/af.nlindex-eng.do?wbdisable=true
+- SBI student-platform calculator directory: https://sbi.bank.in/web/student-platform/calculator
+- SBI India EMI calculator: https://sbi.bank.in/web/student-platform/emi-calculator
+- MoneyHelper UK Pension Calculator: https://www.moneyhelper.org.uk/en/pensions-and-retirement/pensions-basics/pension-calculator
+- Moneysmart Australia Superannuation Calculator: https://moneysmart.gov.au/how-super-works/superannuation-calculator
+- Moneysmart Australia Super and Pension Age Calculator: https://moneysmart.gov.au/plan-for-your-retirement/super-and-pension-age-calculator
+- Bank of England daily spot exchange rates: https://www.bankofengland.co.uk/boeapps/database/Rates.asp
+
+### First-20 market-cell reconciliation
+
+Legend:
+- **D** = direct competitor/calculator page observed for that market or jurisdiction.
+- **P** = partial/adjacent evidence only (global multi-country page, official directory, policy/rate-data source, or related page); does not count as a verified local calculator SERP.
+- **NV** = Not verified: no sufficiently direct country/query evidence recorded.
+- **NA** = Not applicable to that market's jurisdictional intent.
+
+| ID | Stable ID / query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | D | P | P | P | P |
+| 002 | mortgage calculator | D | D | P | D | D |
+| 003 | loan calculator | D | NV | NV | NV | NV |
+| 004 | EMI calculator | NV | NV | D | NV | NV |
+| 005 | compound interest calculator | D | NV | D | D | D |
+| 006 | percentage calculator | D | NV | NV | NV | NV |
+| 007 | tip calculator | P | P | P | P | P |
+| 008 | car / auto loan calculator | D | NV | NV | P | P |
+| 009 | loan amortization calculator | P | P | P | P | P |
+| 010 | savings goal calculator | D | D | NV | P | D |
+| 011 | freelance hourly-rate calculator | NV | NV | D | NV | NV |
+| 012 | profit margin calculator | D | NV | NV | D | NV |
+| 013 | mortgage affordability calculator | P | D | P | P | P |
+| 014 | mortgage payoff / extra payments | D | D | NV | P | NV |
+| 015 | mortgage refinance calculator | D | NV | NV | D | D |
+| 016 | personal loan calculator | NV | NV | D | P | D |
+| 017 | student loan repayment calculator | D | P | D | D | D |
+| 018 | simple interest calculator | P | NV | P | NV | NV |
+| 019 | retirement savings calculator | D | D | P | D | D |
+| 020 | 401(k) contribution calculator | P | NA | NA | NA | NA |
+
+**Important interpretation:** This is a source-evidence coverage matrix, not a claim that a location-locked Google SERP has been captured for each D cell. D means a relevant market/jurisdiction-specific competitor page was observed. P must not be upgraded to D without a direct, relevant calculator page or a properly captured local result. Search position and full top-10 composition remain **Not verified**.
+
+### Demand-data reconciliation (separate from competitor coverage)
+
+- Country-split third-party estimates already exist for IDs 001, 002, 003, 004, 005, 006, 012 and 016. These remain estimates, not Google-confirmed volumes.
+- ID 008 has US related-query estimates only; ID 009 has a US narrow-query estimate only; ID 018 has a US related-query estimate only.
+- For IDs 007, 010, 011, 013, 014, 015, 017, 019 and 020, comparable country-level query demand is **Not verified** in the current evidence set.
+- No CPC, Google Ads Planner range, exact rank, organic traffic or Search Console metric is inferred from competitor-page observations.
+
+### Remaining research gate
+
+- **IDs 001–020: In progress.** The matrix now makes every market cell explicit; all P and NV cells are still open research items. Some D cells also need a timestamped, location-locked SERP capture before claiming actual Google result-page coverage.
+- Continue evidence collection against the P/NV cells, prioritizing direct market-specific calculator pages and country-level query datasets.
+- Do not begin IDs 021–220 demand/competitor validation until the first-20 gate is explicitly reconciled and accepted.
+- Do not begin Search Intent Gap Analysis until IDs 021–220 validation is complete.
+- No application code, metadata, formulas, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
