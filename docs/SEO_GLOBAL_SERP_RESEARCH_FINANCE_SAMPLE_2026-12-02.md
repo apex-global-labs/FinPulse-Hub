@@ -1120,3 +1120,89 @@ ID 002 status: five of five provider-localized top-10 result sets returned and a
 Exact query: `loan calculator`. Requested markets: USA (2840), UK (2826), India (2356), Canada (2124), Australia (2036). Settings: English (`en`), desktop, depth 10, direct final URLs (`finalUrls=true`). The provider returned the asynchronous "Reading final URLs takes a few minutes" state for all five markets. These requests are pending; no organic positions or URLs are recorded yet. The identical request was retried once and remained pending, at no extra charge per provider behavior.
 
 ID 002 five-market captures are archived in Section 24. ID 003 must not be marked complete until all five result sets return ordered organic positions and direct URLs and are archived. The First-20 Research Gate remains NOT PASS; IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; PR remains Draft / Unmerged; no deployment.
+
+
+## 26. ID 003 — loan calculator, five-market localized SERP captures — 2026-12-03
+
+Exact query: `loan calculator`; English (`en`); desktop; depth 10; direct final URLs. Only organic rows with positions 1–10 are listed; AI Overview, product considerations and related-search features are excluded.
+
+### USA (locationCode 2840)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Loan Calculator | www.bankrate.com | https://www.bankrate.com/loans/loan-calculator/ |
+| 2 | Loan Calculator | www.calculator.net | https://www.calculator.net/loan-calculator.html |
+| 3 | Simple loan calculator for amortizing loans | www.bnc.bank | https://www.bnc.bank/calculator/simple-loan |
+| 4 | Existing Loan Calculator | www.freedomfirst.com | https://www.freedomfirst.com/calculator/existing-loan |
+| 5 | Auto Loan Calculator & Car Payment Tool at ... | www.bankofamerica.com | https://www.bankofamerica.com/auto-loans/auto-loan-calculator/ |
+| 6 | FINRED | Loan Calculators | finred.usalearning.gov | https://finred.usalearning.gov/ToolsAndAddRes/Calculators/Loan |
+| 7 | Mortgage Loan Calculator | www.thefirst.com | https://www.thefirst.com/calculator/mortgage-loan |
+| 8 | What would my loan payments be? Calculator | harvardfcu.org | https://harvardfcu.org/calculators/loan-payments/ |
+| 9 | Calculate Loan Costs and Payments With Our ... | www.investopedia.com | https://www.investopedia.com/loan-calculator-5104934 |
+| 10 | Mortgage calculator | Fannie Mae | yourhome.fanniemae.com | https://yourhome.fanniemae.com/calculators-tools/mortgage-calculator |
+
+### UK (locationCode 2826)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Personal Loan Calculator | www.tescobank.com | https://www.tescobank.com/loans/loan-calculator/ |
+| 2 | Personal Loan Repayment Calculator | www.moneysupermarket.com | https://www.moneysupermarket.com/loans/calculator/ |
+| 3 | Try our personal loan calculator | www.natwest.com | https://www.natwest.com/loans/tools/loan-calculator.html |
+| 4 | Loan Calculator: Check Costs & Payments | money.sainsburys.co.uk | https://money.sainsburys.co.uk/loans/loans-calculator |
+| 5 | Loan APR Calculator UK | Monthly Repayments & Cost | moneyfactscompare.co.uk | https://moneyfactscompare.co.uk/loans/loan-calculator/ |
+| 6 | Personal loan repayment calculator | www.barclays.co.uk | https://www.barclays.co.uk/loans/calculator/ |
+| 7 | Personal loan calculator – interest and repayments | www.lloydsbank.com | https://www.lloydsbank.com/loans/loan-calculator.html |
+| 8 | Loan Calculator | www.ulsterbank.co.uk | https://www.ulsterbank.co.uk/personal-loans/loan-calculator.html |
+| 9 | Personal Loan Calculator | www.bankofscotland.co.uk | https://www.bankofscotland.co.uk/loans/loans-calculator.html |
+| 10 | Personal Loan Calculator | Calculate Monthly Repayments | www.novunapersonalfinance.co.uk | https://www.novunapersonalfinance.co.uk/loans/loan-calculator/ |
+
+### India (locationCode 2356)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Calculate EMI on Home, Car and Personal Loans | groww.in | https://groww.in/calculators/emi-calculator |
+| 2 | EMI Calculator | investor.sebi.gov.in | https://investor.sebi.gov.in/calc/emi.html |
+| 3 | Calculate EMI on Home, Car and Personal Loans | www.sbisecurities.in | https://www.sbisecurities.in/calculators/loan-emi-calculator |
+| 4 | Calculate EMI on Personal, Home, Car Loans | www.axis.bank.in | https://www.axis.bank.in/calculators/emi-calculator |
+| 5 | EMI Calculator | bankofmaharashtra.bank.in | https://bankofmaharashtra.bank.in/emi-calculator |
+| 6 | Personal Loan EMI Calculator Online | www.unionbankofindia.bank.in | https://www.unionbankofindia.bank.in/en/calculator/personal-loan-emi-calculator |
+| 7 | Personal Loan EMI Calculator | www.hdfc.bank.in | https://www.hdfc.bank.in/personal-loan/emi-calculator |
+| 8 | Calculate Loan EMI & Interest Rates Online | bankofbaroda.bank.in | https://bankofbaroda.bank.in/calculators |
+| 9 | EMI Calculator | indianbank.bank.in | https://indianbank.bank.in/en/emi-calculator |
+| 10 | EMI Calculator (Dec'26): Calculate Loan EMI Easily | www.idfcfirst.bank.in | https://www.idfcfirst.bank.in/calculators/emi-calculator |
+
+### Canada (locationCode 2124)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Loan Calculator | www.calculator.net | https://www.calculator.net/loan-calculator.html |
+| 2 | Personal Loan Calculator | www.scotiabank.com | https://www.scotiabank.com/ca/en/personal/loans-lines/personal-loan/personal-loan-calculator.html |
+| 3 | Loan Calculators and Tools | RBC Royal Bank of Canada | www.rbcroyalbank.com | https://www.rbcroyalbank.com/loans-line-of-credit/loan-calculators.html |
+| 4 | Loan Payment Calculator | www.bmo.com | https://www.bmo.com/en-ca/main/personal/loans-line-of-credit/loans-calculator/ |
+| 5 | Calculators | FCC | www.fcc-fac.ca | https://www.fcc-fac.ca/en/resources/calculators |
+| 6 | Loan Calculators | Lending | www.cibc.com | https://www.cibc.com/en/personal-banking/loans-and-lines-of-credit/calculators.html |
+| 7 | Loan Calculator | servus.ca | https://servus.ca/calculators/loan-calculator |
+| 8 | Mortgage payment calculator | Estimate monthly payments | www.cmhc-schl.gc.ca | https://www.cmhc-schl.gc.ca/consumers/home-buying/calculators/mortgage-calculator |
+| 9 | Mortgage Calculator - Financial Consumer Agency of Canada | itools-ioutils.fcac-acfc.gc.ca | https://itools-ioutils.fcac-acfc.gc.ca/MC-CH/MCCalc-CHCalc-eng.aspx |
+| 10 | Loan calculator | www.vancity.com | https://www.vancity.com/borrow/loans-lines-of-credit/calculator |
+
+### Australia (locationCode 2036)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Personal loan calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/loans/personal-loan-calculator |
+| 2 | Mortgage Repayment Calculator | Home Loan Repayments | www.commbank.com.au | https://www.commbank.com.au/digital/home-loans/mortgage-repayment-calculator |
+| 3 | Personal loan calculator | www.peoplefirstbank.com.au | https://www.peoplefirstbank.com.au/calculators/personal-loan-calculator |
+| 4 | Home loan calculator and tools | www.anz.com.au | https://www.anz.com.au/personal/home-loans/calculators-tools/ |
+| 5 | Home loan calculator | Estimate your repayments | www.boq.com.au | https://www.boq.com.au/personal/help-and-support/tools-calculators/loan-repayment-calculator |
+| 6 | Personal Loan Repayment Calculator | www.bankaust.com.au | https://www.bankaust.com.au/calculators/personal-loan-repayment-calculator |
+| 7 | Calculators | www.greatsouthernbank.com.au | https://www.greatsouthernbank.com.au/help-and-contact/calculators |
+| 8 | Mortgage calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/home-loans/mortgage-calculator |
+| 9 | Loan Calculator | www.calculator.net | https://www.calculator.net/loan-calculator.html |
+| 10 | Personal Loan Repayment Calculator | www.peppermoney.com.au | https://www.peppermoney.com.au/personal-loans/personal-loan-repayments-calculator |
+
+Capture metadata: provider supplied requested country locationCode, languageCode=en, device=desktop, query, organic positions, titles, domains and direct URLs. Physical searcher location, separate Google interface-language setting, and precise capture timestamp/timezone were not independently supplied and remain unverified. These are provider-localized captures, not proof of stable rank. The India SERP primarily surfaces EMI-specific competitors, while the generic query also returns other market's results; retain the exact observed SERP without interpreting every result as India-local. ID 003 five of five markets archived (50 organic URLs).
+
+## 27. Five-ID batch workflow — next capture block
+
+Following the user's instruction to work on five IDs at a time, the next batch is IDs 004–008 (each across USA, UK, India, Canada and Australia): EMI calculator, car/auto loan calculator, loan amortization calculator, savings goal calculator, and freelance hourly-rate calculator. This is a 25 market-query capture block. Requests/results will be tracked per market; no ID is complete until all five applicable market captures are returned and archived. Existing Section 21–26 evidence remains unchanged. First-20 Research Gate remains NOT PASS; IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; no code or production changes.
