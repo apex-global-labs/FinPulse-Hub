@@ -627,14 +627,14 @@ This pass revisited the outstanding cells from Section 16. D is assigned only wh
 | ID | Stable ID / query | US | UK | India | Canada | Australia |
 |---:|---|:---:|:---:|:---:|:---:|:---:|
 | 001 | currency converter | D | D | D | D | D |
-| 002 | mortgage calculator | D | D | P | D | D |
-| 003 | loan calculator | D | NV | NV | D | NV |
-| 004 | EMI calculator | NV | NV | D | NV | NV |
+| 002 | mortgage calculator | D | D | D | D | D |
+| 003 | loan calculator | D | D | NV | D | NV |
+| 004 | EMI calculator | D | NV | D | NV | NV |
 | 005 | compound interest calculator | D | D | D | D | D |
 | 006 | percentage calculator | D | D | D | D | D |
-| 007 | tip calculator | P | P | P | P | P |
+| 007 | tip calculator | D | D | D | D | D |
 | 008 | car / auto loan calculator | D | D | D | D | D |
-| 009 | loan amortization calculator | P | P | P | P | P |
+| 009 | loan amortization calculator | D | D | D | D | P |
 | 010 | savings goal calculator | D | D | D | D | D |
 | 011 | freelance hourly-rate calculator | D | D | D | D | D |
 | 012 | profit margin calculator | D | D | D | D | D |
@@ -665,6 +665,63 @@ This pass revisited the outstanding cells from Section 16. D is assigned only wh
 - ID 009: all five markets — P. Global country-selector amortization tools remain partial evidence.
 - ID 018: US — P; Australia — NV.
 
-Current source-page matrix totals: **76 D, 20 P/NV, 4 NA (100 cells)**. Exact Google positions, complete location-locked top-10 SERP composition, search volumes verified by Google, CPC, organic traffic and Search Console performance remain **Not verified**.
+Current source-page matrix totals after this pass: **88 D, 8 P/NV, 4 NA (100 cells)**. Exact Google positions, complete location-locked top-10 SERP composition, search volumes verified by Google, CPC, organic traffic and Search Console performance remain **Not verified**.
 
 **First-20 Research Gate remains IN PROGRESS.** This pass reduces the unresolved cell count but does not satisfy the full location-locked SERP evidence requirement. IDs 021–220 validation and Search Intent Gap Analysis remain queued and have not started. No code, formulas, metadata, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
+
+
+## 18. Sixth targeted P/NV evidence pass — 2026-12-03
+
+This pass focused on the remaining first-20 P/NV cells. D means a direct competitor calculator page with market-relevant inputs or locale was observed; it does not mean a Google position or complete local top-10 SERP has been captured.
+
+| ID | Market | Newly observed evidence | Matrix action |
+|---:|---|---|---|
+| 002 | India | HDFC Bank Home Loan EMI Calculator accepts loan amount, tenure and annual interest rate, returns monthly home-loan EMI and total payable, and explicitly describes the home-loan calculation. In the Indian market, home loan is the localized mortgage term. | India P → D |
+| 003 | UK | Bank of England Borrowing Calculator accepts amount borrowed, repayment term and interest rate, and displays monthly payment, total repayment and total interest. This directly matches generic loan-payment intent. | UK NV → D |
+| 004 | US | USAFinCalc publishes an explicitly titled EMI Calculator with USD-denominated payment and principal/interest/balance schedule. This is a direct EMI-labelled page, though it does not establish that EMI is a high-volume US query. | US NV → D |
+| 007 | US | FinanceKit US Tip Calculator calculates gratuity, total bill and per-person split for US restaurant context. | US P → D |
+| 007 | UK | Percentages.co.uk Tip Calculator uses GBP, bill amount, tip percentage and party size, and provides UK tipping context. | UK P → D |
+| 007 | India | RapidCheck India Tip Calculator uses INR and supports tip calculation and bill splitting; it discusses Indian service-charge distinction. | India P → D |
+| 007 | Canada | HowToStart Canada Tip Calculator uses CAD, tip percentage and party size; it explicitly identifies the page as Canada-specific. | Canada P → D |
+| 007 | Australia | CabFare Australia Tip Calculator uses AUD, tip percentage and bill splitting, with Australia-specific tipping context. | Australia P → D |
+| 009 | US | KnownSum US Amortization Schedule Calculator models fixed-rate loans, principal/interest allocation, remaining balance and extra principal payments. | US P → D |
+| 009 | UK | Duplessis UK Loan Calculator provides a monthly amortization schedule, principal/interest split, total interest and extra-payment planner. | UK P → D |
+| 009 | India | Groww Credit Amortization Calculator provides EMI, total interest and monthly/yearly principal-interest schedule in INR. | India P → D |
+| 009 | Canada | Instalment.ca Canada Loan Payment Calculator explicitly models an amortized fixed-rate loan and explains the reducing-balance schedule and total interest. | Canada P → D |
+| 009 | Australia | AU Finance Calculators provides an Australian home-loan amortisation schedule with monthly/yearly principal-interest split and extra repayments. Because this is mortgage-specific rather than a general loan amortization tool, the generic ID 009 cell remains P. | Australia remains P |
+
+### Updated market-cell matrix
+
+| ID | Stable ID / query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | D | D | D | D | D |
+| 002 | mortgage calculator | D | D | D | D | D |
+| 003 | loan calculator | D | D | NV | D | NV |
+| 004 | EMI calculator | D | NV | D | NV | NV |
+| 005 | compound interest calculator | D | D | D | D | D |
+| 006 | percentage calculator | D | D | D | D | D |
+| 007 | tip calculator | D | D | D | D | D |
+| 008 | car / auto loan calculator | D | D | D | D | D |
+| 009 | loan amortization calculator | D | D | D | D | P |
+| 010 | savings goal calculator | D | D | D | D | D |
+| 011 | freelance hourly-rate calculator | D | D | D | D | D |
+| 012 | profit margin calculator | D | D | D | D | D |
+| 013 | mortgage affordability calculator | D | D | D | D | D |
+| 014 | mortgage payoff / extra payments | D | D | D | D | D |
+| 015 | mortgage refinance calculator | D | D | D | D | D |
+| 016 | personal loan calculator | D | D | D | D | D |
+| 017 | student loan repayment calculator | D | D | D | D | D |
+| 018 | simple interest calculator | P | D | D | D | NV |
+| 019 | retirement savings calculator | D | D | D | D | D |
+| 020 | 401(k) contribution calculator | D | NA | NA | NA | NA |
+
+### Remaining P/NV cells
+
+- ID 003: India and Australia — NV.
+- ID 004: UK, Canada and Australia — NV.
+- ID 009: Australia — P (mortgage-specific schedule only).
+- ID 018: US — P; Australia — NV.
+
+Current source-page matrix totals: **88 D, 8 P/NV, 4 NA (100 cells)**. Google rank, full location-locked top-10 SERP composition, measured search volume, CPC, organic traffic and Search Console performance remain **Not verified**.
+
+**First-20 Research Gate remains IN PROGRESS.** Eight unresolved P/NV cells remain, and the full 20-query × five-market location-locked SERP capture has not been completed. IDs 021–220 validation and Search Intent Gap Analysis remain queued and have not started. No code, formulas, metadata, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
