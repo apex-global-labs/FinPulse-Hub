@@ -422,3 +422,63 @@ This pass searched remaining P/NV cells and upgraded only those supported by a d
 - HDFC Mutual Fund India Retirement Calculator: https://www.hdfcfund.com/calculators/retirement-calculator
 
 **Gate status remains IN PROGRESS.** The matrix now contains more direct page evidence, but IDs 001–020 still have P/NV cells and the evidence set is not a complete location-locked 20-query × 5-market Google SERP capture. Remaining notable gaps include IDs 001, 002, 003, 004, 006, 007, 008, 009, 011, 012, 013, 014, 015, 016, 018 and 020. Do not begin IDs 021–220 demand/competitor validation or Search Intent Gap Analysis until the first-20 research gate is explicitly reconciled as passed.
+
+
+## 14. Second targeted P/NV evidence pass — 2026-12-03
+
+This pass focused on the remaining country/query gaps. Only direct calculator pages with a meaningful market fit were promoted to D. General rate tables, educational explainers and adjacent product pages remain partial or unverified.
+
+| ID | Market | Evidence observed | Matrix action |
+|---:|---|---|---|
+| 001 | Canada | Bank of Canada Currency Converter performs CAD/USD conversions from indicative daily rates and provides date-range conversion results. This is an official converter, although its rates are reference/indicative rather than executable customer quotes. | Canada P → D |
+| 008 | Canada | Scotiabank Auto Loan Payment Calculator; Canada-specific car-loan payment tool. | Canada P → D |
+| 008 | Australia | Finder Car Loan Repayment Calculator models amount and term and compares local car-loan repayment offers. | Australia P → D |
+| 011 | UK | Contractor UK Day Rate Calculator and ContractorMaths Hourly-to-Day Rate Calculator provide UK contractor rate calculations and GBP outputs. | UK NV → D |
+| 011 | Canada | Calculkob Canada Freelance Hourly Rate Calculator incorporates provincial/territorial selection, CPP/QPP, business expenses, billable hours and 2026 tax context. | Canada NV → D |
+| 011 | Australia | MDT Contractor Rate Calculator models hourly/daily contractor pricing with super, payroll, insurance and other costs; Cyber3 provides hourly-to-day/week/year conversion with Australian super treatment. | Australia NV → D |
+| 012 | Australia | Shopify Australia Profit Margin Calculator uses selling price and unit cost, distinguishes margin from markup, and supports shipping/customer-acquisition costs in advanced mode. | Australia NV → D |
+| 013 | Australia | MFAA Borrowing Power Calculator and CommBank Borrowing Power Calculator assess income, expenses, commitments and deposit using Australian lending context. | Australia P → D |
+| 020 | US | IRS confirms 2026 401(k) elective-deferral and overall contribution limits; Fidelity's 2026/2027 guide summarizes employee, employer and age-based catch-up limits. These are tax-year source evidence, not a newly verified calculator SERP. | US remains P; do not upgrade |
+
+### Matrix updates after this pass
+
+| ID | Stable ID / query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | D | P | P | D | P |
+| 002 | mortgage calculator | D | D | P | D | D |
+| 003 | loan calculator | D | NV | NV | NV | NV |
+| 004 | EMI calculator | NV | NV | D | NV | NV |
+| 005 | compound interest calculator | D | D | D | D | D |
+| 006 | percentage calculator | D | D | NV | D | NV |
+| 007 | tip calculator | P | P | P | P | P |
+| 008 | car / auto loan calculator | D | NV | NV | D | D |
+| 009 | loan amortization calculator | P | P | P | P | P |
+| 010 | savings goal calculator | D | D | D | P | D |
+| 011 | freelance hourly-rate calculator | NV | D | D | D | D |
+| 012 | profit margin calculator | D | D | D | D | D |
+| 013 | mortgage affordability calculator | D | D | D | D | D |
+| 014 | mortgage payoff / extra payments | D | D | D | P | D |
+| 015 | mortgage refinance calculator | D | D | NV | D | D |
+| 016 | personal loan calculator | NV | D | D | P | D |
+| 017 | student loan repayment calculator | D | D | D | D | D |
+| 018 | simple interest calculator | P | D | P | NV | NV |
+| 019 | retirement savings calculator | D | D | D | D | D |
+| 020 | 401(k) contribution calculator | P | NA | NA | NA | NA |
+
+### Sources added
+
+- Bank of Canada Currency Converter: https://www.bankofcanada.ca/rates/exchange/currency-converter/
+- Scotiabank Canada Auto Loan Payment Calculator: https://www.scotiabank.com/ca/en/personal/loans-lines/auto-loan/auto-loan-payment-calculator.html
+- Finder Australia Car Loan Repayment Calculator: https://www.finder.com.au/car-loans/car-loan-repayment-calculator
+- Contractor UK Day Rate Calculator: https://www.contractoruk.com/calculators/day-rate-calculator
+- ContractorMaths UK Hourly-to-Day Rate Calculator: https://www.contractormaths.co.uk/calculator/hourly-to-day-rate
+- Calculkob Canada Freelance Hourly Rate Calculator: https://www.calculkob.ca/en/freelance-hourly-rate.html
+- MDT Australia Contractor Rate Calculator: https://mdt.id.au/tools/contractor-rate-calc
+- Cyber3 Australia Contractor Rate Calculator: https://www.cyber3.com.au/contractors/rate-calculator
+- Shopify Australia Profit Margin Calculator: https://www.shopify.com/au/tools/profit-margin-calculator
+- MFAA Australia Borrowing Power Calculator: https://findabroker.mfaa.com.au/borrowing-power-calculator/
+- CommBank Australia Borrowing Power Calculator: https://www.commbank.com.au/digital/home-loans/borrowing-power-calculator
+- IRS 2026 401(k) contribution limits: https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits
+- Fidelity 2026/2027 401(k) contribution-limit guide: https://www.fidelity.com/learning-center/smart-money/401k-contribution-limit
+
+**Gate status remains IN PROGRESS.** This pass reduced several P/NV cells, but material gaps remain: IDs 001 (UK/India/Australia), 002 (India), 003 (UK/India/Canada/Australia), 004 (US/UK/Canada/Australia), 006 (India/Australia), 007 (all five markets), 008 (UK/India), 009 (all five markets remain only partial), 011 (US), 014 (Canada), 015 (India), 016 (US/Canada), 018 (US/India/Canada/Australia) and 020 (US calculator SERP). These are next research targets. No ID 021–220 work and no Search Intent Gap Analysis started.
