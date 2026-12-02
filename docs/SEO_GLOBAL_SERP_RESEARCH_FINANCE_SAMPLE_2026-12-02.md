@@ -545,3 +545,67 @@ This pass focused on direct country-specific calculator pages for the remaining 
 - This matrix records competitor-page coverage only. Exact Google positions, complete local top-10 composition, search volume, CPC, traffic and Search Console performance remain **Not verified** unless separately measured.
 - **First-20 Research Gate remains IN PROGRESS.** IDs 021–220 validation and Search Intent Gap Analysis remain queued and have not started.
 - No application code, SEO metadata, formulas, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
+
+
+## 16. Fourth targeted P/NV evidence pass — 2026-12-03
+
+This pass sought direct market-specific calculator pages for the remaining gaps. A localized interface or a related product calculator was not treated as equivalent unless its actual calculation matched the canonical tool intent.
+
+| ID | Market | Newly observed evidence | Matrix action |
+|---:|---|---|---|
+| 001 | UK | ExchangeRates UK Currency Converter converts between currencies and explains indicative mid-market benchmark rates, cross-rates and provider-fee differences. | UK P → D |
+| 006 | India | Rigula Percentage Calculator India edition explicitly identifies India market applicability and provides percentage-of, ratio and percentage-change calculations. | India NV → D |
+| 006 | Australia | AustraliaCalculator Percentage Calculator and Rigula AU edition provide percentage-of and percentage-change calculations with Australian locale/market context. | Australia NV → D |
+| 008 | India | NISM Vehicle Loan Calculator computes monthly vehicle-loan EMI, total interest and total repayment using a reducing-balance method. | India NV → D |
+| 014 | Canada | Canada Housing Market Data Mortgage Prepayment Calculator models extra monthly payments and annual lump sums; TD Canada Trust also provides a mortgage-prepayment charge calculator. | Canada P → D |
+| 015 | India | IDFC FIRST Bank and HDFC Bank Home Loan Balance Transfer/Refinance Calculators compare existing and new loan terms, EMI and savings. | India NV → D |
+| 020 | US | Fidelity Bank 401(k) Savings Calculator models employee contribution, employer match and projected 401(k) balance. It is a contribution/savings calculator, not evidence of a Google rank. | US P → D |
+
+### Updated market-cell matrix
+
+| ID | Stable ID / query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | D | D | P | D | P |
+| 002 | mortgage calculator | D | D | P | D | D |
+| 003 | loan calculator | D | NV | NV | D | NV |
+| 004 | EMI calculator | NV | NV | D | NV | NV |
+| 005 | compound interest calculator | D | D | D | D | D |
+| 006 | percentage calculator | D | D | D | D | D |
+| 007 | tip calculator | P | P | P | P | P |
+| 008 | car / auto loan calculator | D | NV | D | D | D |
+| 009 | loan amortization calculator | P | P | P | P | P |
+| 010 | savings goal calculator | D | D | D | D | D |
+| 011 | freelance hourly-rate calculator | D | D | D | D | D |
+| 012 | profit margin calculator | D | D | D | D | D |
+| 013 | mortgage affordability calculator | D | D | D | D | D |
+| 014 | mortgage payoff / extra payments | D | D | D | D | D |
+| 015 | mortgage refinance calculator | D | D | D | D | D |
+| 016 | personal loan calculator | NV | D | D | D | D |
+| 017 | student loan repayment calculator | D | D | D | D | D |
+| 018 | simple interest calculator | P | D | D | D | NV |
+| 019 | retirement savings calculator | D | D | D | D | D |
+| 020 | 401(k) contribution calculator | D | NA | NA | NA | NA |
+
+### Sources added
+
+- ExchangeRates UK Currency Converter: https://www.exchangerates.org.uk/converter
+- Rigula India Percentage Calculator: https://rigula.com/en-in/tools/percentage-calculator/
+- AustraliaCalculator Percentage Calculator: https://www.australiacalculator.com.au/percentage-calculator
+- Rigula Australia Percentage Calculator: https://rigula.com/en-au/tools/percentage-calculator/
+- NISM India Vehicle Loan Calculator: https://www.nism.ac.in/financial-calculators/vehicle-loan
+- Canada Housing Market Data Mortgage Prepayment Calculator: https://canadahousingmarketdata.ca/tools/mortgage-prepayment-calculator
+- TD Canada Trust Mortgage Prepayment Calculator: https://ix0.apps.td.com/mortgage-prepayment-calculator/
+- IDFC FIRST Bank Home Loan Balance Transfer Calculator: https://www.idfcfirst.bank.in/calculators/home-loan-balance-transfer-calculator
+- HDFC Bank Home Loan Refinance Calculator: https://homeloans.hdfc.bank.in/home-loan-balance-transfer-calculator
+- Fidelity Bank 401(k) Savings Calculator: https://www.fidelitybanker.com/calculator/retire-401k
+
+### Evidence boundaries and remaining first-20 gaps
+
+- ID 003 remains NV for UK, India and Australia; ID 004 remains NV for US, UK, Canada and Australia. A vehicle-loan EMI calculator is not promoted to the generic EMI head-term cell.
+- ID 007 remains P in all five markets: observed multi-country tip calculators provide useful functionality, but they do not constitute five independently verified local SERP captures.
+- ID 009 remains P in all five markets: global/multi-country amortization tools remain partial evidence, not five separate market-specific competitor captures.
+- ID 001 India and Australia remain P; ID 002 India remains P; ID 003 UK/India/Australia remain NV; ID 004 US/UK/Canada/Australia remain NV; ID 007 all five remain P; ID 008 UK remains NV; ID 009 all five remain P; ID 016 US remains NV; ID 018 US remains P and Australia NV.
+- ID 020 is now D based on an observed US 401(k) savings/contribution calculator page; this is competitor evidence, not proof of a location-locked Google SERP or ranking.
+- Current source-page matrix totals: **72 D, 24 P/NV, 4 NA (100 cells)**. Exact ranks, complete local top-10 SERPs, measured query volumes, CPC, organic traffic and Search Console performance remain **Not verified**.
+- **First-20 Research Gate remains IN PROGRESS.** The outstanding P/NV cells and location-locked SERP capture requirements prevent a PASS. IDs 021–220 validation and Search Intent Gap Analysis remain queued and have not started.
+- No application code, SEO metadata, formulas, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
