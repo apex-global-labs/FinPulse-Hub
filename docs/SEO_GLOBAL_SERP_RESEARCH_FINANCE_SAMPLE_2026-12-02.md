@@ -1029,3 +1029,87 @@ Capture metadata available in provider response: locationCode 2840, languageCode
 Requests started with `finalUrls=true`, depth 10, English, desktop, for US (2840), UK (2826), India (2356), Canada (2124), and Australia (2036). At the time of this report update, the provider returned "Reading final URLs takes a few minutes" for all five markets. These are pending, not completed captures. Do not infer or record organic positions until the same requests return result rows.
 
 The USA currency converter raw result is now archived. The earlier Section 22 four-market capture remains as recorded. ID 001 five-market matrix is not yet fully reconciled against raw USA evidence and complete capture metadata; the overall 96-pair gate remains NOT PASS. IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only change; no application code, formulas, metadata, routes, canonicals, sitemap or registry changed; PR #80 remains Draft / Unmerged; no deployment.
+
+
+## 24. ID 002 — mortgage calculator, five-market localized SERP captures — 2026-12-03
+
+Provider: OpenSEO Google organic SERP endpoint. Exact query: `mortgage calculator`. Requested settings for all five: English (`en`), desktop, depth 10, direct final URLs (`finalUrls=true`). Each table records only organic rows with positions 1–10; AI Overview, People Also Ask and related-search features are excluded from organic ranking rows.
+
+### USA (locationCode 2840)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Mortgage Calculator | www.mortgagecalculator.org | https://www.mortgagecalculator.org/ |
+| 2 | Mortgage Calculator | www.bankrate.com | https://www.bankrate.com/mortgages/mortgage-calculator/ |
+| 3 | Mortgage Calculator | www.calculator.net | https://www.calculator.net/mortgage-calculator.html |
+| 4 | Mortgage calculator | Fannie Mae | yourhome.fanniemae.com | https://yourhome.fanniemae.com/calculators-tools/mortgage-calculator |
+| 5 | Mortgage Calculator | www.bankofamerica.com | https://www.bankofamerica.com/mortgage/mortgage-calculator/ |
+| 6 | Mortgage Calculator - Free House Payment Estimate | www.zillow.com | https://www.zillow.com/mortgage-calculator/ |
+| 7 | Mortgage Calculator with PMI and Taxes | www.nerdwallet.com | https://www.nerdwallet.com/mortgages/calculators/mortgage-calculator |
+| 8 | Mortgage Calculator | www.chase.com | https://www.chase.com/personal/mortgage/calculators-resources/mortgage-calculator |
+| 9 | Mortgage Loan Calculator | www.coopcu.com | https://www.coopcu.com/calculator/mortgage-loan |
+| 10 | Mortgage Payment Calculator | www.rate.com | https://www.rate.com/mortgage/calculators/payment |
+
+### UK (locationCode 2826)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Mortgage Calculator UK: Repayment & interest only ... | www.moneysavingexpert.com | https://www.moneysavingexpert.com/mortgages/mortgage-rate-calculator/ |
+| 2 | Mortgage calculators | www.moneyhelper.org.uk | https://www.moneyhelper.org.uk/en/homes/buying-a-home/mortgage-calculator |
+| 3 | Mortgage calculators | www.nationwide.co.uk | https://www.nationwide.co.uk/mortgages/mortgage-calculators |
+| 4 | Calculate your monthly mortgage payments | www.citizensadvice.org.uk | https://www.citizensadvice.org.uk/housing/buying-and-selling-a-home/mortgage-calculator/ |
+| 5 | Mortgage calculator: How much can I borrow? | www.natwest.com | https://www.natwest.com/mortgages/mortgage-calculators/how-much-can-i-borrow.html |
+| 6 | Mortgage Repayment Calculator | www.moneysupermarket.com | https://www.moneysupermarket.com/mortgages/mortgage-repayment-calculator/ |
+| 7 | Mortgage Calculator | Repayment & How Much Can I Borrow | www.tsb.co.uk | https://www.tsb.co.uk/mortgages/calculator.html |
+| 8 | Calculate Mortgage Payments | www.hsbc.co.uk | https://www.hsbc.co.uk/mortgages/calculators/ |
+| 9 | Mortgage Calculator UK | Work Out Your Repayments | togethermoney.com | https://togethermoney.com/calculators/mortgage-calculator |
+| 10 | Mortgage Calculator – How much could you afford? | www.lloydsbank.com | https://www.lloydsbank.com/mortgages/calculators-and-tools.html |
+
+### India (locationCode 2356)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Mortgage Calculator | www.mortgagecalculator.org | https://www.mortgagecalculator.org/ |
+| 2 | Home Loan EMI Calculator | homeloans.hdfc.bank.in | https://homeloans.hdfc.bank.in/home-loan-emi-calculator |
+| 3 | Mortgage Calculator | www.bankrate.com | https://www.bankrate.com/mortgages/mortgage-calculator/ |
+| 4 | Mortgage Calculator | www.calculator.net | https://www.calculator.net/mortgage-calculator.html |
+| 5 | Mortgage calculator | Fannie Mae | yourhome.fanniemae.com | https://yourhome.fanniemae.com/calculators-tools/mortgage-calculator |
+| 6 | Mortgage Loan EMI Calculator | www.axismaxlife.com | https://www.axismaxlife.com/calculators/mortgage-loan-emi-calculator |
+| 7 | Mortgage Calculator | www.bankofamerica.com | https://www.bankofamerica.com/mortgage/mortgage-calculator/ |
+| 8 | Mortgage Calculator - Free House Payment Estimate | www.zillow.com | https://www.zillow.com/mortgage-calculator/ |
+| 9 | EMI Calculator | investor.sebi.gov.in | https://investor.sebi.gov.in/calc/emi.html |
+| 10 | Mortgage Calculator with PMI and Taxes | www.nerdwallet.com | https://www.nerdwallet.com/mortgages/calculators/mortgage-calculator |
+
+### Canada (locationCode 2124)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Mortgage Calculator - Financial Consumer Agency of Canada | itools-ioutils.fcac-acfc.gc.ca | https://itools-ioutils.fcac-acfc.gc.ca/MC-CH/MCCalc-CHCalc-eng.aspx |
+| 2 | Mortgage Payment Calculator Canada | www.ratehub.ca | https://www.ratehub.ca/mortgage-payment-calculator |
+| 3 | Calculate your mortgage payments | apps.royalbank.com | https://apps.royalbank.com/apps/mortgages/mortgage-payment-calculator |
+| 4 | Mortgage payment calculator | Estimate monthly payments | www.cmhc-schl.gc.ca | https://www.cmhc-schl.gc.ca/consumers/home-buying/calculators/mortgage-calculator |
+| 5 | Mortgage Payment Calculator | Scotiabank Canada | www.scotiabank.com | https://www.scotiabank.com/ca/en/personal/mortgages/mortgage-calculator.html |
+| 6 | Mortgage Payment Calculator | TD Canada Trust | www.td.com | https://www.td.com/ca/en/personal-banking/products/mortgages/mortgage-payment-calculator |
+| 7 | Mortgage Payment Calculator Canada | www.realtor.ca | https://www.realtor.ca/calculator |
+| 8 | Mortgage Payment Calculator | www.cibc.com | https://www.cibc.com/en/personal-banking/mortgages/calculators/payment-calculator.html |
+| 9 | Mortgage Payment Calculator | www.bmo.com | https://www.bmo.com/main/personal/mortgages/calculators/payment-calculator/ |
+| 10 | Mortgage Calculators and Tools - RBC Royal Bank | www.rbcroyalbank.com | https://www.rbcroyalbank.com/mortgages/mortgage-calculators.html |
+
+### Australia (locationCode 2036)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Mortgage calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/home-loans/mortgage-calculator |
+| 2 | Mortgage Repayment Calculator | Home Loan Repayments | www.commbank.com.au | https://www.commbank.com.au/digital/home-loans/mortgage-repayment-calculator |
+| 3 | Mortgage Repayment Calculator | www.westpac.com.au | https://www.westpac.com.au/personal-banking/home-loans/calculator/mortgage-repayment/ |
+| 4 | Home loan repayment calculator | www.anz.com.au | https://www.anz.com.au/personal/home-loans/calculators-tools/home-loan-repayment-calculator/ |
+| 5 | Mortgage Repayment Calculator | www.ing.com.au | https://www.ing.com.au/home-loans/calculators/repayments.html |
+| 6 | Home loan calculators | www.peoplefirstbank.com.au | https://www.peoplefirstbank.com.au/calculators/home-loan-calculators |
+| 7 | Home loan repayment calculator - costs & interest | www.pnbank.com.au | https://www.pnbank.com.au/calculators/home-loan-repayment/ |
+| 8 | Home loan calculator | Estimate your repayments | www.boq.com.au | https://www.boq.com.au/personal/help-and-support/tools-calculators/loan-repayment-calculator |
+| 9 | Home loan repayment calculator | www.banksa.com.au | https://www.banksa.com.au/personal/home-loans/home-loan-calculators/loan-repayment-calculator |
+| 10 | Home loan repayments & offset calculator | www.amp.com.au | https://www.amp.com.au/home-loans/calculators/home-loan-repayment-and-offset-calculator |
+
+Capture metadata available in provider response: query, country locationCode, languageCode=en, device=desktop, organic position, title, domain and direct URL. The provider response did not independently verify physical searcher location, separate Google interface-language setting, or provide explicit capture timestamp/timezone. These remain unverified; classify these as provider-localized SERP captures, not physical-location-verified captures or guaranteed stable rankings. The India result set mixes India-local EMI results with globally visible mortgage calculators; retain exact query wording and do not infer that all results are India-specific products.
+
+ID 002 status: five of five provider-localized top-10 result sets returned and archived (50 organic URLs). Research Gate remains NOT PASS until required metadata limitations are reconciled under the evidence standard. ID 003 is next in the approved sequence. IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; no application code, formulas, metadata, routes, canonicals, sitemap or registry changed; no merge or deployment.
