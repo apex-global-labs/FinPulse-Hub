@@ -1923,3 +1923,83 @@ Query: `freelance hourly rate calculator`; language=en; device=desktop; depth=10
 | 8 | Calculate Hourly Rate for Freelance / Salary / Wages | https://rkm.com.au/CALCULATORS/CALCULATOR-Hourly-Rate-MOBILE.html |
 | 9 | The Freelance Hourly Rate Calculator | https://offers.hubspot.com/freelance-hourly-rate-calculator |
 | 10 | Freelance Hourly/Daily Rate Calculator | https://web-dev-freelancing.com/tools/rate-calculator |
+
+
+### ID 012 — Profit Margin Calculator — five-market raw organic results
+
+Query: `profit margin calculator`; language=en; device=desktop; depth=10; finalUrls=true. Provider positions are preserved as returned.
+
+#### USA (locationCode 2840)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Margin Calculator | https://www.omnicalculator.com/finance/margin |
+| 2 | Profit Margin Calculator | https://www.calculatorsoup.com/calculators/financial/profit-margin-calculator.php |
+| 3 | Margin Calculator | https://www.calculator.net/margin-calculator.html |
+| 4 | Profit Margin Calculator — Price Your Products for Real Profit | https://www.shopify.com/tools/profit-margin-calculator |
+| 5 | Profit Margin Calculators \| Markup & Revenue-Based | https://mercury.com/tools/profit-margin-calculator |
+| 6 | How to Calculate Profit Margin \| Sage Advice US | https://www.sage.com/en-us/blog/margin-calculator/ |
+| 7 | How to Calculate Profit Margin | https://www.investopedia.com/ask/answers/031815/what-formula-calculating-profit-margins.asp |
+| 8 | Profit Margin Calculator | https://www.yotpo.com/tools/profit-margin-calculator/ |
+| 9 | Profit Margin Calculator | https://www.dinkytown.net/java/profit-margin-calculator.html |
+| 10 | Profit Margin Calculator — Margin, Markup, Price | https://www.auritrack.com/tools/profit-margin-calculator |
+
+#### UK (locationCode 2826)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Margin Calculator | https://www.omnicalculator.com/finance/margin |
+| 2 | Profit Margin Calculator | https://www.calculatorsoup.com/calculators/financial/profit-margin-calculator.php |
+| 3 | Gross margin calculator | https://www.xero.com/uk/calculators/margin-calculator/ |
+| 4 | Margin calculator (how to calculate profit margin) - Sage | https://www.sage.com/en-gb/blog/margin-calculator/ |
+| 5 | Margin Calculator | https://www.calculator.net/margin-calculator.html |
+| 6 | Profit Margin Calculator — Price Your Products for Real Profit | https://www.shopify.com/tools/profit-margin-calculator |
+| 7 | Profit margin calculator - Zendesk | https://www.zendesk.co.uk/blog/sales/getting-started-sales-management-everything-need-know/profit-margin-calculator/ |
+| 8 | Profit Margin Calculators \| Markup & Revenue-Based | https://mercury.com/tools/profit-margin-calculator |
+| 9 | Gross Profit Margin & Markup Calculator UK \| Free Tool | https://www.secantorbusiness.co.uk/gross-profit-margin-calculator |
+| 10 | Margin Calculator \| Calculate Gross Profits | https://www.simplicityinbusiness.co.uk/margin-calculator-2021-2022/ |
+
+#### India (locationCode 2356)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Margin Calculator | https://www.omnicalculator.com/finance/margin |
+| 2 | Profit Margin Calculator | https://www.calculatorsoup.com/calculators/financial/profit-margin-calculator.php |
+| 3 | Margin Calculator – Calculate Profit & Selling Price Online | https://razorpay.com/s/business-margin-calculator/ |
+| 4 | Margin Calculator | https://www.calculator.net/margin-calculator.html |
+| 5 | Profit Margin Calculator — Price Your Products for Real Profit | https://www.shopify.com/tools/profit-margin-calculator |
+| 6 | Profit Margin Calculators \| Markup & Revenue-Based | https://mercury.com/tools/profit-margin-calculator |
+| 7 | How to Calculate Profit Margin | https://www.investopedia.com/ask/answers/031815/what-formula-calculating-profit-margins.asp |
+| 8 | Profit Margin Calculator India (2026) – Business Pricing Tool | https://arthcalculator.in/profit-margin/ |
+| 9 | Margin calculator (how to calculate profit margin) - Sage | https://www.sage.com/en-gb/blog/margin-calculator/ |
+| 10 | How to Calculate Profit Margin for Any Business | https://www.youtube.com/watch?v=CBrt_l2DUWs |
+
+#### Canada (locationCode 2124)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Margin Calculator | https://www.omnicalculator.com/finance/margin |
+| 2 | Profit Margin Calculator | https://www.calculatorsoup.com/calculators/financial/profit-margin-calculator.php |
+| 3 | Profit Margin Calculator - RBC Royal Bank | https://www.rbcroyalbank.com/business/advice/profit-margin-calculator.html |
+| 4 | Margin Calculator | https://www.calculator.net/margin-calculator.html |
+| 5 | Profit Margin Calculator — Price Your Products for Real Profit | https://www.shopify.com/tools/profit-margin-calculator |
+| 6 | Profit Margin Calculator | https://www.dinkytown.net/java/profit-margin-calculator.html |
+| 7 | Profit Margin Calculators \| Markup & Revenue-Based | https://mercury.com/tools/profit-margin-calculator |
+| 8 | Gross margin calculator | https://www.xero.com/ca/calculators/margin-calculator/ |
+| 9 | Profit Margin Calculator | https://www.yotpo.com/tools/profit-margin-calculator/ |
+| 10 | Profit Margin Calculator | https://orbitaccountants.ca/tools/profit-margin-calculator/ |
+
+#### Australia (locationCode 2036)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Margin Calculator | https://www.omnicalculator.com/finance/margin |
+| 2 | Profit Margin Calculator | https://www.calculatorsoup.com/calculators/financial/profit-margin-calculator.php |
+| 3 | How do you calculate gross margin? Use this free online ... | https://www.xero.com/au/calculators/margin-calculator/ |
+| 4 | Profit Margin Calculator — Price Your Products for Real Profit | https://www.shopify.com/au/tools/profit-margin-calculator |
+| 5 | Margin Calculator | https://www.calculator.net/margin-calculator.html |
+| 6 | Profit Margin Calculators \| Markup & Revenue-Based | https://mercury.com/tools/profit-margin-calculator |
+| 7 | Margin Calculator – Calculate Profit & Selling Price Online | https://razorpay.com/s/business-margin-calculator/ |
+| 8 | Profit Margin Calculator | https://www.dinkytown.net/java/profit-margin-calculator.html |
+| 9 | Profit Margin Calculator & Margin Formula Australia | https://tools.layna.com.au/finance/profit-margin-calculator/ |
+| 10 | Profit Margin Calculator for eCommerce | https://www.pulpdigital.com.au/calculators/profit-margin-calculator/ |
