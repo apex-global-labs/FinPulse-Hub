@@ -2213,3 +2213,83 @@ Provider-localized Google desktop SERP capture; language=en; depth=10; finalUrls
 | 8 | Refinance Calculator | www.banksa.com.au | https://www.banksa.com.au/personal/home-loans/home-loan-calculators/refinance-calculator |
 | 9 | Refinance calculator \| Calculate home loan savings | www.nab.com.au | https://www.nab.com.au/personal/home-loans/calculators/refinance-calculator |
 | 10 | Refinance Calculator (How Much Can I Save?) | www.mortgagechoice.com.au | https://www.mortgagechoice.com.au/home-loan-calculators/refinance/ |
+
+
+### Batch 4 — ID 016: personal loan calculator
+
+Provider-localized Google desktop SERP capture; language=en; depth=10; finalUrls=true. Each table preserves provider organic position, title, domain and final URL. This is a snapshot, not a claim of stable rank or physical searcher location.
+
+#### USA (locationCode 2840) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Personal Loan Calculator | www.bankrate.com | https://www.bankrate.com/loans/personal-loans/personal-loan-calculator/ |
+| 2 | Personal Loan Calculator | www.calculator.net | https://www.calculator.net/personal-loan-calculator.html |
+| 3 | Personal Loan Calculator | www.bankofbrodhead.com | https://www.bankofbrodhead.com/resource/calculators/personal-loan-calculator |
+| 4 | Personal loan calculator | www.onemainfinancial.com | https://www.onemainfinancial.com/personal-loans/resources/financial-calculators/personal-loan |
+| 5 | Personal Loan Calculator | www.schoolsfirstfcu.org | https://www.schoolsfirstfcu.org/calculators/personal-loan/ |
+| 6 | Personal Loan Calculator | www.sofi.com | https://www.sofi.com/personal-loan-calculator/ |
+| 7 | Personal Loan Rate and Payment Calculator | www.wellsfargo.com | https://www.wellsfargo.com/personal-loans/personal-loan-calculator |
+| 8 | Calculate a personal loan payment | www.scucu.com | https://www.scucu.com/calculate-a-loan-payment-calculator.html |
+| 9 | FINRED \| Loan Calculators | finred.usalearning.gov | https://finred.usalearning.gov/ToolsAndAddRes/Calculators/Loan |
+| 10 | Personal Loan Calculator - Financial Education Center | education.affinityplus.org | https://education.affinityplus.org/public/calculators/personal-loan-calculator.cfm? |
+
+#### UK (locationCode 2826) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Personal Loan Calculator | www.tescobank.com | https://www.tescobank.com/loans/loan-calculator/ |
+| 2 | Personal loan repayment calculator | www.barclays.co.uk | https://www.barclays.co.uk/loans/calculator/ |
+| 3 | Try our personal loan calculator | www.natwest.com | https://www.natwest.com/loans/tools/loan-calculator.html |
+| 4 | Apply For a Loan \| Loan Calculator | bank.marksandspencer.com | https://bank.marksandspencer.com/personal-loans/ |
+| 5 | Personal Loan Repayment Calculator | www.moneysupermarket.com | https://www.moneysupermarket.com/loans/calculator/ |
+| 6 | Personal Loans Calculator | www.tsb.co.uk | https://www.tsb.co.uk/personal-loans/personal-loan-calculator.html |
+| 7 | Loan Calculator: Check Costs & Payments | money.sainsburys.co.uk | https://money.sainsburys.co.uk/loans/loans-calculator |
+| 8 | Personal loan calculator – interest and repayments | www.lloydsbank.com | https://www.lloydsbank.com/loans/loan-calculator.html |
+| 9 | Personal Loan Calculator \| Repayment Estimates | www.hsbc.co.uk | https://www.hsbc.co.uk/loans/personal-loan-calculator/ |
+| 10 | Personal Loan Calculator | www.bankofscotland.co.uk | https://www.bankofscotland.co.uk/loans/loans-calculator.html |
+
+#### India (locationCode 2356) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Personal Loan EMI Calculator | www.hdfc.bank.in | https://www.hdfc.bank.in/personal-loan/emi-calculator |
+| 2 | Personal Loan Interest Rates EMI Calculator Online | groww.in | https://groww.in/calculators/personal-loan-emi-calculator |
+| 3 | Personal Loan EMI Calculator | www.axis.bank.in | https://www.axis.bank.in/calculators/personal-loan-emi-calculator |
+| 4 | Personal Loan EMI Calculator | www.icici.bank.in | https://www.icici.bank.in/personal-banking/loans/personal-loan/emi-calculator |
+| 5 | EMI Calculator | investor.sebi.gov.in | https://investor.sebi.gov.in/calc/emi.html |
+| 6 | Personal Loan EMI Calculator | www.kotak.bank.in | https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/emi-calculator.html |
+| 7 | Personal Loan EMI Calculator (Dec'26) | www.idfcfirst.bank.in | https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-emi-calculator |
+| 8 | Calculate EMI on Home, Car and Personal Loans | www.sbisecurities.in | https://www.sbisecurities.in/calculators/loan-emi-calculator |
+| 9 | Personal Loan EMI Calculator Online | www.unionbankofindia.bank.in | https://www.unionbankofindia.bank.in/en/calculator/personal-loan-emi-calculator |
+| 10 | Personal Loan EMI & Interest Rate Calculator Online | bankofbaroda.bank.in | https://bankofbaroda.bank.in/calculators/personal-loan-emi-calculator |
+
+#### Canada (locationCode 2124) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Personal Loan Calculator | www.scotiabank.com | https://www.scotiabank.com/ca/en/personal/loans-lines/personal-loan/personal-loan-calculator.html |
+| 2 | Loan Calculators and Tools \| RBC Royal Bank of Canada | www.rbcroyalbank.com | https://www.rbcroyalbank.com/loans-line-of-credit/loan-calculators.html |
+| 3 | Personal Loan Calculator | www.calculator.net | https://www.calculator.net/personal-loan-calculator.html |
+| 4 | Loans and Line of Credit Payment Calculator | www.td.com | https://www.td.com/ca/en/personal-banking/products/borrowing/personal-loan-line-of-credit-calculator |
+| 5 | Loan and Line of Credit Calculator | www.cibc.com | https://www.cibc.com/en/personal-banking/loans-and-lines-of-credit/calculators/loan-and-line-of-credit.html |
+| 6 | Personal Loan Calculator | scu.mb.ca | https://scu.mb.ca/tools-calculators/borrowing/personal-loan-calculator |
+| 7 | Loan Payment Calculator | www.bmo.com | https://www.bmo.com/en-ca/main/personal/loans-line-of-credit/loans-calculator/ |
+| 8 | Loan Calculator | servus.ca | https://servus.ca/calculators/loan-calculator |
+| 9 | Loan Calculator | www.conexus.ca | https://www.conexus.ca/calculators/loan-calculator |
+| 10 | Personal Loan Payment Calculator | www.fairstone.ca | https://www.fairstone.ca/en/tools/payment-calculator |
+
+#### Australia (locationCode 2036) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Personal loan calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/loans/personal-loan-calculator |
+| 2 | Personal loan repayment calculator | www.commbank.com.au | https://www.commbank.com.au/digital/calculators/personal-loan-repayment-calculator/ |
+| 3 | Personal loan repayment calculator | www.anz.com.au | https://www.anz.com.au/personal/personal-loans/calculators-tools/repayments/ |
+| 4 | Personal loan calculator | www.peoplefirstbank.com.au | https://www.peoplefirstbank.com.au/calculators/personal-loan-calculator |
+| 5 | Personal Loan Repayment Calculator | www.bankofmelbourne.com.au | https://www.bankofmelbourne.com.au/personal/personal-loans/calculators/repayment-calculator |
+| 6 | Find out your personal loan repayments - Calculators | www.imb.com.au | https://www.imb.com.au/help-centre/calculators/personal-loans/personal-loan-repayments-calculator |
+| 7 | Personal Loan Repayment Calculator | www.regionalaustraliabank.com.au | https://www.regionalaustraliabank.com.au/help-and-support/tools-and-resources/calculators/personal-loan-calculator |
+| 8 | Personal loan repayments calculator. | www.defencebank.com.au | https://www.defencebank.com.au/tools-and-advice/calculators/personal-loan-repayments-calculator/ |
+| 9 | Personal loan repayments calculator | www.ing.com.au | https://www.ing.com.au/personal-loans/calculators/personal-loan-repayments-calculator.html |
+| 10 | Personal Loan Repayment Calculator | www.tmbank.com.au | https://www.tmbank.com.au/calculators-and-tools/personal-loan-repayments |
