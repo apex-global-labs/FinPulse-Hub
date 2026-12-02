@@ -1774,3 +1774,72 @@ Query: `loan amortization calculator`; language=en; device=desktop; depth=10; fi
 | 8 | Home loan calculators | https://www.macquarie.com.au/home-loans/home-loan-calculators.html |
 | 9 | Build an Australian Home Loan Amortization Calculator in ... | https://www.youtube.com/watch?v=I9D_L09Tx-8 |
 | 10 | Mortgage/Loan Calculator with Amortization Schedule | https://bretwhissel.net/amortization/ |
+
+
+### ID 010 — Savings Goal Calculator — five-market raw organic results
+
+Query: `savings goal calculator`; language=en; device=desktop; depth=10; finalUrls=true. Provider positions are preserved as returned.
+
+#### USA (locationCode 2840)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Savings Goal Calculator | https://www.investor.gov/financial-tools-calculators/calculators/savings-goal-calculator |
+| 2 | Savings Goal Calculator \| Bankrate.com | https://www.bankrate.com/banking/savings/saving-goals-calculator/ |
+| 3 | Savings Goal Calculator: Know How Much to Save Per Month | https://www.nerdwallet.com/finance/learn/savings-goal-calculator |
+| 4 | Savings Goals Calculator | https://www.starfinancial.com/calculator/savings |
+| 5 | Calculate a Savings Strategy to Reach Your Goals | https://www.umcu.org/learn/resources/calculators/save-toward-a-goal-calculator |
+| 6 | Savings Goal Calculators | https://www.thecalculatorsite.com/finance/calculators/savings-goal-calculator.php |
+| 7 | Savings Goal Calculator for Short Term Financial Goals | https://www.bankofamerica.com/deposits/savings/savings-goal-calculator/ |
+| 8 | Savings Goal Calculator \| Savings and Planning | https://www.carterbank.com/resources/learn/financial-calculators/goal-and-savings-calculators/savings-goals-calculator |
+| 9 | Saving for a Goal Calculator | https://www.fnbo.com/tools-resources/calculators/personal/saving-goal |
+| 10 | Savings Goal Calculator | https://www.nuvista.org/calculators/savings-goal-calculator.html |
+
+#### UK (locationCode 2826)
+
+Pending: provider returned fewer than 10 organic rows (captured 0/10).
+
+#### India (locationCode 2356)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Savings Goal Calculator | https://www.investor.gov/financial-tools-calculators/calculators/savings-goal-calculator |
+| 2 | Goal Saving Calculator for Financial Planning | https://www.integratedindia.in/calculators/goal-saving-calculator.html |
+| 3 | Savings goals calculator - Moneysmart.gov.au | https://moneysmart.gov.au/saving/savings-goals-calculator |
+| 4 | Savings Goal Calculator \| Bankrate.com | https://www.bankrate.com/banking/savings/saving-goals-calculator/ |
+| 5 | Financial Goal Calculator | https://www.valueresearchonline.com/goal-calculator/ |
+| 6 | Savings Goal Calculators | https://www.thecalculatorsite.com/finance/calculators/savings-goal-calculator.php |
+| 7 | Financial Goal Planning calculator | https://www.finology.in/Calculators/Invest/Goal-planning-SIP.aspx |
+| 8 | Calculate a Savings Strategy to Reach Your Goals | https://www.umcu.org/learn/resources/calculators/save-toward-a-goal-calculator |
+| 9 | Financial goal calculator | https://primeinvestor.in/calculators/financial-goal-calculator/ |
+| 10 | Savings Goal Calculator for Short Term Financial Goals | https://www.bankofamerica.com/deposits/savings/savings-goal-calculator/ |
+
+#### Canada (locationCode 2124)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Savings Goal Calculator | https://www.investor.gov/financial-tools-calculators/calculators/savings-goal-calculator |
+| 2 | Financial Goal Calculator - Canada.ca | https://itools-ioutils.fcac-acfc.gc.ca/FGC-COF/home-accueil-eng.aspx |
+| 3 | Savings Calculator | https://www.cibc.com/en/personal-banking/smart-advice/tools-and-calculators/savings.html |
+| 4 | Savings Goal Calculators | https://www.thecalculatorsite.com/finance/calculators/savings-goal-calculator.php |
+| 5 | Savings Goal Calculator \| Bankrate.com | https://www.bankrate.com/banking/savings/saving-goals-calculator/ |
+| 6 | Savings Goal Calculator | https://www.atb.com/resources/tools/savings-goal-calculator/ |
+| 7 | Savings Goal Calculator (Canadian) | https://www.dinkytown.net/java/savings-goal-calculator-canadian.html |
+| 8 | Savings Goal Calculator | https://scu.mb.ca/tools-calculators/saving-investing/savings-goal-calculator |
+| 9 | Compound Interest Calculator | https://www.getsmarteraboutmoney.ca/calculators/compound-interest-calculator/ |
+| 10 | Savings calculator | https://www.fidelity.ca/en/savingscalculator/ |
+
+#### Australia (locationCode 2036)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Savings goals calculator - Moneysmart.gov.au | https://moneysmart.gov.au/saving/savings-goals-calculator |
+| 2 | Savings goal calculator | https://www.ing.com.au/savings/calculators/savings-goal.html |
+| 3 | Savings Goal Calculators | https://www.thecalculatorsite.com/finance/calculators/savings-goal-calculator.php |
+| 4 | Savings calculator | https://www.anz.com.au/personal/bank-accounts/savings-accounts/savings-calculator |
+| 5 | Savings Goal Calculator | https://www.investor.gov/financial-tools-calculators/calculators/savings-goal-calculator |
+| 6 | Savings Goal Calculator - track your savings goal | https://www.greater.com.au/savingscalculator |
+| 7 | Savings Goal Calculator | https://www.savings.com.au/calculators/savings-target-calculator |
+| 8 | Savings Goals Calculator \| Money troubles? | https://www.financialfirstaid.org.au/savings-goals-calculator/ |
+| 9 | Savings Goal Calculator - HSBC AU | https://www.hsbc.com.au/accounts/savings-goal-calculator/ |
+| 10 | Savings Calculator | https://www.westpac.com.au/personal-banking/bank-accounts/savings-accounts/savings-calculator/ |
