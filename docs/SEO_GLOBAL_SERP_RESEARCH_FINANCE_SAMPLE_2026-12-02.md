@@ -127,3 +127,35 @@ Do not implement any feature or change titles from this sample alone. The next S
 - Moneysmart Australia savings-goals calculator: https://moneysmart.gov.au/saving/savings-goals-calculator
 - Moneysmart Australia personal-loan calculator: https://moneysmart.gov.au/loans/Personal-loan-calculator
 - Shopify profit-margin calculator: https://www.shopify.com/tools/profit-margin-calculator
+
+
+## 8. Additional query-family observations — 2026-12-02
+
+| Tool ID | Query evidence | Competitor evidence | Limitation |
+|---|---|---|---|
+| 006 Percentage | KWS Trends estimates 1.9m worldwide monthly searches; US 1.0m, India 370k, UK 130k, Australia 40k, Canada 22k; US SEO difficulty 65/100 (2026-10-28). | Search-result evidence in this sample did not establish a reliable country-specific top-10 competitor set. | Demand estimate available; SERP competitor list still incomplete. |
+| 007 Tip | No reliable country-specific query volume captured. | Wise tip guide, TaxAndTip and other sampled tools support multi-currency or multi-country tip calculation; visible options include country/currency, bill split, tax, pre-tax vs post-tax, service charge. | Competitor pages are not evidence of local tipping norms; avoid universal default percentages. |
+| 008 Car loan | KWS Trends related-keyword table reports 74k monthly searches for “car loan payment calculator” and 67k for “car auto loan calculator” in its US dataset; related terms show high difficulty (79–81). | Bankrate US Auto Loan Calculator; Canstar Australia car-loan comparison (60+ providers) observed. | Comparison pages and calculators serve overlapping but not identical intents; five-market query capture incomplete. |
+| 011 Freelance hourly rate | No reliable country-level volume captured. | Sampled independent tools/guides publish country/currency-specific rate inputs or benchmark context. | Some observed sources are low-authority; do not reuse their rate claims as factual benchmarks without primary data. |
+| 014 Mortgage payoff | No reliable country-level volume captured. | Even Figures and ESL credit-union examples show extra monthly payments, payoff date, interest saved and amortization schedules. | Feature comparisons must be checked against FinPulse's actual supported inputs before identifying gaps. |
+| 015 Mortgage refinance | No reliable country-level volume captured. | Bankrate US refinance calculator uses remaining balance/term, property value and ZIP-based tax/insurance context. | US lender assumptions should not be presented as globally applicable. |
+| 017 Student loan | No reliable country-level volume captured. | Federal Student Aid's US repayment calculator compares eligible repayment plans, monthly payments, total paid, principal/interest and forgiveness-related outputs. | This is jurisdiction-specific federal program functionality, not a generic student-loan payment calculator. |
+| 018 Simple interest | KWS Trends lists “simple interest calculator” as a related US query at 22k monthly searches and SEO difficulty 46/100 in the broader interest-calculator report. | No dependable five-market top-result set captured in this pass. | Related-keyword estimate, not a direct standalone report. |
+| 019 Retirement savings | No reliable country-level volume captured. | FINRA US Retirement Calculator; public and private country-specific retirement/pension calculators were observed. | Retirement rules differ materially by country; a US-only 401(k)/Social Security model cannot be represented as global. |
+| 020 401(k) contribution | No reliable country-level volume captured. | Fidelity contribution calculator documentation and US 401(k) calculators were observed. | US-only intent; annual limits and employer-match assumptions require tax-year-specific source verification. |
+
+### Additional sources
+- KWS Trends, percentage calculator (US report with five-country distribution): https://www.kwstrends.com/keywords/us/percentage-calculator
+- KWS Trends, car loan calculator (US report and related query set): https://www.kwstrends.com/keywords/us/car-loan-calculator
+- KWS Trends, interest calculator (simple-interest related query): https://www.kwstrends.com/keywords/us/interest-calculator
+- TaxAndTip multi-currency tip calculator: https://www.taxandtip.com/
+- Wise tip calculator and tip-chart guide: https://wise.com/us/travel-money/tip-calculator/
+- Bankrate US auto-loan calculator: https://www.bankrate.com/loans/auto-loans/auto-loan-calculator/
+- Canstar Australia car-loan comparison: https://www.canstar.com.au/car-loans/
+- Even Figures mortgage payoff and extra-payment calculator: https://evenfigures.com/extra-payments/
+- Bankrate US refinance calculator: https://www.bankrate.com/mortgages/refinance-calculator/
+- Federal Student Aid repayment calculator article: https://studentaid.gov/articles/repayment-calculator/
+- FINRA retirement calculator: https://retirementcalculator.nga.finra.org/
+- Fidelity contribution calculator help: https://workplaceservices.fidelity.com/static/common/html/Calculators/contribution_help.htm
+
+**Updated boundary:** The first-20 finance research now has more query/competitor evidence, but it is still not a complete 20-keyword × 5-market SERP capture. IDs 001–020 remain the only scope in this finance sample; no new demand claims are made for the other 200 tools.
