@@ -526,3 +526,23 @@ A task is closed only when its evidence, commit SHA, run/artifact (if applicable
 - The new test is relevant to the canonical behavior change and is not a repeated audit. Do not remove it or re-author an equivalent test.
 - The main-to-branch comparison after this update reports 378 commits ahead and 4 behind, status diverged. This supersedes the earlier 377-ahead count.
 - This addendum is documentation-only; it does not itself require application QA. The PR head will advance once more for this addendum; use the GitHub PR head after this commit as the documentation head and retain `eda1fe5...` as the code+test candidate for the next consolidated QA run.
+
+
+## Main-only commit disposition — 2026-12-02
+
+Inspected the four commits between merge-base `240256f65f6cd69a154f1f81330d8f1002ef01d7` and main `d234cdbeffb31ef89f7f1415329234a168b8434d`. No commit was cherry-picked or merged into this branch during this inspection.
+
+| Main-only commit | Finding against current PR branch | Decision |
+|---|---|---|
+| `e85e4465b897a74385fec51aee1d2a62dc67fca7` — Math & Statistics 45-tool content audit | New file on main, absent from PR branch. It is an initial intent/content-gap hypothesis audit, not formula verification or rendered QA. Its proposed first 10 pages overlap the branch's existing completed Math editorial work and it duplicates the existing 220-ID intent-map scope in part. | **Do not copy wholesale.** Keep as a reference only; revisit an individual gap only if the canonical register and rendered evidence show it is genuinely unresolved. |
+| `e50e64122820dff6370507b212a9a1cf23a08ce2` — canonical SEO registry guard | Same test path already exists on PR branch. Branch version is stronger: portfolio-wide 220-ID/880-FAQ uniqueness plus unique title and description guards. Main commit is an older, narrower 34-Finance FAQ / 220-record test. | **Do not cherry-pick.** Preserve the more comprehensive PR-branch test; do not create a duplicate test. |
+| `07a18e1cca88c33acc1d3af7ce9b1b5950a113ed` — scorecard status normalization | Same scorecard exists on both refs. PR version is 512 lines vs main's 490 and contains later PR-specific QA boundaries and more detailed evidence notes. Canonical Register remains the sole status authority. | **Do not replace or cherry-pick.** Preserve the richer PR version and use this Canonical Register for current statuses. |
+| `d234cdbeffb31ef89f7f1415329234a168b8434d` — Search Console verification tag | Main's `index.html` contains the ownership meta tag; PR branch's `index.html` does not. Search Console ownership is already verified on the production property. | **Must preserve at integration.** Port only the exact `google-site-verification` meta element into the PR version of `index.html`; do not overwrite the PR's other HTML/runtime changes or restore the old static canonical link. Perform this as part of a deliberate branch synchronization, then validate. |
+
+### Result of the four-commit review
+
+- One required production-preservation item: the Search Console verification meta tag.
+- Three main-only commits should not be blindly imported: one overlapping/initial audit document, one narrower duplicate test, and one older scorecard snapshot.
+- No source code, test, or branch history was changed as part of this review; only this register was updated.
+- Branch remains diverged from main: **379 commits ahead / 4 behind** at the reviewed refs. The four main-only commits are fully identified above.
+- Next safe operation: prepare a minimal, conflict-aware branch synchronization plan that preserves the verification meta tag and the stronger PR-only test/register state. Do not rebase, merge main into the PR branch, force-push, merge PR #80, or deploy without explicit authorization.
