@@ -1843,3 +1843,83 @@ Pending: provider returned fewer than 10 organic rows (captured 0/10).
 | 8 | Savings Goals Calculator \| Money troubles? | https://www.financialfirstaid.org.au/savings-goals-calculator/ |
 | 9 | Savings Goal Calculator - HSBC AU | https://www.hsbc.com.au/accounts/savings-goal-calculator/ |
 | 10 | Savings Calculator | https://www.westpac.com.au/personal-banking/bank-accounts/savings-accounts/savings-calculator/ |
+
+
+### ID 011 — Freelance Hourly Rate Calculator — five-market raw organic results
+
+Query: `freelance hourly rate calculator`; language=en; device=desktop; depth=10; finalUrls=true. Provider positions are preserved as returned.
+
+#### USA (locationCode 2840)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Freelance Rate Calculator | https://www.upwork.com/tools/freelance-rate-calculator |
+| 2 | Freelance Rate Calculator - How Much To Charge (2025 ... | https://freelancehourlyrate.com/ |
+| 3 | Freelance Hourly Rate Calculator | https://allfreelancewriting.com/freelance-hourly-rate-calculator/ |
+| 4 | I made a free calculator to figure out your ideal freelance ... | https://www.reddit.com/r/freelancing/comments/1m3936c/i_made_a_free_calculator_to_figure_out_your_ideal/ |
+| 5 | Freelance Hourly Rate Calculator (2026) + Real Market ... | https://www.contractrates.fyi/incomecalculator |
+| 6 | The Freelance Hourly Rate Calculator | https://offers.hubspot.com/freelance-hourly-rate-calculator |
+| 7 | Hourly Rate Calculator for Freelancers and Small Teams | https://clockify.me/hourly-rate-calculator |
+| 8 | Freelance Rate Calculator: Find Your Sustainable Rate | https://freelanceratecalculator.com/ |
+| 9 | How to Set Your Freelance Rate (FREE Calculator Template) | https://www.youtube.com/watch?v=4gCCItukU4A |
+| 10 | Freelance Rate Calculator — Free Hourly Rate to Annual ... | https://rize.io/tools/rate-calculator |
+
+#### UK (locationCode 2826)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Freelance Rate Calculator: Calculate Your Hourly Rates in the ... | https://hourlyratecalculator.co.uk/ |
+| 2 | Freelance Rate Calculator - How Much To Charge (2025 ... | https://freelancehourlyrate.com/ |
+| 3 | Freelance Day Rate Calculator | https://www.virtual-headquarters.com/freelance-rate-calculator/ |
+| 4 | Freelance Rate Calculator UK 2026 - PoundKit | https://poundkit.co.uk/freelance-rate-calculator/ |
+| 5 | Day Rate Calculator - calculate your day rate in 3 seconds | https://dayratecalculator.co.uk/ |
+| 6 | Freelance Rate Calculator | https://www.upwork.com/tools/freelance-rate-calculator |
+| 7 | Freelance Hourly Rate Calculator UK - Experi | https://www.experi.co.uk/tools/hourly-rate-calculator |
+| 8 | Hourly Rate Calculator for Freelancers and Small Teams | https://clockify.me/hourly-rate-calculator |
+| 9 | How to Calculate Your Hourly Rate as a Freelancer in the UK | https://a-wise.co.uk/how-to-calculate-your-hourly-rate-as-a-freelancer-in-the-uk/ |
+| 10 | Freelancer Take-Home Calculator | https://calculator.malt.uk/ |
+
+#### India (locationCode 2356)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Freelance Rate Calculator - How Much To Charge (2025 ... | https://freelancehourlyrate.com/ |
+| 2 | Freelance Rate Calculator | https://www.upwork.com/tools/freelance-rate-calculator |
+| 3 | Freelance Rate Calculator | https://salarybox.in/freelance-rate-calculator/ |
+| 4 | Freelance Rate Calculator — Hourly Estimator — Free & Private | https://www.shsxnk.com/tools/freelance-rate-calculator |
+| 5 | Freelance Hourly Rate Calculator | https://allfreelancewriting.com/freelance-hourly-rate-calculator/ |
+| 6 | Calculate Freelancer Pay in India \| FeeBee | https://www.flexingit.com/feebee/explore-compensation/ |
+| 7 | Freelancer Rate Calculator [2026] — Hourly Rate in USD, ... | https://invoicemonk.com/en/freelancer-rate-calculator |
+| 8 | Hourly Rate Calculator for Freelancers and Small Teams | https://clockify.me/hourly-rate-calculator |
+| 9 | Freelance Rate Calculator: Calculate Your Hourly Rates in the ... | https://hourlyratecalculator.co.uk/ |
+| 10 | I made a free calculator to figure out your ideal freelance ... | https://www.reddit.com/r/freelancing/comments/1m3936c/i_made_a_free_calculator_to_figure_out_your_ideal/ |
+
+#### Canada (locationCode 2124)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Freelance Rate Calculator | https://www.upwork.com/tools/freelance-rate-calculator |
+| 2 | Freelance Rate Calculator - How Much To Charge (2025 ... | https://freelancehourlyrate.com/ |
+| 3 | Canadian Freelance Rate Calculator 2026 \| Calculate Your ... | https://freelancerates.ca/ |
+| 4 | Freelance Rate Calculator | https://jasminewilliams.ca/freelance-rate-calculator/ |
+| 5 | Hourly Rate Calculator for Freelancers and Small Teams | https://clockify.me/hourly-rate-calculator |
+| 6 | Freelance & Self-Employed Hourly Rate Calculator 2026 | https://www.fastlancer.org/en/hourly-rate-calculator/ |
+| 7 | Freelance Rate Calculator Canada 2026 · Minimum Hourly Rate | https://canadacalculator.ca/freelance |
+| 8 | The Freelance Hourly Rate Calculator | https://offers.hubspot.com/freelance-hourly-rate-calculator |
+| 9 | How to Set Your Freelance Rate (FREE Calculator Template) | https://www.youtube.com/watch?v=4gCCItukU4A |
+| 10 | Freelance Hourly Rate Calculator | https://www.payoneer.com/resources/tools/freelance-hourly-rate-calculator/ |
+
+#### Australia (locationCode 2036)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Freelance Rate Calculator Australia - GoingSolo | https://goingsolo.au/rate |
+| 2 | Freelance Rate Calculator - How Much To Charge (2025 ... | https://freelancehourlyrate.com/ |
+| 3 | Hourly Rate Calculator for Australian freelancers - ChronoFlow | https://chronoflow.com.au/tools/hourly-rate-calculator |
+| 4 | Freelance Rate Calculator | https://www.upwork.com/tools/freelance-rate-calculator |
+| 5 | Hourly Rate Calculator for Freelancers and Small Teams | https://clockify.me/hourly-rate-calculator |
+| 6 | Free Freelance Rate Calculator | https://www.pinebill.app/tools/freelance-rate-calculator |
+| 7 | Hourly rate calculator for freelancers \| Australia - Conta | https://conta.com/au/freelance-hourly-rate-calculator/ |
+| 8 | Calculate Hourly Rate for Freelance / Salary / Wages | https://rkm.com.au/CALCULATORS/CALCULATOR-Hourly-Rate-MOBILE.html |
+| 9 | The Freelance Hourly Rate Calculator | https://offers.hubspot.com/freelance-hourly-rate-calculator |
+| 10 | Freelance Hourly/Daily Rate Calculator | https://web-dev-freelancing.com/tools/rate-calculator |
