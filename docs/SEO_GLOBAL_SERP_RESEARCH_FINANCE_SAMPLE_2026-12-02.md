@@ -1630,3 +1630,20 @@ The provider's final-URL retrieval completed after the earlier pending entries. 
 | 10 | Marks Percentage Calculator | https://cpsintl.in/calculator/marks-percentage.php |
 
 Batch 2 final reconciliation: 25/25 market-query pairs captured and archived; IDs 004–008 each have 5/5 market results (250 organic rows). Batch 2 is complete. Provider metadata and localization limitations stated above apply.
+
+
+## 34. Batch 3 — IDs 009–013 request ledger — 2026-12-03
+
+Batch 2 (IDs 004–008) was reconciled at 25/25 market-query captures and archived in Sections 29–33 plus the delayed ID 006 India supplement. Batch 3 was then started, following the requested five-ID cadence:
+
+| ID | Keyword | USA | UK | India | Canada | Australia |
+|---:|---|---|---|---|---|---|
+| 009 | loan amortization calculator | Pending | Pending | Pending | Pending | Pending |
+| 010 | savings goal calculator | Pending | Pending | Pending | Pending | Pending |
+| 011 | freelance hourly rate calculator | Pending | Pending | Pending | Pending | Pending |
+| 012 | profit margin calculator | Pending | Pending | Pending | Pending | Pending |
+| 013 | mortgage affordability calculator | Pending | Pending | Pending | Pending | Pending |
+
+All 25 requests were submitted with country locationCodes USA 2840, UK 2826, India 2356, Canada 2124, Australia 2036; languageCode=en; device=desktop; depth=10; finalUrls=true. Initial retrieval and one same-argument retry returned the provider's asynchronous final-URL processing message for all 25 pairs. No organic result positions or URLs are available yet; none are inferred or fabricated. The next task is to retry these same 25 requests, collect and archive each raw top-10 set, then reconcile the batch.
+
+Batch 3 status: 0/25 results retrieved; 25/25 requests submitted and pending. First-20 Research Gate remains NOT PASS until all applicable pairs are fully evidenced. IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; no merge/deploy or application-code changes.
