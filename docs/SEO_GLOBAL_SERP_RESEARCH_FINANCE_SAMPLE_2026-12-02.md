@@ -1694,3 +1694,83 @@ Query: `mortgage affordability calculator`; English; desktop; depth 10.
 | 10 | How Much House Can I Afford? – Affordability Calculator | https://www.dcu.org/plan/home-financing/how-much-home-can-i-afford.html |
 
 Other 21/25 completed result sets were returned in this retrieval pass and remain to be transcribed into the report's raw-result tables; they are not counted as fully archived until those tables are committed. This ledger therefore distinguishes provider retrieval from evidence archival. The two remaining pairs (ID 010 UK and ID 011 Canada) remain pending. First-20 Research Gate remains NOT PASS; IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only.
+
+
+### ID 009 — Loan Amortization Calculator — five-market raw organic results
+
+Query: `loan amortization calculator`; language=en; device=desktop; depth=10; finalUrls=true. Provider positions are preserved as returned.
+
+#### USA (locationCode 2840)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Amortization Calculator | https://www.calculator.net/amortization-calculator.html |
+| 2 | Amortization Calculator | https://www.bankrate.com/mortgages/amortization-calculator/ |
+| 3 | Amortization Calculator – Free Amortization Schedule | https://www.amortization-calc.com/ |
+| 4 | Amortizing Loan Calculator | https://www.unitedbank.com/calculator/simple-loan |
+| 5 | Loan Amortization Calculator | https://www.rpgconsultants.com/resources/calculators/loan-amortization-calculator/ |
+| 6 | Amortization Calculator | https://www.transunion.com/tools/amortization-calculator |
+| 7 | Amortizing Loan Calculator | https://lcef.org/calculators/SimpleLoan.html |
+| 8 | Calculate a Loan Payment and Amortization Schedule | https://www.smb-t.com/calculator/mortgage-loan |
+| 9 | FINRED \| Loan Calculators | https://finred.usalearning.gov/ToolsAndAddRes/Calculators/Loan |
+| 10 | Amortization Calculator - Payment Schedule | https://www.hsh.com/amortization-calculator.html |
+
+#### UK (locationCode 2826)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Amortization Calculator | https://www.calculator.net/amortization-calculator.html |
+| 2 | Amortization Calculator | https://www.bankrate.com/mortgages/amortization-calculator/ |
+| 3 | Amortization Calculator | https://www.transunion.com/tools/amortization-calculator |
+| 4 | Amortization Calculator – Free Amortization Schedule | https://www.amortization-calc.com/ |
+| 5 | Loan Amortisation Calculator | https://ifl.org.sg/loan-amortisation-calculator/ |
+| 6 | FINRED \| Loan Calculators | https://finred.usalearning.gov/ToolsAndAddRes/Calculators/Loan |
+| 7 | Loan Amortization Calculator | https://www.ngpf.org/understanding-amortization/ |
+| 8 | Amortization Schedule: Definition, Formula, and Calculation | https://www.investopedia.com/terms/a/amortization.asp |
+| 9 | How to make a Loan Amortization Calculator in Excel | https://www.youtube.com/watch?v=lVOnMh5yCyM |
+| 10 | Amortization extra payment calculator | https://www.usbank.com/home-loans/mortgage/mortgage-calculators/amortization-calculator.html |
+
+#### India (locationCode 2356)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Amortization Calculator | https://www.calculator.net/amortization-calculator.html |
+| 2 | Loan Amortization and Home Loan Calculator | https://www.federal.bank.in/loan-amortization |
+| 3 | Loan Amortization Calculator with EMI Schedule | https://credit.groww.in/calculators/amortization-calculator |
+| 4 | Home Loan EMI Calculator | https://homeloans.hdfc.bank.in/home-loan-emi-calculator |
+| 5 | Amortization Calculator | https://www.bankrate.com/mortgages/amortization-calculator/ |
+| 6 | Amortization Calculator | https://www.transunion.com/tools/amortization-calculator |
+| 7 | Amortizing Loan Calculator | https://www.thecommercialbank.net/calculator/simple-loan |
+| 8 | Amortization Schedule: Definition, Formula, and Calculation | https://www.investopedia.com/terms/a/amortization.asp |
+| 9 | EMI Calculator | https://investor.sebi.gov.in/calc/emi.html |
+| 10 | Home Loan Amortisation Calculator: Check EMI & ... | https://www.ltfinance.com/home-loan-amortisation-calculator |
+
+#### Canada (locationCode 2124)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Amortization Calculator | https://www.calculator.net/amortization-calculator.html |
+| 2 | Mortgage Calculator - Canada.ca | https://itools-ioutils.fcac-acfc.gc.ca/MC-CH/MortgageCalculator.aspx |
+| 3 | Amortizing Loan Calculator | https://dynamic.ca/en/insights-and-tools/tools/calculators/amortizing-loan.html |
+| 4 | Mortgage and Loan Amortization Schedule Calculator | https://www.ratehub.ca/mortgages/amortization-calculator |
+| 5 | Amortization Calculator – Free Amortization Schedule | https://www.amortization-calc.com/ |
+| 6 | Amortization Calculator | https://www.bankrate.com/mortgages/amortization-calculator/ |
+| 7 | Amortizing Loan Calculator (Canadian) | https://www.dodslandcreditunion.com/KJECalc/CASimpleLoan.html |
+| 8 | FINRED \| Loan Calculators | https://finred.usalearning.gov/ToolsAndAddRes/Calculators/Loan |
+| 9 | Free Loan Amortization Calculator & Schedule (Canada) | https://nomoredebts.org/financial-tools-resources/debt-money-management-calculators/personal-loan-repayment-amortization-calculator |
+| 10 | Amortization Calculator | https://www.transunion.com/tools/amortization-calculator |
+
+#### Australia (locationCode 2036)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Amortization Calculator | https://www.calculator.net/amortization-calculator.html |
+| 2 | Mortgage calculator - Moneysmart.gov.au | https://moneysmart.gov.au/home-loans/mortgage-calculator |
+| 3 | Amortization Calculator | https://www.bankrate.com/mortgages/amortization-calculator/ |
+| 4 | Mortgage Repayment Calculator \| Home Loan Repayments | https://www.commbank.com.au/digital/home-loans/mortgage-repayment-calculator |
+| 5 | Amortization Calculator (Remaining Balance) | https://www.mortgagechoice.com.au/home-loan-calculators/remaining-balance-calculator/ |
+| 6 | Home Loan Repayment Calculator | https://www.nab.com.au/personal/home-loans/calculators/loan-repayments-calculator |
+| 7 | Amortization Calculator – Free Amortization Schedule | https://www.amortization-calc.com/ |
+| 8 | Home loan calculators | https://www.macquarie.com.au/home-loans/home-loan-calculators.html |
+| 9 | Build an Australian Home Loan Amortization Calculator in ... | https://www.youtube.com/watch?v=I9D_L09Tx-8 |
+| 10 | Mortgage/Loan Calculator with Amortization Schedule | https://bretwhissel.net/amortization/ |
