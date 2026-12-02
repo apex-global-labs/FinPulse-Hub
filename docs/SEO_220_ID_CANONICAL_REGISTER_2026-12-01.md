@@ -661,3 +661,17 @@ Inspected the four commits between merge-base `240256f65f6cd69a154f1f81330d8f100
 ### Next resume point
 
 Complete the remaining country-specific SERP capture for the first 20 Finance IDs without repeating evidence already recorded, then extend the same evidence standard to IDs 021–220 using the existing intent map. Only after SERP coverage is sufficiently complete should Search Intent Gap Analysis compare competitor features with actual FinPulse runtime capabilities.
+
+
+## Global SERP research progress — 2026-12-03
+
+- Updated research document: `docs/SEO_GLOBAL_SERP_RESEARCH_FINANCE_SAMPLE_2026-12-02.md`; new country-specific competitor and demand evidence was appended for IDs 006, 007, 008, 009, 011, 012, 013, 014, 015, 017, 019 and 020.
+- IDs 001–020 remain **In progress**. This is not yet a complete 20-query × 5-market Google SERP capture; several markets/queries still lack direct result samples and reliable demand estimates.
+- New evidence examples include percentage demand + US organic competitors, profit-margin five-country estimates, UK mortgage overpayment tools, Canadian refinance break-even tools, Australian ATO student-loan repayment and Canada.ca retirement-income calculator.
+- Search volume remains third-party estimated data where stated; exact Google rank, full SERP top-10 by country, CPC, traffic and Search Console performance remain Not verified unless specifically sourced.
+- **Do not start Search Intent Gap Analysis yet.** Complete and reconcile the first-20 country SERP evidence first; then validate demand/competitors for IDs 021–220 using the existing Intent Map without rewriting or repeating it.
+- No application code, SEO metadata, formulas, routes, canonicals, sitemap or tool registry changed. PR #80 remains Open / Draft / Unmerged; no merge or production deployment.
+
+### Next resume point
+
+Continue the missing direct country-specific SERP samples for IDs 001–020 (prioritize IDs 001–005 market gaps, 008–010, 011–020), recording exact query, market, observed competitor/page type, intent fit and source URL. Once that first-20 coverage is sufficiently reconciled, proceed to demand/competitor validation for IDs 021–220 in batches using the existing map. Search Intent Gap Analysis starts only after that portfolio research gate.
