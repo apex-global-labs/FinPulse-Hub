@@ -3,22 +3,22 @@
 - **Authority:** This file is the single current status register for all 220 calculator IDs on PR #80.
 - **Branch:** `feat/seo-organic-growth-phase-1`
 - **Branch history:** subsequent commits after the code-tested head are documentation reconciliation and workflow path-filter changes only; no application, CSS, browser-test or diagnostic-script changes.
-- **Latest code-tested PR head:** `9dad06f3cdda1e939c7e34aadfcc6195ea8a7c70` (latest QA evidence below); subsequent branch commits are documentation-only.
+- **Latest code-tested PR head:** `e427353c61baa038f3e59977bd90c699f8ebbc3b` (Finance CI and browser suite PASS on this exact head; see 2026-12-02 addendum).
 - **PR:** [#80](https://github.com/apex-global-labs/FinPulse-Hub/pull/80) — Open, Draft, unmerged.
 - **Production baseline:** `main` at `240256f65f6cd69a154f1f81330d8f1002ef01d7`; production deployment remains unchanged.
 - **Inventory source:** `tool-category-mapping.json`; 220 unique stable IDs.
 - **Source detail:** `docs/SEO_220_TOOL_SCORECARD_2026-11-30.md` remains the detailed source/metadata audit. Where its historical notes conflict with this register's current-head gate, this register governs status.
-- **Last reconciled:** 2026-12-01.
+- **Last reconciled:** 2026-12-02.
 
 ## Portfolio status (single authoritative summary)
 
 | Dimension | Status | Evidence / qualification |
 |---|---:|---|
 | Inventory | 220/220 IDs present | Scorecard contains 220 distinct rows; inventory source is `tool-category-mapping.json`. |
-| Editorial review | 216/220 complete; 4 correction validations pending | ID 161 was a false-positive gap and is restored to complete; corrections for IDs 146, 149, 158 and 165 are implemented, with exact-head regression/CI validation pending. Supplemental audit reviewed IDs 146, 149, 158, 161 and 165; four source-backed corrections were required, while ID 161 was a false positive and remains complete. See `docs/SEO_EDITORIAL_GAP_AUDIT_146-165_2026-12-01.md`. Other completed reviews remain preserved. Completion means a documented source-based editorial review plus correction/test evidence where a correction was needed; pending rows are not assumed to lack draft content. |
+| Editorial review | **220/220 complete** | The four source-backed corrections for IDs 146, 149, 158 and 165 are now validated by the `npm test` step on exact PR head `e427353c61baa038f3e59977bd90c699f8ebbc3b` (Finance CI #46831539453 SUCCESS). ID 161 remains closed as a false positive. All other completed reviews remain preserved; no previously completed ID was re-audited. |
 | Existing content work | Preserve and reuse | Batch/source/rendered evidence recorded per row below; do not rewrite merely because editorial review is pending. |
 | Batch 5 & 6 | Protected; no redo | IDs 086–125 contain existing Batch 5/6 content and QA evidence in the Scorecard. Reconcile only missing sign-off/evidence; no implementation redo. |
-| Latest Finance CI / Browser Regression | **PASS** | Code candidate `a80b224`; Finance CI #46622522391 SUCCESS on prior tested branch head 624adf3: `npm test` 244/244; rendered SEO 220/220; functional audit 440/440, zero failures/runtime errors (artifact #15473846251). This run predates the current PR-head FAQ replacements, single-source cleanup and mobile LCP CSS patch; current head 862ebb has not yet received exact-head CI. |
+| Latest Finance CI / Browser Regression | **PASS — exact current head** | Finance CI [#46831539453](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46831539453) SUCCESS on `e427353c61baa038f3e59977bd90c699f8ebbc3b`; `npm run check`, `npm test`, Frankfurter API verification, and Desktop/Mobile Browser tests all passed. The test suite includes targeted regression assertions for IDs 146, 149, 158 and 165. Functional audit artifact #15580138613 was uploaded by the same run. |
 | Latest Lighthouse / CLS | **RUN SUCCESS; mobile TBT follow-up required** | #46622522380 on tested branch head `624adf3`; Mobile Home LCP 2.869s / TBT 15ms / CLS 0; Mobile Tool LCP 1.964s / TBT 265ms / CLS 0.0278; Desktop Home 0.659s / 0ms / 0; Desktop Tool 0.677s / 0ms / 0.0167. Home LCP and Tool TBT still need improvement. |
 | Mobile overflow blocker | **CLOSED for verified 375px routes** | Diagnostic #46622522463 SUCCESS; homepage and `?tool=savings` both document/body scrollWidth 375px. Scope remains these two routes at 375px. |
 | Live 220-URL crawl / Search Console | **NOT VERIFIED** | Branch-local tests and sitemap presence do not prove live-host crawlability, indexing or Google selection. |
@@ -629,3 +629,19 @@ Inspected the four commits between merge-base `240256f65f6cd69a154f1f81330d8f100
 2. If a minimal candidate is justified, implement it on the Draft branch only; then compare exact-head mobile Lighthouse LCP/TBT/CLS and visual/accessibility behavior against the established baseline.
 3. Do not repeat the 220-tool functional audit or IDs 021–220 search-intent research.
 4. Continue the broader SEO priority plan: Technical SEO, 220-tool content quality, global search intent, evidence-based performance, and Search Console measurement.
+
+
+---
+
+## Editorial validation closure — 2026-12-02 07:18 UTC
+
+- **Exact PR #80 head:** `e427353c61baa038f3e59977bd90c699f8ebbc3b`; PR #80 remains Open / Draft / Unmerged.
+- **Finance CI:** [run #46831539453](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46831539453) SUCCESS on the exact head. Steps `npm run check`, `npm test`, Frankfurter API verification and Desktop/Mobile Browser tests all passed.
+- **ID 146:** blank-line retention and numeric empty-line-as-zero regression assertions passed.
+- **ID 149:** plus-to-space decoding and encoded literal-plus (`%2B`) assertions passed.
+- **ID 158:** opaque RGB/HSL acceptance and alpha-bearing RGBA/HSLA rejection assertions passed.
+- **ID 165:** corrected target-percentage formula assertion passed; worked example remains 70 marks.
+- The 220-tool functional audit artifact [#15580138613](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46831539453) was uploaded by the same run. It is functional evidence, not Google indexing evidence.
+- **Editorial status:** 220/220 complete. No re-audit or rewrite of other IDs; Batch 5/6 remain protected.
+- **Next sequence:** begin the remaining global SERP research only for IDs 001–020. The existing source-backed intent research for IDs 021–220 is preserved and must not be repeated. Search-volume, keyword difficulty, CPC, rank and traffic metrics remain unverified unless supported by fresh evidence.
+- No merge or production deployment; PR #80 remains Draft.
