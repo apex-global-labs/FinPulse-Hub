@@ -565,14 +565,14 @@ This pass sought direct market-specific calculator pages for the remaining gaps.
 
 | ID | Stable ID / query | US | UK | India | Canada | Australia |
 |---:|---|:---:|:---:|:---:|:---:|:---:|
-| 001 | currency converter | D | D | P | D | P |
+| 001 | currency converter | D | D | D | D | D |
 | 002 | mortgage calculator | D | D | P | D | D |
 | 003 | loan calculator | D | NV | NV | D | NV |
 | 004 | EMI calculator | NV | NV | D | NV | NV |
 | 005 | compound interest calculator | D | D | D | D | D |
 | 006 | percentage calculator | D | D | D | D | D |
 | 007 | tip calculator | P | P | P | P | P |
-| 008 | car / auto loan calculator | D | NV | D | D | D |
+| 008 | car / auto loan calculator | D | D | D | D | D |
 | 009 | loan amortization calculator | P | P | P | P | P |
 | 010 | savings goal calculator | D | D | D | D | D |
 | 011 | freelance hourly-rate calculator | D | D | D | D | D |
@@ -580,7 +580,7 @@ This pass sought direct market-specific calculator pages for the remaining gaps.
 | 013 | mortgage affordability calculator | D | D | D | D | D |
 | 014 | mortgage payoff / extra payments | D | D | D | D | D |
 | 015 | mortgage refinance calculator | D | D | D | D | D |
-| 016 | personal loan calculator | NV | D | D | D | D |
+| 016 | personal loan calculator | D | D | D | D | D |
 | 017 | student loan repayment calculator | D | D | D | D | D |
 | 018 | simple interest calculator | P | D | D | D | NV |
 | 019 | retirement savings calculator | D | D | D | D | D |
@@ -604,8 +604,67 @@ This pass sought direct market-specific calculator pages for the remaining gaps.
 - ID 003 remains NV for UK, India and Australia; ID 004 remains NV for US, UK, Canada and Australia. A vehicle-loan EMI calculator is not promoted to the generic EMI head-term cell.
 - ID 007 remains P in all five markets: observed multi-country tip calculators provide useful functionality, but they do not constitute five independently verified local SERP captures.
 - ID 009 remains P in all five markets: global/multi-country amortization tools remain partial evidence, not five separate market-specific competitor captures.
-- ID 001 India and Australia remain P; ID 002 India remains P; ID 003 UK/India/Australia remain NV; ID 004 US/UK/Canada/Australia remain NV; ID 007 all five remain P; ID 008 UK remains NV; ID 009 all five remain P; ID 016 US remains NV; ID 018 US remains P and Australia NV.
+- ID 002 India remains P; ID 003 UK/India/Australia remain NV; ID 004 US/UK/Canada/Australia remain NV; ID 007 all five remain P; ID 009 all five remain P; ID 018 US remains P and Australia NV.
 - ID 020 is now D based on an observed US 401(k) savings/contribution calculator page; this is competitor evidence, not proof of a location-locked Google SERP or ranking.
-- Current source-page matrix totals: **72 D, 24 P/NV, 4 NA (100 cells)**. Exact ranks, complete local top-10 SERPs, measured query volumes, CPC, organic traffic and Search Console performance remain **Not verified**.
+- Current source-page matrix totals after this pass: **76 D, 20 P/NV, 4 NA (100 cells)**. Exact ranks, complete local top-10 SERPs, measured query volumes, CPC, organic traffic and Search Console performance remain **Not verified**.
 - **First-20 Research Gate remains IN PROGRESS.** The outstanding P/NV cells and location-locked SERP capture requirements prevent a PASS. IDs 021–220 validation and Search Intent Gap Analysis remain queued and have not started.
 - No application code, SEO metadata, formulas, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
+
+
+## 17. Fifth targeted P/NV evidence pass — 2026-12-03
+
+This pass revisited the outstanding cells from Section 16. D is assigned only where a direct calculator/converter page was observed with a meaningful match to the canonical query and the relevant market. These are competitor-page observations, not proof of a location-locked Google top-10 result or ranking.
+
+| ID | Market | Newly observed evidence | Matrix action |
+|---:|---|---|---|
+| 001 | India | Wise India currency-converter page provides a live currency conversion interface, supports INR among 140+ currencies, and includes India-localized currency conversion guidance. | India P → D |
+| 001 | Australia | OFX Australia currency-converter page is localized for Australia and provides live exchange-rate conversion; Travelex Australia also offers an AUD-origin currency converter for nearly 50 currencies. | Australia P → D |
+| 008 | UK | Lloyds UK Car Finance Calculator models monthly car-finance repayments, total repayment, and PCP vs HP options; Auto Trader UK also offers a car-finance calculator. | UK NV → D |
+| 016 | US | Bankrate US Personal Loan Calculator directly estimates monthly payment, total amount paid, total interest and an amortization schedule. | US NV → D |
+
+### Updated market-cell matrix
+
+| ID | Stable ID / query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | D | D | D | D | D |
+| 002 | mortgage calculator | D | D | P | D | D |
+| 003 | loan calculator | D | NV | NV | D | NV |
+| 004 | EMI calculator | NV | NV | D | NV | NV |
+| 005 | compound interest calculator | D | D | D | D | D |
+| 006 | percentage calculator | D | D | D | D | D |
+| 007 | tip calculator | P | P | P | P | P |
+| 008 | car / auto loan calculator | D | D | D | D | D |
+| 009 | loan amortization calculator | P | P | P | P | P |
+| 010 | savings goal calculator | D | D | D | D | D |
+| 011 | freelance hourly-rate calculator | D | D | D | D | D |
+| 012 | profit margin calculator | D | D | D | D | D |
+| 013 | mortgage affordability calculator | D | D | D | D | D |
+| 014 | mortgage payoff / extra payments | D | D | D | D | D |
+| 015 | mortgage refinance calculator | D | D | D | D | D |
+| 016 | personal loan calculator | D | D | D | D | D |
+| 017 | student loan repayment calculator | D | D | D | D | D |
+| 018 | simple interest calculator | P | D | D | D | NV |
+| 019 | retirement savings calculator | D | D | D | D | D |
+| 020 | 401(k) contribution calculator | D | NA | NA | NA | NA |
+
+### Sources added
+
+- Wise India Currency Converter: https://wise.com/in/currency-converter/
+- OFX Australia Currency Converter: https://www.ofx.com/en-au/currency-converter/
+- Travelex Australia Currency Converter: https://www.travelex.com.au/Currency-Converter
+- Lloyds UK Car Finance Calculator: https://www.lloydsbank.com/car-finance/calculator.html
+- Auto Trader UK Car Finance Calculator: https://www.autotrader.co.uk/cars/finance/calculator
+- Bankrate US Personal Loan Calculator: https://www.bankrate.com/loans/personal-loans/personal-loan-calculator/
+
+### Remaining first-20 P/NV cells
+
+- ID 002: India — P.
+- ID 003: UK, India, Australia — NV.
+- ID 004: US, UK, Canada, Australia — NV. Do not substitute generic monthly-repayment calculators for exact EMI intent.
+- ID 007: all five markets — P. Multi-country tools do not prove five separate local SERP result sets.
+- ID 009: all five markets — P. Global country-selector amortization tools remain partial evidence.
+- ID 018: US — P; Australia — NV.
+
+Current source-page matrix totals: **76 D, 20 P/NV, 4 NA (100 cells)**. Exact Google positions, complete location-locked top-10 SERP composition, search volumes verified by Google, CPC, organic traffic and Search Console performance remain **Not verified**.
+
+**First-20 Research Gate remains IN PROGRESS.** This pass reduces the unresolved cell count but does not satisfy the full location-locked SERP evidence requirement. IDs 021–220 validation and Search Intent Gap Analysis remain queued and have not started. No code, formulas, metadata, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
