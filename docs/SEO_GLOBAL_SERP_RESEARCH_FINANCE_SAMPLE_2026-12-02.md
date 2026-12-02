@@ -1610,3 +1610,23 @@ Query `car loan calculator`; English; desktop; depth 10; direct URLs. Organic ro
 Capture limitations: provider supplied country locationCode, languageCode=en, device=desktop, organic positions, titles and direct URLs. Physical searcher location, separate Google interface-language setting, and precise timestamp/timezone were not independently supplied. These are provider-localized SERP results, not proof of stable rankings. SERP features such as AI Overview/PAA are excluded from the organic position list. Some results are generic or cross-market rather than clearly localized (notably EMI in UK/Australia and the global tip results); preserved exactly as returned, not reclassified as local demand.
 
 ID 006 India (locationCode 2356) remains pending direct-URL retrieval after repeated provider processing responses. Therefore Batch 2 status: 24/25 market-query captures archived; ID 006 India pending. IDs 004, 005, 007 and 008 have 5/5 captures each. Do not start Batch 3 until the remaining pair is collected and archived. First-20 Research Gate remains NOT PASS; IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; no source-code or production changes.
+
+
+### ID 006 India — delayed result appended (locationCode 2356)
+
+The provider's final-URL retrieval completed after the earlier pending entries. This closes the remaining market-query pair for ID 006.
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Percentage Calculator | https://percentagecalculator.net/ |
+| 2 | Percentage Calculator | https://www.calculator.net/percent-calculator.html |
+| 3 | Online Percentage Calculator | https://centrepointschools.com/calculator/percentage.html |
+| 4 | Marks Percentage Calculator | https://www.gigacalculator.com/calculators/marks-percentage-calculator.php |
+| 5 | Calculate Percent (with a calculator) \| Finding a Percentage | https://www.youtube.com/watch?v=GB1p4I0_ynE |
+| 6 | Percentage Calculator | https://www.calculatorsoup.com/calculators/math/percentage.php |
+| 7 | Percentage Calculator | https://www.omnicalculator.com/math/percentage |
+| 8 | How to find out Percentage from Calculator Easy Way | https://www.youtube.com/watch?v=2xRErv9OT_s |
+| 9 | Percentage Calculator – Apps on Google Play | https://play.google.com/store/apps/details?id=com.grizplayapp.percentagecalc&hl=en_IN |
+| 10 | Marks Percentage Calculator | https://cpsintl.in/calculator/marks-percentage.php |
+
+Batch 2 final reconciliation: 25/25 market-query pairs captured and archived; IDs 004–008 each have 5/5 market results (250 organic rows). Batch 2 is complete. Provider metadata and localization limitations stated above apply.
