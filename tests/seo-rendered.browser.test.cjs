@@ -470,7 +470,7 @@ test("original HTML leaves canonical selection to the route-aware runtime", asyn
 test("tool canonicals ignore non-route query parameters", async () => {
   const server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
-    const path = pathname.replace(/^\\/+/, "") || "index.html";
+    const path = pathname.replace(/^\/+/, "") || "index.html";
     try {
       const data = await readFile(join(process.cwd(), path));
       const type = path.endsWith(".css") ? "text/css"
