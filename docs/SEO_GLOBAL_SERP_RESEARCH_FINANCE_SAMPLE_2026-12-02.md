@@ -1113,3 +1113,10 @@ Provider: OpenSEO Google organic SERP endpoint. Exact query: `mortgage calculato
 Capture metadata available in provider response: query, country locationCode, languageCode=en, device=desktop, organic position, title, domain and direct URL. The provider response did not independently verify physical searcher location, separate Google interface-language setting, or provide explicit capture timestamp/timezone. These remain unverified; classify these as provider-localized SERP captures, not physical-location-verified captures or guaranteed stable rankings. The India result set mixes India-local EMI results with globally visible mortgage calculators; retain exact query wording and do not infer that all results are India-specific products.
 
 ID 002 status: five of five provider-localized top-10 result sets returned and archived (50 organic URLs). Research Gate remains NOT PASS until required metadata limitations are reconciled under the evidence standard. ID 003 is next in the approved sequence. IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; no application code, formulas, metadata, routes, canonicals, sitemap or registry changed; no merge or deployment.
+
+
+## 25. ID 003 — loan calculator, five-market SERP requests started — 2026-12-03
+
+Exact query: `loan calculator`. Requested markets: USA (2840), UK (2826), India (2356), Canada (2124), Australia (2036). Settings: English (`en`), desktop, depth 10, direct final URLs (`finalUrls=true`). The provider returned the asynchronous "Reading final URLs takes a few minutes" state for all five markets. These requests are pending; no organic positions or URLs are recorded yet. The identical request was retried once and remained pending, at no extra charge per provider behavior.
+
+ID 002 five-market captures are archived in Section 24. ID 003 must not be marked complete until all five result sets return ordered organic positions and direct URLs and are archived. The First-20 Research Gate remains NOT PASS; IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; PR remains Draft / Unmerged; no deployment.
