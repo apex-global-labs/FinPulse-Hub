@@ -675,3 +675,16 @@ Complete the remaining country-specific SERP capture for the first 20 Finance ID
 ### Next resume point
 
 Continue the missing direct country-specific SERP samples for IDs 001–020 (prioritize IDs 001–005 market gaps, 008–010, 011–020), recording exact query, market, observed competitor/page type, intent fit and source URL. Once that first-20 coverage is sufficiently reconciled, proceed to demand/competitor validation for IDs 021–220 in batches using the existing map. Search Intent Gap Analysis starts only after that portfolio research gate.
+
+
+## Global SERP research update — 2026-12-03 (continued)
+
+- Extended `docs/SEO_GLOBAL_SERP_RESEARCH_FINANCE_SAMPLE_2026-12-02.md` with direct market-source observations for IDs 001, 002, 004, 005, 010, 016 and 019: OANDA currency-rate methodology; MoneyHelper UK mortgage repayment/affordability and savings; Moneysmart Australia mortgage, compound-interest and personal-loan tools; SEBI Investor EMI calculator; Canada.ca retirement-income calculator.
+- These are observed provider/public-authority pages, not verified country-locked Google top-10 rankings. No rank or traffic claim is made.
+- IDs 001–020 remain **In progress**. Full 20-query × 5-market SERP coverage and comparable demand data are not complete.
+- Search Intent Gap Analysis has **not** started. IDs 021–220 validation remains queued until first-20 coverage is reconciled.
+- No application code, metadata, formulas, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
+
+### Next resume point
+
+Continue filling and reconciling the missing market/query cells for IDs 001–020. For every sample record exact query, market, competitor/result page, page type, intent fit and source URL; mark unsupported demand/SERP data Not verified. Only after first-20 coverage is sufficiently complete move to IDs 021–220 demand/competitor validation using the existing Intent Map, then Search Intent Gap Analysis.
