@@ -21,6 +21,7 @@
 | Latest Finance CI / Browser Regression | **PASS — exact current head** | Finance CI [#46831539453](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46831539453) SUCCESS on `e427353c61baa038f3e59977bd90c699f8ebbc3b`; `npm run check`, `npm test`, Frankfurter API verification, and Desktop/Mobile Browser tests all passed. The test suite includes targeted regression assertions for IDs 146, 149, 158 and 165. Functional audit artifact #15580138613 was uploaded by the same run. |
 | Latest Lighthouse / CLS | **RUN SUCCESS; mobile TBT follow-up required** | #46622522380 on tested branch head `624adf3`; Mobile Home LCP 2.869s / TBT 15ms / CLS 0; Mobile Tool LCP 1.964s / TBT 265ms / CLS 0.0278; Desktop Home 0.659s / 0ms / 0; Desktop Tool 0.677s / 0ms / 0.0167. Home LCP and Tool TBT still need improvement. |
 | Mobile overflow blocker | **CLOSED for verified 375px routes** | Diagnostic #46622522463 SUCCESS; homepage and `?tool=savings` both document/body scrollWidth 375px. Scope remains these two routes at 375px. |
+| Global SERP / demand validation | **In progress — initial Finance sample recorded** | `docs/SEO_GLOBAL_SERP_RESEARCH_FINANCE_SAMPLE_2026-12-02.md` records the first evidence-backed sample for IDs 001–020 across USA, UK, India, Canada and Australia. This is not a completed 20×5 SERP capture; third-party volume/KD estimates are explicitly qualified. Existing regional intent research for IDs 021–220 is preserved and must not be repeated. |
 | Live 220-URL crawl / Search Console | **NOT VERIFIED** | Branch-local tests and sitemap presence do not prove live-host crawlability, indexing or Google selection. |
 | SEO-ready / AdSense-ready | **NOT CLAIMED** | No blanket readiness or indexing claim. AdSense remains deferred. |
 
@@ -645,3 +646,18 @@ Inspected the four commits between merge-base `240256f65f6cd69a154f1f81330d8f100
 - **Editorial status:** 220/220 complete. No re-audit or rewrite of other IDs; Batch 5/6 remain protected.
 - **Next sequence:** begin the remaining global SERP research only for IDs 001–020. The existing source-backed intent research for IDs 021–220 is preserved and must not be repeated. Search-volume, keyword difficulty, CPC, rank and traffic metrics remain unverified unless supported by fresh evidence.
 - No merge or production deployment; PR #80 remains Draft.
+
+
+## Global SERP research checkpoint — 2026-12-02
+
+- Initial finance SERP/competitor sample recorded in `docs/SEO_GLOBAL_SERP_RESEARCH_FINANCE_SAMPLE_2026-12-02.md` for IDs 001–020 and the five requested markets (USA, UK, India, Canada, Australia).
+- Country-split third-party query estimates were captured for currency converter, mortgage calculator, loan calculator, EMI calculator, compound-interest calculator, personal-loan calculator, mortgage-payment calculator and narrower amortized-loan phrasing. Percentage and several additional finance clusters received initial evidence in the report addendum.
+- Competitor examples include OANDA/XE/Wise and US financial publishers; UK MoneyHelper; India Paisabazaar; Canadian Ratehub/WOWA/CMHC; Australian Moneysmart/Canstar. Country and query coverage limitations are explicitly listed per ID.
+- **Research remains partial.** No claim of complete five-market SERPs, exact Google rank, full keyword volume coverage, or traffic potential. Third-party estimates are not Google Search Console performance data.
+- The canonical 220-ID intent map already contains regional terminology/source research for IDs 001–220. Do not recreate it or repeat completed IDs 021–220. Continue the new demand/competitor layer only where evidence is missing.
+- **Code QA provenance:** latest application/test code head remains `e427353c61baa038f3e59977bd90c699f8ebbc3b`, Finance CI #46831539453 SUCCESS. Subsequent commits `36059c9`, `60b484a` and `4669470` are documentation-only; no application code, CSS, tests, formulas, routes or sitemap changed, so the exact-head code QA remains valid.
+- PR #80 remains Open / Draft / Unmerged. No merge or production deployment.
+
+### Next resume point
+
+Complete the remaining country-specific SERP capture for the first 20 Finance IDs without repeating evidence already recorded, then extend the same evidence standard to IDs 021–220 using the existing intent map. Only after SERP coverage is sufficiently complete should Search Intent Gap Analysis compare competitor features with actual FinPulse runtime capabilities.
