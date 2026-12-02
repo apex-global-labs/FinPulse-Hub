@@ -201,3 +201,39 @@ This addendum extends, but does not close, the first-20 country SERP review. Sea
 - IDs 021–220 demand/competitor validation remains queued until the first-20 country SERP evidence has been reconciled to the coverage standard.
 - No application code, SEO metadata, formulas, routes, canonical URLs, sitemap or registry was changed.
 - PR #80 remains Draft / Unmerged; no production deployment.
+
+
+## 10. Further direct market-source evidence — 2026-12-03
+
+This pass adds specific public-authority or established-provider pages for selected gaps. These are source/page observations, not proof that a page ranked in a particular Google position or appeared in a complete country-locked top 10.
+
+| ID | Tool | Market | Observed page and useful SERP/competitor evidence | Remaining gap |
+|---:|---|---|---|---|
+| 001 | Currency Converter | Global provider | OANDA's converter documents its rate basis (daily average bid/ask), major currencies including USD, GBP, INR, CAD and AUD, and historical rates back to 1990. | Exact country-specific organic result sets and comparable volume split still incomplete. |
+| 002 | Mortgage Calculator | UK; Australia | MoneyHelper offers repayment and affordability as separate tasks, with interest-only vs repayment options and lender caveats. Moneysmart AU offers principal-and-interest repayment estimates, repayment frequency, fees, and a published RBA average-rate reference. | US/India/Canada direct SERP snapshots and remaining country-specific query evidence need reconciliation. |
+| 004 | EMI Calculator | India | SEBI Investor's EMI calculator provides loan amount, interest rate and tenure inputs; SEBI's calculator directory also lists EMI among its investor tools. | India result sample is now broader; US/UK/Canada/Australia exact-query demand and result relevance remain to be documented. |
+| 005 | Compound Interest | Australia | Moneysmart AU explains initial deposit timing, regular contribution timing, compounding credit frequency and inflation caveats in its calculator. | Previously recorded Canada/US evidence; UK/India query-level SERP capture remains incomplete. |
+| 010 | Savings Goal | UK | MoneyHelper's savings calculator supports target amount, regular savings amount and deadline/time-to-goal calculations. | US/Australia evidence already recorded; India/Canada direct query-specific SERP samples remain incomplete. |
+| 016 | Personal Loan | Australia | Moneysmart AU's calculator covers repayment, borrowing capacity and early repayment scenarios; discloses fees excluded, repayment-frequency assumptions and estimate limitations. | India competitor evidence already recorded; direct US/UK/Canada result samples and country demand coverage remain incomplete. |
+| 019 | Retirement Savings | Canada | Canada.ca's Retirement Income Calculator incorporates CPP, OAS, employer pensions, RRSP/TFSA and other income sources. | US FINRA evidence already recorded; UK/India/Australia direct query-specific evidence remains incomplete. |
+
+### Sources added
+
+- OANDA currency converter and rate methodology: https://www.oanda.com/currency-converter/en/
+- MoneyHelper mortgage repayment: https://www.moneyhelper.org.uk/en/homes/buying-a-home/mortgage-repayment-calculator
+- MoneyHelper mortgage affordability: https://www.moneyhelper.org.uk/en/homes/buying-a-home/mortgage-affordability-calculator
+- Moneysmart Australia mortgage calculator: https://moneysmart.gov.au/home-loans/mortgage-calculator
+- SEBI Investor EMI calculator: https://investor.sebi.gov.in/calc/emi.html
+- SEBI Investor calculator directory: https://investor.sebi.gov.in/calculators/
+- Moneysmart Australia compound-interest calculator: https://moneysmart.gov.au/saving/compound-interest-calculator
+- MoneyHelper UK savings calculator: https://www.moneyhelper.org.uk/en/savings/how-to-save/savings-calculator
+- Moneysmart Australia personal-loan calculator: https://moneysmart.gov.au/Loans/personal-loan-calculator
+- Canada.ca Retirement Income Calculator: https://www.canada.ca/en/services/benefits/publicpensions/cpp/retirement-income-calculator.html
+
+### Coverage boundary after this pass
+
+- Added direct market-source evidence for IDs 001, 002, 004, 005, 010, 016 and 019.
+- IDs 001–020 remain **In progress**: not every ID has direct evidence for all five markets, and not every query has comparable country-level demand data.
+- The five-market coverage standard remains: exact query + market + observed competitor/result page + page type + intent fit + source URL; mark unavailable evidence explicitly rather than inferring it.
+- No Search Intent Gap Analysis has started. IDs 021–220 remain queued.
+- No application code, page metadata, formula, route, canonical, sitemap or registry changed. PR #80 remains Draft / Unmerged; no deployment.
