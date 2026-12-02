@@ -482,3 +482,66 @@ This pass focused on the remaining country/query gaps. Only direct calculator pa
 - Fidelity 2026/2027 401(k) contribution-limit guide: https://www.fidelity.com/learning-center/smart-money/401k-contribution-limit
 
 **Gate status remains IN PROGRESS.** This pass reduced several P/NV cells, but material gaps remain: IDs 001 (UK/India/Australia), 002 (India), 003 (UK/India/Canada/Australia), 004 (US/UK/Canada/Australia), 006 (India/Australia), 007 (all five markets), 008 (UK/India), 009 (all five markets remain only partial), 011 (US), 014 (Canada), 015 (India), 016 (US/Canada), 018 (US/India/Canada/Australia) and 020 (US calculator SERP). These are next research targets. No ID 021–220 work and no Search Intent Gap Analysis started.
+
+
+## 15. Third targeted P/NV evidence pass — 2026-12-03
+
+This pass focused on direct country-specific calculator pages for the remaining first-20 gaps. The classifications below describe observed competitor pages and intent fit; they do not establish Google rank or a location-locked top-10 SERP.
+
+| ID | Market | Newly observed evidence | Matrix action |
+|---:|---|---|---|
+| 003 | Canada | First National Bank of Canada Loan Calculator accepts loan amount, payment frequency, product, term and interest rate, and estimates payment, total interest and total payment. This is a general loan calculator rather than only a personal-loan page. | Canada NV → D |
+| 010 | Canada | Oakwise Savings Goal Calculator is explicitly built for Canada; Promissory.ca also provides a Canadian savings-goal calculator with goal, existing savings, monthly contribution and optional interest. | Canada P → D |
+| 011 | US | The Number Desk US Freelance Hourly Rate Calculator explicitly uses US federal tax assumptions; Mursa's US-focused hourly-rate calculator covers self-employment tax and state income tax context. | US NV → D |
+| 016 | Canada | Scotiabank Personal Loan Calculator estimates payment options and repayment; TD Canada Trust's Personal Loan and Line of Credit Payment Calculator estimates payments for Canadian borrowers. | Canada P → D |
+| 018 | India | ICAI's Vitiyagyan Simple Interest Calculator accepts principal, interest rate and tenure and identifies the initiative as financial-literacy support for Indians. FinanceControl also labels its simple-interest tool for India. | India P → D |
+| 018 | Canada | HowToStart.ca Simple Interest Calculator is explicitly labelled for Canada and calculates interest from a user-entered principal, annual rate and duration. | Canada NV → D |
+
+### Updated market-cell matrix
+
+| ID | Stable ID / query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | D | P | P | D | P |
+| 002 | mortgage calculator | D | D | P | D | D |
+| 003 | loan calculator | D | NV | NV | D | NV |
+| 004 | EMI calculator | NV | NV | D | NV | NV |
+| 005 | compound interest calculator | D | D | D | D | D |
+| 006 | percentage calculator | D | D | NV | D | NV |
+| 007 | tip calculator | P | P | P | P | P |
+| 008 | car / auto loan calculator | D | NV | NV | D | D |
+| 009 | loan amortization calculator | P | P | P | P | P |
+| 010 | savings goal calculator | D | D | D | D | D |
+| 011 | freelance hourly-rate calculator | D | D | D | D | D |
+| 012 | profit margin calculator | D | D | D | D | D |
+| 013 | mortgage affordability calculator | D | D | D | D | D |
+| 014 | mortgage payoff / extra payments | D | D | D | P | D |
+| 015 | mortgage refinance calculator | D | D | NV | D | D |
+| 016 | personal loan calculator | NV | D | D | D | D |
+| 017 | student loan repayment calculator | D | D | D | D | D |
+| 018 | simple interest calculator | P | D | D | D | NV |
+| 019 | retirement savings calculator | D | D | D | D | D |
+| 020 | 401(k) contribution calculator | P | NA | NA | NA | NA |
+
+### Sources added
+
+- First National Bank of Canada Loan Calculator: https://online.fnbc.ca/ToolsAndCalculators/Calculators/LoanCalculator/
+- Oakwise Canada Savings Goal Calculator: https://oakwise.ca/tools/savings-goal
+- Promissory Canada Savings Goal Calculator: https://www.promissory.ca/tools/savings-goal-calculator/
+- The Number Desk US Freelance Hourly Rate Calculator: https://thenumberdesk.com/tools/freelance-rate/
+- Mursa US Freelance Hourly Rate Calculator: https://www.mursa.me/blog/freelance-hourly-rate-calculator-us
+- Scotiabank Canada Personal Loan Calculator: https://www.scotiabank.com/ca/en/personal/loans-lines/personal-loan/personal-loan-calculator.html
+- TD Canada Trust Personal Loan and Line of Credit Payment Calculator: https://ix3.apps.td.com/en/loan-payment-calculator
+- ICAI Vitiyagyan Simple Interest Calculator: https://vitiyagyan.icai.org/simple-interest-calculator/
+- FinanceControl India Interest Calculator: https://financecontrol.net/banking/interest-calculator/
+- HowToStart Canada Simple Interest Calculator: https://howtostart.ca/tools/simple-interest-calculator/
+
+### Evidence decisions and remaining gaps
+
+- ID 007 remains P in all five markets: TaxAndTip and similar pages offer multi-country selectors, but the current evidence does not establish five distinct market-specific SERP results.
+- ID 009 remains P in all five markets: multi-region amortization tools remain adjacent/global evidence rather than five locally verified calculator results.
+- ID 018 US remains P: a US-focused search did not yet establish a sufficiently clear US-specific direct simple-interest calculator page. Australia remains NV.
+- ID 020 US remains P: IRS/Fidelity contribution-limit information is useful jurisdictional context, not proof of a dedicated 401(k) contribution-calculator SERP result.
+- ID 001 UK, India and Australia remain P; ID 002 India remains P; ID 003 UK, India and Australia remain NV; ID 004 US/UK/Canada/Australia remain NV; ID 006 India/Australia remain NV; ID 008 UK/India remain NV; ID 014 Canada remains P; ID 015 India remains NV; ID 016 US remains NV.
+- This matrix records competitor-page coverage only. Exact Google positions, complete local top-10 composition, search volume, CPC, traffic and Search Console performance remain **Not verified** unless separately measured.
+- **First-20 Research Gate remains IN PROGRESS.** IDs 021–220 validation and Search Intent Gap Analysis remain queued and have not started.
+- No application code, SEO metadata, formulas, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
