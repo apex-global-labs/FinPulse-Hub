@@ -322,21 +322,21 @@ Legend:
 | 002 | mortgage calculator | D | D | P | D | D |
 | 003 | loan calculator | D | NV | NV | NV | NV |
 | 004 | EMI calculator | NV | NV | D | NV | NV |
-| 005 | compound interest calculator | D | NV | D | D | D |
-| 006 | percentage calculator | D | NV | NV | NV | NV |
+| 005 | compound interest calculator | D | D | D | D | D |
+| 006 | percentage calculator | D | D | NV | D | NV |
 | 007 | tip calculator | P | P | P | P | P |
 | 008 | car / auto loan calculator | D | NV | NV | P | P |
 | 009 | loan amortization calculator | P | P | P | P | P |
-| 010 | savings goal calculator | D | D | NV | P | D |
+| 010 | savings goal calculator | D | D | D | P | D |
 | 011 | freelance hourly-rate calculator | NV | NV | D | NV | NV |
-| 012 | profit margin calculator | D | NV | NV | D | NV |
-| 013 | mortgage affordability calculator | P | D | P | P | P |
-| 014 | mortgage payoff / extra payments | D | D | NV | P | NV |
-| 015 | mortgage refinance calculator | D | NV | NV | D | D |
-| 016 | personal loan calculator | NV | NV | D | P | D |
-| 017 | student loan repayment calculator | D | P | D | D | D |
-| 018 | simple interest calculator | P | NV | P | NV | NV |
-| 019 | retirement savings calculator | D | D | P | D | D |
+| 012 | profit margin calculator | D | D | D | D | NV |
+| 013 | mortgage affordability calculator | D | D | D | D | P |
+| 014 | mortgage payoff / extra payments | D | D | D | P | D |
+| 015 | mortgage refinance calculator | D | D | NV | D | D |
+| 016 | personal loan calculator | NV | D | D | P | D |
+| 017 | student loan repayment calculator | D | D | D | D | D |
+| 018 | simple interest calculator | P | D | P | NV | NV |
+| 019 | retirement savings calculator | D | D | D | D | D |
 | 020 | 401(k) contribution calculator | P | NA | NA | NA | NA |
 
 **Important interpretation:** This is a source-evidence coverage matrix, not a claim that a location-locked Google SERP has been captured for each D cell. D means a relevant market/jurisdiction-specific competitor page was observed. P must not be upgraded to D without a direct, relevant calculator page or a properly captured local result. Search position and full top-10 composition remain **Not verified**.
@@ -355,3 +355,70 @@ Legend:
 - Do not begin IDs 021–220 demand/competitor validation until the first-20 gate is explicitly reconciled and accepted.
 - Do not begin Search Intent Gap Analysis until IDs 021–220 validation is complete.
 - No application code, metadata, formulas, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
+
+
+## 13. Targeted P/NV evidence update and matrix reconciliation — 2026-12-03
+
+This pass searched remaining P/NV cells and upgraded only those supported by a direct, relevant calculator page. These are source-page observations, not location-locked Google rank claims.
+
+| ID | Market | Newly observed evidence | Matrix action |
+|---:|---|---|---|
+| 005 | UK | Hopi Compound Interest Calculator accepts starting deposit, monthly contribution, annual rate and term; states monthly compounding and contribution timing. | UK NV → D |
+| 006 | UK, Canada | KDF Tech Percentage Calculator explicitly identifies UK and Canada localization/default support, with percentage-of, percentage-change and reverse-percentage modes. | UK NV → D; Canada NV → D |
+| 010 | India | Multiply India Savings Goal Calculator and additional India savings-goal calculator pages model target amount, current savings/contribution frequency and assumed interest/return. | India NV → D |
+| 012 | UK, India | Shopify has localized UK and India Profit Margin Calculator pages; both explain margin vs markup and use selling price/cost inputs. | UK NV → D; India NV → D |
+| 013 | US, India, Canada | Fannie Mae US Mortgage Affordability Calculator; HDFC Bank and ICICI Bank India home-loan affordability calculators; CMHC Canada affordability calculator. | US P → D; India P → D; Canada P → D |
+| 014 | India, Australia | ICICI Bank India Home Loan Prepayment Calculator; Australian extra-repayment calculators from Finder, MFAA and other local providers. | India NV → D; Australia NV → D |
+| 015 | UK | Mortgage Calculator UK Remortgage Calculator models existing balance, equity withdrawal, rate, term and repayments. | UK NV → D |
+| 016 | UK | Lloyds Personal Loan Calculator estimates fixed-rate loan interest and monthly repayments for UK residents. | UK NV → D |
+| 017 | UK | DebtWren UK Student Loan Repayment Calculator models UK repayment plans, salary thresholds, current deductions and projected write-off. GOV.UK repayment guidance remains the primary policy source. | UK P → D |
+| 018 | UK | Numbersmith Simple Interest Calculator explains and calculates I = P × r × t. | UK NV → D |
+| 019 | India | NISM Retirement Planning Calculator and HDFC Mutual Fund Retirement Calculator estimate retirement corpus and required periodic investment. | India P → D |
+
+### Updated market-cell matrix
+
+| ID | Stable ID / query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | D | P | P | P | P |
+| 002 | mortgage calculator | D | D | P | D | D |
+| 003 | loan calculator | D | NV | NV | NV | NV |
+| 004 | EMI calculator | NV | NV | D | NV | NV |
+| 005 | compound interest calculator | D | D | D | D | D |
+| 006 | percentage calculator | D | D | NV | D | NV |
+| 007 | tip calculator | P | P | P | P | P |
+| 008 | car / auto loan calculator | D | NV | NV | P | P |
+| 009 | loan amortization calculator | P | P | P | P | P |
+| 010 | savings goal calculator | D | D | D | P | D |
+| 011 | freelance hourly-rate calculator | NV | NV | D | NV | NV |
+| 012 | profit margin calculator | D | D | D | D | NV |
+| 013 | mortgage affordability calculator | D | D | D | D | P |
+| 014 | mortgage payoff / extra payments | D | D | D | P | D |
+| 015 | mortgage refinance calculator | D | D | NV | D | D |
+| 016 | personal loan calculator | NV | D | D | P | D |
+| 017 | student loan repayment calculator | D | D | D | D | D |
+| 018 | simple interest calculator | P | D | P | NV | NV |
+| 019 | retirement savings calculator | D | D | D | D | D |
+| 020 | 401(k) contribution calculator | P | NA | NA | NA | NA |
+
+### New source URLs
+
+- Hopi UK Compound Interest Calculator: https://hopi.co.uk/compound-interest-calculator/
+- KDF Tech Percentage Calculator (US/Canada/UK localization): https://kdftek.com/tools/percentage-calculator/
+- Multiply India Savings Goal Calculator: https://multiply.org.in/en/savings/savings-goal-calculator/
+- Shopify UK Profit Margin Calculator: https://www.shopify.com/uk/tools/profit-margin-calculator
+- Shopify India Profit Margin Calculator: https://www.shopify.com/in/tools/profit-margin-calculator
+- Fannie Mae Mortgage Affordability Calculator: https://yourhome.fanniemae.com/calculators-tools/mortgage-affordability-calculator
+- CMHC Mortgage Affordability Calculator: https://www.cmhc-schl.gc.ca/consumers/home-buying/calculators/affordability-calculator
+- HDFC Bank India Affordability Calculator: https://homeloans.hdfc.bank.in/affordability-calculator
+- ICICI Bank India Home Loan Affordability Calculator: https://www.icici.bank.in/personal-banking/loans/home-loan/affordability-calculator
+- ICICI Bank India Home Loan Prepayment Calculator: https://www.icici.bank.in/personal-banking/loans/home-loan/prepayment-calculator
+- Finder Australia Extra Mortgage Repayment Calculator: https://www.finder.com.au/home-loans/home-loan-calculators/extra-loan-payments-calculator
+- MFAA Australia Loan Repayment Calculator: https://findabroker.mfaa.com.au/loan-repayment-calculator/
+- Mortgage Calculator UK Remortgage Calculator: https://www.mortgagecalculator.uk/remortgage/
+- Lloyds UK Personal Loan Calculator: https://www.lloydsbank.com/loans/loan-calculator.html
+- DebtWren UK Student Loan Repayment Calculator: https://debtwren.com/student-loan-repayment-calculator
+- Numbersmith UK Simple Interest Calculator: https://www.numbersmith.co.uk/calculators/simple-interest-calculator
+- NISM India Retirement Planning Calculator: https://www.nism.ac.in/financial-calculators/retirement-planning/
+- HDFC Mutual Fund India Retirement Calculator: https://www.hdfcfund.com/calculators/retirement-calculator
+
+**Gate status remains IN PROGRESS.** The matrix now contains more direct page evidence, but IDs 001–020 still have P/NV cells and the evidence set is not a complete location-locked 20-query × 5-market Google SERP capture. Remaining notable gaps include IDs 001, 002, 003, 004, 006, 007, 008, 009, 011, 012, 013, 014, 015, 016, 018 and 020. Do not begin IDs 021–220 demand/competitor validation or Search Intent Gap Analysis until the first-20 research gate is explicitly reconciled as passed.
