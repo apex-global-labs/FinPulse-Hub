@@ -159,3 +159,45 @@ Do not implement any feature or change titles from this sample alone. The next S
 - Fidelity contribution calculator help: https://workplaceservices.fidelity.com/static/common/html/Calculators/contribution_help.htm
 
 **Updated boundary:** The first-20 finance research now has more query/competitor evidence, but it is still not a complete 20-keyword × 5-market SERP capture. IDs 001–020 remain the only scope in this finance sample; no new demand claims are made for the other 200 tools.
+
+
+## 9. Additional country-specific SERP and competitor evidence — 2026-12-03
+
+This addendum extends, but does not close, the first-20 country SERP review. Search results were sampled across the five requested markets; these are observed competitor/page examples, not a location-locked Google top-10 capture for every query.
+
+| ID | Tool | New evidence observed | Market coverage / limitation |
+|---:|---|---|---|
+| 006 | Percentage Calculator | KWS Trends reports approximately 1.9m worldwide monthly searches; US 1.0m, India 370k, UK 130k, Australia 40k, Canada 22k. Sampled US organic results include PercentageCalculator.net, Calculator.net, DadsWorksheets, Omni Calculator and CalculatorSoup. | Country demand estimates for all five; organic competitor sample is US only. |
+| 007 | Tip Calculator | TaxAndTip supports country/currency selection for US, Canada, UK, Australia and India, bill splitting, service type, tax, pre-/post-tax tip basis and service-charge handling. | One multi-country competitor observed; no reliable five-market query-volume split. |
+| 008 | Auto / Car Loan | Existing US evidence includes Bankrate; Australia evidence includes Canstar's car-loan comparison. | UK, India and Canada query-specific competitor SERPs and comparable volume remain incomplete. |
+| 009 | Loan Amortization | Global/multi-region tools surfaced with country/currency choices for US, UK, Canada, Australia and India, payment frequency, compounding and extra principal; another sample distinguishes APR/comparison rate/representative APR/EMI terminology by region. | Feature/page evidence only; no comparable five-market query demand or top-result sets. |
+| 011 | Freelance Hourly Rate | An India-focused hourly-rate tool includes INR/USD/AUD display, target take-home, business costs, time off and tax context. | Country-specific tool example observed; no reliable country-level volume or five-market SERP coverage. |
+| 012 | Profit Margin | KWS Trends reports approximately 33k worldwide monthly searches: US 20k, UK 3.2k, Canada 1.8k, Australia 1.4k, India 1.4k. | Country demand estimates captured for all five; competitor sample remains thin (Shopify previously observed). |
+| 013 | Mortgage Affordability | A multi-country affordability page provides separate US, Great Britain, Australia, Canada and India paths and explicitly distinguishes payment estimation from affordability/lender approval. | Competitor example spans all five; not a verified country-specific SERP ranking set. |
+| 014 | Mortgage Payoff | Santander UK and HSBC UK overpayment tools show regular/lump-sum overpayments, interest savings and potential term reduction, with lender-specific early-repayment assumptions. | UK competitor evidence added; other four markets remain incomplete. |
+| 015 | Mortgage Refinance | Canadian examples calculate refinance break-even, prepayment penalty, legal/appraisal/discharge fees and lifetime interest impact. | Canada competitor evidence added; other four markets remain incomplete. |
+| 017 | Student Loan | Australian Taxation Office calculator covers HELP, VET Student Loans and related government study/training loan repayment obligations. | Australia-specific public-authority evidence; US Federal Student Aid already recorded. UK, India and Canada remain incomplete. |
+| 019 | Retirement Savings | Canada.ca retirement-income calculator includes CPP, OAS, employer pension, RRSP/TFSA and other income sources. | Canada public-authority evidence added; FINRA US already recorded. UK, India and Australia need stronger direct evidence. |
+| 020 | 401(k) Contribution | Scope remains US-only; Fidelity documentation was previously recorded. | Dedicated US SERP capture and tax-year-specific source comparison still required. |
+
+### New demand and competitor source notes
+
+- Percentage demand and US organic results: https://www.kwstrends.com/keywords/us/percentage-calculator
+- Profit-margin country demand estimates: https://www.kwstrends.com/keywords/us/profit-margin-calculator
+- Tip calculator country and bill-splitting features: https://www.taxandtip.com/
+- Multi-country mortgage affordability example: https://www.abacadigital.com/finance/mortgage-and-home/mortgage-affordability-calculator
+- India freelance hourly-rate example: https://www.gleexa.com/freelance-and-payments/hourly-rate-calculator
+- UK mortgage overpayment examples: https://www.santander.co.uk/personal/mortgages/mortgage-calculators/overpayment-calculator and https://www.hsbc.co.uk/mortgages/mortgage-overpayment-calculator/
+- Canada refinance break-even examples: https://www.mortgagor.ca/tools/refinance-break-even-calculator/ and https://tools.tnaado.ca/calculators/mortgage/refinance/
+- Australia student-loan repayment: https://www.ato.gov.au/calculators-and-tools/study-and-training-loan-repayment-calculator
+- Canada retirement-income calculator: https://www.canada.ca/en/services/benefits/publicpensions/cpp/retirement-income-calculator.html
+- Global amortization feature sample: https://www.smartcalculator.io/amortization-calculator/ and https://www.credocalc.com/loan-calculator/
+
+### Updated first-20 status
+
+- Additional evidence recorded for IDs 006, 007, 008, 009, 011, 012, 013, 014, 015, 017, 019 and 020.
+- This does **not** establish complete 20-query × 5-market SERP coverage. Several IDs still lack direct country-specific result samples; many lack reliable country-level demand estimates.
+- IDs 001–020 remain **In progress**. Do not start Search Intent Gap Analysis yet.
+- IDs 021–220 demand/competitor validation remains queued until the first-20 country SERP evidence has been reconciled to the coverage standard.
+- No application code, SEO metadata, formulas, routes, canonical URLs, sitemap or registry was changed.
+- PR #80 remains Draft / Unmerged; no production deployment.
