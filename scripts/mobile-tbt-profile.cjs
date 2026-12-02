@@ -40,7 +40,7 @@ async function collect(route, label) {
     await cdp.send("Profiler.setSamplingInterval", { interval: 1000 });
     await cdp.send("Profiler.start");
     await cdp.send("Tracing.start", {
-      categories: "devtools.timeline,v8.execute,blink.user_timing,loading,disabled-by-default-devtools.timeline,disabled-by-default-v8.cpu_profiler",
+      categories: "devtools.timeline,v8.execute,blink.user_timing,loading,disabled-by-default-devtools.timeline,disabled-by-default-devtools.timeline.invalidationTracking,disabled-by-default-v8.cpu_profiler",
       options: "record-as-much-as-possible",
       transferMode: "ReturnAsStream"
     });
