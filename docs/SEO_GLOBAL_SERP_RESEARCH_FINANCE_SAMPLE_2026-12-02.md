@@ -2116,3 +2116,20 @@ The raw organic-result tables for IDs 009–013 have now been appended market by
 **Batch 3 archive count: 25/25 market-query pairs; 250/250 organic result rows archived. Batch 3 evidence collection is complete.** This is a provider-localized, English-language, desktop SERP snapshot, not a claim of stable rankings or physical searcher-location verification. The provider does not independently establish the physical searcher location, separate Google interface-language setting, or exact capture timestamp/timezone. SERP features outside organic results are not included. Preserve the exact ordered provider organic positions and URLs; no search volume, traffic, CPC, or Search Console metrics are inferred from this capture.
 
 Batch 3 completion does not itself pass the First-20 Research Gate. The full 96 applicable query-market pairs must still be checked against the required evidence standard. IDs 014–220 and Search Intent Gap Analysis remain blocked until the user-authorized sequence and gate conditions are met. Documentation-only; no application code, calculations, routes, metadata, canonical tags, sitemap, registry, merge, or deployment changed.
+
+
+## 36. Batch 4 — IDs 014–018 request ledger — 2026-12-03
+
+Batch 3 (IDs 009–013) was archived at 25/25 market-query pairs and 250/250 organic rows before this batch began. Following the existing five-ID cadence, Batch 4 uses the canonical query phrases in the first-20 map:
+
+| ID | Canonical query | USA | UK | India | Canada | Australia |
+|---:|---|---|---|---|---|---|
+| 014 | mortgage payoff and extra payment calculator | Pending | Pending | Pending | Pending | Pending |
+| 015 | mortgage refinance comparison calculator | Pending | Pending | Pending | Pending | Pending |
+| 016 | personal loan calculator | Pending | Pending | Pending | Pending | Pending |
+| 017 | student loan repayment calculator | Pending | Pending | Pending | Pending | Pending |
+| 018 | simple interest calculator | Pending | Pending | Pending | Pending | Pending |
+
+All 25 market-query requests have been submitted to the existing OpenSEO project using locationCodes USA 2840, UK 2826, India 2356, Canada 2124 and Australia 2036; languageCode=en; device=desktop; depth=10; finalUrls=true. Initial provider responses for these requests report asynchronous final-URL processing. Same-argument retries for IDs 014–015 still report processing; IDs 016–018 were also submitted and await retrieval. No result rows are represented as captured until the provider returns the completed organic items.
+
+Batch 4 status at this checkpoint: 25/25 requests submitted; 0/25 completed result sets available for archival. Next step is same-argument retrieval after provider processing, then archive each ID's five complete top-10 raw tables before moving to the next batch. No IDs 019–220, Search Intent Gap Analysis, or First-20 Research Gate pass is implied. Documentation-only; no application code, calculations, routes, metadata, canonical tags, sitemap, registry, merge, or deployment changed.
