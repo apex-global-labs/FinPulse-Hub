@@ -924,3 +924,82 @@ Google explains that result relevance can use shared or estimated location and t
 - **First-20 Research Gate remains IN PROGRESS / NOT PASS** until the required SERP captures are archived and reviewed, or the user explicitly revises that gate requirement.
 - IDs 021–220 validation and Search Intent Gap Analysis remain queued and have not started.
 - No application code, formulas, metadata, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no merge or production deployment.
+
+
+## 22. OpenSEO first-query market SERP capture — currency converter — 2026-12-03
+
+Provider: OpenSEO live Google organic SERP endpoint. Query: `currency converter`. Device: desktop. Search language: English. Requested country location codes: UK 2826, India 2356, Canada 2124, Australia 2036. Depth: 10. `finalUrls=true`; the final URL collection was retrieved by repeating the identical request after the provider's processing interval, without an additional charge according to the provider response.
+
+The records below preserve the provider-returned ordered organic positions and direct URLs. Non-organic SERP features (including the currency box and related searches) are excluded from the ten organic positions.
+
+### United Kingdom (2826)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Exchange Rate and Currency Converter Tool | www.xe.com | https://www.xe.com/en-gb/currencyconverter/ |
+| 2 | Currency Converter \| Foreign Exchange Rates | www.oanda.com | https://www.oanda.com/currency-converter/en/ |
+| 3 | Currency Converter \| Exchange Rate Calculator | www.postoffice.co.uk | https://www.postoffice.co.uk/travel-money/currency-converter |
+| 4 | Currency Converter \| Foreign Exchange Rates | wise.com | https://wise.com/gb/currency-converter/ |
+| 5 | Currency converter - ECB Data Portal | data.ecb.europa.eu | https://data.ecb.europa.eu/currency-converter |
+| 6 | Travel money – currency converter | www.sainsburystravelmoney.co.uk | https://www.sainsburystravelmoney.co.uk/travel-money/currency-converter/ |
+| 7 | Currency Converter: Exchange Rate Calculator EUR ⇆ USD | www.iban.com | https://www.iban.com/currency-converter |
+| 8 | Currency converter \| Currency exchange calculator | finance.yahoo.com | https://finance.yahoo.com/currency-converter/ |
+| 9 | Currency Exchange Rate Calculator | www.mastercard.com | https://www.mastercard.com/gb/en/personal/get-support/currency-exchange-rate-converter.html |
+| 10 | Currency Converter \| Live Foreign Exchange Rates | www.revolut.com | https://www.revolut.com/currency-converter/ |
+
+### India (2356)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Exchange Rate and Currency Converter Tool | www.xe.com | https://www.xe.com/currencyconverter/ |
+| 2 | Currency Converter \| Foreign Exchange Rates | www.oanda.com | https://www.oanda.com/currency-converter/en/ |
+| 3 | Currency Converter \| Foreign Exchange Rates | wise.com | https://wise.com/in/currency-converter/ |
+| 4 | Xe: Currency Exchange Rates and International Money ... | www.xe.com | https://www.xe.com/ |
+| 5 | Customized Currency Exchange Rate | www.calculator.net | https://www.calculator.net/currency-calculator.html |
+| 6 | Currency Converter \| Exchange Rate | www.westernunion.com | https://www.westernunion.com/in/en/currency-converter.html |
+| 7 | Currency Converter - Convert USD to INR, INR to EUR | economictimes.indiatimes.com | https://economictimes.indiatimes.com/markets/forex/currency-converter |
+| 8 | Currency Converter - Real Time Currency Exchange Rate | paytm.com | https://paytm.com/tools/currency-converter/ |
+| 9 | Currency Exchange Rate Calculator | www.mastercard.com | https://www.mastercard.com/in/en/personal/get-support/currency-exchange-rate-converter.html |
+| 10 | Untitled | www.investindia.gov.in | https://www.investindia.gov.in/currency-convertor |
+
+### Canada (2124)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Exchange Rate and Currency Converter Tool | www.xe.com | https://www.xe.com/en-ca/currencyconverter/ |
+| 2 | Currency Converter \| Foreign Exchange Rates | www.oanda.com | https://www.oanda.com/currency-converter/en/ |
+| 3 | Currency Converter | www.bankofcanada.ca | https://www.bankofcanada.ca/rates/exchange/currency-converter/ |
+| 4 | Foreign Exchange Currency Converter - RBC Royal Bank | apps.royalbank.com | https://apps.royalbank.com/apps/foreign-exchange-calculator |
+| 5 | Currency Converter & Live Exchange Rates | www.td.com | https://www.td.com/ca/en/personal-banking/solutions/exchange/currency-converter |
+| 6 | Currency Converter \| Foreign Exchange Rates | wise.com | https://wise.com/gb/currency-converter/ |
+| 7 | USD ⇔ CAD Currency Converter - RBC Bank | www.rbcbank.com | https://www.rbcbank.com/cgi-bin/tools/cadusd-foreign-exchange-calculator/start.cgi |
+| 8 | Currency Converter \| CAD Exchange Rate Calculator | www.westernunion.com | https://www.westernunion.com/ca/en/currency-converter.html |
+| 9 | Foreign Currency Exchange Rates | www.scotiabank.com | https://www.scotiabank.com/ca/en/personal/rates-prices/foreign-exchange-rates.html |
+| 10 | KnightsbridgeFX Online Currency Converter Calculator | www.knightsbridgefx.com | https://www.knightsbridgefx.com/online-currency-converter-and-calculator/ |
+
+### Australia (2036)
+
+| Position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Exchange Rate and Currency Converter Tool | www.xe.com | https://www.xe.com/currencyconverter/ |
+| 2 | Currency Converter \| Foreign Exchange Rates | www.oanda.com | https://www.oanda.com/currency-converter/en/ |
+| 3 | Currency Converter - Foreign Exchange Calculator | www.commbank.com.au | https://www.commbank.com.au/international/foreign-exchange-calculator.html |
+| 4 | Currency converter | auspost.com.au | https://auspost.com.au/currency-converter |
+| 5 | Currency Converter \| Foreign Exchange Rates | wise.com | https://wise.com/au/currency-converter/ |
+| 6 | Currency Converter & Free Live Exchange Rate Calculator | www.ofx.com | https://www.ofx.com/en-au/currency-converter/ |
+| 7 | Currency Converter & Exchange Rate Calculator | www.travelex.com.au | https://www.travelex.com.au/currency-converter |
+| 8 | Foreign exchange calculator and rates | www.nab.com.au | https://www.nab.com.au/personal/international-banking/foreign-exchange-rates |
+| 9 | Foreign exchange calculator | www.bendigobank.com.au | https://www.bendigobank.com.au/calculators/foreign-exchange/ |
+| 10 | Xe: Currency Exchange Rates and International Money ... | www.xe.com | https://www.xe.com/en-au/ |
+
+### Capture quality and limitations
+
+- Four country-specific provider requests returned 10 ordered organic results each: **4/4 query-market pairs captured** for this query.
+- The provider returned country location code, English language code and desktop device in the result metadata. The capture record does not include an independently verified physical searcher location, Google interface-language setting separately from query language, or a precise capture timestamp/timezone. These remain unverified.
+- India result 10 has a generic title ("Untitled") and a query-like URL; retain it as provider-returned evidence, but flag its title/page quality for manual validation.
+- Canada result 6 points to a UK-locale Wise page. Do not silently treat a country-specific result as a Canada-local landing page.
+- These are provider-returned Google organic results, not proof of stable rankings over time. Do not generalize this one query to other IDs.
+- USA was tested earlier in this workflow, but its full ordered raw result set and metadata must be appended from the original provider record before the five-market currency-converter query can be marked fully archived.
+- No exact search volume, CPC, organic traffic, or Search Console performance is inferred.
+
+**First-20 gate:** This addendum records only four market captures for ID 001. The broader requirement remains 96 applicable query-market captures; all other query-market pairs remain unverified until their ordered top-10 evidence and capture metadata are archived. IDs 021–220 and Search Intent Gap Analysis remain blocked. PR #80 remains Draft / Unmerged; no code, formulas, metadata, routes, canonical URLs, sitemap or registry changed; no deployment.
