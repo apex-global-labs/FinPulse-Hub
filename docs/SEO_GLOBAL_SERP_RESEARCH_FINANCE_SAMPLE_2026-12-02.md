@@ -2133,3 +2133,83 @@ Batch 3 (IDs 009–013) was archived at 25/25 market-query pairs and 250/250 org
 All 25 market-query requests have been submitted to the existing OpenSEO project using locationCodes USA 2840, UK 2826, India 2356, Canada 2124 and Australia 2036; languageCode=en; device=desktop; depth=10; finalUrls=true. Initial provider responses for these requests report asynchronous final-URL processing. Same-argument retries for IDs 014–015 still report processing; IDs 016–018 were also submitted and await retrieval. No result rows are represented as captured until the provider returns the completed organic items.
 
 Batch 4 status at this checkpoint: 25/25 requests submitted; 0/25 completed result sets available for archival. Next step is same-argument retrieval after provider processing, then archive each ID's five complete top-10 raw tables before moving to the next batch. No IDs 019–220, Search Intent Gap Analysis, or First-20 Research Gate pass is implied. Documentation-only; no application code, calculations, routes, metadata, canonical tags, sitemap, registry, merge, or deployment changed.
+
+
+### Batch 4 — ID 015: mortgage refinance comparison calculator
+
+Provider-localized Google desktop SERP capture; language=en; depth=10; finalUrls=true. Each table preserves provider organic position, title, domain and final URL. This is a snapshot, not a claim of stable rank or physical searcher location.
+
+#### USA (locationCode 2840) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mortgage Refinance Calculator | yourhome.fanniemae.com | https://yourhome.fanniemae.com/calculators-tools/mortgage-refinance-calculator |
+| 2 | Mortgage refinance calculator | www.bankrate.com | https://www.bankrate.com/mortgages/refinance-calculator/ |
+| 3 | Mortgage Refinance Calculator | www.navyfederal.org | https://www.navyfederal.org/makingcents/tools/mortgage-refinance-calculator.html |
+| 4 | Calculator: Should I Refinance My Mortgage? | www.pennymac.com | https://www.pennymac.com/mortgage-calculators/am-i-better-off-refinancing |
+| 5 | Mortgage refinance calculator | www.usbank.com | https://www.usbank.com/home-loans/mortgage/mortgage-calculators/mortgage-refinance-calculator.html |
+| 6 | Refinance Calculator | www.zillow.com | https://www.zillow.com/mortgage-calculator/refinance-calculator/ |
+| 7 | Mortgage Refinance Calculator | www.bankofamerica.com | https://www.bankofamerica.com/mortgage/refinance-calculator/ |
+| 8 | Mortgage refinance interest savings calculator | www.ameriprise.com | https://www.ameriprise.com/financial-news-research/financial-calculators/mortgage-refinance-calculator |
+| 9 | Refinance Savings Calculator - Should I Refinance? | www.chase.com | https://www.chase.com/personal/mortgage/calculators-resources/refinance-savings |
+| 10 | Refinance Calculator | www.calculator.net | https://www.calculator.net/refinance-calculator.html |
+
+#### UK (locationCode 2826) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mortgage refinance calculator | www.bankrate.com | https://www.bankrate.com/mortgages/refinance-calculator/ |
+| 2 | Mortgage calculators | www.nationwide.co.uk | https://www.nationwide.co.uk/mortgages/mortgage-calculators |
+| 3 | Refinance Mortgage Calculator UK: Savings and Break-Even | uk-mortgagebroker.co.uk | https://uk-mortgagebroker.co.uk/refinance-mortgage-calculator-uk/ |
+| 4 | Remortgage Calculator \| Mortgages | www.natwest.com | https://www.natwest.com/mortgages/mortgage-calculators/remortgage-calculator.html |
+| 5 | Refinance Calculator | www.calculator.net | https://www.calculator.net/refinance-calculator.html |
+| 6 | Calculate Mortgage Payments | www.hsbc.co.uk | https://www.hsbc.co.uk/mortgages/calculators/ |
+| 7 | Remortgage calculator – see if you could save | www.lloydsbank.com | https://www.lloydsbank.com/mortgages/calculators-and-tools/remortgage-calculator.html |
+| 8 | Mortgage Calculator UK: Repayment & interest only ... | www.moneysavingexpert.com | https://www.moneysavingexpert.com/mortgages/mortgage-rate-calculator/ |
+| 9 | Mortgage Rate Comparison Calculator \| Compare two ... | www.moneysupermarket.com | https://www.moneysupermarket.com/mortgages/mortgage-rate-comparison-calculator/ |
+| 10 | Mortgage Calculators \| Can I Afford A Mortgage? | www.santander.co.uk | https://www.santander.co.uk/personal/mortgages/mortgage-calculators |
+
+#### India (locationCode 2356) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mortgage Refinance Calculator | yourhome.fanniemae.com | https://yourhome.fanniemae.com/calculators-tools/mortgage-refinance-calculator |
+| 2 | Calculator: Should I Refinance My Mortgage? | www.pennymac.com | https://www.pennymac.com/mortgage-calculators/am-i-better-off-refinancing |
+| 3 | Mortgage Refinance Calculator | www.bankofamerica.com | https://www.bankofamerica.com/mortgage/refinance-calculator/ |
+| 4 | Mortgage refinance calculator | www.usbank.com | https://www.usbank.com/home-loans/mortgage/mortgage-calculators/mortgage-refinance-calculator.html |
+| 5 | Mortgage Refinance Calculator | www.navyfederal.org | https://www.navyfederal.org/makingcents/tools/mortgage-refinance-calculator.html |
+| 6 | Online Home Loan Refinance Calculator | homeloans.hdfc.bank.in | https://homeloans.hdfc.bank.in/home-loan-balance-transfer-calculator |
+| 7 | Refinance Calculator | crosscountrymortgage.com | https://crosscountrymortgage.com/mortgage/resources/mortgage-calculators/refinance-calculator/ |
+| 8 | Mortgage switching calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/home-loans/mortgage-switching-calculator |
+| 9 | Refinance Calculator - Switching Home Loans | www.commbank.com.au | https://www.commbank.com.au/digital/home-loans/calculator/refinance-calculator |
+| 10 | Refinance Calculator - Should I Refinance? | smartasset.com | https://smartasset.com/refinance/refinance-calculator |
+
+#### Canada (locationCode 2124) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mortgage Refinance Interest Savings Calculator | dynamic.ca | https://dynamic.ca/en/insights-and-tools/tools/calculators/mortgage-refinance-interest-savings.html |
+| 2 | Mortgage Refinance Calculator | www.ratehub.ca | https://www.ratehub.ca/mortgage-refinance-calculator |
+| 3 | Mortgage Refinance Calculator | yourhome.fanniemae.com | https://yourhome.fanniemae.com/calculators-tools/mortgage-refinance-calculator |
+| 4 | Mortgage Refinancing Savings Calculator | www.bmo.com | https://www.bmo.com/en-us/main/personal/mortgages/refinance-calculator/ |
+| 5 | Canada Mortgage Refinance Calculator 2026 | wowa.ca | https://wowa.ca/calculators/mortgage-refinance-calculator |
+| 6 | Mortgage Refinance Calculator | www.bankofamerica.com | https://www.bankofamerica.com/mortgage/refinance-calculator/ |
+| 7 | Mortgage Refinance Calculator | www.meridiancu.ca | https://www.meridiancu.ca/personal/tools-and-calculators/mortgage-refinance-calculator |
+| 8 | Refinance Calculator | www.zillow.com | https://www.zillow.com/mortgage-calculator/refinance-calculator/ |
+| 9 | Mortgage refinance calculator | www.usbank.com | https://www.usbank.com/home-loans/mortgage/mortgage-calculators/mortgage-refinance-calculator.html |
+| 10 | Mortgage Refinance Savings Calculator - First Foundation | www.firstfoundation.ca | https://www.firstfoundation.ca/mortgage/calculators/refinance-savings/ |
+
+#### Australia (locationCode 2036) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mortgage switching calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/home-loans/mortgage-switching-calculator |
+| 2 | Refinance Calculator - Switching Home Loans | www.commbank.com.au | https://www.commbank.com.au/digital/home-loans/calculator/refinance-calculator |
+| 3 | Home Loan Refinance Calculator | www.ing.com.au | https://www.ing.com.au/home-loans/calculators/refinance.html |
+| 4 | Refinance calculator | www.peoplefirstbank.com.au | https://www.peoplefirstbank.com.au/calculators/home-loan-calculators/refinance-calculator |
+| 5 | Mortgage Refinance Calculator | www.mebank.com.au | https://www.mebank.com.au/home-loans/refinance-calculator |
+| 6 | Home loan repayment comparison calculator | www.bankaust.com.au | https://www.bankaust.com.au/calculators/repayment-comparison-calculator |
+| 7 | Refinance Home Loan Comparison Australia 2026 | www.canstar.com.au | https://www.canstar.com.au/home-loans/refinance-home-loans/ |
+| 8 | Refinance Calculator | www.banksa.com.au | https://www.banksa.com.au/personal/home-loans/home-loan-calculators/refinance-calculator |
+| 9 | Refinance calculator \| Calculate home loan savings | www.nab.com.au | https://www.nab.com.au/personal/home-loans/calculators/refinance-calculator |
+| 10 | Refinance Calculator (How Much Can I Save?) | www.mortgagechoice.com.au | https://www.mortgagechoice.com.au/home-loan-calculators/refinance/ |
