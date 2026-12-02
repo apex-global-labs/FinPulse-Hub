@@ -1206,3 +1206,17 @@ Capture metadata: provider supplied requested country locationCode, languageCode
 ## 27. Five-ID batch workflow — next capture block
 
 Following the user's instruction to work on five IDs at a time, the next batch is IDs 004–008 (each across USA, UK, India, Canada and Australia): EMI calculator, car/auto loan calculator, loan amortization calculator, savings goal calculator, and freelance hourly-rate calculator. This is a 25 market-query capture block. Requests/results will be tracked per market; no ID is complete until all five applicable market captures are returned and archived. Existing Section 21–26 evidence remains unchanged. First-20 Research Gate remains NOT PASS; IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; no code or production changes.
+
+
+## 28. Next five-ID capture batch — IDs 004–008 requests started — 2026-12-03
+
+Per user instruction, research proceeds in five-ID blocks. The next block is:
+- ID 004 — EMI calculator
+- ID 005 — compound interest calculator
+- ID 006 — percentage calculator
+- ID 007 — tip calculator
+- ID 008 — car loan calculator
+
+For each query, five country requests were started: USA (2840), UK (2826), India (2356), Canada (2124), Australia (2036), all English (`en`), desktop, depth 10, direct final URLs. Total: 25 market-query pairs. The provider returned asynchronous "Reading final URLs takes a few minutes" responses for these requests; the repeated retrieval attempt for IDs 004–005 also remained pending. No positions or result URLs have been invented or archived as complete.
+
+The five-ID block is IN PROGRESS. Each market result must be collected and archived before marking its pair complete; each ID requires five market captures. ID 003 is archived in Section 26 (5/5 markets). First-20 Research Gate remains NOT PASS; IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only; no code, formula, route, metadata, sitemap, registry, merge or deployment changes.
