@@ -2293,3 +2293,83 @@ Provider-localized Google desktop SERP capture; language=en; depth=10; finalUrls
 | 8 | Personal loan repayments calculator. | www.defencebank.com.au | https://www.defencebank.com.au/tools-and-advice/calculators/personal-loan-repayments-calculator/ |
 | 9 | Personal loan repayments calculator | www.ing.com.au | https://www.ing.com.au/personal-loans/calculators/personal-loan-repayments-calculator.html |
 | 10 | Personal Loan Repayment Calculator | www.tmbank.com.au | https://www.tmbank.com.au/calculators-and-tools/personal-loan-repayments |
+
+
+### Batch 4 — ID 017: student loan repayment calculator
+
+Provider-localized Google desktop SERP capture; language=en; depth=10; finalUrls=true. Each table preserves provider organic position, title, domain and final URL. This is a snapshot, not a claim of stable rank or physical searcher location.
+
+#### USA (locationCode 2840) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Repayment Calculator \| Federal Student Aid | studentaid.gov | https://studentaid.gov/repayment-calculator |
+| 2 | Student Loan Calculator: Estimate Your Payments | www.salliemae.com | https://www.salliemae.com/college-planning/tools/student-loan-repayment-calculator/ |
+| 3 | Student Loan Calculator | www.calculator.net | https://www.calculator.net/student-loan-calculator.html |
+| 4 | Student Loan Calculator | studentloanplans.app | https://studentloanplans.app/ |
+| 5 | Student Loan Calculator | www.bankrate.com | https://www.bankrate.com/loans/student-loans/student-loan-calculator/ |
+| 6 | Federal Student Loan Repayment Calculator | studentloans.gov | https://studentloans.gov/myDirectLoan/mobile/repayment/repaymentEstimator.action |
+| 7 | Student Loan Calculator - Estimate Your Loan Payment | smartasset.com | https://smartasset.com/student-loans/student-loan-calculator |
+| 8 | EDCAP's Repayment Plan Calculator | www.edcapny.org | https://www.edcapny.org/resources-for-borrowers/student-loan-pathway/repayment-plan-calculator/ |
+| 9 | Student Loan Calculator | www.familysavingscu.com | https://www.familysavingscu.com/calculator/student-rolldown |
+| 10 | 2026 Health Professions Student Loan Calculator | www.studentdoctor.net | https://www.studentdoctor.net/schools-database/student-loan-calculator |
+
+#### UK (locationCode 2826) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Repaying your student loan: How much you repay | www.gov.uk | https://www.gov.uk/repaying-your-student-loan/what-you-pay |
+| 2 | UK 2026 Student Loan Repayment Calculator - Interest ... | student-loan-calculator.co.uk | https://student-loan-calculator.co.uk/ |
+| 3 | UK Student Loan Repayment Calculator | www.studentloanrepaymentcalc.co.uk | https://www.studentloanrepaymentcalc.co.uk/ |
+| 4 | Check how much student finance you could get | www.gov.uk | https://www.gov.uk/student-finance-calculator |
+| 5 | Student loan as effective NI | www.policyengine.org | https://www.policyengine.org/uk/uk-student-loan-calculator |
+| 6 | Student Loan Calculator | investinginsiders.co.uk | https://investinginsiders.co.uk/student-loan-calculator/ |
+| 7 | Student Loan Repayment Calculator UK - All Plans (2026) | studentdebtcalculator.co.uk | https://studentdebtcalculator.co.uk/ |
+| 8 | Student loan repayment calculations | www.thecompleteuniversityguide.co.uk | https://www.thecompleteuniversityguide.co.uk/student-advice/finance/student-loan-repayment-calculator |
+| 9 | Student Guides \| MoneySavingExpert | www.moneysavingexpert.com | https://www.moneysavingexpert.com/students/ |
+| 10 | UK Student Finance Loan Repayment Calculator 2026 | www.yourstudentloancalculator.co.uk | https://www.yourstudentloancalculator.co.uk/ |
+
+#### India (locationCode 2356) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Education Loan EMI Calculator | groww.in | https://groww.in/calculators/education-loan-emi-calculator |
+| 2 | Repayment Calculator \| Federal Student Aid | studentaid.gov | https://studentaid.gov/repayment-calculator |
+| 3 | Education Loan EMI Calculator | www.axis.bank.in | https://www.axis.bank.in/calculators/education-loan-emi-calculator |
+| 4 | Education Loan EMI Calculator Online | www.unionbankofindia.bank.in | https://www.unionbankofindia.bank.in/en/calculator/education-loan-emi-calculator |
+| 5 | Student Loan Calculator | www.bankrate.com | https://www.bankrate.com/loans/student-loans/student-loan-calculator/ |
+| 6 | Student Loan Calculator – Plan Your Education Loan EMI | www.shriramfinance.in | https://www.shriramfinance.in/student-loan-calculator |
+| 7 | Education Loan EMI Calculator | bankofbaroda.bank.in | https://bankofbaroda.bank.in/calculators/education-loan-emi-calculator |
+| 8 | Education Loan EMI Calculator | www.icici.bank.in | https://www.icici.bank.in/personal-banking/loans/education-loan/emi-calculator |
+| 9 | Education Loan EMI Calculator | www.tatacapital.com | https://www.tatacapital.com/education-loan/emi-calculator.html |
+| 10 | Repayment Calculator (Interest is paid during study) | sbi.bank.in | https://sbi.bank.in/web/student-platform/repayment-calculator-interest-is-paid-during-study |
+
+#### Canada (locationCode 2124) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Loan Repayment Estimator - Canada.ca - Student Aid Tools | tools-student-aid.edu.service.canada.ca | https://tools-student-aid.edu.service.canada.ca/en/loan-repayment.html |
+| 2 | Repay a student loan – Payment options | www.canada.ca | https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans/repay/update-payment.html |
+| 3 | Repayment Calculator \| Federal Student Aid | studentaid.gov | https://studentaid.gov/repayment-calculator |
+| 4 | Student Loan Calculator | www.calculator.net | https://www.calculator.net/student-loan-calculator.html |
+| 5 | Plan and budget | studentaidbc.ca | https://studentaidbc.ca/plan/debt |
+| 6 | Student Assistance \| Calculators and Tools | novascotia.ca | https://novascotia.ca/studentassistance/financing/Calculators.asp |
+| 7 | Repaying your student loan \| Alberta Student Aid | studentaid.alberta.ca | https://studentaid.alberta.ca/repayment/repaying-your-student-loan/ |
+| 8 | Student Loan Calculator | studentloanplans.app | https://studentloanplans.app/ |
+| 9 | Student Loan Payoff Calculator | www.ramseysolutions.com | https://www.ramseysolutions.com/debt/student-loan-payoff-calculator?srsltid=AY6E961TbqJYu6EsdnLh3LWll2g9-IglUvsV2aoqMvDMBjMLi75Nlf3R |
+| 10 | Federal Student Loan Repayment Calculator | studentloans.gov | https://studentloans.gov/myDirectLoan/mobile/repayment/repaymentEstimator.action |
+
+#### Australia (locationCode 2036) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Study and training loan repayment calculator | www.ato.gov.au | https://www.ato.gov.au/calculators-and-tools/study-and-training-loan-repayment-calculator |
+| 2 | Student loan repayment calculator | www.ird.govt.nz | https://www.ird.govt.nz/student-loans/tracking-my-student-loan-balance/student-loan-repayment-calculator |
+| 3 | Repayment Calculator \| Federal Student Aid | studentaid.gov | https://studentaid.gov/repayment-calculator |
+| 4 | Student Loan Repayments | paycalculator.com.au | https://paycalculator.com.au/students/ |
+| 5 | Student Loan Calculator | www.calculator.net | https://www.calculator.net/student-loan-calculator.html |
+| 6 | Student Loan Calculator | www.bankrate.com | https://www.bankrate.com/loans/student-loans/student-loan-calculator/ |
+| 7 | Student Loan Calculator - Estimate Your Loan Payment | smartasset.com | https://smartasset.com/student-loans/student-loan-calculator |
+| 8 | Personal loan repayment calculator | www.commbank.com.au | https://www.commbank.com.au/digital/calculators/personal-loan-repayment-calculator/ |
+| 9 | Personal loan calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/loans/personal-loan-calculator |
+| 10 | UK 2026 Student Loan Repayment Calculator - Interest ... | student-loan-calculator.co.uk | https://student-loan-calculator.co.uk/ |
