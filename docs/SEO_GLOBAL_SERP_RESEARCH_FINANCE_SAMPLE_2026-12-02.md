@@ -829,3 +829,98 @@ This pass investigated the four unresolved applicable cells carried forward from
 - This is direct/partial competitor-page evidence only. It is **not** a completed location-locked Google SERP audit: full top-10 result sets for each query-market pair, exact Google positions and repeatable market/device/language capture evidence remain **Not verified**. Search volume, CPC, organic traffic and Search Console performance also remain **Not verified** unless separately measured.
 - Therefore the **First-20 Research Gate remains IN PROGRESS / NOT PASS**. The remaining Canada EMI cell and required market-specific SERP captures must be resolved or explicitly documented as unavailable before the gate can pass. Do not start IDs 021–220 validation or Search Intent Gap Analysis.
 - No application code, formulas, metadata, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no merge or production deployment.
+
+
+## 21. Canada EMI resolution and location-specific SERP capture register — 2026-12-03
+
+### ID 004 — Canada exact EMI evidence
+
+A Canada-localized EMI calculator page was verified:
+
+- **TolKaro Canada Loan EMI Calculator:** https://tolkaro.com/en-ca/borrow/loan-emi-calculator
+  - Canada English locale path (/en-ca/).
+  - Displays loan amount in dollars, monthly payment, total interest and year-by-year schedule.
+  - Explicitly defines EMI as “equated monthly instalment” and documents the reducing-balance monthly-rate formula.
+- Supporting narrower competitor page: **Car Loan Calculator Canada — Car EMI Calculator Canada:** https://www.carloancalculatorcanada.com/car-emi-calculator-canada
+  - CAD, Canadian province tax inputs and monthly/bi-weekly payment options.
+  - Explicitly explains that EMI is commonly called a monthly car payment in Canada; this is vehicle-specific and is supporting evidence only.
+
+**Matrix action:** ID 004 Canada NV → D based on the Canada-localized TolKaro EMI page. The page observation does not prove Google ranking, query demand, or top-10 placement.
+
+### Updated source-page matrix
+
+| ID | Stable ID / query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | D | D | D | D | D |
+| 002 | mortgage calculator | D | D | D | D | D |
+| 003 | loan calculator | D | D | D | D | D |
+| 004 | EMI calculator | D | D | D | D | D |
+| 005 | compound interest calculator | D | D | D | D | D |
+| 006 | percentage calculator | D | D | D | D | D |
+| 007 | tip calculator | D | D | D | D | D |
+| 008 | car / auto loan calculator | D | D | D | D | D |
+| 009 | loan amortization calculator | D | D | D | D | D |
+| 010 | savings goal calculator | D | D | D | D | D |
+| 011 | freelance hourly-rate calculator | D | D | D | D | D |
+| 012 | profit margin calculator | D | D | D | D | D |
+| 013 | mortgage affordability calculator | D | D | D | D | D |
+| 014 | mortgage payoff / extra payments | D | D | D | D | D |
+| 015 | mortgage refinance calculator | D | D | D | D | D |
+| 016 | personal loan calculator | D | D | D | D | D |
+| 017 | student loan repayment calculator | D | D | D | D | D |
+| 018 | simple interest calculator | D | D | D | D | D |
+| 019 | retirement savings calculator | D | D | D | D | D |
+| 020 | 401(k) contribution calculator | D | NA | NA | NA | NA |
+
+- **Source-page evidence total: 96 D, 0 P/NV, 4 NA (100 cells).**
+- This total means a direct/market-relevant competitor page was observed for each applicable cell. It does not mean that every page appeared in Google's top 10.
+
+### Location-specific Google top-10 SERP capture audit
+
+**Capture status: 0/96 applicable query-market pairs verified as a complete, reproducible Google top-10 capture in the current evidence package.** Existing search-result sampling and competitor-page discovery are not promoted to verified Google top-10 captures because the report does not retain a complete ordered top-10 URL set together with verified market, language, device, capture timestamp and location context for each pair.
+
+Legend:
+- **NC** = no qualifying location-specific Google top-10 capture archived/verified.
+- **NA** = jurisdictionally not applicable; excluded from the capture denominator.
+
+| ID | Query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | NC | NC | NC | NC | NC |
+| 002 | mortgage calculator | NC | NC | NC | NC | NC |
+| 003 | loan calculator | NC | NC | NC | NC | NC |
+| 004 | EMI calculator | NC | NC | NC | NC | NC |
+| 005 | compound interest calculator | NC | NC | NC | NC | NC |
+| 006 | percentage calculator | NC | NC | NC | NC | NC |
+| 007 | tip calculator | NC | NC | NC | NC | NC |
+| 008 | car / auto loan calculator | NC | NC | NC | NC | NC |
+| 009 | loan amortization calculator | NC | NC | NC | NC | NC |
+| 010 | savings goal calculator | NC | NC | NC | NC | NC |
+| 011 | freelance hourly-rate calculator | NC | NC | NC | NC | NC |
+| 012 | profit margin calculator | NC | NC | NC | NC | NC |
+| 013 | mortgage affordability calculator | NC | NC | NC | NC | NC |
+| 014 | mortgage payoff / extra payments | NC | NC | NC | NC | NC |
+| 015 | mortgage refinance calculator | NC | NC | NC | NC | NC |
+| 016 | personal loan calculator | NC | NC | NC | NC | NC |
+| 017 | student loan repayment calculator | NC | NC | NC | NC | NC |
+| 018 | simple interest calculator | NC | NC | NC | NC | NC |
+| 019 | retirement savings calculator | NC | NC | NC | NC | NC |
+| 020 | 401(k) contribution calculator | NC | NA | NA | NA | NA |
+
+Capture fields required before changing NC to captured:
+1. Exact canonical query and exact variant tested.
+2. Google result page or trusted SERP provider output with ordered organic positions 1–10 and each result's title, URL and domain.
+3. Target country/market; city only where local intent requires it.
+4. Search language and Google interface language recorded separately.
+5. Device type (desktop/mobile) and capture timestamp with timezone.
+6. Location evidence/returned target context; do not infer a local SERP merely from a country keyword suffix or a competitor's country domain.
+7. Archive raw output or screenshot and record the source/provider. Record ads and SERP features separately from organic positions.
+
+Google explains that result relevance can use shared or estimated location and that country/region and language influence results; therefore a search query containing a country name or a localized competitor URL is not itself proof of a location-locked SERP. See https://support.google.com/websearch/answer/134479?hl=en. Third-party SERP documentation also distinguishes country, city, language and device controls and recommends validating returned location context rather than trusting request parameters alone: https://webscrape.dev/guides/localized-serp-collection.
+
+### Gate status and scope lock
+
+- The remaining direct-page evidence gap is closed: all 96 applicable cells are now D; four ID020 cells remain correctly NA.
+- The separate location-specific Google top-10 capture requirement is still **NOT COMPLETE (0/96 verified)**. No exact rank, full top-10 composition, measured query volume, CPC, organic traffic or Search Console performance is claimed.
+- **First-20 Research Gate remains IN PROGRESS / NOT PASS** until the required SERP captures are archived and reviewed, or the user explicitly revises that gate requirement.
+- IDs 021–220 validation and Search Intent Gap Analysis remain queued and have not started.
+- No application code, formulas, metadata, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no merge or production deployment.
