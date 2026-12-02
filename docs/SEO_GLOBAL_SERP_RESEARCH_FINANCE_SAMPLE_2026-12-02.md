@@ -237,3 +237,38 @@ This pass adds specific public-authority or established-provider pages for selec
 - The five-market coverage standard remains: exact query + market + observed competitor/result page + page type + intent fit + source URL; mark unavailable evidence explicitly rather than inferring it.
 - No Search Intent Gap Analysis has started. IDs 021–220 remain queued.
 - No application code, page metadata, formula, route, canonical, sitemap or registry changed. PR #80 remains Draft / Unmerged; no deployment.
+
+
+## 11. Further official-market evidence — 2026-12-03
+
+This pass prioritizes official public-authority pages. These are verified source-page observations discovered through market-oriented searches; they are **not** a location-locked Google SERP capture, and no ranking position is inferred.
+
+| ID | Tool | Market | Observed evidence | Evidence type and limitation |
+|---:|---|---|---|---|
+| 005 | Compound Interest | India | SEBI Investor's standard compound-interest calculator exposes years, monthly contribution, interest rate and accumulated corpus; SEBI's calculator directory places compound-interest tools under time-value-of-money/investor education. | Official India calculator page; supports local competitor/intent evidence, not search-volume evidence or SERP rank. |
+| 008 | Auto / Car Loan | Canada | Canada.ca's financial-tools directory lists a Vehicle Lease or Loan Calculator as a dedicated consumer task. | Official directory-level competitor evidence; the direct calculator result page and exact query SERP still need capture. |
+| 010 | Savings Goal | Canada | Canada.ca lists a Financial Goal Calculator for debt paydown and savings goals. | Official directory-level adjacent-task evidence; exact savings-goal calculator page/query result not yet captured. |
+| 014 | Mortgage Payoff / Extra Payments | Canada | Canada.ca's financial-tools directory lists a Mortgage Calculator and explicitly describes saving money through prepayments. | Official directory-level evidence for prepayment intent; direct calculator route and detailed overpayment scenarios remain to be inspected. |
+| 017 | Student Loan | UK | GOV.UK's student-loan repayment guidance confirms repayment depends on the applicable plan and employment/self-employment status, with the option of extra repayments. | Official policy/intent evidence, **not a calculator competitor page**; exact calculator SERP remains Not verified. |
+| 017 | Student Loan | Australia | ATO's study-and-training-loan repayment calculator estimates compulsory and overseas repayments for HELP, VET Student Loans and related schemes; its 2026 update and thresholds are jurisdiction-specific. | Official calculator competitor evidence; confirms that Australian student-loan repayment is not a generic amortizing-loan task. |
+| 019 | Retirement Savings | Canada | Canada.ca's retirement-income calculator combines CPP, OAS, employer pensions, RRSP/TFSA and other income sources. | Official calculator evidence already captured in the prior pass; retained here as a cross-check, not counted as a new market cell. |
+
+### Sources added or revalidated
+
+- SEBI Investor standard compound-interest calculator: https://investor.sebi.gov.in/calculators/Standard_Compound_Interest.html
+- SEBI Investor calculator directory: https://investor.sebi.gov.in/calculators/index.html
+- Canada.ca financial tools and calculators (vehicle loan, financial goal, mortgage/prepayment, retirement): https://www.canada.ca/en/services/finance/tools.html
+- GOV.UK student-loan repayment overview: https://www.gov.uk/repaying-your-student-loan
+- Australian Taxation Office study-and-training-loan repayment calculator: https://www.ato.gov.au/calculators-and-tools/study-and-training-loan-repayment-calculator
+- ATO study-and-training-loan repayment thresholds/rates: https://www.ato.gov.au/Rates/HELP%2C-TSL-and-SFSS-repayment-thresholds-and-rates/
+
+### Reconciliation after this pass
+
+- New direct official calculator evidence: ID 005 / India and ID 017 / Australia.
+- New official directory-level evidence: IDs 008, 010 and 014 / Canada. These are not counted as direct landing-page SERP captures.
+- ID 017 / UK gains official repayment-policy context only, not a calculator result.
+- ID 019 / Canada was already present in the previous addendum; this pass does not double-count it.
+- Country-level demand estimates for these new cells remain **Not verified**. No search volume, KD, CPC, exact Google rank or traffic estimate is inferred.
+- IDs 001–020 remain **In progress**. The evidence is still insufficient to mark the 20 × 5 market matrix complete.
+- IDs 021–220 validation remains queued; Search Intent Gap Analysis has not started.
+- No application code, SEO metadata, formulas, routes, canonicals, sitemap or registry changed. PR #80 remains Draft / Unmerged; no production deployment.
