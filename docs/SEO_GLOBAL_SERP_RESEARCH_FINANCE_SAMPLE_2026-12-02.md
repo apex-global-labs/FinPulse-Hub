@@ -2083,3 +2083,36 @@ Query: `mortgage affordability calculator`; language=en; device=desktop; depth=1
 | 8 | How Much House Can I Afford? | https://www.calculator.net/house-affordability-calculator.html |
 | 9 | Home loan borrowing power calculator | https://www.canstar.com.au/home-loans/how-much-afford-borrow-salary/ |
 | 10 | Borrowing power calculator – How much could I borrow? | https://www.westpac.com.au/personal-banking/home-loans/calculator/mortgage-calculator/ |
+
+
+#### UK (locationCode 2826) — delayed completion
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Savings Goal Calculator | https://www.investor.gov/financial-tools-calculators/calculators/savings-goal-calculator |
+| 2 | Savings calculator \| Calculate interest on savings & goals | https://www.moneyhelper.org.uk/en/savings/how-to-save/savings-calculator |
+| 3 | Savings goal calculator | https://www.postoffice.co.uk/savings-accounts/savings-calculator/savings-goal |
+| 4 | Savings Goal Calculators | https://www.thecalculatorsite.com/finance/calculators/savings-goal-calculator.php |
+| 5 | Savings Calculator - MoneySavingExpert - Calculate Interest | https://www.moneysavingexpert.com/savings/savings-calculator/ |
+| 6 | Savings Goal Calculator \| Bankrate.com | https://www.bankrate.com/banking/savings/saving-goals-calculator/ |
+| 7 | Savings Calculator \| Reach your Goal | https://www.familybuildingsociety.co.uk/savings/savings-calculator |
+| 8 | Savings calculator - Calculate your savings goal | https://www.getchip.uk/savings-accounts/tools/savings-calculator-goal |
+| 9 | Savings goals calculator - Moneysmart.gov.au | https://moneysmart.gov.au/saving/savings-goals-calculator |
+| 10 | Savings calculators – how much can I save? | https://www.lloydsbank.com/savings/savings-calculator.html |
+
+
+### Batch 3 evidence archive reconciliation — 2026-12-03
+
+The raw organic-result tables for IDs 009–013 have now been appended market by market. Final-URL retries completed the previously delayed ID 010 UK query; ID 011 Canada also returned a complete set on the later five-market retrieval. The earlier pending statuses in Sections 34–35 are historical and superseded by this reconciliation.
+
+| ID | Query | USA | UK | India | Canada | Australia | Archive status |
+|---:|---|---:|---:|---:|---:|---:|---|
+| 009 | loan amortization calculator | 10 | 10 | 10 | 10 | 10 | Archived |
+| 010 | savings goal calculator | 10 | 10 | 10 | 10 | 10 | Archived |
+| 011 | freelance hourly rate calculator | 10 | 10 | 10 | 10 | 10 | Archived |
+| 012 | profit margin calculator | 10 | 10 | 10 | 10 | 10 | Archived |
+| 013 | mortgage affordability calculator | 10 | 10 | 10 | 10 | 10 | Archived |
+
+**Batch 3 archive count: 25/25 market-query pairs; 250/250 organic result rows archived. Batch 3 evidence collection is complete.** This is a provider-localized, English-language, desktop SERP snapshot, not a claim of stable rankings or physical searcher-location verification. The provider does not independently establish the physical searcher location, separate Google interface-language setting, or exact capture timestamp/timezone. SERP features outside organic results are not included. Preserve the exact ordered provider organic positions and URLs; no search volume, traffic, CPC, or Search Console metrics are inferred from this capture.
+
+Batch 3 completion does not itself pass the First-20 Research Gate. The full 96 applicable query-market pairs must still be checked against the required evidence standard. IDs 014–220 and Search Intent Gap Analysis remain blocked until the user-authorized sequence and gate conditions are met. Documentation-only; no application code, calculations, routes, metadata, canonical tags, sitemap, registry, merge, or deployment changed.
