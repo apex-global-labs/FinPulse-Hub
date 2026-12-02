@@ -546,3 +546,13 @@ Inspected the four commits between merge-base `240256f65f6cd69a154f1f81330d8f100
 - No source code, test, or branch history was changed as part of this review; only this register was updated.
 - Branch remains diverged from main: **379 commits ahead / 4 behind** at the reviewed refs. The four main-only commits are fully identified above.
 - Next safe operation: prepare a minimal, conflict-aware branch synchronization plan that preserves the verification meta tag and the stronger PR-only test/register state. Do not rebase, merge main into the PR branch, force-push, merge PR #80, or deploy without explicit authorization.
+
+
+### Live branch pointer after this review
+
+- Register disposition commit: `375b8679e4e8d844eba37c85d190b993f29b8044`.
+- PR #80 head after the documentation-only update: `375b8679e4e8d844eba37c85d190b993f29b8044`.
+- Main remains `d234cdbeffb31ef89f7f1415329234a168b8434d`.
+- Current compare: **380 commits ahead / 4 behind; diverged**. The earlier 379-ahead count above records the state before this register-only commit.
+- No app/runtime/test changes were made by the register update. Existing code candidate remains `4785dd9...`; browser-test candidate remains `eda1fe5...`.
+- Next gate is authorization for the branch-only synchronization strategy. No branch merge/rebase or PR merge has been performed.
