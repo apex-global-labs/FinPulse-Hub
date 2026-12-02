@@ -2373,3 +2373,83 @@ Provider-localized Google desktop SERP capture; language=en; depth=10; finalUrls
 | 8 | Personal loan repayment calculator | www.commbank.com.au | https://www.commbank.com.au/digital/calculators/personal-loan-repayment-calculator/ |
 | 9 | Personal loan calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/loans/personal-loan-calculator |
 | 10 | UK 2026 Student Loan Repayment Calculator - Interest ... | student-loan-calculator.co.uk | https://student-loan-calculator.co.uk/ |
+
+
+### Batch 4 — ID 018: simple interest calculator
+
+Provider-localized Google desktop SERP capture; language=en; depth=10; finalUrls=true. Each table preserves provider organic position, title, domain and final URL. This is a snapshot, not a claim of stable rank or physical searcher location.
+
+#### USA (locationCode 2840) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Simple Interest Calculator | www.calculator.net | https://www.calculator.net/simple-interest-calculator.html |
+| 2 | Simple vs. Compound Interest Calculator | www.embers.org | https://www.embers.org/calculators/simple-vs-compound-interest-calculator |
+| 3 | Simple Interest Calculator A = P(1 + rt) | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/simple-interest-plus-principal-calculator.php |
+| 4 | Simple Daily Interest \| Bureau of the Fiscal Service | fiscal.treasury.gov | https://fiscal.treasury.gov/payments-from-government/prompt-payment/interest |
+| 5 | Simple Interest \| Finding Principal with a Calculator | www.youtube.com | https://www.youtube.com/watch?v=UDfeFrjjVNw |
+| 6 | Loan Interest Calculator | www.bankrate.com | https://www.bankrate.com/loans/loan-interest-calculator/ |
+| 7 | Simple Interest Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/simple-interest |
+| 8 | Simple Interest Calculator | www.bajajfinserv.in | https://www.bajajfinserv.in/simple-interest-calculator |
+| 9 | How to Calculate Simple Interest | www.youtube.com | https://www.youtube.com/watch?v=DkIgrOS1P48 |
+| 10 | Simple Interest Calculator I = Prt | www.nerdwallet.com | https://www.nerdwallet.com/banking/learn/simple-interest-calculator-i-prt |
+
+#### UK (locationCode 2826) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Simple interest calculator | gatehouselaw.co.uk | https://gatehouselaw.co.uk/tools/simple-interest-calculator/ |
+| 2 | Simple Interest Calculator | www.calculator.net | https://www.calculator.net/simple-interest-calculator.html |
+| 3 | 8% Simple interest calculator | interest-calculator.financial-ombudsman.org.uk | https://interest-calculator.financial-ombudsman.org.uk/IRC8 |
+| 4 | Interest Calculator | newsquarechambers.co.uk | https://newsquarechambers.co.uk/calculators-publications/interest-calculator/ |
+| 5 | Simple interest calculator \| Legal Solutions UK | legalsolutions.thomsonreuters.co.uk | https://legalsolutions.thomsonreuters.co.uk/en/insights/documents/simple-interest-calculator-Ia80cec55f42b11eabea4f0dc9fb69570 |
+| 6 | Simple Interest Calculator A = P(1 + rt) | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/simple-interest-plus-principal-calculator.php |
+| 7 | How to Calculate Simple Interest (2026/27 exams) | www.youtube.com | https://www.youtube.com/watch?v=fqDOKz2m5rY |
+| 8 | Simple Interest Calculator UK \| Formula & Compound ... | compoundinterestcalculatoruk.co.uk | https://compoundinterestcalculatoruk.co.uk/simple-interest-calculator/ |
+| 9 | Simple Interest Calculator With Regular Deposits ... | www.thecalculatorsite.com | https://www.thecalculatorsite.com/finance/calculators/simple-interest-calculator.php |
+| 10 | Simple interest calculator | robsols.co.uk | https://robsols.co.uk/tools/simple-interest-calculator/ |
+
+#### India (locationCode 2356) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Simple Interest Calculator | groww.in | https://groww.in/calculators/simple-interest-calculator |
+| 2 | Simple Interest Calculator | www.calculator.net | https://www.calculator.net/simple-interest-calculator.html |
+| 3 | Simple Interest Calculator | www.bajajfinserv.in | https://www.bajajfinserv.in/simple-interest-calculator |
+| 4 | Simple and Compound Interest Calculator - English (NCFE) | ncfe.org.in | https://ncfe.org.in/simple-and-compound-interest-calculator/ |
+| 5 | Simple Interest Calculator | www.bajajamc.com | https://www.bajajamc.com/mutual-fund-calculators/simple-interest-calculator |
+| 6 | Simple Interest Calculator | www.hdfclife.com | https://www.hdfclife.com/financial-tools-calculators/simple-interest-calculator?srsltid=AY6E960reK7J_7psscKD6jmIwlyueAc_NNP4-aQOAowaZgQP6xu9YXuO |
+| 7 | Calculate Simple Interest Online | www.kotak.bank.in | https://www.kotak.bank.in/en/personal-banking/accounts/savings-account/simple-interest-calculator.html |
+| 8 | Simple Interest Calculator Online | tax2win.in | https://tax2win.in/tax-tools/simple-interest-calculator |
+| 9 | Simple Interest \| Finding Principal with a Calculator | www.youtube.com | https://www.youtube.com/watch?v=UDfeFrjjVNw |
+| 10 | Simple Interest Calculator India with SI Calculator Formula | www.fundsindia.com | https://www.fundsindia.com/calculators/simple-interest-calculator |
+
+#### Canada (locationCode 2124) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Simple Interest Calculator | www.calculator.net | https://www.calculator.net/simple-interest-calculator.html |
+| 2 | Simple Interest Calculator A = P(1 + rt) | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/simple-interest-plus-principal-calculator.php |
+| 3 | Simple Interest Calculator With Regular Deposits ... | www.thecalculatorsite.com | https://www.thecalculatorsite.com/finance/calculators/simple-interest-calculator.php |
+| 4 | Simple Interest \| Finding Principal with a Calculator | www.youtube.com | https://www.youtube.com/watch?v=UDfeFrjjVNw |
+| 5 | Simple Interest Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/simple-interest |
+| 6 | Simple Interest Calculator (I = Prt) with Formula | www.ordio.com | https://www.ordio.com/en/tools/simple-interest-calculator |
+| 7 | Simple Interest Calculator I = Prt | www.nerdwallet.com | https://www.nerdwallet.com/banking/learn/simple-interest-calculator-i-prt |
+| 8 | Simple Interest Formula | www.youtube.com | https://www.youtube.com/watch?v=NCYNXkbTTUo |
+| 9 | Simple Interest Calculator | www.moneychimp.com | http://www.moneychimp.com/features/simple_interest_calculator.htm |
+| 10 | Simple Interest Calculator and Formula I=Prt | www.vertex42.com | https://www.vertex42.com/Calculators/simple-interest.html |
+
+#### Australia (locationCode 2036) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Simple Interest Calculator | www.calculator.net | https://www.calculator.net/simple-interest-calculator.html |
+| 2 | Simple Interest Calculator A = P(1 + rt) | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/simple-interest-plus-principal-calculator.php |
+| 3 | Simple Interest Calculator | groww.in | https://groww.in/calculators/simple-interest-calculator |
+| 4 | Simple Interest Calculator With Regular Deposits ... | www.thecalculatorsite.com | https://www.thecalculatorsite.com/finance/calculators/simple-interest-calculator.php |
+| 5 | Simple Interest Calculator (I = Prt) with Formula | www.ordio.com | https://www.ordio.com/en/tools/simple-interest-calculator |
+| 6 | Simple Interest Calculator Australia 2026 \| Formula & Examples | www.realestatecalc.com.au | https://www.realestatecalc.com.au/calc/simple-interest |
+| 7 | Simple Interest Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/simple-interest |
+| 8 | Simple Interest Calculator Australia \| CalcAussie | calcaussie.com.au | https://calcaussie.com.au/simple-interest-calculator |
+| 9 | Simple Interest \| Finding Principal with a Calculator | www.youtube.com | https://www.youtube.com/watch?v=UDfeFrjjVNw |
+| 10 | Simple Interest Calculator and Formula I=Prt | www.vertex42.com | https://www.vertex42.com/Calculators/simple-interest.html |
