@@ -1003,3 +1003,29 @@ The records below preserve the provider-returned ordered organic positions and d
 - No exact search volume, CPC, organic traffic, or Search Console performance is inferred.
 
 **First-20 gate:** This addendum records only four market captures for ID 001. The broader requirement remains 96 applicable query-market captures; all other query-market pairs remain unverified until their ordered top-10 evidence and capture metadata are archived. IDs 021–220 and Search Intent Gap Analysis remain blocked. PR #80 remains Draft / Unmerged; no code, formulas, metadata, routes, canonical URLs, sitemap or registry changed; no deployment.
+
+
+## 23. USA currency converter raw SERP evidence — 2026-12-03
+
+Provider: OpenSEO Google organic SERP endpoint. Exact query: `currency converter`. Requested market: United States (DataForSEO location code 2840). Language: English (`en`). Device: desktop. Depth: 10. Direct final URLs returned (`finalUrls=true`). Provider response identifies one non-organic currency box (position null), excluded below.
+
+| Organic position | Title | Domain | Direct URL |
+|---:|---|---|---|
+| 1 | Currency Converter — Foreign Exchange Rates | www.oanda.com | https://www.oanda.com/currency-converter/en/ |
+| 2 | Exchange Rate and Currency Converter Tool | www.xe.com | https://www.xe.com/en-us/currencyconverter/ |
+| 3 | Xe: Currency Exchange Rates and International Money ... | www.xe.com | https://www.xe.com/en-us/ |
+| 4 | Currency Converter — Foreign Exchange Rates | wise.com | https://wise.com/us/currency-converter/ |
+| 5 | Currency Exchange Rate Calculator — Mastercard US | www.mastercard.com | https://www.mastercard.com/us/en/personal/get-support/currency-exchange-rate-converter.html |
+| 6 | Currency converter — Currency exchange calculator | finance.yahoo.com | https://finance.yahoo.com/currency-converter/ |
+| 7 | Currency Exchange Rates Converter — U.S. Treasury Fiscal Data | fiscaldata.treasury.gov | https://fiscaldata.treasury.gov/currency-exchange-rates-converter/ |
+| 8 | Currency Converter & Free Live Exchange Rate Calculator | www.ofx.com | https://www.ofx.com/en-us/currency-converter/ |
+| 9 | Currency converter online | www.convertmymoney.com | http://www.convertmymoney.com/ |
+| 10 | Currency Converter - Check Today's USD Exchange Rates | www.westernunion.com | https://www.westernunion.com/us/en/currency-converter.html |
+
+Capture metadata available in provider response: locationCode 2840, languageCode en, device desktop, query, depth, ordered organic positions and direct URLs. The response did not supply an independently verified physical searcher location, a separate Google interface-language setting, or an explicit capture timestamp/timezone. These remain unverified. The SERP is a provider-returned localized request, not proof of a stable rank or physical-location verification.
+
+### ID 002 — mortgage calculator, five-market capture status
+
+Requests started with `finalUrls=true`, depth 10, English, desktop, for US (2840), UK (2826), India (2356), Canada (2124), and Australia (2036). At the time of this report update, the provider returned "Reading final URLs takes a few minutes" for all five markets. These are pending, not completed captures. Do not infer or record organic positions until the same requests return result rows.
+
+The USA currency converter raw result is now archived. The earlier Section 22 four-market capture remains as recorded. ID 001 five-market matrix is not yet fully reconciled against raw USA evidence and complete capture metadata; the overall 96-pair gate remains NOT PASS. IDs 021–220 and Search Intent Gap Analysis remain blocked. Documentation-only change; no application code, formulas, metadata, routes, canonicals, sitemap or registry changed; PR #80 remains Draft / Unmerged; no deployment.
