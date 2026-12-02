@@ -25,6 +25,14 @@ jobs:
           npx playwright install chromium
       - name: Desktop and mobile browser tests
         run: npm run test:browser
+      - name: Upload directory rendering screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: directory-rendering-screenshots
+          path: test-results/directory-rendering/*.png
+          if-no-files-found: error
+          retention-days: 14
       - name: Upload 220-tool functional audit registry
         if: always()
         uses: actions/upload-artifact@v4
