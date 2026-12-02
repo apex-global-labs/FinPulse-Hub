@@ -574,3 +574,36 @@ Inspected the four commits between merge-base `240256f65f6cd69a154f1f81330d8f100
 - **Editorial status unchanged:** 216/220 complete; IDs 146, 149, 158 and 165 remain pending correction validation. The functional artifact is not editorial sign-off. Global Search Console indexing/live-host crawl remains a separate gate; no SEO-ready or AdSense-ready claim.
 - **Next:** retain this exact evidence; resume the separate TBT profiling / global SERP demand work only when scoped. Do not repeat the 220-tool functional audit or the completed four market-intent batches (IDs 021–220). PR #80 remains Draft; no merge or production deployment.
 
+
+
+---
+
+## Resume checkpoint — 2026-12-02 05:13 UTC
+
+### Branch / PR state
+- PR #80 remains **Open / Draft / Unmerged**; latest verified head before this register update: `337d91a8e81eb1795172380cbfdfef4f58926ed7`.
+- The commit `337d91a8...` changes only `docs/SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md`; no app, CSS, test, workflow, sitemap, route or calculator logic changed.
+- Earlier exact-head code/test QA remains tied to `6f0550d2a137120d16e8128bc6f2883da637746d`. The new commit is documentation-only and does not invalidate that code QA.
+- No PR merge or production deployment.
+
+### Global search-intent research
+- Completed the missing **IDs 001–020 (20/20)** in the existing Global English 220-Tool Search Intent Map.
+- Added source-backed task vocabulary, regional synonyms, capability boundaries and cannibalization safeguards for each of the first 20 tools.
+- IDs **021–220 were not re-audited**. Their existing four completed research batches remain preserved.
+- Search volume, KD, CPC, trend, country demand share, rankings, traffic and Search Console performance remain **Not verified**. Official source pages and sampled SERPs support terminology/scope only; they are not quantitative demand evidence.
+- No calculator title/meta, content, formula, route, canonical, sitemap or registry was changed.
+
+### Mobile TBT profiling evidence — diagnostic only
+- Source: Candidate Lighthouse run [#46814300736](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46814300736), artifact [#15572911249](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46814300736). The four JSON reports were inspected; they do **not** contain a saved Chrome trace/Performance recording.
+- Mobile homepage: TBT **167 ms**; long tasks: document **180 ms**, `qrcode.js` **135 ms**, `date-time-tools.js` **132 ms**, document **51 ms**. Main-thread breakdown: Style & Layout **416.7 ms**, Other **358.6 ms**, Script Evaluation **349.9 ms**, Rendering **76.2 ms**, Parse **53.6 ms**, GC **14.7 ms**.
+- Mobile tool route (`?tool=hydration-log-tracker`): TBT **81 ms**; one `app.js` long task **131 ms**. Main-thread breakdown: Other **182.7 ms**, Script Evaluation **151.7 ms**, Style & Layout **117.2 ms**, Script Parse/Compile **67.2 ms**, Rendering **36.1 ms**, Parse **19.6 ms**, GC **6.7 ms**.
+- Bootup-time attribution reports `app.js` at **58.5 ms** total CPU on homepage (22.6 ms evaluation; 28.1 ms parse/compile) and **137.3 ms** total CPU on tool route (107.0 ms evaluation; 27.1 ms parse/compile). Homepage also attributes 134.9 ms to `qrcode.js` and 132.1 ms to `date-time-tools.js`.
+- Long-task debug data labels the `qrcode.js`, `date-time-tools.js` and tool-route `app.js` long tasks as **Other**, with no script-evaluation attribution in that audit table. Therefore these are candidate files/tasks for deeper tracing, not confirmed root causes or identified functions.
+- Render-blocking CSS/route-class opportunities are LCP/render-path observations and must not be treated as proof of the TBT cause.
+- **Decision:** no code/CSS patch. Next diagnostic must collect a Chrome Performance trace or equivalent task-level profile on the candidate build, with call stacks and source locations, for homepage and tool route. Only then consider the smallest evidence-backed patch and run affected QA.
+
+### Next sequence
+1. Collect trace-level Mobile TBT profiling with call stacks for homepage and `?tool=hydration-log-tracker`; do not repeat the 220-tool functional audit.
+2. Keep IDs 001–020 research recorded; do not repeat IDs 021–220.
+3. If any application code changes, run the affected browser/Lighthouse gates on the exact new code head. Documentation-only changes do not trigger application QA.
+4. Preserve PR #80 Draft / Unmerged. No production merge or deployment without explicit approval.
