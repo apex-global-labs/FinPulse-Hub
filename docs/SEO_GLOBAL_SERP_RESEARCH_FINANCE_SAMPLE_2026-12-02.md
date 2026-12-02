@@ -779,3 +779,53 @@ This pass investigated only the eight unresolved cells from Section 18. D requir
 - This is a reconciliation of observed direct/partial competitor-page evidence across all five requested markets. It is **not** a completed location-locked Google SERP audit: the full top-10 result set for each of the 20 queries in each market, exact Google positions, and repeatable market/device/language capture evidence remain **Not verified**. Search volume, CPC, organic traffic and Search Console performance also remain **Not verified** unless separately measured.
 - Therefore the **First-20 Research Gate remains IN PROGRESS / NOT PASS**. Do not start IDs 021–220 validation or Search Intent Gap Analysis. Continue with direct evidence for the four P/NV cells and the separately required market-specific SERP captures.
 - No application code, formulas, metadata, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no merge or production deployment.
+
+
+## 20. Eighth targeted P/NV evidence pass — 2026-12-03
+
+This pass investigated the four unresolved applicable cells carried forward from Section 19. A direct page is counted as D only when its calculator function matches the canonical query and the market context is reasonably supported. This remains competitor-page evidence, not proof of a location-locked Google ranking.
+
+| ID | Market | Newly observed evidence | Matrix action |
+|---:|---|---|---|
+| 003 | India | DigiToolkit India-domain Loan Calculator is categorized as a general loan tool and calculates monthly EMI, total interest and total payment from loan amount, annual rate and tenure. It gives an INR-denominated worked example and describes the tool as a general loan calculator. | India NV → D |
+| 003 | Australia | CalcPrime's Australia-domain Loan Calculator supports personal and business loans, calculates regular repayment, total interest and total repaid, and provides a repayment schedule with monthly/fortnightly/weekly frequency options. | Australia P → D |
+| 004 | Australia | The same Australia-domain CalcPrime Loan Calculator explicitly defines EMI as an equated monthly instalment and returns a monthly repayment for an amortizing loan. It is a direct EMI-function page with Australian domain context, but does not establish local Google rank or market demand. | Australia NV → D |
+| 004 | Canada | No sufficiently verified Canada-market page explicitly matching EMI intent was established in this pass. Generic monthly-payment pages and global EMI tools were not promoted to D without a defensible Canada-specific match. | Canada remains NV |
+
+### Updated market-cell matrix — reconciled after eight targeted passes
+
+| ID | Stable ID / query | US | UK | India | Canada | Australia |
+|---:|---|:---:|:---:|:---:|:---:|:---:|
+| 001 | currency converter | D | D | D | D | D |
+| 002 | mortgage calculator | D | D | D | D | D |
+| 003 | loan calculator | D | D | D | D | D |
+| 004 | EMI calculator | D | D | D | NV | D |
+| 005 | compound interest calculator | D | D | D | D | D |
+| 006 | percentage calculator | D | D | D | D | D |
+| 007 | tip calculator | D | D | D | D | D |
+| 008 | car / auto loan calculator | D | D | D | D | D |
+| 009 | loan amortization calculator | D | D | D | D | D |
+| 010 | savings goal calculator | D | D | D | D | D |
+| 011 | freelance hourly-rate calculator | D | D | D | D | D |
+| 012 | profit margin calculator | D | D | D | D | D |
+| 013 | mortgage affordability calculator | D | D | D | D | D |
+| 014 | mortgage payoff / extra payments | D | D | D | D | D |
+| 015 | mortgage refinance calculator | D | D | D | D | D |
+| 016 | personal loan calculator | D | D | D | D | D |
+| 017 | student loan repayment calculator | D | D | D | D | D |
+| 018 | simple interest calculator | D | D | D | D | D |
+| 019 | retirement savings calculator | D | D | D | D | D |
+| 020 | 401(k) contribution calculator | D | NA | NA | NA | NA |
+
+### Sources added
+
+- DigiToolkit India Loan Calculator: https://digitoolkit.in/calculators/loan-calculator/
+- CalcPrime Australia Loan Calculator: https://calcprime.ictasyst.com.au/loan-calculator/
+
+### Five-market reconciliation and gate status
+
+- The 20 × 5 source-page matrix now totals **95 D, 1 P/NV, 4 NA (100 cells)**. The sole unresolved applicable cell is ID 004 Canada (NV).
+- ID 020 UK, India, Canada and Australia remain NA because 401(k) contribution intent is US-specific.
+- This is direct/partial competitor-page evidence only. It is **not** a completed location-locked Google SERP audit: full top-10 result sets for each query-market pair, exact Google positions and repeatable market/device/language capture evidence remain **Not verified**. Search volume, CPC, organic traffic and Search Console performance also remain **Not verified** unless separately measured.
+- Therefore the **First-20 Research Gate remains IN PROGRESS / NOT PASS**. The remaining Canada EMI cell and required market-specific SERP captures must be resolved or explicitly documented as unavailable before the gate can pass. Do not start IDs 021–220 validation or Search Intent Gap Analysis.
+- No application code, formulas, metadata, routes, canonical URLs, sitemap or registry changed. PR #80 remains Draft / Unmerged; no merge or production deployment.
