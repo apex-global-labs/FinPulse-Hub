@@ -607,3 +607,25 @@ Inspected the four commits between merge-base `240256f65f6cd69a154f1f81330d8f100
 2. Keep IDs 001–020 research recorded; do not repeat IDs 021–220.
 3. If any application code changes, run the affected browser/Lighthouse gates on the exact new code head. Documentation-only changes do not trigger application QA.
 4. Preserve PR #80 Draft / Unmerged. No production merge or deployment without explicit approval.
+
+
+---
+
+## Resume checkpoint — 2026-12-02 06:26 UTC
+
+### Chrome layout-invalidation trace — run #46822535447
+- Candidate Lighthouse workflow **SUCCESS** on PR #80 head `187e93b35d81afd0bbd504d60e5455b6bf78e5bb`; profiling artifact [#15576690457](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46822535447) (`finpulse-mobile-tbt-profiles`).
+- The trace was recaptured with `disabled-by-default-devtools.timeline.invalidationTracking`. Both homepage and calculator-route profiles have no page errors.
+- Homepage `/`: largest Layout event **83.97 ms**, with **915 dirty objects / 1,079 total layout objects**. A second Layout event was **39.40 ms** with **1,048 dirty / 1,048 total**. Trace records extensive add/remove layout invalidations for the directory's headings, sections, list items, links and text nodes.
+- CPU profile attributes about **4.2 ms self-time** to `renderDirectory` in `app.js` (around line **76**); the function populates `#tool-links` from the validated 220-tool directory mapping by creating category/subcategory sections and all calculator links. This correlates the expensive homepage layout with the full directory DOM, rather than calculator arithmetic.
+- Calculator route `/?tool=hydration-log-tracker`: largest Layout event **17.77 ms** (72 dirty / 72 total); next **11.41 ms** (355 / 406). No task above 50 ms in the captured trace.
+- **Evidence boundary:** trace identifies the DOM-heavy directory rendering/layout area and `renderDirectory(query)` source location, but does not provide a causal JavaScript call stack or a unique triggering DOM mutation for the 83.97 ms Layout. CPU self-time is low compared with Layout duration. Therefore do not claim a specific JS statement or CSS selector as the proven trigger.
+- **Patch decision: NO PATCH.** Preserve all 220 directory links in the DOM for crawlability; do not hide, remove, paginate, or lazy-inject links without a separate SEO/indexability validation. First evaluate a minimal browser-native offscreen rendering optimization (for example, section-level `content-visibility` with intrinsic sizing) only after checking current CSS, visual behavior, keyboard/accessibility behavior, and crawler-visible DOM. No CSS/app logic has been changed for this investigation.
+- Related automated workflows triggered by the instrumentation commit all completed successfully: Candidate Lighthouse #46822535447, Mobile Overflow Diagnostic #46822535390, Finance CI #46822535394. Finance CI automatically emitted its standard `220-tool-functional-audit` artifact; no separate manual audit was initiated. This incidental workflow artifact is not editorial SEO sign-off.
+- PR #80 remains **Open / Draft / Unmerged**, head `187e93b35d81afd0bbd504d60e5455b6bf78e5bb`. No production merge/deployment.
+
+### Next sequence
+1. Inspect current directory CSS and confirm whether section-level offscreen containment can reduce initial mobile layout while preserving all 220 links in the DOM and accessible rendering.
+2. If a minimal candidate is justified, implement it on the Draft branch only; then compare exact-head mobile Lighthouse LCP/TBT/CLS and visual/accessibility behavior against the established baseline.
+3. Do not repeat the 220-tool functional audit or IDs 021–220 search-intent research.
+4. Continue the broader SEO priority plan: Technical SEO, 220-tool content quality, global search intent, evidence-based performance, and Search Console measurement.
