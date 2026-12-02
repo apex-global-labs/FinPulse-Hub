@@ -2003,3 +2003,83 @@ Query: `profit margin calculator`; language=en; device=desktop; depth=10; finalU
 | 8 | Profit Margin Calculator | https://www.dinkytown.net/java/profit-margin-calculator.html |
 | 9 | Profit Margin Calculator & Margin Formula Australia | https://tools.layna.com.au/finance/profit-margin-calculator/ |
 | 10 | Profit Margin Calculator for eCommerce | https://www.pulpdigital.com.au/calculators/profit-margin-calculator/ |
+
+
+### ID 013 — Mortgage Affordability Calculator — five-market raw organic results
+
+Query: `mortgage affordability calculator`; language=en; device=desktop; depth=10; finalUrls=true. Provider positions are preserved as returned.
+
+#### USA (locationCode 2840)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Mortgage Affordability Calculator | https://yourhome.fanniemae.com/calculators-tools/mortgage-affordability-calculator |
+| 2 | Affordability Calculator - How Much House Can I Afford? | https://www.zillow.com/mortgage-calculator/house-affordability/ |
+| 3 | Mortgage affordability calculator: What house can I afford? | https://www.chase.com/personal/mortgage/calculators-resources/affordability-calculator |
+| 4 | How Much House Can I Afford? Affordability Calculator | https://www.nerdwallet.com/mortgages/calculators/how-much-house-can-i-afford |
+| 5 | How Much House Can I Afford? \| Affordability Calculator | https://www.wellsfargo.com/mortgage/calculators/home-affordability-calculator/ |
+| 6 | Calculate How Much House You Can Afford | https://www.umcu.org/learn/resources/calculators/home-affordability-calculator |
+| 7 | How Much House Can I Afford? | https://www.calculator.net/house-affordability-calculator.html |
+| 8 | Affordability calculator \| How much house can I afford? | https://www.usbank.com/home-loans/mortgage/mortgage-calculators/mortgage-affordability-calculator.html |
+| 9 | Mortgage Affordability Calculator | https://www.key.com/personal/calculators/mortgage-qualify-calculator.html |
+| 10 | How Much House Can I Afford? – Affordability Calculator | https://www.dcu.org/plan/home-financing/how-much-home-can-i-afford.html |
+
+#### UK (locationCode 2826)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | How much can I borrow? \| Mortgage calculator | https://www.moneyhelper.org.uk/en/homes/buying-a-home/mortgage-affordability-calculator |
+| 2 | How much can I borrow? \| Borrowing calculator | https://www.nationwide.co.uk/mortgages/mortgage-calculators/borrowing-calculator |
+| 3 | UK mortgage calculator - get affordability and cost ... | https://www.barclays.co.uk/mortgages/mortgage-calculator/ |
+| 4 | How much can I borrow: mortgage calculator | https://www.moneysavingexpert.com/mortgages/how-much-mortgage-borrowing/ |
+| 5 | Mortgage affordability calculator - Leeds Building Society | https://affordability-calculator.leedsbuildingsociety.co.uk/AffordabilityCalculatorOnline |
+| 6 | Mortgage Affordability Calculator | https://online.accordmortgages.com/public/mortgages/quick_enquiry.do |
+| 7 | How much can I borrow? \| Mortgage affordability calculator | https://www.skipton.co.uk/mortgages/mortgage-calculators/affordability-quick-check |
+| 8 | Affordability calculator | https://www.intermediary.co-operativebank.co.uk/help-and-calculators/calculators/affordability-calculator/ |
+| 9 | Mortgage Calculator UK: Borrowing & Repayments | https://www.comparethemarket.com/mortgages/mortgage-calculator/ |
+| 10 | Mortgage Calculator – How much could you afford? | https://www.lloydsbank.com/mortgages/calculators-and-tools.html |
+
+#### India (locationCode 2356)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Mortgage Affordability Calculator | https://yourhome.fanniemae.com/calculators-tools/mortgage-affordability-calculator |
+| 2 | Calculate Home Loan Affordability Calculator \| HDFC Bank Ltd | https://homeloans.hdfc.bank.in/affordability-calculator |
+| 3 | Home loan affordability calculator | https://www.icici.bank.in/personal-banking/loans/home-loan/affordability-calculator |
+| 4 | Affordability Calculator - How Much House Can I Afford? | https://www.zillow.com/mortgage-calculator/house-affordability/ |
+| 5 | How Much House Can I Afford? | https://www.calculator.net/house-affordability-calculator.html |
+| 6 | Home Loan Affordability Calculator | https://www.lichousing.com/calculators/home-loan-affordability-calculator |
+| 7 | Mortgage affordability calculator: What house can I afford? | https://www.chase.com/personal/mortgage/calculators-resources/affordability-calculator |
+| 8 | How Much House Can I Afford? \| Affordability Calculator | https://www.wellsfargo.com/mortgage/calculators/home-affordability-calculator/ |
+| 9 | How Much House Can I Afford? Affordability Calculator | https://www.nerdwallet.com/mortgages/calculators/how-much-house-can-i-afford |
+| 10 | Home Loan Affordability Calculator in India | https://www.sbirealty.in/home-loan-affordability-calculator |
+
+#### Canada (locationCode 2124)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Mortgage affordability calculator: How much home can ... | https://www.cmhc-schl.gc.ca/consumers/home-buying/calculators/affordability-calculator |
+| 2 | Mortgage Affordability Calculator | https://www.cibc.com/en/personal-banking/mortgages/calculators/affordability-calculator.html |
+| 3 | TD Mortgage Affordability Calculator \| TD Canada Trust | https://apps.td.com/mortgage-affordability-calculator/ |
+| 4 | Mortgage Affordability Calculator 2026 | https://www.ratehub.ca/mortgage-affordability-calculator |
+| 5 | Mortgage Affordability Calculator | https://www.bmo.com/main/personal/mortgages/calculators/affordability-calculator/ |
+| 6 | What Can I Afford Calculator | https://www.scotiabank.com/whatcaniafford |
+| 7 | Mortgage Affordability Calculator | https://www.rbcroyalbank.com/mortgages/tools/mortgage-affordability-calculator/index.html |
+| 8 | Mortgage Qualifier Tool - Canada.ca | https://itools-ioutils.fcac-acfc.gc.ca/MQ-HQ/MQ-EAPH-eng.aspx |
+| 9 | Affordability Calculator | https://rfa.ca/resources/affordability-calculator |
+| 10 | Mortgage affordability calculator | https://www.manulifebank.ca/personal-banking/mortgages/calculators/affordability-calculator.html |
+
+#### Australia (locationCode 2036)
+
+| # | Title | URL |
+|---:|---|---|
+| 1 | Mortgage calculator - Moneysmart.gov.au | https://moneysmart.gov.au/home-loans/mortgage-calculator |
+| 2 | Borrowing Power Calculator - How Much Can I Borrow? | https://www.commbank.com.au/digital/home-loans/borrowing-power-calculator |
+| 3 | Home Loan Affordability Calculator | https://www.loanscope.com.au/calculators/affordability-calculator/ |
+| 4 | Affordability Calculator | https://www.bankofmelbourne.com.au/personal/home-loans/home-loan-calculators/mortgage-calculator |
+| 5 | Home loan borrowing power calculator | https://www.anz.com.au/personal/home-loans/calculators-tools/borrowing-power-calculator/ |
+| 6 | Borrowing Power Calculator \| How much can I borrow? | https://www.boq.com.au/personal/help-and-support/tools-calculators/borrowing-power-calculator |
+| 7 | Borrowing Power Calculator | https://www.ing.com.au/home-loans/calculators/borrowing-power.html |
+| 8 | How Much House Can I Afford? | https://www.calculator.net/house-affordability-calculator.html |
+| 9 | Home loan borrowing power calculator | https://www.canstar.com.au/home-loans/how-much-afford-borrow-salary/ |
+| 10 | Borrowing power calculator – How much could I borrow? | https://www.westpac.com.au/personal-banking/home-loans/calculator/mortgage-calculator/ |
