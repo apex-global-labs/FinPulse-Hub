@@ -13,7 +13,7 @@ let base;
 test("directory rendering guard: geometry, 220-link DOM, keyboard, search and screenshots", async t => {
   server = createServer(async (req, res) => {
     const pathname = new URL(req.url, "http://127.0.0.1").pathname;
-    const file = pathname.replace(/^\\//, "") || "index.html";
+    const file = pathname.replace(/^\//, "") || "index.html";
     try {
       const data = await readFile(join(process.cwd(), file));
       const type = file.endsWith(".css") ? "text/css" :
