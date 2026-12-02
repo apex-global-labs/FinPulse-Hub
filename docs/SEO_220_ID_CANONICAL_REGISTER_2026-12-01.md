@@ -556,3 +556,21 @@ Inspected the four commits between merge-base `240256f65f6cd69a154f1f81330d8f100
 - Current compare: **380 commits ahead / 4 behind; diverged**. The earlier 379-ahead count above records the state before this register-only commit.
 - No app/runtime/test changes were made by the register update. Existing code candidate remains `4785dd9...`; browser-test candidate remains `eda1fe5...`.
 - Next gate is authorization for the branch-only synchronization strategy. No branch merge/rebase or PR merge has been performed.
+
+---
+
+## Exact-head QA reconciliation — 2026-12-02 05:08 UTC
+
+- **PR #80 code/test head:** `6f0550d2a137120d16e8128bc6f2883da637746d`; PR remains **Open / Draft / Unmerged**. Base/main: `d234cdbeffb31ef89f7f1415329234a168b8434d`.
+- **Finance CI / Browser Regression:** run [#46814300639](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46814300639) **SUCCESS** on PR head `6f0550d...`. `npm run check`, `npm test`, Frankfurter live API check, Playwright install, and the combined Desktop/Mobile Browser Regression all passed. The 220-tool audit upload step also passed.
+- **220-tool functional audit artifact:** [artifact #15573565848](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46814300639) (`220-tool-functional-audit`). JSON confirms 220 unique IDs in desktop and 220 unique IDs in mobile (440 viewport executions); desktopRegistry 220, mobileRegistry 220, failures 0, runtimeErrors 0. Embedded `sourceCommit` is synthetic PR merge commit `be3e92721ab24bfe9fafd377c784540de04f8e47`, whose parents are main `d234cdbeffb31ef89f7f1415329234a168b8434d` and the exact PR head `6f0550d...`. This establishes provenance to the tested PR head; do not mislabel the synthetic merge SHA as the branch head.
+- **Mobile overflow diagnostic:** run [#46814300672](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46814300672) **SUCCESS**; artifact #15572261822. At 375×812, homepage tool directory top is 814.69px (below initial viewport); homepage and Savings route document/body scrollWidth are 375px. Diagnostic JSON uses the same synthetic merge commit `be3e927...` with PR head `6f0550d...` as second parent.
+- **Lighthouse / CLS:** run [#46814300736](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/46814300736) **SUCCESS**; artifact #15572911249. Same synthetic merge provenance and exact PR-head parent. Lighthouse 12.8.2 results:
+  - Mobile homepage: LCP 2.0s, TBT 170ms, CLS 0, Performance 0.97.
+  - Mobile tool (`?tool=hydration-log-tracker`): LCP 2.0s, TBT 80ms, CLS 0.028, Performance 0.99.
+  - Desktop homepage: LCP 0.7s, TBT 0ms, CLS 0, Performance 1.00.
+  - Desktop tool: LCP 0.5s, TBT 0ms, CLS 0.017, Performance 1.00.
+- **Gate decision:** Finance CI/Browser Regression, 220-tool artifact, mobile diagnostic, and Lighthouse/CLS are **PASS for code head `6f0550d...`**. This does not claim global mobile performance fully optimized; keep monitoring TBT and do not add another performance patch without profiling evidence.
+- **Editorial status unchanged:** 216/220 complete; IDs 146, 149, 158 and 165 remain pending correction validation. The functional artifact is not editorial sign-off. Global Search Console indexing/live-host crawl remains a separate gate; no SEO-ready or AdSense-ready claim.
+- **Next:** retain this exact evidence; resume the separate TBT profiling / global SERP demand work only when scoped. Do not repeat the 220-tool functional audit or the completed four market-intent batches (IDs 021–220). PR #80 remains Draft; no merge or production deployment.
+
