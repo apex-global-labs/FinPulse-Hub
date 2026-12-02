@@ -2471,3 +2471,20 @@ The UK (locationCode 2826) provider-localized English desktop SERP returned 10/1
 | 8 | Overpayment Calculator | www.whistletree.co.uk | https://www.whistletree.co.uk/helpful-tools/overpaying-mortgage |
 | 9 | Mortgage Repayment Calculator | www.moneysupermarket.com | https://www.moneysupermarket.com/mortgages/mortgage-repayment-calculator/ |
 | 10 | Overpayment calculator - Mortgages | uk.virginmoney.com | https://uk.virginmoney.com/mortgages/tools/overpayment-calculator/ |
+
+
+## Batch 4 retrieval reconciliation — 2026-12-03
+
+The exact previously submitted finalUrls requests were retried without creating replacement keyword requests.
+
+| ID | Query | USA | UK | India | Canada | Australia | Complete ID archive |
+|---:|---|---:|---:|---:|---:|---:|---|
+| 014 | mortgage payoff and extra payment calculator | Pending | 10/10 (partial interim archive) | Pending | Pending | Pending | No |
+| 015 | mortgage refinance comparison calculator | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | Yes |
+| 016 | personal loan calculator | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | Yes |
+| 017 | student loan repayment calculator | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | Yes |
+| 018 | simple interest calculator | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | Yes |
+
+**Verified progress:** IDs 015–018: 20/20 complete market-query sets and 200/200 organic rows archived. ID 014: UK 10/10 rows preserved as interim evidence; the other four markets remained in provider processing on repeated identical retrievals. Therefore Batch 4 stands at 20/25 complete market-query sets (plus one partial market capture), and is **NOT COMPLETE**. No ID 014 market result was inferred or fabricated. Batch 5 remains blocked.
+
+The report updates are committed to the existing draft branch for evidence preservation. This does not mean the work is being treated as complete, nor does it authorize merging or deployment. The overall PR remains open, draft, and unmerged while its remaining scope is unfinished.
