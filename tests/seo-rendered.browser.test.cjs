@@ -468,23 +468,50 @@ test("original HTML leaves canonical selection to the route-aware runtime", asyn
 
 
 test("tool canonicals ignore non-route query parameters", async () => {
-  const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
-  await page.goto(base + "/?tool=currency&utm_source=search&utm_campaign=seo#tools", { waitUntil: "load" });
-  await page.locator(".heading h2").waitFor({ state: "visible", timeout: 5000 });
-  assert.equal(await page.locator('link[rel="canonical"]').count(), 1);
-  assert.equal(
-    await page.locator('link[rel="canonical"]').getAttribute("href"),
-    base + "/?tool=currency",
-    "calculator canonical contains only its stable tool ID"
-  );
+  const server = createServer(async (req, res) => {
+    const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
+    const path = pathname.replace(/^\\/+/, "") || "index.html";
+    try {
+      const data = await readFile(join(process.cwd(), path));
+      const type = path.endsWith(".css") ? "text/css"
+        : path.endsWith(".js") ? "text/javascript"
+        : path.endsWith(".json") ? "application/json"
+        : path.endsWith(".svg") ? "image/svg+xml"
+        : "text/html";
+      res.writeHead(200, { "content-type": type });
+      res.end(data);
+    } catch {
+      res.writeHead(404);
+      res.end("not found");
+    }
+  });
+  await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  let browser;
+  try {
+    browser = await chromium.launch({ headless: true });
+    const base = "http://127.0.0.1:" + server.address().port;
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
 
-  await page.goto(base + "/?utm_source=search#tool-directory", { waitUntil: "load" });
-  await page.locator("#tool-links a").first().waitFor({ state: "visible", timeout: 5000 });
-  assert.equal(await page.locator('link[rel="canonical"]').count(), 1);
-  assert.equal(
-    await page.locator('link[rel="canonical"]').getAttribute("href"),
-    base + "/",
-    "homepage canonical excludes tracking parameters and fragments"
-  );
-  await page.close();
+    await page.goto(base + "/?tool=currency&utm_source=search&utm_campaign=seo#tools", { waitUntil: "load" });
+    await page.locator(".heading h2").waitFor({ state: "visible", timeout: 5000 });
+    assert.equal(await page.locator('link[rel="canonical"]').count(), 1);
+    assert.equal(
+      await page.locator('link[rel="canonical"]').getAttribute("href"),
+      base + "/?tool=currency",
+      "calculator canonical contains only its stable tool ID"
+    );
+
+    await page.goto(base + "/?utm_source=search#tool-directory", { waitUntil: "load" });
+    await page.locator("#tool-links a").first().waitFor({ state: "visible", timeout: 5000 });
+    assert.equal(await page.locator('link[rel="canonical"]').count(), 1);
+    assert.equal(
+      await page.locator('link[rel="canonical"]').getAttribute("href"),
+      base + "/",
+      "homepage canonical excludes tracking parameters and fragments"
+    );
+    await page.close();
+  } finally {
+    if (browser) await browser.close();
+    await new Promise(resolve => server.close(resolve));
+  }
 });
