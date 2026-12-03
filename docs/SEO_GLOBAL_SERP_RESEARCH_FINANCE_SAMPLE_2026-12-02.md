@@ -3940,3 +3940,66 @@ Exact same request parameters were repeated: Google organic, English (`en`), des
 **Australia (locationCode 2036)** — Pending; no complete 10-result set captured.
 
 **Batch 8 checkpoint:** 22/25 market-query pairs have complete top-10 sets (220/250 organic rows). Remaining pairs must be retried with identical parameters. This is a provider-localized, English-language, desktop Google snapshot; it does not prove physical searcher location or stable rankings, and no search volume, traffic, CPC or Search Console metrics are inferred.
+
+
+## Batch 8 — final retrieval addendum for remaining Pending requests (2026-12-03)
+
+The three remaining requests were re-run with the exact same keyword, market location code, English language, desktop device, `finalUrls:true`, and depth 10. Each returned exactly ten valid organic rows with positions 1–10 and non-empty title, domain, and final URL. Empty/null placeholder rows were excluded.
+
+### ID 036 — International Money Transfer Cost Calculator
+
+**USA (locationCode 2840)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Western Union Transfer Fees: Calculate the Cost to Send ... | www.westernunion.com | https://www.westernunion.com/us/en/transfer-fees.html |
+| 2 | Wise Fees for Sending Money | wise.com | https://wise.com/us/pricing/send-money |
+| 3 | International Wire Transfer Fee Calculator | tipalti.com | https://tipalti.com/resources/learn/international-wire-transfer-fee-calculator/ |
+| 4 | Exchange Rate Calculator - Currency Converter - Visa | www.visa.com | https://www.visa.com/en-us/personal/travel/exchange-rate-calculator |
+| 5 | International Wire Transfer Fees Calculator | www.spendesk.com | https://www.spendesk.com/tools/iwt-fees-simulator/ |
+| 6 | Calculator | www.worldremit.com | https://www.worldremit.com/en/full-calculator |
+| 7 | Customized Currency Exchange Rate | www.calculator.net | https://www.calculator.net/currency-calculator.html |
+| 8 | Currency Exchange Rate Calculator \| Mastercard US | www.mastercard.com | https://www.mastercard.com/us/en/personal/get-support/currency-exchange-rate-converter.html |
+| 9 | International Money Transfer \| Send Money Abroad with Wise | wise.com | https://wise.com/us/send-money/ |
+| 10 | Currency Converter Calculator to Order Foreign ... | www.bankofamerica.com | https://www.bankofamerica.com/foreign-exchange/currency-converter/ |
+
+**India (locationCode 2356)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Exchange Rate Calculator | www.visa.co.in | https://www.visa.co.in/support/consumer/travel-support/exchange-rate-calculator.html |
+| 2 | Currency Converter \| Foreign Exchange Rates | wise.com | https://wise.com/in/currency-converter/ |
+| 3 | International Wire Transfer Fee Calculator | tipalti.com | https://tipalti.com/resources/learn/international-wire-transfer-fee-calculator/ |
+| 4 | International wire transfer \| Global money transfers | wise.com | https://wise.com/in/send-money/international-wire-transfer |
+| 5 | International Money Transfer (Send Funds Abroad Online) | www.bookmyforex.com | https://www.bookmyforex.com/money-transfer/ |
+| 6 | Customized Currency Exchange Rate | www.calculator.net | https://www.calculator.net/currency-calculator.html |
+| 7 | Western Union Transfer Fees: Calculate the Cost to Send ... | www.westernunion.com | https://www.westernunion.com/us/en/transfer-fees.html |
+| 8 | Calculator | www.worldremit.com | https://www.worldremit.com/en/full-calculator |
+| 9 | International Payment Fee Calculator 2026 | invoicemonk.com | https://invoicemonk.com/en/international-payment-fee-calculator |
+| 10 | Global Money Transfer Hub \| Calculators, Rates & Reviews | arthcalculator.in | https://arthcalculator.in/money-transfer/ |
+
+### ID 038 — Freelancer Net Income After Costs Calculator
+
+**Australia (locationCode 2036)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Net Salary Calculator for Freelancers | invoo.es | https://invoo.es/en/tools/calculators/net-salary-freelancer/ |
+| 2 | Income tax calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/work-and-tax/income-tax-calculator |
+| 3 | Income tax calculator - salary after tax | www.bcu.com.au | https://www.bcu.com.au/calculators/income-tax-calculator/ |
+| 4 | Pay Calculator Australia – Tax, Salary and Take-Home Pay | paycalculator.com.au | https://paycalculator.com.au/ |
+| 5 | Australian Self-Employed Tax Calculator - Hnry | hnry.com.au | https://hnry.com.au/resources/tax-101/the-au-self-employed-tax-calculator/ |
+| 6 | Gross pay estimator | www.ato.gov.au | https://www.ato.gov.au/calculators-and-tools/income-gross-pay-estimator |
+| 7 | Freelancer take-home pay calculator 2026 | www.finlai.es | https://www.finlai.es/en/calculators/net-salary-freelancer |
+| 8 | Pay Calculator Australia - Take Home Net Pay | www.industrysuper.com | https://www.industrysuper.com/calculators-and-tools/calculators/pay-calculator |
+| 9 | Income Tax Calculator \| Take Home Pay | www.beyondbank.com.au | https://www.beyondbank.com.au/tools-and-calculators/income-tax/ |
+| 10 | Freelancer Salary Calculator: How Much Should You Pay ... | aviy.ai | https://aviy.ai/blog/freelancer-salary-calculator |
+
+### Batch 8 reconciliation
+
+- IDs 034–038: **5/5 tool IDs complete**.
+- Market-query pairs: **25/25 complete** (5 markets per tool).
+- Valid organic results: **250/250 rows** (10 ordered results per pair).
+- The previously Pending requests are now complete: ID 036 USA, ID 036 India, and ID 038 Australia.
+- All rows are provider-returned ordered organic results. They are provider-localized, English-language, desktop snapshots; they do not independently verify physical searcher location, Google interface-language settings, or stable rankings. No search volume, traffic, CPC, or Search Console metrics are inferred.
+- Batch 8 is complete. Batch 9 may begin under the established five-ID sequence; no application code or calculator logic was changed.
