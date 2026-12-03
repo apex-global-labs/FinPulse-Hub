@@ -3540,3 +3540,33 @@ The previously pending exact request (`payroll calculator`, locationCode 2124, `
 | 10 | Salary & Payroll Deductions Calculator | orbitaccountants.ca | https://orbitaccountants.ca/tools/payroll-calculator/ |
 
 **Updated status:** 24/25 market-query pairs complete; 240/250 organic rows captured. Only ID 033 Australia (`overtime pay calculator`, locationCode 2036) remains pending. No substitute query used.
+
+
+### Batch 7 delayed-result supplement — ID 033 Australia
+
+The final exact request has now returned ten organic results: `overtime pay calculator`, locationCode 2036 (Australia), English (`en`), desktop, depth 10, `finalUrls=true`. The following table preserves the provider's returned order and final URLs.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Overtime pay | www.fairwork.gov.au | https://www.fairwork.gov.au/pay-and-wages/penalty-rates-allowances-and-other-payments/overtime-pay |
+| 2 | Overtime Calculator Australia | paycalculatoraustralia.net | https://paycalculatoraustralia.net/overtime-calculator/ |
+| 3 | Pay Calculator Australia – Tax, Salary and Take-Home Pay | paycalculator.com.au | https://paycalculator.com.au/ |
+| 4 | Overtime Calculator | www.thecalculatorsite.com | https://www.thecalculatorsite.com/finance/calculators/overtime.php |
+| 5 | Overtime Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/overtime |
+| 6 | P.A.C.T Pay Calculator - Find your award | calculate.fairwork.gov.au | https://calculate.fairwork.gov.au/findyouraward |
+| 7 | Overtime Pay Calculator - Dolaro | www.dolaro.com.au | https://www.dolaro.com.au/overtime-pay-calculator |
+| 8 | Pay overtime or employ new staff calculator | business.vic.gov.au | https://business.vic.gov.au/tools-and-templates/pay-overtime-or-employ-new-staff-calculator |
+| 9 | Canadian Overtime Calculator | www.collage.co | https://www.collage.co/overtime-calculator |
+| 10 | Overtime Calculator Australia | Penalty Rates & Casual Loading | overtimecalculator.com.au | https://overtimecalculator.com.au/ |
+
+### Batch 7 final reconciliation
+
+| ID | USA | UK | India | Canada | Australia | Complete |
+|---|---:|---:|---:|---:|---:|---:|
+| 029 | 10 | 10 | 10 | 10 | 10 | 5/5 |
+| 030 | 10 | 10 | 10 | 10 | 10 | 5/5 |
+| 031 | 10 | 10 | 10 | 10 | 10 | 5/5 |
+| 032 | 10 | 10 | 10 | 10 | 10 | 5/5 |
+| 033 | 10 | 10 | 10 | 10 | 10 | 5/5 |
+
+**Batch 7 result:** 25/25 query-market pairs returned exactly ten organic results each; 250/250 organic rows are now archived across the Batch 7 raw tables and delayed-result supplements. No replacement keywords were used. These are provider-localized English desktop snapshots, not physical-location-verified or stable rankings. Batch 7 is complete. The First-20 Research Gate remains NOT PASS until all applicable pairs in the full gate are complete and evidence limitations are reconciled.
