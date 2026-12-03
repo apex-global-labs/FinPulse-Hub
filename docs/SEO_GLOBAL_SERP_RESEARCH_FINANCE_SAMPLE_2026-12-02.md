@@ -4003,3 +4003,20 @@ The three remaining requests were re-run with the exact same keyword, market loc
 - The previously Pending requests are now complete: ID 036 USA, ID 036 India, and ID 038 Australia.
 - All rows are provider-returned ordered organic results. They are provider-localized, English-language, desktop snapshots; they do not independently verify physical searcher location, Google interface-language settings, or stable rankings. No search volume, traffic, CPC, or Search Console metrics are inferred.
 - Batch 8 is complete. Batch 9 may begin under the established five-ID sequence; no application code or calculator logic was changed.
+
+
+## Batch 9 — request ledger and initial retrieval checkpoint (2026-12-03)
+
+Batch 9 covers canonical IDs 039–043 from the existing Global Keyword Intent Map. Each keyword was submitted for five markets using English, desktop, depth 10, and `finalUrls:true`. Requests were submitted in three provider calls (10 + 10 + 5).
+
+| ID | Tool | Canonical query | USA 2840 | UK 2826 | India 2356 | Canada 2124 | Australia 2036 |
+|---:|---|---|---|---|---|---|---|
+| 039 | Markup Calculator | `markup calculator` | Pending | Pending | Pending | Pending | Pending |
+| 040 | Break-even Calculator | `break-even calculator` | Pending | Pending | Pending | Pending | Pending |
+| 041 | Business ROI Calculator | `business roi calculator` | Pending | Pending | Pending | Pending | Pending |
+| 042 | Cash Flow Projection Calculator | `cash flow projection calculator` | Pending | Pending | Pending | Pending | Pending |
+| 043 | Rental Yield Calculator | `rental yield calculator` | Pending | Pending | Pending | Pending | Pending |
+
+**Initial retrieval checkpoint:** 25/25 requests submitted; 0/25 complete top-10 result sets returned on the first retrieval. All 25 responses reported that final URLs were still being collected and instructed an exact-parameter retry after 2–3 minutes at no extra charge. No organic rows are recorded as complete at this checkpoint. Retry only these exact requests; do not alter keywords or market parameters.
+
+The intended result validation is strict: retain only rows with integer organic positions 1–10 and non-empty title, domain, and final URL. A pair is complete only when all ten positions are present. These are provider-localized, English-language, desktop snapshots; they do not independently prove physical searcher location or stable Google rankings. No volume, traffic, CPC, or Search Console metric is inferred.
