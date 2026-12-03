@@ -5528,3 +5528,33 @@ Canonical query seeds were read from the existing 220-ID Global Keyword Intent M
 - These are free public-web competitor pages, not ordered Google organic results or market-locked SERP captures. No country-specific rank, physical searcher location, search volume, CPC or traffic is claimed.
 - Batch 14 is **IN PROGRESS**. Continue free searches, deduplicate and verify additional pages before deciding the scope-limited Free Research Gate.
 - No paid credits were used or purchased. No application code, formulas, routes, metadata, sitemap or registry were changed.
+
+
+### Batch 14 — Additional free-web discovery (2026-12-03, continuation 1)
+
+A second free search sweep added **9 new exact-URL-unique pages** after deduplication against the full report and the initial Batch 14 appendix.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — Mihsaba | mihsaba.com | https://www.mihsaba.com/en/calculator/modulo-calculator |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — A2Z Tools | a2z.tools | https://a2z.tools/modulo-calculator |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — Calcist | calcist.com | https://www.calcist.com/modulo-calculator/ |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — Gera Tools | geratools.com | https://geratools.com/modulo-calculator |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — Mathulate | mathulate.com | https://www.mathulate.com/math/modulo/ |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — Maaz Zindani | maazzindani.com | https://www.maazzindani.com/tools/pythagorean-theorem-calculator/ |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — Calculus Calc | calculuscalc.com | https://www.calculuscalc.com/pythagorean-theorem-calculator/ |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — 1Stop Tools | 1stop.tools | https://1stop.tools/tools/pythagorean-theorem-calculator/ |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — Ultimate Design Tools | ultimatedesigntools.com | https://ultimatedesigntools.com/tools/pythagorean-theorem-calculator/ |
+
+#### Additional direct-page observations
+
+- **067 — Modulo:** Mihsaba's direct page explicitly contrasts truncating programming remainder with non-negative Euclidean modulo, rejects zero divisors and uses BigInt to preserve integers above JavaScript's safe-number range. A2Z adds modular exponentiation and modular inverse, accepts exact decimals and very long integers, and shows floored/truncated/Euclidean conventions side by side. Calcist separately documents floored, truncated and Euclidean definitions and gives exact negative-operand examples. These pages confirm that the word “remainder” alone does not define the sign convention.
+- **068 — Pythagorean Theorem:** Maaz Zindani's direct page supports filling any two of the three sides, checking all three for a right angle, and reporting area, perimeter, acute angles and exact radical working. Ultimate Design Tools distinguishes missing-side calculation from right/acute/obtuse/no-triangle classification, accepts fractions and decimals, and states the triangle inequality before the right-angle test. Calculus Calc adds exact radical plus decimal, angles, area and perimeter; 1Stop adds rectangle/screen diagonal and Pythagorean-triple modes. These are adjacent feature extensions; the basic theorem still applies only to right triangles.
+
+#### Updated Batch 14 discovery count
+
+- Continuation 1 adds **9** exact-URL-unique pages: [object Object].
+- Cumulative Batch 14 free-web candidate inventory: **67 unique URLs** (initial sweep 58 + continuation 1 9).
+- Direct-page review now includes additional Modulo and Pythagorean sources; earlier representative reviews for LCM, Prime Checker and Prime Factorization remain in the initial appendix.
+- All results remain Global/unspecified public-web evidence, not country-specific Google ranking. Remaining candidate URLs are not automatically treated as opened pages.
+- Batch 14 remains **IN PROGRESS** pending final evidence reconciliation. No paid credits or application changes.
