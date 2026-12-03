@@ -5758,3 +5758,39 @@ The following pages were opened and inspected directly in this round:
 - Representative direct-page review now includes the two ID070 pages, two ID072 pages and two ID073 pages inspected in this continuation. Other candidates remain search-indexed unless individually opened.
 - These are global/unspecified public-web discoveries, not ordered country-specific Google Top-10 evidence; they do not verify physical searcher location, search volume, CPC or traffic.
 - Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
+
+
+### Batch 15 — Free public-web discovery (2026-12-03, continuation 3)
+
+#### Duplicate-filtered candidate pages
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 069 | circle calculator | Global/unspecified | Circle Calculator — exact π, steps and sector mode | asadwebs.com | https://asadwebs.com/tools/circle-calculator |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — Heron, perimeter, heights and triangle type | codeasystem.com | https://codeasystem.com/tools/calculators/triangle-area-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base-height and Heron modes | ultraquick.tools | https://ultraquick.tools/tools/triangle-area |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base-height, Heron and SAS | multicalculators.com | https://multicalculators.com/triangle-area-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base-height and Heron | toolshelping.com | https://toolshelping.com/tools/triangle-area-calculator |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base-height or three sides | xerobit.dev | https://xerobit.dev/tools/triangle-area-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base-height and Heron | utilovo.com | https://utilovo.com/tools/triangle-area-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — Heron, base-height and units | wpcalc.com | https://wpcalc.com/en/mathematics/triangle-area-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base-height and Heron modes | whetkit.com | https://whetkit.com/calculate/triangle-area-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — coordinate, SAS, ASA and right-triangle methods | tools.vexax.com | https://tools.vexax.com/tools/2d/area-of-triangle-calculator |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base-height, SSS and SAS | clicksolvetools.com | https://clicksolvetools.com/tools/triangle-area-calculator |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base-height, Heron, SAS and ASA | onecalc.app | https://onecalc.app/en/triangle-area/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — formula steps and validity checks | solvercalc.com | https://solvercalc.com/trigonometry/triangle-area-calculator/ |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Calculator — Gaussian elimination and matrix-rank classification | usefulverse.com | https://usefulverse.com/tools/system-of-equations-calculator/ |
+
+#### Direct-page verification notes
+
+- **069 — Circle:** AsadWebs' page was opened directly. It supports solving from any one of radius, diameter, circumference or area, exact π plus decimals, worked steps, labelled illustration, sector mode, and CSV export. Other already-inventory circle pages opened in this round add useful direct observations: Nears.me documents the inverse-input priority and segment formula with a worked example; Kitlantis explicitly describes full-precision π and the segment; Toolexe shows the interactive angle diagram and arc/chord/sector/segment; CitationEasy shows exact symbolic and decimal outputs plus segment height and perimeter; ToolsRuby includes a reverse “solve for” target mode.
+- **070 — Triangle area:** CodeASystem was opened directly: Heron from three positive same-unit sides, triangle inequality, perimeter, heights, side/angle classification, stable rearrangement for thin triangles. ultraquick.tools directly documents base-height and Heron modes with positive-input and triangle-inequality validation. MultiCalculators directly documents base-height, Heron and SAS, worked 3-4-5 example, perpendicular-height warning and angle considerations. VexaX directly lists six methods including coordinate, SAS, ASA and right-triangle, with validation and unit conversion. SolverCalc directly documents base-height, Heron and SAS, exact substitution steps, strict SAS angle limits, degenerate vs impossible triangles and explicit examples.
+- **073 — Simultaneous systems:** UsefulVerse was opened directly. It accepts coefficients for x, y and z, runs Gaussian elimination locally, and explicitly distinguishes dependent and inconsistent systems through coefficient/augmented matrix rank.
+
+#### Updated reconciliation
+
+- This continuation adds **14 exact-URL-unique candidate pages** after deduplication against the complete report: ID069=1; ID070=12; ID073=1.
+- Combined Batch 15 inventory is now **86 unique URLs**. ID-level reference counts: 069=14; 070=21; 071=12; 072=12; 073=27 (sum 86; no cross-ID duplicate in this inventory).
+- New direct-page inspections in this round: ID069=1 new URL; ID070=5 new URLs; ID073=1 new URL. The additional circle pages described above were already present in the report inventory and are not counted again.
+- Candidate pages not explicitly opened remain search-indexed only. All evidence is Global/unspecified public-web discovery, not ordered country-specific Google Top-10 evidence. No physical searcher location, search volume, CPC or traffic is verified.
+- Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
