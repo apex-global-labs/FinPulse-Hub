@@ -3520,3 +3520,23 @@ Retried the exact same 25 query-market pairs using the original canonical keywor
 | 033 | Australia | Reading final URLs takes a few minutes. Call get_serp_results again with the same arguments in 2-3 minutes to collect this search at no extra charge. | 0 |
 
 **Retrieval status:** 23/25 pairs complete (230/250 rows). 2 pairs remain pending or incomplete. Only exact-parameter retries are permitted; do not advance to Batch 8.
+
+
+### Batch 7 delayed-result supplement — ID 032 Canada
+
+The previously pending exact request (`payroll calculator`, locationCode 2124, `en`, desktop, depth 10, finalUrls true) has now returned its ten organic results. This supplements the initial 23/25 retrieval archive; ID 033 Australia remains pending.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Payroll Deductions Online Calculator | www.canada.ca | https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-businesses/payroll-deductions-online-calculator.html |
+| 2 | Payroll Calculator | calc.paymentevolution.com | https://calc.paymentevolution.com/PayrollCalculator |
+| 3 | Free Canadian Payroll Calculator (PDOC) | www.collage.co | https://www.collage.co/payroll-calculator |
+| 4 | Payroll Deductions Calculator Ontario 2026 | insightscpa.ca | https://insightscpa.ca/tools/payroll-calculator/ |
+| 5 | Online Payroll Calculator for Canada | www.adp.ca | https://www.adp.ca/en/resources/tools/calculator.aspx |
+| 6 | webTOD Canadian Payroll Tax Calculator | webtod.com | https://webtod.com/ |
+| 7 | Free Payroll Deductions Calculator - QuickBooks - Intuit | quickbooks.intuit.com | https://quickbooks.intuit.com/ca/resources/tools/payroll-calculator/ |
+| 8 | Calculate payroll deductions and contributions | www.canada.ca | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions.html |
+| 9 | Canadian Payroll & Take-Home Pay Calculator 2026 ... | canpayinsights.ca | https://canpayinsights.ca/ |
+| 10 | Salary & Payroll Deductions Calculator | orbitaccountants.ca | https://orbitaccountants.ca/tools/payroll-calculator/ |
+
+**Updated status:** 24/25 market-query pairs complete; 240/250 organic rows captured. Only ID 033 Australia (`overtime pay calculator`, locationCode 2036) remains pending. No substitute query used.
