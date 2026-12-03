@@ -5821,3 +5821,32 @@ The following pages were opened and inspected directly in this round:
 - Direct-page inspections this round include Calculator Junction (new URL) and CornerTools and CalcBE (both already-inventory pages); three additional quadratic candidates are search-indexed only.
 - Evidence remains Global/unspecified public-web discovery. It does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
 - Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
+
+
+### Batch 15 — Free public-web discovery (2026-12-03, continuation 5)
+
+#### Duplicate-filtered candidate pages
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 069 | circle calculator | Global/unspecified | Circle Calculator — bidirectional dimensions, exact π, arc/sector and to-scale diagram | computezy.com | https://computezy.com/geometry/circle-calculator |
+| 069 | circle calculator | Global/unspecified | Circle Calculator — bidirectional values, annulus and coordinate equations | nutilz.com | https://nutilz.com/circle-calculator |
+| 070 | triangle area calculator | Global/unspecified | Heron Triangle Area Calculator — three-side input, perimeter and validity checks | pangpanghub.com | https://pangpanghub.com/en/tools/heron-triangle-area-calculator/ |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver — equation/coefficient modes, exact roots and numerical limits | toolneko.com | https://toolneko.com/en/tools/quadratic-equation-solver/ |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver — Gaussian elimination, Cramer's rule and rank classification | calctask.com | https://www.calctask.com/en/system-of-equations-solver/ |
+
+#### Direct-page verification notes
+
+- **069 — Circle:** Computezy directly supports solving radius, diameter, circumference or area from any one value; exact π and decimal outputs; reverse formulas; arc, sector and chord mode with degree/radian toggle; to-scale diagram; formula steps; and positive-input validation. Nutilz appeared as a second direct page in search results, with broader annulus, coordinate-circle and interactive SVG features; its page was not separately opened in this round, so retain it as search-indexed evidence only.
+- **070 — Triangle area:** PangPang's direct Heron calculator accepts three sides, computes area and perimeter, requires same-unit positive sides forming a nondegenerate triangle, and provides a worked 3-4-5 example. Its page distinguishes a separate base-height drawing mode from the three-side Heron mode.
+- **071 — Linear:** HexMath was directly opened but its URL was already in the inventory, so it is not counted again. It adds evidence for one-variable equations with unknown on either side, brackets/fractions/decimals, scan/photo input, verified step-by-step solutions, and explicit no-solution/all-real-number handling.
+- **072 — Quadratic:** ToolNeko directly documents equation and coefficient input, signed decimal/scientific notation in coefficient mode, two-real/repeated/complex classifications, discriminant, vertex/axis and graph. It clearly states equation-parser limits (no brackets/fractions/functions in equation mode) and distinguishes exact simplification for safe integer coefficients from approximate floating-point results for larger/noninteger inputs.
+- **073 — Simultaneous systems:** CalcTask directly documents fraction/decimal coefficient input, Gaussian row operations, back-substitution, Cramer's determinants, and the Rouché–Capelli rank test for unique/infinite/no-solution classification. It explains why exact fractions avoid rounding-driven misclassification.
+
+#### Updated reconciliation
+
+- This continuation adds **5 exact-URL-unique candidate pages** after deduplication against the complete report: ID069=2; ID070=1; ID072=1; ID073=1. HexMath (ID071) was already present and is not counted again.
+- Combined Batch 15 inventory is now **95 unique URLs**. ID-level reference counts: 069=16; 070=22; 071=13; 072=16; 073=28 (sum 95; no cross-ID duplicate in this inventory).
+- New direct-page inspections this round: Computezy (069), PangPang (070), ToolNeko (072), CalcTask (073). HexMath (071) was directly inspected but was already inventoried. Nutilz remains search-indexed only.
+- Evidence remains Global/unspecified public-web discovery. It does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
+- Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
