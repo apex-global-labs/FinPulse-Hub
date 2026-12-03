@@ -50,6 +50,38 @@ async function collect(route, label) {
     const response = await page.goto(BASE + route, { waitUntil: "load", timeout: 45000 });
     await page.waitForTimeout(4000);
 
+    const directoryDiagnostics = route === "/" ? await page.evaluate(() => {
+      const root = document.querySelector("#tool-links");
+      if (!root) return { present: false };
+      const rootRect = root.getBoundingClientRect();
+      const categories = [...root.querySelectorAll(":scope > .tool-category-group")].map((el, index) => {
+        const rect = el.getBoundingClientRect();
+        const style = getComputedStyle(el);
+        return {
+          index,
+          title: el.querySelector("h3")?.innerText.trim() || "",
+          linkCount: el.querySelectorAll("a").length,
+          subcategoryCount: el.querySelectorAll(".tool-subcategory-group").length,
+          top: Number((rect.top + scrollY).toFixed(2)),
+          height: Number(rect.height.toFixed(2)),
+          offsetHeight: el.offsetHeight,
+          scrollHeight: el.scrollHeight,
+          contentVisibility: style.contentVisibility,
+          containIntrinsicSize: style.containIntrinsicSize,
+          intersectsInitialViewport: rect.bottom > 0 && rect.top < innerHeight
+        };
+      });
+      return {
+        present: true,
+        ariaBusy: root.getAttribute("aria-busy"),
+        linkCount: root.querySelectorAll("a").length,
+        categoryCount: categories.length,
+        rootTop: Number((rootRect.top + scrollY).toFixed(2)),
+        rootHeight: Number(rootRect.height.toFixed(2)),
+        documentScrollHeight: document.documentElement.scrollHeight,
+        categories
+      };
+    }) : null;
     const cpu = await cdp.send("Profiler.stop");
     const traceComplete = new Promise((resolve, reject) => {
       const timer = setTimeout(() => reject(new Error("Timed out waiting for Chrome trace completion")), 30000);
