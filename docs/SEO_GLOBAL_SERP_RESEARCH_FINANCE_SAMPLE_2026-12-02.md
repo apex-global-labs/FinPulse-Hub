@@ -3485,3 +3485,38 @@ Canonical queries were read from `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.
 | 033 | Australia | error | 0 |
 
 **Checkpoint:** 0/25 pairs returned a complete ten-result organic set in the initial retrieval; 25/25 need exact-parameter retry if pending or incomplete. No partial set is represented as complete. Batch 7 remains active until all 25 pairs and 250 organic rows are archived.
+
+
+## Batch 7 — IDs 029–033: same-request final-URL retrieval update
+
+Retried the exact same 25 query-market pairs using the original canonical keywords, location codes, English language, desktop device, depth 10, and `finalUrls=true`. No replacement queries or settings were used.
+
+| ID | Market | Provider response | Organic rows |
+|---|---|---|---:|
+| 029 | USA | success | 10 |
+| 029 | UK | success | 10 |
+| 029 | India | success | 10 |
+| 029 | Canada | success | 10 |
+| 029 | Australia | success | 10 |
+| 030 | USA | success | 10 |
+| 030 | UK | success | 10 |
+| 030 | India | success | 10 |
+| 030 | Canada | success | 10 |
+| 030 | Australia | success | 10 |
+| 031 | USA | success | 10 |
+| 031 | UK | success | 10 |
+| 031 | India | success | 10 |
+| 031 | Canada | success | 10 |
+| 031 | Australia | success | 10 |
+| 032 | USA | success | 10 |
+| 032 | UK | success | 10 |
+| 032 | India | success | 10 |
+| 032 | Canada | Reading final URLs takes a few minutes. Call get_serp_results again with the same arguments in 2-3 minutes to collect this search at no extra charge. | 0 |
+| 032 | Australia | success | 10 |
+| 033 | USA | success | 10 |
+| 033 | UK | success | 10 |
+| 033 | India | success | 10 |
+| 033 | Canada | success | 10 |
+| 033 | Australia | Reading final URLs takes a few minutes. Call get_serp_results again with the same arguments in 2-3 minutes to collect this search at no extra charge. | 0 |
+
+**Retrieval status:** 23/25 pairs complete (230/250 rows). 2 pairs remain pending or incomplete. Only exact-parameter retries are permitted; do not advance to Batch 8.
