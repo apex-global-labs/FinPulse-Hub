@@ -3587,3 +3587,356 @@ Canonical keywords were verified against `docs/GLOBAL_KEYWORD_INTENT_MAP_220_202
 **Request status:** 25/25 exact query-market requests were submitted in three batches (10 + 10 + 5). The initial provider responses for all 25 pairs stated that final-URL retrieval was still running and instructed an exact-parameter retry after 2–3 minutes at no extra charge. Accordingly, this ledger records request initiation only; it does not claim any SERP result rows have been captured. The next retrieval must repeat the same keyword, location code, language, device, depth and `finalUrls` setting. Batch 8 remains in progress until all 25 pairs return exactly 10 organic results and the complete raw tables are archived.
 
 **Market location codes:** USA 2840; UK 2826; India 2356; Canada 2124; Australia 2036.
+
+
+## Batch 8 — IDs 034–038: Retrieval checkpoint and raw SERP evidence
+
+Exact same request parameters were repeated: Google organic, English (`en`), desktop, depth 10, `finalUrls=true`; country location codes unchanged. Null/empty SERP placeholders were excluded; only entries with positions 1–10 and non-empty title, domain and final URL are counted as organic results. No keyword substitutions were made.
+
+### ID 034 — Discount Calculator (`discount calculator`)
+
+**USA (locationCode 2840)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Discount Calculator | www.calculator.net | https://www.calculator.net/discount-calculator.html |
+| 2 | Discount Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/discount |
+| 3 | Discount Calculator | percentagecalculator.net | https://percentagecalculator.net/discount-calculator/ |
+| 4 | Discount Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/discount-calculator.php |
+| 5 | Discount Calculator \| % Off, $ Off, Stacked ... - Pearson | www.pearson.com | https://www.pearson.com/channels/calculators/discount-calculator |
+| 6 | Discount and Tax Calculator | www.fncalculator.com | https://www.fncalculator.com/financialcalculator?type=discountCalculator |
+| 7 | Discount Calculator | www.gigacalculator.com | https://www.gigacalculator.com/calculators/discount-calculator.php |
+| 8 | Discount Calculator: Percent Off & Sale Price (With Chart) | dothecalculation.com | https://dothecalculation.com/calculators/discount-calculator |
+| 9 | Discount Calculator: Sale Price and Percent Off | www.ordio.com | https://www.ordio.com/en/tools/discount-calculator |
+| 10 | Discount Calculator — Percent Off, Stacked ... | cluzy.app | https://cluzy.app/tools/discount-calculator |
+
+**UK (locationCode 2826)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Discount Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/discount |
+| 2 | Discount Calculator | www.calculator.net | https://www.calculator.net/discount-calculator.html |
+| 3 | Discount Calculator | percentagecalculator.net | https://percentagecalculator.net/discount-calculator/ |
+| 4 | Discount calculator tool \| Simple & item-level | www.zoho.com | https://www.zoho.com/uk/invoice/free-discount-calculator/ |
+| 5 | Discount Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/discount-calculator.php |
+| 6 | Discount Calculator – Calculate Savings & Sale Prices | dailycalculator.co.uk | https://dailycalculator.co.uk/discount-calculator/ |
+| 7 | Discount calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.kornjakov.discountcalculator&hl=en_SG |
+| 8 | Discount Calculator | www.gigacalculator.com | https://www.gigacalculator.com/calculators/discount-calculator.php |
+| 9 | Percentage Discount Calculator \| Experian Business Assist | www.experian.co.uk | https://www.experian.co.uk/blogs/latest-thinking/small-business/discount-saving-calculator/ |
+| 10 | Discount Calculator: Sale Price and Percent Off | www.ordio.com | https://www.ordio.com/en/tools/discount-calculator |
+
+**India (locationCode 2356)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Discount Calculator | www.calculator.net | https://www.calculator.net/discount-calculator.html |
+| 2 | Discount Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/discount |
+| 3 | Discount Calculator | percentagecalculator.net | https://percentagecalculator.net/discount-calculator/ |
+| 4 | Discount calculator tool \| Simple & item-level | www.zoho.com | https://www.zoho.com/in/invoice/free-discount-calculator/ |
+| 5 | Calculate Price Discounts Easily | www.shriramfinance.in | https://www.shriramfinance.in/discount-calculator |
+| 6 | Discount Calculator Online: Discount Formula | www.shiprocket.in | https://www.shiprocket.in/discount-calculator/ |
+| 7 | Discount Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/discount-calculator.php |
+| 8 | Free Discount Calculator Online - Percentage Off Calculator | bharaterp.com | https://bharaterp.com/discount_calculator.html?srsltid=AY6E962fe1tCve5nxZq9ibuqsMDURPW04bj37yJhuqcK7Y1WBggoxxCk |
+| 9 | 💰 Discount Calculator | sites.google.com | https://sites.google.com/view/myhindiapp/tools/calculation-tools/discount-calculator |
+| 10 | Discount Calculator 2026 - ToolkitZone | www.toolkitzone.in | https://www.toolkitzone.in/discount-calculator |
+
+**Canada (locationCode 2124)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Discount Calculator | www.calculator.net | https://www.calculator.net/discount-calculator.html |
+| 2 | Discount Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/discount |
+| 3 | Discount Calculator | percentagecalculator.net | https://percentagecalculator.net/discount-calculator/ |
+| 4 | Discount Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/discount-calculator.php |
+| 5 | Discount Calculator \| % Off, $ Off, Stacked ... - Pearson | www.pearson.com | https://www.pearson.com/channels/calculators/discount-calculator |
+| 6 | Discount Calculator | www.gigacalculator.com | https://www.gigacalculator.com/calculators/discount-calculator.php |
+| 7 | Discount Calculator: Percent Off & Sale Price (With Chart) | dothecalculation.com | https://dothecalculation.com/calculators/discount-calculator |
+| 8 | Discount and Tax Calculator | www.fncalculator.com | https://www.fncalculator.com/financialcalculator?type=discountCalculator |
+| 9 | Discount Calculator: Sale Price and Percent Off | www.ordio.com | https://www.ordio.com/en/tools/discount-calculator |
+| 10 | Percent Off Calculator — How to Calculate a Discount Price | www.youtube.com | https://www.youtube.com/watch?v=x9BGatRVOCQ |
+
+**Australia (locationCode 2036)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Discount Calculator | www.calculator.net | https://www.calculator.net/discount-calculator.html |
+| 2 | Discount Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/discount |
+| 3 | Discount Calculator | percentagecalculator.net | https://percentagecalculator.net/discount-calculator/ |
+| 4 | Discount Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/discount-calculator.php |
+| 5 | Discount calculator tool \| Simple & item-level | www.zoho.com | https://www.zoho.com/uk/invoice/free-discount-calculator/ |
+| 6 | Discount Calculator Australia \| Sale Price & Savings | tools.layna.com.au | https://tools.layna.com.au/finance/discount-calculator/ |
+| 7 | Discount Calculator | www.gigacalculator.com | https://www.gigacalculator.com/calculators/discount-calculator.php |
+| 8 | Discount Calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.jee.calc.discount&hl=en_AU |
+| 9 | Discount Calculator for Percentage Savings | kiwitax.co.nz | https://kiwitax.co.nz/tax-calculator/discount-calculator/ |
+| 10 | Discount calculator - Percent off | www.percentage-calculator.uk | https://www.percentage-calculator.uk/discountcalculator/ |
+
+### ID 035 — Exchange Fee & Markup Calculator (`exchange fee & markup calculator`)
+
+**USA (locationCode 2840)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Currency Exchange Rate Mark-Up Calculator | goodmoneyguide.com | https://goodmoneyguide.com/fx/exchange-rate-mark-up-calculator/ |
+| 2 | Free exchange rate markup calculators | nomadgate.com | https://nomadgate.com/markup/ |
+| 3 | Exchange Rate Calculator - Currency Converter - Visa | www.visa.com | https://www.visa.com/en-us/personal/travel/exchange-rate-calculator |
+| 4 | Markup Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/markup |
+| 5 | Currency Exchange Rate Calculator \| Mastercard US | www.mastercard.com | https://www.mastercard.com/us/en/personal/get-support/currency-exchange-rate-converter.html |
+| 6 | FX Markup Comparison Calculator | bloomitize.com | https://bloomitize.com/calculator/fx-markup-comparison-calculator?view=simple |
+| 7 | Exchange Rate Markup Calculator (2026) \| TransferFees.io | transferfees.io | https://transferfees.io/exchange-rate-markup-calculator/ |
+| 8 | Currency Converter Calculator to Order Foreign ... | www.bankofamerica.com | https://www.bankofamerica.com/foreign-exchange/currency-converter/ |
+| 9 | Markup calculator | www.freshbooks.com | https://www.freshbooks.com/tools/markup-calculator?srsltid=AY6E960H00RKMsNrG2KAKDzBLEwzAA0lrt5T2oXQTfwlPRqlaJHg4nBV |
+| 10 | Forex Markup Calculator — what your bank or Wise ... - Billable | www.billable.io | https://www.billable.io/tools/forex-markup-calculator |
+
+**UK (locationCode 2826)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Currency Exchange Rate Mark-Up Calculator | goodmoneyguide.com | https://goodmoneyguide.com/fx/exchange-rate-mark-up-calculator/ |
+| 2 | Free exchange rate markup calculators | nomadgate.com | https://nomadgate.com/markup/ |
+| 3 | Customized Currency Exchange Rate | www.calculator.net | https://www.calculator.net/currency-calculator.html |
+| 4 | Currency Exchange Rate Calculator \| Mastercard Global | www.mastercard.com | https://www.mastercard.com/global/en/personal/get-support/currency-exchange-rate-converter.html |
+| 5 | Exchange Rate Markup Calculator (2026) \| TransferFees.io | transferfees.io | https://transferfees.io/exchange-rate-markup-calculator/ |
+| 6 | FX Markup Comparison Calculator | bloomitize.com | https://bloomitize.com/calculator/fx-markup-comparison-calculator?view=simple |
+| 7 | Markup Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/markup |
+| 8 | Currency Converter \| Foreign Exchange Rates | www.oanda.com | https://www.oanda.com/currency-converter/en/ |
+| 9 | FX currency calculator \| NatWest Business | www.natwest.com | https://www.natwest.com/business/support-centre/making-and-accepting-payments/electronic-payments/international-transfers/fx-currency-calculator.html |
+| 10 | FX markup calculator - Finglo | finglo.app | https://finglo.app/tools/fx-markup-calculator |
+
+**India (locationCode 2356)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Markup Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/markup |
+| 2 | Exchange Rate Calculator | www.visa.co.in | https://www.visa.co.in/support/consumer/travel-support/exchange-rate-calculator.html |
+| 3 | Free exchange rate markup calculators | nomadgate.com | https://nomadgate.com/markup/ |
+| 4 | Currency Exchange Rate Mark-Up Calculator | goodmoneyguide.com | https://goodmoneyguide.com/fx/exchange-rate-mark-up-calculator/ |
+| 5 | Exchange Rate Markup Calculator: Find Hidden Bank Fees | arthcalculator.in | https://arthcalculator.in/money-transfer/calculators/exchange-rate-markup/ |
+| 6 | How to calculate foreign currency conversion mark-up fees ... | www.livemint.com | https://www.livemint.com/money/personal-finance/how-to-calculate-foreign-currency-conversion-mark-up-fees-on-credit-cards-11734212016191.html |
+| 7 | Markup Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/markup-calculator.php |
+| 8 | Instantly Calculate Markup, Selling Price & Examples | www.vedantu.com | https://www.vedantu.com/calculator/financial-markup |
+| 9 | FX Markup Comparison Calculator | bloomitize.com | https://bloomitize.com/calculator/fx-markup-comparison-calculator?view=simple |
+| 10 | Online Currency Converter (Foreign Exchange Rate Today) | www.bookmyforex.com | https://www.bookmyforex.com/currency-converter/ |
+
+**Canada (locationCode 2124)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Markup Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/markup |
+| 2 | Free exchange rate markup calculators | nomadgate.com | https://nomadgate.com/markup/ |
+| 3 | Currency Exchange Rate Mark-Up Calculator | goodmoneyguide.com | https://goodmoneyguide.com/fx/exchange-rate-mark-up-calculator/ |
+| 4 | Exchange Rate Markup Calculator (2026) \| TransferFees.io | transferfees.io | https://transferfees.io/exchange-rate-markup-calculator/ |
+| 5 | Margin Calculator | www.calculator.net | https://www.calculator.net/margin-calculator.html |
+| 6 | Free Markup Calculator: Percentage, Margin & Selling Price | founderpath.com | https://founderpath.com/free-tools/markup-calculator |
+| 7 | Free Markup Calculator | www.xero.com | https://www.xero.com/ca/calculators/markup-calculator/ |
+| 8 | FX Markup Comparison Calculator | bloomitize.com | https://bloomitize.com/calculator/fx-markup-comparison-calculator?view=simple |
+| 9 | Exchange Rate Markup Calculator: Hidden Fee | tools.tnaado.ca | https://tools.tnaado.ca/calculators/business/exchange-rate-markup-calculator/ |
+| 10 | Forex Markup Calculator — what your bank or Wise ... - Billable | www.billable.io | https://www.billable.io/tools/forex-markup-calculator |
+
+**Australia (locationCode 2036)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Free exchange rate markup calculators | nomadgate.com | https://nomadgate.com/markup/ |
+| 2 | Markup Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/markup |
+| 3 | Currency Exchange Rate Mark-Up Calculator | goodmoneyguide.com | https://goodmoneyguide.com/fx/exchange-rate-mark-up-calculator/ |
+| 4 | Free Markup Calculator | www.xero.com | https://www.xero.com/au/calculators/markup-calculator/ |
+| 5 | Exchange Rate Markup Calculator (2026) \| TransferFees.io | transferfees.io | https://transferfees.io/exchange-rate-markup-calculator/ |
+| 6 | FX Markup Comparison Calculator | bloomitize.com | https://bloomitize.com/calculator/fx-markup-comparison-calculator?view=simple |
+| 7 | Currency Converter - Foreign Exchange Calculator | www.commbank.com.au | https://www.commbank.com.au/international/foreign-exchange-calculator.html |
+| 8 | Exchange Rate Markup Calculator: Hidden Fee | tools.tnaado.ca | https://tools.tnaado.ca/calculators/business/exchange-rate-markup-calculator/ |
+| 9 | FX markup calculator - Finglo | finglo.app | https://finglo.app/tools/fx-markup-calculator |
+| 10 | Markup Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/markup-calculator.php |
+
+### ID 036 — International Money Transfer Cost Calculator (`international money transfer cost calculator`)
+
+**USA (locationCode 2840)** — Pending; no complete 10-result set captured.
+
+**UK (locationCode 2826)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | International Money Transfer \| Send Money Abroad with Wise | wise.com | https://wise.com/gb/send-money/ |
+| 2 | Send money abroad: Cheap currency transfers | www.moneysavingexpert.com | https://www.moneysavingexpert.com/banking/foreign-currency-exchange/ |
+| 3 | Money Transfer Fees and Exchange Rates | www.westernunion.com | https://www.westernunion.com/gb/en/money-transfer-fees.html |
+| 4 | Currency Converter \| Exchange Rate Calculator | www.postoffice.co.uk | https://www.postoffice.co.uk/travel-money/currency-converter |
+| 5 | Money transfer comparison \| Compare best exchange rates | wise.com | https://wise.com/gb/compare/ |
+| 6 | FX currency calculator \| NatWest Business | www.natwest.com | https://www.natwest.com/business/support-centre/making-and-accepting-payments/electronic-payments/international-transfers/fx-currency-calculator.html |
+| 7 | Calculator | www.worldremit.com | https://www.worldremit.com/en/full-calculator |
+| 8 | International Money Transfer from the UK | www.revolut.com | https://www.revolut.com/money-transfer/ |
+| 9 | Exchange Rate Calculator - Currency Converter - Visa | www.visa.co.uk | https://www.visa.co.uk/support/consumer/travel-support/exchange-rate-calculator.html |
+| 10 | International Money Transfer \| Send Money Abroad | www.moneysupermarket.com | https://www.moneysupermarket.com/international-money-transfer/ |
+
+**India (locationCode 2356)** — Pending; no complete 10-result set captured.
+
+**Canada (locationCode 2124)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Foreign Exchange Currency Converter - RBC Royal Bank | apps.royalbank.com | https://apps.royalbank.com/apps/foreign-exchange-calculator |
+| 2 | Wise Fees for Sending Money | wise.com | https://wise.com/ca/pricing/send-money |
+| 3 | Exchange Rate Calculator - Currency Converter | www.visa.ca | https://www.visa.ca/en_CA/support/consumer/travel-support/exchange-rate-calculator.html |
+| 4 | Currency Converter \| CAD Exchange Rate Calculator | www.westernunion.com | https://www.westernunion.com/ca/en/currency-converter.html |
+| 5 | International transfer fees calculator: Canada business ... | www.airwallex.com | https://www.airwallex.com/en-ca/blog/international-transfer-fees-calculator-canada-business-banking-costs |
+| 6 | Low-fee international money transfer calculator | www.wealthsimple.com | https://www.wealthsimple.com/en-ca/tool/transfer-calculator |
+| 7 | Calculator | www.worldremit.com | https://www.worldremit.com/en/full-calculator |
+| 8 | Currency Converter | www.bankofcanada.ca | https://www.bankofcanada.ca/rates/exchange/currency-converter/ |
+| 9 | International Money Transfer \| Send Money Abroad with Wise | wise.com | https://wise.com/ca/send-money/ |
+| 10 | Calculate & Send | www.scotiabank.com | https://www.scotiabank.com/westernunion/calc.html |
+
+**Australia (locationCode 2036)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Currency Converter - Foreign Exchange Calculator | www.commbank.com.au | https://www.commbank.com.au/international/foreign-exchange-calculator.html |
+| 2 | Foreign exchange calculator | www.anz.com.au | https://www.anz.com.au/personal/travel-international/currency-converter/ |
+| 3 | Currency Converter & Free Live Exchange Rate Calculator | www.ofx.com | https://www.ofx.com/en-au/currency-converter/ |
+| 4 | Money transfer comparison \| Compare best exchange rates | wise.com | https://wise.com/au/compare/ |
+| 5 | Foreign exchange calculator | www.bendigobank.com.au | https://www.bendigobank.com.au/calculators/foreign-exchange/ |
+| 6 | Fees and charges for International Money Transfers (IMTs) | www.commbank.com.au | https://www.commbank.com.au/international/fees-charges.html |
+| 7 | Exchange Rate and Currency Converter Tool | www.xe.com | https://www.xe.com/en-au/currencyconverter/ |
+| 8 | Exchange Rate Calculator - Currency Converter | www.visa.com.au | https://www.visa.com.au/support/consumer/travel-support/exchange-rate-calculator.html |
+| 9 | Currency Converter \| AUD Exchange Rate Calculator | www.westernunion.com | https://www.westernunion.com/au/en/currency-converter.html |
+| 10 | Foreign Exchange Rates | www.westpac.com.au | https://www.westpac.com.au/personal-banking/services/foreign-exchange-rates/ |
+
+### ID 037 — Freelance Project Pricing Calculator (`freelance project pricing calculator`)
+
+**USA (locationCode 2840)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Freelance Rate Calculator | www.upwork.com | https://www.upwork.com/tools/freelance-rate-calculator |
+| 2 | Freelance Rate Calculator - How Much To Charge (2025 ... | freelancehourlyrate.com | https://freelancehourlyrate.com/ |
+| 3 | Project Cost Calculator | contra.com | https://contra.com/project-rate-hiring-calculator/ |
+| 4 | Freelance Project Quote Calculator - Mincave | themincave.com | https://themincave.com/tools/project-quote-calculator |
+| 5 | Freelance Rate Calculator | elementor.com | https://elementor.com/tools/freelance-rate-calculator/ |
+| 6 | Freelance Rate Calculator: Estimate Your Project Cost - Twine | www.twine.net | https://www.twine.net/hire-a-freelancer/rate-calculator |
+| 7 | Freelance Project Price Calculator \| Fixed Price Quote Tool | www.gettimebill.com | https://www.gettimebill.com/tools/project-price-calculator |
+| 8 | Project Pricing Calculator: Quote Freelance Projects Profitably | solohourly.com | https://solohourly.com/tools/project-pricing-calculator |
+| 9 | Free Freelance Rate Calculator | www.pinebill.app | https://www.pinebill.app/tools/freelance-rate-calculator |
+| 10 | Project Rate Calculator for Freelancers — What to Charge | usetasky.com | https://usetasky.com/project-rate-calculator |
+
+**UK (locationCode 2826)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Freelance Rate Calculator - How Much To Charge (2025 ... | freelancehourlyrate.com | https://freelancehourlyrate.com/ |
+| 2 | Project Cost Calculator | contra.com | https://contra.com/project-rate-hiring-calculator/ |
+| 3 | Freelance Day Rate Calculator | www.virtual-headquarters.com | https://www.virtual-headquarters.com/freelance-rate-calculator/ |
+| 4 | Freelance Rate Calculator | www.upwork.com | https://www.upwork.com/tools/freelance-rate-calculator |
+| 5 | Freelance Rate Calculator - Etsy UK | www.etsy.com | https://www.etsy.com/uk/market/freelance_rate_calculator |
+| 6 | Free Freelance Rate Calculator | www.pinebill.app | https://www.pinebill.app/tools/freelance-rate-calculator |
+| 7 | Freelance Project Quote Calculator - Mincave | themincave.com | https://themincave.com/tools/project-quote-calculator |
+| 8 | Freelancer Calculator: 127 Free Proven Tools for 2026 | freelancercalculator.com | https://freelancercalculator.com/ |
+| 9 | Project Cost Calculator | freelancers.cy | https://freelancers.cy/project-cost-calculator/ |
+| 10 | Freelance Rate Calculator: Find Your Sustainable Rate | freelanceratecalculator.com | https://freelanceratecalculator.com/ |
+
+**India (locationCode 2356)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Freelance Rate Calculator - How Much To Charge (2025 ... | freelancehourlyrate.com | https://freelancehourlyrate.com/ |
+| 2 | Freelance Rate Calculator | www.upwork.com | https://www.upwork.com/tools/freelance-rate-calculator |
+| 3 | Calculate Freelancer Pay in India \| FeeBee | www.flexingit.com | https://www.flexingit.com/feebee/explore-compensation/ |
+| 4 | Freelance Rate Calculator | salarybox.in | https://salarybox.in/freelance-rate-calculator/ |
+| 5 | Project Cost Calculator | contra.com | https://contra.com/project-rate-hiring-calculator/ |
+| 6 | Free Freelance Rate Calculator | www.pinebill.app | https://www.pinebill.app/tools/freelance-rate-calculator |
+| 7 | Freelance rate calculator: How much should you charge? | ruul.io | https://ruul.io/freelance-rate-calculator |
+| 8 | Free Freelance Rate Calculator 2026 \| Developer & ... | www.nxcode.io | https://www.nxcode.io/tools/freelance-rate-calculator |
+| 9 | Freelance Rate & Pricing Calc - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=biz.id.calctools.freelance |
+| 10 | Freelance Rate Calculator | elementor.com | https://elementor.com/tools/freelance-rate-calculator/ |
+
+**Canada (locationCode 2124)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Freelance Rate Calculator | jasminewilliams.ca | https://jasminewilliams.ca/freelance-rate-calculator/ |
+| 2 | Project Cost Calculator | contra.com | https://contra.com/project-rate-hiring-calculator/ |
+| 3 | Freelance Rate Calculator - How Much To Charge (2025 ... | freelancehourlyrate.com | https://freelancehourlyrate.com/ |
+| 4 | Freelance Rate Calculator | www.upwork.com | https://www.upwork.com/tools/freelance-rate-calculator |
+| 5 | Free Freelance Rate Calculator | www.pinebill.app | https://www.pinebill.app/tools/freelance-rate-calculator |
+| 6 | Freelance Pricing Calculator - Estimate Project Rates | metriclab.app | https://metriclab.app/en/freelance-pricing |
+| 7 | Freelance Project Quote Calculator - Mincave | themincave.com | https://themincave.com/tools/project-quote-calculator |
+| 8 | Freelancer Calculator: 127 Free Proven Tools for 2026 | freelancercalculator.com | https://freelancercalculator.com/ |
+| 9 | Freelance Rate Calculator: Find Your Sustainable Rate | freelanceratecalculator.com | https://freelanceratecalculator.com/ |
+| 10 | Freelance Rate Calculator: Estimate Your Project Cost - Twine | www.twine.net | https://www.twine.net/hire-a-freelancer/rate-calculator |
+
+**Australia (locationCode 2036)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Freelance Rate Calculator - How Much To Charge (2025 ... | freelancehourlyrate.com | https://freelancehourlyrate.com/ |
+| 2 | Project Cost Calculator | contra.com | https://contra.com/project-rate-hiring-calculator/ |
+| 3 | Freelance Rate Calculator Australia - GoingSolo | goingsolo.au | https://goingsolo.au/rate |
+| 4 | Hourly rate calculator for freelancers \| Australia - Conta | conta.com | https://conta.com/au/freelance-hourly-rate-calculator/ |
+| 5 | Free Freelance Rate Calculator | www.pinebill.app | https://www.pinebill.app/tools/freelance-rate-calculator |
+| 6 | Freelance Rate Calculator | www.upwork.com | https://www.upwork.com/tools/freelance-rate-calculator |
+| 7 | Freelance rate calculator: How much should you charge? | ruul.io | https://ruul.io/freelance-rate-calculator |
+| 8 | Freelance Project Price Calculator \| Fixed Price Quote Tool | www.gettimebill.com | https://www.gettimebill.com/tools/project-price-calculator |
+| 9 | Freelance Rate Calculator: Find Your Sustainable Rate | freelanceratecalculator.com | https://freelanceratecalculator.com/ |
+| 10 | Freelance Project Quote Calculator - Mincave | themincave.com | https://themincave.com/tools/project-quote-calculator |
+
+### ID 038 — Freelancer Net Income After Costs Calculator (`freelancer net income after costs calculator`)
+
+**USA (locationCode 2840)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Self-Employment Tax Calculator | www.taxact.com | https://www.taxact.com/tax-resources/tax-calculators/self-employment-calculator |
+| 2 | Net Salary Calculator for Freelancers | invoo.es | https://invoo.es/en/tools/calculators/net-salary-freelancer/ |
+| 3 | Free 2026 Self-Employment Tax Calculator for 1099 Income | www.jacksonhewitt.com | https://www.jacksonhewitt.com/tax-tools/tax-refund-calculators/self-employment-calculator/ |
+| 4 | Freelancer Calculator: 127 Free Proven Tools for 2026 | freelancercalculator.com | https://freelancercalculator.com/ |
+| 5 | Self-Employment Tax Calculator | www.nationwide.com | https://www.nationwide.com/business/solutions-center/calculators/self-employment-tax-calculator |
+| 6 | 1099 Tax Calculator \| How to Estimate Self-Employment Tax | mytax.adp.com | https://mytax.adp.com/public/estimated-tax-calculator/ |
+| 7 | Freelancer Take-Home Calculator | www.getharvest.com | https://www.getharvest.com/calculators/freelancer-take-home-calculator |
+| 8 | Freelancer net salary calculator | www.finlai.es | https://www.finlai.es/en/calculators/net-salary-freelancer |
+| 9 | Freelance Rate Calculator — Free Hourly Rate to Annual ... | rize.io | https://rize.io/tools/rate-calculator |
+| 10 | How to Fill Out Schedule C for Freelance Income | www.youtube.com | https://www.youtube.com/watch?v=1bT4XrUYvRk |
+
+**UK (locationCode 2826)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Self-employed Income Calculator. Free Advice. StepChange | www.stepchange.org | https://www.stepchange.org/debt-info/self-employed-income-calculator.aspx |
+| 2 | Estimate your Self Assessment tax bill | www.gov.uk | https://www.gov.uk/self-assessment-tax-calculator |
+| 3 | Contracting Calculator | www.contractorcalculator.co.uk | https://www.contractorcalculator.co.uk/contractorcalculator.aspx |
+| 4 | Self Employed Tax Calculator | gorillaaccounting.com | https://gorillaaccounting.com/self-employed-calculator/ |
+| 5 | Freelancer Take-Home Calculator | calculator.malt.uk | https://calculator.malt.uk/ |
+| 6 | Tax Calculator for the Employed and Self Employed | www.employedandselfemployed.co.uk | https://www.employedandselfemployed.co.uk/tax-calculator |
+| 7 | Net Pay Calculator UK: Employee, Freelancer, Contractor | net-pay-calculator.co.uk | https://net-pay-calculator.co.uk/ |
+| 8 | Self Employed Tax Calculator UK | www.personalinvesting.jpmorgan.com | https://www.personalinvesting.jpmorgan.com/self-employed-tax-calculator |
+| 9 | Self-Employed Take Home Pay & Tax Calculator | www.gosimpletax.com | https://www.gosimpletax.com/self-employed-take-home-pay-calculator/ |
+| 10 | Take-Home tax calculator | www.thesalarycalculator.co.uk | https://www.thesalarycalculator.co.uk/salary.php |
+
+**India (locationCode 2356)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Freelancer Tax Calculator (Section 44ADA) | www.rupeetools.in | https://www.rupeetools.in/calculators/freelance |
+| 2 | Net Salary Calculator for Freelancers | invoo.es | https://invoo.es/en/tools/calculators/net-salary-freelancer/ |
+| 3 | Freelancer Income Tax Calculator - India | maxiomwealth.com | https://maxiomwealth.com/resources/calculators/freelancer-income-tax |
+| 4 | Freelancer Income Tax Calculator India FY 2026-27 (44ADA) | www.spendee.com | https://www.spendee.com/in/freelancer-income-tax-calculator/ |
+| 5 | Free Freelancer Income Calculator \| Ziko | zikobudget.com | https://zikobudget.com/calculators/freelancer-income-calculator |
+| 6 | Salary Calculator India | groww.in | https://groww.in/calculators/salary-calculator |
+| 7 | Freelancer Take-Home Calculator | www.getharvest.com | https://www.getharvest.com/calculators/freelancer-take-home-calculator |
+| 8 | Free Freelancer Income Tax Calculator Online India | fastfee.in | https://fastfee.in/tools/freelancer-income-tax-calculator |
+| 9 | Freelance Rate Calculator — Hourly Estimator — Free & Private | www.shsxnk.com | https://www.shsxnk.com/tools/freelance-rate-calculator |
+| 10 | Freelance Fee & Tax Calculator – Apps on ... | play.google.com | https://play.google.com/store/apps/details?id=app.freelancecalc&hl=en_IN |
+
+**Canada (locationCode 2124)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Net Salary Calculator for Freelancers | invoo.es | https://invoo.es/en/tools/calculators/net-salary-freelancer/ |
+| 2 | Self-employed Income Calculator. Free Advice. StepChange | www.stepchange.org | https://www.stepchange.org/debt-info/self-employed-income-calculator.aspx |
+| 3 | Self-Employed Tax Calculator Canada (2025 & 2026) | www.anytime-accounting.ca | https://www.anytime-accounting.ca/tools/self-employed-tax-calculator/ |
+| 4 | Freelancer take-home pay calculator 2026 | www.finlai.es | https://www.finlai.es/en/calculators/net-salary-freelancer |
+| 5 | Free Freelancer Income Calculator \| Ziko | zikobudget.com | https://zikobudget.com/calculators/freelancer-income-calculator |
+| 6 | Freelance Take-Home Calculator (Canada, After Tax) | sandtime.io | https://sandtime.io/freelance-take-home-calculator/canada |
+| 7 | Self-Employed Tax Calculator Canada 2026 - NorthOS | northos.ca | https://northos.ca/self-employment-tax-calculator |
+| 8 | Freelancer Take-Home Calculator | www.getharvest.com | https://www.getharvest.com/calculators/freelancer-take-home-calculator |
+| 9 | Freelance Rate Calculator — Free Hourly Rate to Annual ... | rize.io | https://rize.io/tools/rate-calculator |
+| 10 | Freelancer Rate Calculator Canada 2026 | yourincomecalculator.com | https://yourincomecalculator.com/ca/calculators/freelancer-rate |
+
+**Australia (locationCode 2036)** — Pending; no complete 10-result set captured.
+
+**Batch 8 checkpoint:** 22/25 market-query pairs have complete top-10 sets (220/250 organic rows). Remaining pairs must be retried with identical parameters. This is a provider-localized, English-language, desktop Google snapshot; it does not prove physical searcher location or stable rankings, and no search volume, traffic, CPC or Search Console metrics are inferred.
