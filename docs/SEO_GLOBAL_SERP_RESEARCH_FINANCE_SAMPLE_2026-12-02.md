@@ -5727,3 +5727,34 @@ The following pages were opened and inspected directly in this round:
 - Representative direct-page inspection has been expanded, with exact content observations retained above. Other candidate URLs remain search-indexed unless individually opened.
 - Public-web evidence remains global/unspecified; it is not ordered country-specific Google Top-10 evidence and does not verify physical searcher location, volume, CPC or traffic.
 - Batch 15 remains **IN PROGRESS**. No paid credits, application-code edits, formula/route/metadata/sitemap/registry changes.
+
+
+### Batch 15 — Free public-web discovery (2026-12-03, continuation 2)
+
+#### Duplicate-filtered candidate pages
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base/height, Heron and SAS | toolfoundry.app | https://www.toolfoundry.app/everyday/triangle-area-calculator |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — Heron and included-angle formula | mechamath.com | https://www.mechamath.com/triangle-area/ |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Formula Calculator — exact roots, vertex, graph and steps | maazzindani.com | https://www.maazzindani.com/tools/quadratic-formula-calculator/ |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Formula Calculator — roots, discriminant and completing square | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/quadratic-formula-calculator |
+| 073 | simultaneous equations solver | Global/unspecified | System of Linear Equations Calculator — 2×2/3×3 Gaussian elimination | mihsaba.com | https://www.mihsaba.com/en/calculator/system-of-linear-equations-calculator |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Calculator — row operations, Cramer and rank | calculateitnow.dev | https://www.calculateitnow.dev/system-of-equations-calculator |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Calculator — 2×2/3×3, Gaussian elimination | websarb.com | https://websarb.com/system-of-equations-calculator/ |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver — 2×2/3×3 partial-pivot elimination | themagiccodex.com | https://www.themagiccodex.com/system-of-equations-solver/ |
+
+#### Direct-page verification notes
+
+The following pages were opened and inspected directly in this round:
+- **070 — Triangle area:** ToolFoundry directly documents base × perpendicular height, Heron's three-side formula, and two-sides/included-angle sine formula; includes a worked 3-4-5 example, triangle-inequality rejection, unit assumptions, and explains why base+height alone cannot determine perimeter. MechaMath independently documents Heron and SAS formulas, worked examples, and rejects impossible/degenerate side sets.
+- **072 — Quadratic:** Ulkaa directly documents exact rational/radical/complex roots, discriminant classification, completing-the-square steps, vertex form, axis, graph, and accepts a full equation or coefficient inputs. Maaz Zindani's page documents exact fractions/surds, decimals, discriminant, vertex/axis, graph, and worked quadratic-formula steps.
+- **073 — Simultaneous systems:** Mihsaba directly documents 2×2/3×3 partial-pivot Gaussian elimination, unique/no/infinite classification, examples, and floating-point sensitivity. CalculateItNow directly documents Gaussian row operations, Cramer's determinants, coefficient/augmented matrix rank tests, back-substitution checks, and a stated floating-point tolerance. Existing direct inspections from earlier continuations remain separately recorded.
+
+#### Updated reconciliation
+
+- This continuation adds **8 exact-URL-unique candidate pages** after deduplication against the complete report: ID070=2; ID072=2; ID073=4.
+- Combined Batch 15 inventory is now **72 unique URLs**. ID-level reference counts: 069=13; 070=9; 071=12; 072=12; 073=26 (sum 72; no cross-ID duplicate in this inventory).
+- Representative direct-page review now includes the two ID070 pages, two ID072 pages and two ID073 pages inspected in this continuation. Other candidates remain search-indexed unless individually opened.
+- These are global/unspecified public-web discoveries, not ordered country-specific Google Top-10 evidence; they do not verify physical searcher location, search volume, CPC or traffic.
+- Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
