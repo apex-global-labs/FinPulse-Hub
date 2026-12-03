@@ -113,12 +113,14 @@ async function collect(route, label) {
       profileDurationMs: (cpu.profile.endTime - cpu.profile.startTime) / 1000,
       topSelfTime: summarizeProfile(cpu.profile),
       pageErrors: consoleErrors,
+      directoryDiagnostics,
       traceBytes: Buffer.byteLength(traceText)
     };
     fs.writeFileSync(summaryPath, JSON.stringify(summary, null, 2));
     console.log("TBT_PROFILE", JSON.stringify({
       label, status: summary.status, profileDurationMs: summary.profileDurationMs,
       traceBytes: summary.traceBytes, topFunctions: summary.topSelfTime.slice(0, 12),
+      directoryDiagnostics: summary.directoryDiagnostics,
       pageErrors: consoleErrors
     }));
     await context.close();
