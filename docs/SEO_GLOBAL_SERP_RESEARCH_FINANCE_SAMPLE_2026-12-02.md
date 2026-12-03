@@ -5371,3 +5371,33 @@ A second free search sweep added **27 new exact-URL-unique pages** after dedupli
 - Representative direct-page review is complete across all five IDs; additional indexed candidates have been retained as candidates rather than mislabeled as opened pages.
 - All results remain Global/unspecified public-web evidence. No country-specific Google rank, physical searcher location, search volume, CPC or traffic is inferred.
 - Batch 13 remains **IN PROGRESS** pending further free discovery and final evidence reconciliation. No paid credits or application changes.
+
+
+### Batch 13 — Additional free-web discovery (2026-12-03, continuation 2)
+
+A third free search sweep added **8 new exact-URL-unique pages** after deduplication against the full report.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 061 | nth root calculator | Global/unspecified | Nth Root Calculator — FreeToolCabin | freetoolcabin.com | https://freetoolcabin.com/nth-root-calculator/ |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — CalculateItNow | calculateitnow.dev | https://www.calculateitnow.dev/factorial-calculator |
+| 063 | gcd calculator | Global/unspecified | GCF Calculator — ToolZoop | toolzoop.com | https://toolzoop.com/calculators/gcf-calculator |
+| 063 | gcd calculator | Global/unspecified | LCM and GCD Calculator — Toolew | toolew.com | https://toolew.com/en/tools/lcm-and-gcd-calculator/ |
+| 063 | gcd calculator | Global/unspecified | Greatest Common Divisor Calculator — FreeToolHouse | freetoolhouse.com | https://www.freetoolhouse.com/en/math-tool/greatest-common-divisor-calculator |
+| 063 | gcd calculator | Global/unspecified | GCD Finder — say.tools | say.tools | https://say.tools/calculators/gcd-finder/ |
+| 063 | gcd calculator | Global/unspecified | Greatest Common Divisor Calculator — Science Spectrum | science-spectrum.com | https://science-spectrum.com/greatest-common-divisor-calculator/ |
+| 063 | gcd calculator | Global/unspecified | GCF Calculator with Steps — StatsUnlock | statsunlock.com | https://statsunlock.com/gcf-calculator/ |
+
+#### Additional direct-page observations
+
+- **061 — Nth Root:** FreeToolCabin presents both real and complex-root modes, lists all complex roots and shows their distribution, while distinguishing the real root when one exists. This is a different scope from tools that intentionally return only the principal real root.
+- **062 — Factorial:** CalculateItNow distinguishes exact BigInt integer factorials from gamma-function evaluation for non-integer inputs, documents a separate ordinary-number overflow boundary, and includes digit count, trailing-zero and Stirling outputs. Its page also states negative integer inputs are rejected because gamma has poles there.
+- **063 — GCD:** ToolZoop combines prime-factorization and Euclidean methods with common-factor listings. Toolew combines GCD/LCM, prime factorisation and Bézout identity with arbitrary-precision integer support. FreeToolHouse and say.tools expose multi-number GCD with step-by-step Euclidean calculations. Science Spectrum explicitly accepts negative integers and zero; StatsUnlock expands the GCF task to monomials/polynomials as well as integers, so its extra algebra mode is adjacent scope rather than a requirement for a basic integer GCD calculator.
+
+#### Updated Batch 13 discovery count
+
+- Continuation 2 adds **8** exact-URL-unique pages: [object Object].
+- Cumulative Batch 13 free-web candidate inventory: **76 unique URLs** (initial sweep 41 + continuation 1 27 + continuation 2 8).
+- Direct-page review now covers representative sources across all five IDs, including the additional Nth Root, Factorial and GCD pages. Other listed candidate URLs remain indexed-page candidates unless explicitly opened.
+- These are global/unspecified competitor pages, not country-specific Google result positions. No rank, search volume, CPC, traffic or physical searcher location is inferred.
+- Batch 13 remains **IN PROGRESS**. Further free discovery and final evidence reconciliation are pending. No paid credits or application changes.
