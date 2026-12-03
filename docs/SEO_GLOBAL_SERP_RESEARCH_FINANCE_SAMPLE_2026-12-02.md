@@ -4968,3 +4968,43 @@ Additional public-web searches were run for the five canonical queries with USA,
 - Evidence is uneven by market. A country-specific page/domain signal is not equivalent to proof that the page is visible or ranks in that market.
 - The India/UK/Canada/US/Australia labels must not be converted into D cells in the existing market matrix unless the project's evidence rules accept direct page relevance separately from ranking. They remain candidate competitor evidence only.
 - No paid credits were purchased or used for this continuation. The OpenSEO credit balance and pending-job status have not been changed by these public-web searches.
+
+
+### Batch 11 — Further free public-web search results (2026-12-03)
+
+The following additional pages were independently surfaced in another round of free public-web searches. These are candidate competitor/source pages only. Search result ordering is not treated as a Google organic position, and the query's country qualifier does not prove the result was fetched from a physically localized Google SERP.
+
+| ID | Query | Explicit page/domain signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 049 | decimal to fraction converter | Australia (.com.au) | Decimal to Fraction Calculator — DigiKey Electronics | digikey.com.au | https://www.digikey.com.au/en/resources/conversion-calculators/conversion-calculator-fractions |
+| 049 | decimal to fraction converter | UK (.co.uk) | Decimal to Fraction Calculator — DigiKey Electronics | digikey.co.uk | https://www.digikey.co.uk/en/resources/conversion-calculators/conversion-calculator-fractions |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Calculator — WholeCalc | wholecalc.com | https://www.wholecalc.com/math/decimal-to-fraction-calculator/ |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Converter — CalcCanopy | calccanopy.com | https://calccanopy.com/converters/decimal-to-fraction/ |
+| 050 | ratio calculator | Canada (.ca) | Ratio Calculator — CalculatorPlus Canada | calculatorplus.ca | https://calculatorplus.ca/tools/ratio-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — Treeet | treeet.com | https://treeet.com/ratio-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — WholeCalc | wholecalc.com | https://www.wholecalc.com/math/ratio-calculator |
+| 051 | proportion calculator | UK (.co.uk) | Proportion Calculator — Online Calculators UK | onlinecalculators.co.uk | https://onlinecalculators.co.uk/proportion-calculator/ |
+| 051 | proportion calculator | Global/unspecified | Proportion Calculator — Proportions Calculator US | proportionscalculator.us | https://proportionscalculator.us/ |
+| 052 | average calculator | Canada (.ca; title explicitly says Canada) | Average Calculator — CPI Inflation Calculator Canada | cpiinflationcalculator.ca | https://cpiinflationcalculator.ca/calculators/average-calculator |
+| 052 | average calculator | UK (.co.uk) | Average Calculator — UK Calculator | ukcalculator.com | https://ukcalculator.com/average-calculator.html |
+| 052 | average calculator | US/education signal (.edu; US market ranking not verified) | Average Calculator — America.edu | america.edu | https://america.edu/calculators/average/ |
+| 052 | average calculator | Global/unspecified | Average Calculator — OpenMultiURL | openmultiurl.com | https://openmultiurl.com/calculators/average-calculator/ |
+| 052 | average calculator | Global/unspecified | Average Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/average-calculator |
+| 053 | percentage change calculator | UK (.co.uk) | Percentage Change Calculator — CalcBrit | calcbrit.co.uk | https://calcbrit.co.uk/calculators/percentage-change/ |
+| 053 | percentage change calculator | UK (.co.uk) | Percentage Change Calculator — Numwise | numwise.co.uk | https://numwise.co.uk/money/percentage-change-calculator/ |
+| 053 | percentage change calculator | UK (.co.uk) | Percentage Change Calculator — MoneyPlanIt | moneyplanit.co.uk | https://www.moneyplanit.co.uk/calculators/percentage-change-calculator |
+| 053 | percentage change calculator | Australia (.com.au) | Percentage Calculator — Digital Greenhouse | digitalgreenhouse.com.au | https://digitalgreenhouse.com.au/tools/percentage-calculator |
+| 053 | percentage change calculator | Canada (.ca) | Percentage Calculator — How to Start Canada | howtostart.ca | https://howtostart.ca/tools/percentage-calculator/ |
+| 053 | percentage change calculator | Bangladesh (.bd) | Percentage Change Calculator — Calculators.bd | calculators.bd | https://calculators.bd/percentage-change-calculator/ |
+
+#### Additional page-content observations
+
+- DigiKey's decimal/fraction converter uses a selected denominator and describes the result as the closest fractional value, which is a useful distinction from exact finite-decimal conversion.
+- WholeCalc describes finite decimals as exact fractions at the entered scale and explains why a finite decimal approximation of a repeating decimal is not exactly 1/3.
+- Treeet's ratio tool combines ratio simplification, solving a missing term in a proportion, and splitting an amount by ratio.
+- CalculatorPlus Canada also combines ratio simplification, solving proportions and sharing a total.
+- The Canada average page offers mean, median, mode, range, sum and standard deviation; Pearson's page distinguishes mean, weighted average and average rate of change.
+- Digital Greenhouse's percentage page distinguishes percentage-of, percentage-of-another-number, and percentage change; it also explains percentage points separately.
+- These feature observations are page-content evidence only. They do not prove search ranking, traffic, or market demand.
+
+Additional distinct pages in this round: 20. Some repeat pages already present in earlier appendices; duplicate URLs are not counted as new unique competitors. No paid credits were purchased or used.
