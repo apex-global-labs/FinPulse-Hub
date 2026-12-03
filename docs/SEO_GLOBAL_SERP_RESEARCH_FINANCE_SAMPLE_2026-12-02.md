@@ -5794,3 +5794,30 @@ The following pages were opened and inspected directly in this round:
 - New direct-page inspections in this round: ID069=1 new URL; ID070=5 new URLs; ID073=1 new URL. The additional circle pages described above were already present in the report inventory and are not counted again.
 - Candidate pages not explicitly opened remain search-indexed only. All evidence is Global/unspecified public-web discovery, not ordered country-specific Google Top-10 evidence. No physical searcher location, search volume, CPC or traffic is verified.
 - Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
+
+
+### Batch 15 — Free public-web discovery (2026-12-03, continuation 4)
+
+#### Duplicate-filtered candidate pages
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 071 | linear equation solver | Global/unspecified | Linear Equation & System of Equations Solver — exact answers, steps, 2×2/3×3 | calculatorjunction.com | https://calculatorjunction.com/linear-equation-solver |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver — exact, complex roots, discriminant, vertex and steps | 1stop.tools | https://1stop.tools/tools/quadratic-equation-solver/ |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver — equation input, exact roots and sign chart | superdevtools.com | https://www.superdevtools.com/calculators/quadratic-equation-solver |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver — real/complex roots, discriminant and vertex | micro-toolbox.com | https://micro-toolbox.com/tools/quadratic-equation-solver/ |
+
+#### Direct-page verification notes
+
+- **071 — Linear:** Calculator Junction was opened directly. It combines single-variable equations, fractional-coefficient equations, 2×2 systems and 3×3 systems; describes substitution, elimination, Cramer's rule and Gaussian elimination; includes verification and line-graph output. Its explanatory text distinguishes unique, inconsistent and dependent systems by determinant/consistency.
+- **072 — Quadratic:** CornerTools was opened directly (already counted in the initial search inventory, not added again). It supports equation-form input, coefficients, rational/decimal/fraction inputs, exact fractions/surds and complex pairs, discriminant classes, vertex/axis, root sum/product, graph, and selectable formula/completing-square/factoring methods. It explicitly documents the a=0 linear/degenerate case and precision limits for very large discriminants.
+- **072 — additional search-indexed candidates:** 1stop.tools describes exact roots, complex and repeated roots, discriminant, vertex, factored form, decimal places, substitution checks and a=0 handling. SuperDevTools describes equation/coefficient input, rational/decimal/fraction coefficients, sign chart, exact roots, vertex and step-by-step discriminant classification. Micro ToolBox describes real/complex roots, discriminant, vertex and graph/step output. These three remain search-result evidence in this round, not individually opened direct-page verification.
+- **071 — CalcBE:** Its page was also opened directly but is already present in the report inventory, so it is not counted again. It documents equation parsing, denominator clearing by LCM, parentheses/fractions/decimals, mirrored operations on both sides, verification, no-solution/infinite-solution detection, and browser-local processing.
+
+#### Updated reconciliation
+
+- This continuation adds **4 exact-URL-unique candidate pages** after deduplication against the complete report: ID071=1; ID072=3.
+- Combined Batch 15 inventory is now **90 unique URLs**. ID-level reference counts: 069=14; 070=21; 071=13; 072=15; 073=27 (sum 90; no cross-ID duplicate in this inventory).
+- Direct-page inspections this round include Calculator Junction (new URL) and CornerTools and CalcBE (both already-inventory pages); three additional quadratic candidates are search-indexed only.
+- Evidence remains Global/unspecified public-web discovery. It does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
+- Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
