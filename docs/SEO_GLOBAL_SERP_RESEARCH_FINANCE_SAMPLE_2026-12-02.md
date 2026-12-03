@@ -3026,3 +3026,405 @@ Canonical queries were read from the existing `docs/GLOBAL_KEYWORD_INTENT_MAP_22
 | 028 | Pending | Pending | Pending | Pending | Pending | 0/5 |
 
 **Batch 6 checkpoint:** 0/25 query-market pairs complete; 0/250 organic rows archived. Batch 6 remains active. Batch 7 must not start until all 25/25 pairs and 250/250 rows are archived.
+
+
+## Batch 6 — IDs 024–028: Final provider-localized Google SERP captures
+
+Capture settings for every pair: Google organic results, country location code as listed, English (`en`), desktop, depth 10, final URLs enabled. Each table below preserves the provider-returned organic position, title, domain, and final URL. These are provider-localized snapshots, not proof of the searcher's physical location or stable rankings.
+
+### ID 024 — apy calculator
+
+#### USA — locationCode 2840
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | APY Interest Calculator - Calculate Annual Percentage Yield | www.sofi.com | https://www.sofi.com/calculators/apy-calculator/ |
+| 2 | APY Interest Calculator \| Calculate Annual Percentage Yield | www.axosbank.com | https://www.axosbank.com/tools/calculators/apy-calculator |
+| 3 | APY Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/apy |
+| 4 | APY Calculator | www.ufbdirect.com | https://www.ufbdirect.com/support/apy-calculator |
+| 5 | APY Tool | www.ffiec.gov | https://www.ffiec.gov/examtools/ffiec-calculators/apy/ |
+| 6 | Simple Savings Calculator | www.bankrate.com | https://www.bankrate.com/banking/savings/simple-savings-calculator/ |
+| 7 | Annual Percentage Yield (APY) Calculator - Couch & Associates | www.couchtaxes.com | https://www.couchtaxes.com/apy-calculator |
+| 8 | Annual Percentage Yield (APY) \| Formula + Calculator | www.wallstreetprep.com | https://www.wallstreetprep.com/knowledge/annual-percentage-yield-apy/ |
+| 9 | APY Calculator \| Annual Percentage Yield Calculator - Payday | payday.fyi | https://payday.fyi/investment/apy |
+| 10 | APY Interest Calculator \| Annual Percentage Yield | www.thecalculatorsite.com | https://www.thecalculatorsite.com/finance/calculators/apy-calculator.php |
+
+#### UK — locationCode 2826
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | APY Interest Calculator \| Calculate Annual Percentage Yield | www.axosbank.com | https://www.axosbank.com/tools/calculators/apy-calculator |
+| 2 | APY Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/apy |
+| 3 | APY Interest Calculator - Calculate Annual Percentage Yield | www.sofi.com | https://www.sofi.com/calculators/apy-calculator/ |
+| 4 | APY calculator: Work out APY interest \| Swoop UK | swoopfunding.com | https://swoopfunding.com/uk/business-loan-calculator/apy-calculator/ |
+| 5 | APY Calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.sanca.apy&hl=en_SG |
+| 6 | APY Interest Calculator \| Annual Percentage Yield | www.thecalculatorsite.com | https://www.thecalculatorsite.com/finance/calculators/apy-calculator.php |
+| 7 | APY Calculator | www.ufbdirect.com | https://www.ufbdirect.com/support/apy-calculator |
+| 8 | APY Calculator \| Annual Percentage Yield Calculator - Payday | payday.fyi | https://payday.fyi/investment/apy |
+| 9 | Annual Percentage Yield (APY) Calculator - Couch & Associates | www.couchtaxes.com | https://www.couchtaxes.com/apy-calculator |
+| 10 | Compound interest calculator \| Calculate investment returns | www.aviva.co.uk | https://www.aviva.co.uk/investments/savings-accounts/compound-interest-calculator/ |
+
+#### India — locationCode 2356
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | APY Calculator - Atal Pension Yojana Calculator Online | groww.in | https://groww.in/calculators/apy-calculator |
+| 2 | Atal Pension Yojana (APY) Scheme Calculator | www.axis.bank.in | https://www.axis.bank.in/calculators/atal-pension-yojana-calculator |
+| 3 | APY Calculator - Atal Pension Yojana Scheme ... | paytm.com | https://paytm.com/tools/apy-calculator/ |
+| 4 | Calculate Your Atal Pension Yojana Contribution | www.fundsindia.com | https://www.fundsindia.com/calculators/apy-calculator |
+| 5 | APY Calculator: Online Atal Pension Yojana Calculator 2026 | www.axismaxlife.com | https://www.axismaxlife.com/calculators/apy-calculator |
+| 6 | APY Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/apy |
+| 7 | Atal Pension Yojana Calculator | www.shriramfinance.in | https://www.shriramfinance.in/atal-pension-yojana-calculator |
+| 8 | Atal Pension Yojana Calculator Online | www.cready.in | https://www.cready.in/apy-calculator |
+| 9 | APY Calculator - Atal Pension Yojana Calculator Online | www.jainam.in | https://www.jainam.in/apy-calculator/ |
+| 10 | Atal Pension Yojana Calculator - APY Calculator | www.policybazaar.com | https://www.policybazaar.com/life-insurance/pension-plans/articles/atal-pension-yojana-calculator/ |
+
+#### Canada — locationCode 2124
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | APY Interest Calculator \| Calculate Annual Percentage Yield | www.axosbank.com | https://www.axosbank.com/tools/calculators/apy-calculator |
+| 2 | APY Interest Calculator - Calculate Annual Percentage Yield | www.sofi.com | https://www.sofi.com/calculators/apy-calculator/ |
+| 3 | APY Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/apy |
+| 4 | Simple Savings Calculator | www.bankrate.com | https://www.bankrate.com/banking/savings/simple-savings-calculator/ |
+| 5 | APY Calculator | www.ufbdirect.com | https://www.ufbdirect.com/support/apy-calculator |
+| 6 | Annual Percentage Yield (APY) Calculator for Canadians | wowa.ca | https://wowa.ca/apy-calculator |
+| 7 | APY Interest Calculator \| Annual Percentage Yield | www.thecalculatorsite.com | https://www.thecalculatorsite.com/finance/calculators/apy-calculator.php |
+| 8 | APY Calculator \| Determine Annual Percentage Yield | www.marketbeat.com | https://www.marketbeat.com/calculators/apy-calculator/ |
+| 9 | APY Calculator \| Annual Percentage Yield Calculator - Payday | payday.fyi | https://payday.fyi/investment/apy |
+| 10 | How to Derive the APY, Annual Percent Yield, Formula | www.youtube.com | https://www.youtube.com/watch?v=gILFuDg_X4o |
+
+#### Australia — locationCode 2036
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | APY Interest Calculator \| Calculate Annual Percentage Yield | www.axosbank.com | https://www.axosbank.com/tools/calculators/apy-calculator |
+| 2 | APY Interest Calculator - Calculate Annual Percentage Yield | www.sofi.com | https://www.sofi.com/calculators/apy-calculator/ |
+| 3 | APY Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/apy |
+| 4 | APY Calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.sanca.apy&hl=en_AU |
+| 5 | Annual Percentage Yield (APY) Calculator | www.calculatestuff.com | https://www.calculatestuff.com/financial/apy-calculator |
+| 6 | Annual percentage yield calculator: Work out APY | swoopfunding.com | https://swoopfunding.com/au/business-loan-calculator/apy-calculator/ |
+| 7 | Compound interest calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/saving/compound-interest-calculator |
+| 8 | APY Calculator \| Determine Annual Percentage Yield | www.marketbeat.com | https://www.marketbeat.com/calculators/apy-calculator/ |
+| 9 | APY Interest Calculator \| Annual Percentage Yield | www.thecalculatorsite.com | https://www.thecalculatorsite.com/finance/calculators/apy-calculator.php |
+| 10 | How to Compute the Annual Percentage Yield (APY) | www.youtube.com | https://www.youtube.com/watch?v=BUwT6L0Omtk |
+
+### ID 025 — tax calculator
+
+#### USA — locationCode 2840
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Tax Calculator - Tax Refund & Return Estimator 2026-2027 | turbotax.intuit.com | https://turbotax.intuit.com/tax-tools/calculators/taxcaster/ |
+| 2 | Tax Withholding Estimator - About you | apps.irs.gov | https://apps.irs.gov/app/tax-withholding-estimator |
+| 3 | Salary Paycheck Calculator – Calculate Net Income | www.adp.com | https://www.adp.com/resources/tools/calculators/salary-paycheck-calculator |
+| 4 | Federal Income Tax Calculator (2025-2026) | smartasset.com | https://smartasset.com/taxes/income-taxes |
+| 5 | Tax Calculator \| Tax Refund & Tax Return Estimator | www.taxact.com | https://www.taxact.com/tools/tax-calculator |
+| 6 | Sales Tax Calculator | www.calculator.net | https://www.calculator.net/sales-tax-calculator.html |
+| 7 | Tax Calculator and Refund Estimator (2025-26) | www.hrblock.com | https://www.hrblock.com/tax-calculator/?srsltid=AY6E9634LvWf4Y2fnYZ6XCrduZnrewMZ33XqCQ9g4_Mj4YpGgIy0f3kk |
+| 8 | 2026 Tax Calculator: How the One Big Beautiful Bill Act's ... | taxfoundation.org | https://taxfoundation.org/data/all/federal/tax-calculator-obbba/ |
+| 9 | Tax Withholding Estimator \| Internal Revenue Service | www.irs.gov | https://www.irs.gov/individuals/tax-withholding-estimator |
+| 10 | Simple Federal Income tax calculator | www.ameriprise.com | https://www.ameriprise.com/financial-news-research/financial-calculators/simple-federal-tax-calculator |
+
+#### UK — locationCode 2826
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Estimate your Income Tax for the current year | www.gov.uk | https://www.gov.uk/estimate-income-tax |
+| 2 | Income tax calculator: Find out your take-home pay - MSE | www.moneysavingexpert.com | https://www.moneysavingexpert.com/tax-calculator/ |
+| 3 | Take-Home tax calculator | www.thesalarycalculator.co.uk | https://www.thesalarycalculator.co.uk/salary.php |
+| 4 | Income Tax calculator | www.mygov.scot | https://www.mygov.scot/scottish-income-tax/calculator |
+| 5 | Self Employed Tax Calculator UK | www.personalinvesting.jpmorgan.com | https://www.personalinvesting.jpmorgan.com/self-employed-tax-calculator |
+| 6 | Tax Calculator for the Employed and Self Employed | www.employedandselfemployed.co.uk | https://www.employedandselfemployed.co.uk/tax-calculator |
+| 7 | UK Tax Calculator & Take Home Pay 2026-27 \| Listen to ... | listentotaxman.com | https://listentotaxman.com/ |
+| 8 | Income tax calculator UK - Taxfix | taxfix.com | https://taxfix.com/en-uk/blog/tax-basics/uk-income-tax-calculator/ |
+| 9 | HMRC tools and calculators | www.gov.uk | https://www.gov.uk/guidance/hmrc-tools-and-calculators |
+| 10 | Income Tax Calculator \| Prudential - Workplace Pensions - M&G | workplacepensions.mandg.com | https://workplacepensions.mandg.com/employees/tools-and-calculators/income-tax-calculator |
+
+#### India — locationCode 2356
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Income Tax Calculator AY 2026-27 | www.incometaxindia.gov.in | https://www.incometaxindia.gov.in/income-tax-calculator |
+| 2 | Income Tax Calculator - Calculate Your Taxes for FY 2026-27 | cleartax.in | https://cleartax.in/paytax/taxcalculator |
+| 3 | Income Tax Calculator | lma.co.in | https://lma.co.in/resources/Calculators/Tax_Calculator/cal_Income_Tax.aspx |
+| 4 | Income Tax Calculator - FY 2026-2027 | www.indiafirstlife.com | https://www.indiafirstlife.com/financial-calculators/income-tax-calculator |
+| 5 | Income Tax Calculator FY 2026-27 | www.pnbmetlife.com | https://www.pnbmetlife.com/calculators/income-tax-calculator.html |
+| 6 | Income Tax Calculator – Apps on ... | play.google.com | https://play.google.com/store/apps/details?id=com.rsesupport.incometax&hl=en_IN |
+| 7 | Income and Tax Calculator | www.incometax.gov.in | http://www.incometax.gov.in/iec/foportal/income-tax-calculator |
+| 8 | Income Tax Calculator for FY 2025-26 | groww.in | https://groww.in/calculators/income-tax-calculator |
+| 9 | Income Tax Tools Online \| Tax Calculators & More | www.incometaxindia.gov.in | https://www.incometaxindia.gov.in/tax-tools |
+| 10 | Income Tax Calculator for FY 2025–26 (AY 2026–27) | www.bajajamc.com | https://www.bajajamc.com/mutual-fund-calculators/income-tax-calculator |
+
+#### Canada — locationCode 2124
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | 2026 Canada Income Tax Calculator | www.wealthsimple.com | https://www.wealthsimple.com/en-ca/tool/tax-calculator |
+| 2 | GST/HST calculator (and rates) | www.canada.ca | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html |
+| 3 | 2026 Canada Income Tax Calculator | turbotax.intuit.ca | https://turbotax.intuit.ca/tax-resources/canada-income-tax-calculator?srsltid=AY6E9626RoEabu1akZZMt7o-_d8A-egiPzCkzijaOYhbJk0VB0QpINhy |
+| 4 | 2026 Canada Income Tax Calculator | www.fidelity.ca | https://www.fidelity.ca/en/taxcalculator/ |
+| 5 | Tax Calculators & Rates | www.ey.com | https://www.ey.com/en_ca/services/tax/tax-calculators |
+| 6 | Sales Tax Calculator in Quebec and Ontario | www.caissescolaire.com | https://www.caissescolaire.com/en/parents/outils/calculateur-taxes |
+| 7 | Payroll Deductions Online Calculator | www.canada.ca | https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-businesses/payroll-deductions-online-calculator.html |
+| 8 | Personal Income Tax Rate Calculator \| DT Professional Suite | www.thomsonreuters.ca | https://www.thomsonreuters.ca/en/dtprofessionalsuite/support/taxratecalculator.html |
+| 9 | 2026 Personal tax calculator \| EY Canada | www.eytaxcalculators.com | https://www.eytaxcalculators.com/en/2026-personal-tax-calculator.html |
+| 10 | Income tax calculator 2026 - Canada - salary after tax | ca.talent.com | https://ca.talent.com/tax-calculator |
+
+#### Australia — locationCode 2036
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Simple tax calculator | www.ato.gov.au | https://www.ato.gov.au/calculators-and-tools/tax-return-simple-tax-calculator |
+| 2 | Pay Calculator Australia – Tax, Salary and Take-Home Pay | paycalculator.com.au | https://paycalculator.com.au/ |
+| 3 | Income tax calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/work-and-tax/income-tax-calculator |
+| 4 | tax-withheld-calculator | www.ato.gov.au | https://www.ato.gov.au/single-page-applications/tax-withheld-calculator |
+| 5 | Income tax calculator - annually, fortnightly, weekly | www.pnbank.com.au | https://www.pnbank.com.au/calculators/income-tax/ |
+| 6 | Income Tax Calculator | www.bankaust.com.au | https://www.bankaust.com.au/calculators/income-tax-calculator |
+| 7 | Income Tax Calculator | www.newcastlepermanent.com.au | https://www.newcastlepermanent.com.au/tools-and-services/calculators/personal-savings-calculators/income-tax-calculator |
+| 8 | Simple Tax Calculator for Australian Income Tax | simpletaxcalculators.com.au | https://simpletaxcalculators.com.au/ |
+| 9 | Tax Calculator 2026 \| Estimate Your Tax Refund | www.hrblock.com.au | https://www.hrblock.com.au/tax-calculator |
+| 10 | Income Tax Calculator | www.coastline.com.au | https://www.coastline.com.au/income-tax |
+
+### ID 026 — income tax calculator
+
+#### USA — locationCode 2840
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Tax Calculator - Tax Refund & Return Estimator 2026-2027 | turbotax.intuit.com | https://turbotax.intuit.com/tax-tools/calculators/taxcaster/ |
+| 2 | Federal Income Tax Calculator (2025-2026) | smartasset.com | https://smartasset.com/taxes/income-taxes |
+| 3 | Tax Calculator \| Tax Refund & Tax Return Estimator | www.taxact.com | https://www.taxact.com/tools/tax-calculator |
+| 4 | Income Tax Calculator | www.calculator.net | https://www.calculator.net/tax-calculator.html |
+| 5 | 1040 Tax Calculator | www.artisansbank.com | https://www.artisansbank.com/calculator/tax1040 |
+| 6 | Tax Calculator and Refund Estimator (2025-26) | www.hrblock.com | https://www.hrblock.com/tax-calculator/?srsltid=AY6E962A_8obiOvoOS8_eqSzonASTah3jRe78CnnR0PS332isUWiTIdn |
+| 7 | Simple Federal Income tax calculator | www.ameriprise.com | https://www.ameriprise.com/financial-news-research/financial-calculators/simple-federal-tax-calculator |
+| 8 | 1040EZ Tax Calculator | www.citizensebank.com | https://www.citizensebank.com/calculator/tax-ez1040 |
+| 9 | Federal Income Tax Calculator and Refund Estimator 2026 | www.nerdwallet.com | https://www.nerdwallet.com/taxes/calculators/tax-calculator |
+| 10 | U.S. Easy Tax Estimator | www.schwabmoneywise.com | https://www.schwabmoneywise.com/easy-tax-calculator |
+
+#### UK — locationCode 2826
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Estimate your Income Tax for the current year | www.gov.uk | https://www.gov.uk/estimate-income-tax |
+| 2 | Income tax calculator: Find out your take-home pay - MSE | www.moneysavingexpert.com | https://www.moneysavingexpert.com/tax-calculator/ |
+| 3 | Take-Home tax calculator | www.thesalarycalculator.co.uk | https://www.thesalarycalculator.co.uk/salary.php |
+| 4 | Income Tax calculator | www.mygov.scot | https://www.mygov.scot/scottish-income-tax/calculator |
+| 5 | Income tax calculator UK - Taxfix | taxfix.com | https://taxfix.com/en-uk/blog/tax-basics/uk-income-tax-calculator/ |
+| 6 | UK Tax Calculator & Take Home Pay 2026-27 \| Listen to ... | listentotaxman.com | https://listentotaxman.com/ |
+| 7 | Income tax calculator 2026-27 and 2027-28 - Which.co.uk | www.which.co.uk | https://www.which.co.uk/money/tax/income-tax/tax-rates-and-allowances/income-tax-calculator-aNIhq2U0bUxs |
+| 8 | Estimate your Income Tax for a previous tax year | www.gov.uk | https://www.gov.uk/estimate-income-tax-previous-year |
+| 9 | Income Tax Calculator | www.colfinancial.co.uk | https://www.colfinancial.co.uk/calculators/income-tax-calculator/ |
+| 10 | Free UK Income Tax Calculator \| Calculate Take-Home Pay | reflexaccounting.co.uk | https://reflexaccounting.co.uk/calculators/income-tax-calculator/ |
+
+#### India — locationCode 2356
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Income Tax Calculator AY 2026-27 | www.incometaxindia.gov.in | https://www.incometaxindia.gov.in/income-tax-calculator |
+| 2 | Income Tax Calculator - Calculate Your Taxes for FY 2026-27 | cleartax.in | https://cleartax.in/paytax/taxcalculator |
+| 3 | Income Tax Calculator - FY 2026-2027 | www.indiafirstlife.com | https://www.indiafirstlife.com/financial-calculators/income-tax-calculator |
+| 4 | Income and Tax Calculator | www.incometax.gov.in | http://www.incometax.gov.in/iec/foportal/income-tax-calculator |
+| 5 | Income Tax Calculator | lma.co.in | https://lma.co.in/resources/Calculators/Tax_Calculator/cal_Income_Tax.aspx |
+| 6 | Income Tax Calculator FY 2026-27 | www.pnbmetlife.com | https://www.pnbmetlife.com/calculators/income-tax-calculator.html |
+| 7 | Income Tax Calculator – Apps on ... | play.google.com | https://play.google.com/store/apps/details?id=com.rsesupport.incometax&hl=en_IN |
+| 8 | Income Tax Calculator FY 2026-27 (Old vs New Regime) | www.canarahsbclife.com | https://www.canarahsbclife.com/tools-and-calculators/income-tax-calculator |
+| 9 | Income Tax Tools Online \| Tax Calculators & More | www.incometaxindia.gov.in | https://www.incometaxindia.gov.in/tax-tools |
+| 10 | Income Tax Calculator for FY 2025–26 (AY 2026–27) | www.bajajamc.com | https://www.bajajamc.com/mutual-fund-calculators/income-tax-calculator |
+
+#### Canada — locationCode 2124
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | 2026 Canada Income Tax Calculator | www.wealthsimple.com | https://www.wealthsimple.com/en-ca/tool/tax-calculator |
+| 2 | 2026 Canada Income Tax Calculator | turbotax.intuit.ca | https://turbotax.intuit.ca/tax-resources/canada-income-tax-calculator?srsltid=AY6E963wnf-spmIoLYuzfLtAIXjO-Ytehi9r9SiydFPktolb7b8IRHq_ |
+| 3 | Tax Calculators & Rates | www.ey.com | https://www.ey.com/en_ca/services/tax/tax-calculators |
+| 4 | 2026 Canada Income Tax Calculator | www.fidelity.ca | https://www.fidelity.ca/en/taxcalculator/ |
+| 5 | Payroll Deductions Online Calculator | www.canada.ca | https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-businesses/payroll-deductions-online-calculator.html |
+| 6 | 2026 Personal tax calculator \| EY Canada | www.eytaxcalculators.com | https://www.eytaxcalculators.com/en/2026-personal-tax-calculator.html |
+| 7 | Personal Income Tax Rate Calculator \| DT Professional Suite | www.thomsonreuters.ca | https://www.thomsonreuters.ca/en/dtprofessionalsuite/support/taxratecalculator.html |
+| 8 | Federal & Provincial Tax Calculator | taxpage.com | https://taxpage.com/calculator/ |
+| 9 | Canadian Income Tax Calculator 2025 & 2026 | www.taxtips.ca | https://www.taxtips.ca/calculators/canadian-tax/canadian-tax-calculator.htm |
+| 10 | 2026 income tax calculator for Ontario | www.wealthsimple.com | https://www.wealthsimple.com/en-ca/tool/tax-calculator/ontario |
+
+#### Australia — locationCode 2036
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Income tax calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/work-and-tax/income-tax-calculator |
+| 2 | Simple tax calculator | www.ato.gov.au | https://www.ato.gov.au/calculators-and-tools/tax-return-simple-tax-calculator |
+| 3 | Pay Calculator Australia – Tax, Salary and Take-Home Pay | paycalculator.com.au | https://paycalculator.com.au/ |
+| 4 | Income Tax Calculator | www.bankaust.com.au | https://www.bankaust.com.au/calculators/income-tax-calculator |
+| 5 | Income Tax Calculator | www.newcastlepermanent.com.au | https://www.newcastlepermanent.com.au/tools-and-services/calculators/personal-savings-calculators/income-tax-calculator |
+| 6 | Income tax calculator - annually, fortnightly, weekly | www.pnbank.com.au | https://www.pnbank.com.au/calculators/income-tax/ |
+| 7 | Income tax calculator - salary after tax | www.bcu.com.au | https://www.bcu.com.au/calculators/income-tax-calculator/ |
+| 8 | Calculators and tools | www.ato.gov.au | https://www.ato.gov.au/calculators-and-tools |
+| 9 | Tax Calculator 2026 \| Estimate Your Tax Refund | www.hrblock.com.au | https://www.hrblock.com.au/tax-calculator |
+| 10 | Income Tax Calculator | www.coastline.com.au | https://www.coastline.com.au/income-tax |
+
+### ID 027 — sales tax calculator
+
+#### USA — locationCode 2840
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Sales Tax Calculator | www.calculator.net | https://www.calculator.net/sales-tax-calculator.html |
+| 2 | Sales Tax Deduction Calculator - General | apps.irs.gov | https://apps.irs.gov/app/stdc/ |
+| 3 | Sales tax calculator | www.taxjar.com | https://www.taxjar.com/sales-tax-calculator |
+| 4 | US Sales Tax Calculator | www.avalara.com | https://www.avalara.com/us/en/taxrates/calculator.html |
+| 5 | Use the Sales Tax Deduction Calculator | www.irs.gov | https://www.irs.gov/credits-deductions/individuals/use-the-sales-tax-deduction-calculator |
+| 6 | Sales Tax Calculator - Calculate Your Sales Tax 2026 | quickbooks.intuit.com | https://quickbooks.intuit.com/accounting/sales-tax/calculator/ |
+| 7 | Texas Sales Tax Calculator (2026) | www.pinebill.app | https://www.pinebill.app/tools/sales-tax-calculator/texas |
+| 8 | US Sales Tax Calculator – 2026 | www.salestaxstates.com | https://www.salestaxstates.com/ |
+| 9 | Sales Tax Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/sales-tax |
+| 10 | 2026 Illinois Sales Tax Calculator & Rates | www.avalara.com | https://www.avalara.com/us/en/taxrates/state-rates/illinois.html |
+
+#### UK — locationCode 2826
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Sales Tax Calculator | www.calculator.net | https://www.calculator.net/sales-tax-calculator.html |
+| 2 | EasyTax - Sales Tax Calculator | play.google.com | https://play.google.com/store/apps/details?id=com.appstronautstudios.salestaxcalculator&hl=en_GB |
+| 3 | Estimate your Self Assessment tax bill | www.gov.uk | https://www.gov.uk/self-assessment-tax-calculator |
+| 4 | Sales Tax Calculator | www.calculatestuff.com | https://www.calculatestuff.com/business/sales-tax-calculator |
+| 5 | Sales Tax / VAT Calculator | neropay.app | https://neropay.app/gb/en/tools/sales-tax-vat-calculator |
+| 6 | Sales Tax Calculator – Add or Remove Tax from Amounts | onlinecalculator.co.uk | https://onlinecalculator.co.uk/finance/sales-tax-calculator |
+| 7 | How To Calculate Sales Tax On Calculator Easy Way | www.youtube.com | https://www.youtube.com/watch?v=4nEvG0uyTK0 |
+| 8 | Online VAT Calculator | vatulator.co.uk | https://vatulator.co.uk/ |
+| 9 | Income tax calculator: Find out your take-home pay - MSE | www.moneysavingexpert.com | https://www.moneysavingexpert.com/tax-calculator/ |
+| 10 | Sales tax calculator \| Free and accurate - Conta | conta.com | https://conta.com/sales-tax-calculator/ |
+
+#### India — locationCode 2356
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Sales Tax Calculator | www.calculator.net | https://www.calculator.net/sales-tax-calculator.html |
+| 2 | Sales tax calculator | www.taxjar.com | https://www.taxjar.com/sales-tax-calculator |
+| 3 | Sales Tax Calculator - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.zip2tax.salestaxcalculator |
+| 4 | Sales Tax Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/sales-tax |
+| 5 | Sales Tax Calculator: Find Tax Amount & Total Price | www.vedantu.com | https://www.vedantu.com/calculator/sales-tax |
+| 6 | How to Add or Remove Sales Tax from a Price | www.youtube.com | https://www.youtube.com/watch?v=0CVJmOnPMUM |
+| 7 | Sales Tax Calculator | www.calculatestuff.com | https://www.calculatestuff.com/business/sales-tax-calculator |
+| 8 | Sales Tax Calculator: Add or Remove Sales Tax by State | drapifyapp.com | https://drapifyapp.com/tools/sales-tax-calculator |
+| 9 | Reverse Sales Tax Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/sales-tax-calculator-reverse.php |
+| 10 | Free Sales Tax Calculator - Tax Inclusive & Exclusive | www.saralbill.com | https://www.saralbill.com/sales-tax-calculator.php |
+
+#### Canada — locationCode 2124
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | GST/HST calculator (and rates) | www.canada.ca | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html |
+| 2 | Sales Tax Calculator | www.calculator.net | https://www.calculator.net/sales-tax-calculator.html |
+| 3 | Quebec Sales Tax (GST & QST) Calculator 2026 | wowa.ca | https://wowa.ca/calculators/quebec-sales-tax-calculator |
+| 4 | Sales Tax Calculator in Quebec and Ontario | www.caissescolaire.com | https://www.caissescolaire.com/en/parents/outils/calculateur-taxes |
+| 5 | Canadian Sales Tax Calculator (GST – HST – PST) | helpsme.com | https://helpsme.com/tools/free-gst-hst-pst-sales-tax-calculator-canada |
+| 6 | Sales tax calculator, GST and QST 2026 | www.calculconversion.com | https://www.calculconversion.com/sales-tax-calculator-gst-qst.html |
+| 7 | Sales Tax Calculator GST HST | play.google.com | https://play.google.com/store/apps/details?id=com.Intuitions.CanadaSalesTaxCalculator&hl=en_IE |
+| 8 | Canadian sales tax calculator — GST, HST, PST and QST | paysavo.com | https://paysavo.com/tools/sales-tax-calculator |
+| 9 | Canadian Sales Tax Calculator – GST/HST, PST & QST | www.claccounting-tax.ca | https://www.claccounting-tax.ca/sales-tax-calculator |
+| 10 | Sales Tax Calculator (CAD) | toolhouzz.com | https://toolhouzz.com/sales-tax-cad.html |
+
+#### Australia — locationCode 2036
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | GST calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/work-and-tax/gst-calculator |
+| 2 | Sales tax calculator | swoopfunding.com | https://swoopfunding.com/au/business-loan-calculator/sales-tax-calculator/ |
+| 3 | Calculators | www.sro.vic.gov.au | https://www.sro.vic.gov.au/self-service-options/calculators |
+| 4 | Calculators \| Revenue NSW | www.revenue.nsw.gov.au | https://www.revenue.nsw.gov.au/help-centre/calculators |
+| 5 | Calculators and tools | www.ato.gov.au | https://www.ato.gov.au/calculators-and-tools |
+| 6 | Income tax calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/work-and-tax/income-tax-calculator |
+| 7 | GST Calculator Australia (Add & Subtract GST) | www.money.com.au | https://www.money.com.au/calculators/gst-calculator |
+| 8 | GST calculator | taxsuperandyou.gov.au | https://taxsuperandyou.gov.au/gstcalculator |
+| 9 | Tax Calculator-Sales Tax – Apps on ... | play.google.com | https://play.google.com/store/apps/details?id=com.taxcalculatorpak.taxcalc&hl=en_AU |
+| 10 | Australian Import Tax Calculator - Customs Duty & GST | www.wwcf.com.au | https://www.wwcf.com.au/customs-duty-import-goods-and-service-tax-calculator/ |
+
+### ID 028 — vat / gst calculator
+
+#### USA — locationCode 2840
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Online VAT Calculator | wise.com | https://wise.com/gb/vat/calculator |
+| 2 | VAT Calculator | www.calculator.net | https://www.calculator.net/vat-calculator.html |
+| 3 | GST Calculator | vatcalcul.com | https://vatcalcul.com/gst-calculator/ |
+| 4 | VAT / GST Calculator — Tax Inclusive & Exclusive - MoneyTool | moneytool.io | https://moneytool.io/tools/vat-gst |
+| 5 | GST / VAT Calculator - Financial Toolkit | www.loancalci.com | https://www.loancalci.com/business/gst-vat/ |
+| 6 | Quick & Simple GST/VAT Calculator Guide | www.youtube.com | https://www.youtube.com/watch?v=g4cOrKk89hY |
+| 7 | GST Calculator — Free Tool | vatabout.com | https://vatabout.com/gst-calculator |
+| 8 | VAT/GST Calculator - Mortgage Finance Tools | www.mortgagefinancetools.com | https://www.mortgagefinancetools.com/calculators/vat-gst |
+| 9 | How to Calculate GST in Microsoft Excel | www.youtube.com | https://www.youtube.com/watch?v=yHJkkGzqjdA |
+| 10 | VAT GST Calculator – Free, No Sign-up | www.theonegenerator.com | https://www.theonegenerator.com/en/vat-gst-calculator |
+
+#### UK — locationCode 2826
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Online VAT Calculator | wise.com | https://wise.com/gb/vat/calculator |
+| 2 | Online VAT Calculator | www.vatcalculators.co.uk | https://www.vatcalculators.co.uk/ |
+| 3 | Online VAT calculator | vatcalconline.com | https://vatcalconline.com/ |
+| 4 | VAT Calculator | www.calculator.net | https://www.calculator.net/vat-calculator.html |
+| 5 | GST Calculator - grcadvisors.uk | grcadvisors.uk | https://grcadvisors.uk/resources/Calculators/GST_CALCULATOR/GST_CALCULATOR.aspx |
+| 6 | Online VAT Calculator - Latest Rates 27 November 2026 | freevatcalculator.co.uk | https://freevatcalculator.co.uk/ |
+| 7 | VAT and GST billing calculator | yourcashier.co.uk | https://yourcashier.co.uk/vat-gst-billing-calculator/ |
+| 8 | Online VAT Calculator | vatulator.co.uk | https://vatulator.co.uk/ |
+| 9 | VAT & GST Calculator \| UK, Scotland and Australia | calculator.teenee.com | https://calculator.teenee.com/en/vat_calculator.html |
+| 10 | VAT Calculator UK: Remove or Add VAT (2026/27 Rates) | www.ukfinancetools.co.uk | https://www.ukfinancetools.co.uk/calculators/vat-calculator.php |
+
+#### India — locationCode 2356
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Online GST calculator | wise.com | https://wise.com/in/vat/gst/calculator |
+| 2 | Free GST Calculator | www.zoho.com | https://www.zoho.com/in/books/free-gst-calculator/ |
+| 3 | Online Free GST Calculator | www.paisabazaar.com | https://www.paisabazaar.com/tax/gst-calculation-tool/ |
+| 4 | Free Online GST Calculator in India | www.bajajfinserv.in | https://www.bajajfinserv.in/gst-calculator |
+| 5 | GST Calculator - Calculate GST Amount Online | groww.in | https://groww.in/calculators/gst-calculator |
+| 6 | GST & VAT calculator – add or remove tax, rates ... | uniinvoice.co.in | https://uniinvoice.co.in/gst-vat-calculator.html |
+| 7 | Tax Calculator VAT GST – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.yokobo.TaxCalc&hl=en_IN |
+| 8 | GST Calculator | casa.org.in | https://casa.org.in/resources/Calculators/GST_CALCULATOR/GST_CALCULATOR.aspx |
+| 9 | Free Online GST Calculation Tool | tallysolutions.com | https://tallysolutions.com/business-tools-templates/gst-calculator/?srsltid=AY6E961RIxdLXOBDWmy1GVGTPimwFvhHrkWpH9uYD8wa-7MslP8w0oNk |
+| 10 | GST and VAT Calculator \| Free Inclusive or Exclusive Tool | evincetech.com | https://evincetech.com/free-business-tools/gst-vat-calculator |
+
+#### Canada — locationCode 2124
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | GST/HST calculator (and rates) | www.canada.ca | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html |
+| 2 | GST Calculator Canada \| HST, PST & Reverse Sales Tax | gstcalculator.ca | https://gstcalculator.ca/ |
+| 3 | Online VAT Calculator | wise.com | https://wise.com/gb/vat/calculator |
+| 4 | Sales Tax Calculator: GST/HST + PST Canada | vat-calculator.net | https://vat-calculator.net/canada.html |
+| 5 | Tax Calculator VAT GST - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.yokobo.TaxCalc&hl=en_CA |
+| 6 | GST Only Calculator | gstcalculator.ca | https://gstcalculator.ca/gst-only-calculator/ |
+| 7 | GST/HST Calculator | www.yalepgc.ca | https://www.yalepgc.ca/resources/tax-calculators/gst-hst-calculator/ |
+| 8 | VAT / GST Calculator — Tax Inclusive & Exclusive - MoneyTool | moneytool.io | https://moneytool.io/tools/vat-gst |
+| 9 | VAT Calculator | www.calculator.net | https://www.calculator.net/vat-calculator.html |
+| 10 | GST/HST Calculator Canada 2026 \| All Provinces & Rates | reversevatcalculator.co.uk | https://reversevatcalculator.co.uk/ca/gst-hst-calculator |
+
+#### Australia — locationCode 2036
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | GST calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/work-and-tax/gst-calculator |
+| 2 | GST Calculator Australia (Add & Subtract GST) | www.money.com.au | https://www.money.com.au/calculators/gst-calculator |
+| 3 | GST calculator | taxsuperandyou.gov.au | https://taxsuperandyou.gov.au/gstcalculator |
+| 4 | GST Calculator Australia | vatcalcul.com | https://vatcalcul.com/australia-gst-calculator/ |
+| 5 | GST CALCULATOR | gstcalc.com.au | https://gstcalc.com.au/ |
+| 6 | VAT / GST Calculator — Tax Inclusive & Exclusive - MoneyTool | www.moneytool.io | https://www.moneytool.io/tools/vat-gst |
+| 7 | GST Calculator - Australian Goods & Services Tax - QuickBooks | quickbooks.intuit.com | https://quickbooks.intuit.com/au/tools-and-templates/gst-calculator/ |
+| 8 | Australia GST Calculator 100% Free ~ VAT Rate of 2026 | vat-calculator.org | https://vat-calculator.org/vat-australia.html |
+| 9 | Tax Calculator VAT GST – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.yokobo.TaxCalc&hl=en_AU |
+| 10 | Video: How to Calculate the GST in Australia | study.com | https://study.com/academy/lesson/video/how-to-calculate-the-gst-in-australia.html |
+
+### Batch 6 reconciliation
+
+| ID | USA | UK | India | Canada | Australia | Complete |
+|---|---:|---:|---:|---:|---:|---:|
+| 024 | 10 | 10 | 10 | 10 | 10 | 5/5 |
+| 025 | 10 | 10 | 10 | 10 | 10 | 5/5 |
+| 026 | 10 | 10 | 10 | 10 | 10 | 5/5 |
+| 027 | 10 | 10 | 10 | 10 | 10 | 5/5 |
+| 028 | 10 | 10 | 10 | 10 | 10 | 5/5 |
+
+**Batch 6 result:** 25/25 query-market pairs returned exactly 10 organic results; 250/250 organic rows are transcribed above. No substitute keywords were used. This completes Batch 6 only; the First-20 Research Gate remains NOT PASS until all 96 applicable pairs are complete and the evidence limitations are reconciled.
