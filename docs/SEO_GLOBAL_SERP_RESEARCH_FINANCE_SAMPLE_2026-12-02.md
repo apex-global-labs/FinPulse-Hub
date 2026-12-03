@@ -6124,3 +6124,73 @@ No new ID077 URL survived full-report deduplication in this continuation; the pr
 - This is still an interim research checkpoint, not the final Batch 16 gate. More free discovery and final coverage reconciliation remain.
 - Candidate-page evidence is not ordered Google SERP evidence. Country-specific Top-10 ranking, physical searcher location, search volume, CPC and traffic remain NOT VERIFIED.
 - No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
+
+
+### Batch 16 — Free Research, continuation 3 and final reconciliation (2026-12-03)
+
+#### Third-round discovery and full-report deduplication
+
+The complete report was fetched again before reconciliation. Every candidate URL from this round was normalized and checked against the entire report, not only Batch 16's prior checkpoints. Twelve exact-URL-unique candidate references were retained:
+
+| ID | Calculator | New unique URLs |
+|---:|---|---:|
+| 074 | Polynomial Calculator | 0 |
+| 075 | Logarithm Calculator | 1 |
+| 076 | Matrix Operations Calculator | 3 |
+| 077 | Matrix Determinant Calculator | 8 |
+| 078 | Matrix Inverse Calculator | 0 |
+| **Total** | | **12** |
+
+**075 — Logarithm**
+- StepSolvers Logarithm Calculator — https://stepsolvers.com/calculators/logarithm-calculator
+
+**076 — Matrix operations**
+- Chris Collins Matrix Calculator — https://geekychris.github.io/tools/matrix/
+- Snowkit Matrix Calculator — https://snowkit.io/matrix-calculator/
+- Clever Quest Lab Matrix Calculator — https://cleverquestlab.com/tools/matrix-calculator
+
+**077 — Matrix determinant**
+- DeterminantCalculator.org — https://determinantcalculator.org/
+- Calqulio Determinant Calculator — https://calqulio.com/en/determinant-calculator/
+- Galaxy of Tools Determinant Calculator — https://galaxyoftools.com/determinant-calculator/
+- Mathfied Determinant Calculator — https://mathfied.com/determinant-calculator/ (search-indexed; direct open unavailable)
+- mathismaths.com Determinant Calculator — https://mathismaths.com/tools/determinant-calculator/
+- SchoolCalc Determinant Calculator — https://schoolcalc.ru/en/determinant-calculator.html (search-indexed; direct open unavailable)
+- acalculator Determinant Calculator — https://www.acalculator.org/math/determinant-calculator
+- CalcChef Determinant Calculator — https://calcchef.com/tools/determinant-calculator/
+
+The DVBeetle determinant URL was already present in the report and was not counted again. Previously inventoried candidates for IDs 074, 075, 076 and 078 were likewise excluded when their exact URLs matched.
+
+#### Direct-page inspection notes
+
+Ten new candidate pages were directly opened in this continuation: ID075=1, ID076=3, ID077=6. The two inaccessible determinant pages (Mathfied and SchoolCalc) remain search-indexed only.
+
+- **075 — Logarithm:** StepSolvers documents arbitrary-base logarithms, ln/log10, antilog and conversion between logarithmic and exponential forms. It shows exact simple rational/integer answers where available, otherwise an explicitly approximate result, numbered working and a reverse-operation check. Its stated domain conditions are positive base other than 1 and positive argument.
+- **076 — Matrix operations:** Chris Collins supports operations through 10×10, exact rational arithmetic with arbitrary-size integers, stepwise RREF and multiplication, Ax=b with unique/no/infinite solution interpretation, null space, LU/QR, eigenvalues/eigenvectors and condition/norm analysis; numerical methods are explicitly distinguished from exact-rational operations. Snowkit supports matrices through 8×8, exact fractions, determinant, inverse, RREF, rank, eigenvalues, LU, transpose, trace, powers and two-matrix operations, with row-operation steps and a decimal fallback for irrational entries. Clever Quest Lab supports up to 6×6, exact fractions, determinant/inverse/RREF/rank, products/sums, 2×2 and 3×3 eigenvalues, row-step explanations and local-browser processing.
+- **077 — Determinant:** DeterminantCalculator.org supports 2×2–10×10, BigInt/exact rational arithmetic, cofactor expansion for 2×2/3×3 and fraction-preserving O(n³) elimination for 4×4–10×10, with auditable steps and invertibility interpretation. Calqulio documents ad−bc, Sarrus for 3×3, cofactor expansion and row-reduction options, exact fractions and singularity properties. Galaxy of Tools supports 2×2–8×8, exact fractions, cofactor/Laplace expansion and row-reduction steps, automatic cross-checking between methods and Sarrus as an additional 3×3 check. mathismaths.com supports up to 6×6, cofactor expansion for small matrices and exact-fraction row reduction for larger ones. acalculator supports 1×1–6×6, exact fractions, Gaussian elimination, every row operation and invertibility status. CalcChef supports up to 10×10 with exact fractions; it writes cofactor working for 2×2/3×3 and uses exact Gaussian elimination for larger matrices, while noting that detailed written working is limited to the smaller sizes.
+- **Previously inventoried direct-page cross-checks:** Pearson's factoring page, QiLing polynomial page and the StudyWithSTEM determinant page were re-read in this research round but are not new URL references and do not increase the new-page count.
+
+#### Final Batch 16 inventory
+
+After full-report deduplication, the cumulative Batch 16 inventory is **48 unique ID-specific candidate URLs**:
+
+| ID | Calculator | Cumulative unique candidate URLs |
+|---:|---|---:|
+| 074 | Polynomial Calculator | 7 |
+| 075 | Logarithm Calculator | 7 |
+| 076 | Matrix Operations Calculator | 13 |
+| 077 | Matrix Determinant Calculator | 13 |
+| 078 | Matrix Inverse Calculator | 8 |
+| **Total** | | **48** |
+
+The three free discovery continuations added 28 + 8 + 12 unique URL references. Representative direct-page reviews cover all five IDs. Search-indexed-only and inaccessible pages remain explicitly distinguished from directly opened pages.
+
+#### Free Research Gate decision
+
+**Free Research Gate: PASS (scope-limited).**
+
+Rationale: three targeted free discovery rounds have been completed; the complete report was re-fetched for final URL deduplication; all five IDs have multiple relevant candidate pages; and representative direct pages were reviewed for polynomial operations/factoring, logarithm evaluation and inverse solving, matrix operations, determinants, and matrix inversion. The remaining search-indexed-only pages are marked as such rather than treated as inspected evidence.
+
+**Original country-specific Google Top-10 / ranking gate: NOT VERIFIED.** This free public-web discovery does not establish ordered, location-verified Google Top-10 results for USA, UK, India, Canada or Australia. It also does not verify physical searcher location, search volume, CPC, traffic or ranking positions. Candidate pages must not be represented as ranked Google results.
+
+No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed. PR #80 remains Draft/Open/Unmerged pending its other authorized completion conditions.
