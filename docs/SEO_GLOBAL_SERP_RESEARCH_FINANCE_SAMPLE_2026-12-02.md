@@ -5008,3 +5008,40 @@ The following additional pages were independently surfaced in another round of f
 - These feature observations are page-content evidence only. They do not prove search ranking, traffic, or market demand.
 
 Additional distinct pages in this round: 20. Some repeat pages already present in earlier appendices; duplicate URLs are not counted as new unique competitors. No paid credits were purchased or used.
+
+
+### Batch 11 — Further free public-web page discovery (2026-12-03, continuation 2)
+
+A further free search round found the following **16 URLs not previously present in this report** after exact-URL deduplication against the existing report text. They are relevant candidate pages, not verified country-local Google rankings or ordered SERP entries. All are classified Global/unspecified because the page evidence reviewed here does not establish the target market in which each ranks.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Calculator — Mouser | mouser.com | https://www.mouser.com/en/technical-resources/conversion-calculators/decimal-fraction-calculator |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Calculator — Ulkaa Tool | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/fraction-calculator/decimal-to-fraction |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Calculator — Josh Liljenquist | joshliljenquist.com | https://joshliljenquist.com/calculators/decimal-to-fraction-calculator/ |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Calculator — ToolNimba | toolnimba.com | https://toolnimba.com/math/decimal-to-fraction-calculator/ |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Converter — Ithy | ithy.com | https://ithy.com/tools/decimal-to-fraction |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Converter — Toolsle | toolsle.com | https://www.toolsle.com/tools/decimal-to-fraction-converter |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Calculator — Toolistica | toolistica.com | https://toolistica.com/decimal-to-fraction-calculator |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Converter — Toolita | toolita.com | https://toolita.com/math/decimal-to-fraction/ |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Converter — Numerith | numerith.com | https://numerith.com/calculators/decimal-to-fraction-converter |
+| 053 | percentage change calculator | Global/unspecified | Percentage Change Calculator — ToolsFYI | toolsfyi.com | https://www.toolsfyi.com/tools/calculators-and-converters/percentage-change-calculator |
+| 053 | percentage change calculator | Global/unspecified | Percentage & Percentage Change Calculator — CZOA Tools | czoa.com | https://czoa.com/tools/percentage-calculator |
+| 053 | percentage change calculator | Global/unspecified | Percent Change Calculator — Codanics | codanics.com | https://codanics.com/tools/percent-change-calculator/ |
+| 053 | percentage change calculator | Global/unspecified | Percentage Change — Snipshed | snipshed.com | https://snipshed.com/en/calculators/percentage-change/ |
+| 053 | percentage change calculator | Global/unspecified | Percentage Change Calculator — DuckyTools | duckytools.com | https://duckytools.com/tools/percentage-change-calculator/ |
+| 053 | percentage change calculator | Global/unspecified | Percentage Increase & Percentage Change Calculator — TapCub | tapcub.com | https://tapcub.com/tools/percentage-change-calculator |
+| 053 | percentage change calculator | Global/unspecified | Percentage Change Calculator — Ovatly | ovatly.com | https://ovatly.com/tools/percentage-change-calculator |
+
+#### Direct page-content observations
+
+- **ID 049 — Decimal to Fraction:** Ulkaa explicitly accepts repeating-decimal notation such as 0.(3), shows fraction/decimal/percent outputs, and explains exact rational arithmetic and GCD reduction. Its page also distinguishes a typed finite decimal such as 0.333 from a repeating decimal. Numerith separately distinguishes exact conversion of terminating/repeating decimals from a best approximation with a denominator limit, and documents its repeating-decimal formula. These are meaningful feature/edge-case differentiators, not ranking evidence.
+- **ID 050 — Ratio:** Pearson's calculator exposes separate modes for simplifying, scaling, solving proportions, splitting totals, comparing ratios and converting to fractions/decimals/percentages; the page includes formulas and worked examples. This is direct product-content evidence for a broad ratio-tool feature set.
+- **ID 053 — Percentage Change:** ToolsFYI states its formula as ((new − old) / |old|) × 100, rejects a zero original value, and explicitly distinguishes percentage change from percentage-point differences. This is useful edge-case/content evidence. Other newly discovered pages include multi-mode percent tools and browser-local calculation claims, but those require individual verification before treating them as confirmed product features.
+
+#### Evidence boundary and status
+
+- Newly added distinct URLs in this continuation: 16.
+- This is supplementary free-web source discovery only. No result position, complete Top-10 set, Google market localization, search volume, CPC, traffic or physical searcher location is asserted.
+- Batch 11 remains **IN PROGRESS**. The original OpenSEO request set is still incomplete because 17 of 25 requests were not accepted under the remaining credit balance; no paid credits were purchased. The eight accepted asynchronous requests are not replaced by this supplementary evidence.
+- Batch 12 remains not started. First-20 Research Gate remains not passed.
