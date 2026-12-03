@@ -4428,3 +4428,26 @@ The remaining 22 Pending market-query requests were retrieved using the exact or
 - Only integer organic positions 1–10 with non-empty title, domain and final URL were included; no placeholders or inferred rows.
 - Provider-localized English desktop SERP snapshots; they do not independently verify physical searcher location, Google interface-language setting, or stable rankings. No search volume, traffic, CPC or GSC metrics are inferred.
 - Batch 9 is complete. Batch 10 may now begin under the five-ID batch sequence. The First-20 Research Gate remains separate and is not yet declared PASS.
+
+
+## Batch 10 — request ledger (2026-12-03)
+
+Batch 10 covers IDs 044–048 using the canonical query phrases from `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`:
+
+| ID | Calculator | Exact query |
+|---:|---|---|
+| 044 | Emergency Fund Calculator | emergency fund calculator |
+| 045 | Net Worth Calculator | net worth calculator |
+| 046 | Basic Arithmetic Calculator | basic arithmetic calculator |
+| 047 | Fraction Calculator | fraction calculator |
+| 048 | Mixed Number Calculator | mixed number calculator |
+
+All 25 market-query requests were submitted in three provider calls (10 + 10 + 5), with the same request settings: `finalUrls:true`, `depth:10`, `languageCode:"en"`, `device:"desktop"`; market location codes: USA 2840, UK 2826, India 2356, Canada 2124, Australia 2036.
+
+### Initial retrieval checkpoint
+
+- Requests submitted: **25/25**.
+- Complete 10-result sets at initial retrieval: **0/25**.
+- Pending: **25/25**. Provider reports that final URL resolution takes a few minutes and requests an exact-parameter retry.
+- No results have been inferred, substituted, or marked complete. Only integer organic positions 1–10 with non-empty title, domain and final URL will count.
+- Batch 9 remains complete and is not being repeated. Batch 10 is the active batch; Batch 11 is blocked until Batch 10 reaches 25/25.
