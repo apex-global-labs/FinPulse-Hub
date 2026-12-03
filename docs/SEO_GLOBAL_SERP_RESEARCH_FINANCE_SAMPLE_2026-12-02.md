@@ -5877,3 +5877,36 @@ The following pages were opened and inspected directly in this round:
 - Direct-page inspections in this round: Bentools system solver (adjacent ID071 evidence), Pick A Calculator (071), Fixmint (071), Tooooly (072), and Bentools Quadratic (072). Naruhodo remains search-indexed only.
 - Evidence remains Global/unspecified public-web discovery. It does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
 - Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
+
+
+### Batch 15 — Free public-web discovery (2026-12-03, continuation 7)
+
+#### Duplicate-filtered candidate pages
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 069 | circle calculator | Global/unspecified | Circle Tools — focused circle geometry calculators | circle.dmrio.com | https://circle.dmrio.com/ |
+| 069 | circle calculator | Global/unspecified | Circle Calculator — exact π, decimal results, arc/sector/segment | treeet.com | https://treeet.com/circle-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — coordinate/shoelace and Heron modes | getzenquery.com | https://www.getzenquery.com/tools/triangle-area-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base-height, Heron and SAS methods | thestandardengine.com | https://www.thestandardengine.com/mathematics/triangle-area-calculator |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver — exact/complex roots, discriminant, vertex and graph | clic.tools | https://www.clic.tools/en/tools/quadratic-equation-solver/ |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Calculator — 2×2, 3×3 and 4×4 systems | findmysum.com | https://findmysum.com/math/system-of-equations-calculator |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver — exact 2×2 and 3×3 with row operations | smartfinancialcalc.com | https://smartfinancialcalc.com/math/linear-system-solver/ |
+| 073 | simultaneous equations solver | Global/unspecified | Simultaneous Equation Solver — 2×2 and 3×3, elimination and rank classification | calculatoredge.com | https://calculatoredge.com/calculators/simultaneous-equation-calculator |
+| 073 | simultaneous equations solver | Global/unspecified | Simultaneous Equation Solver — 2 and 3 variable linear systems | calculate.co.nz | https://www.calculate.co.nz/simultaneous-equation-solver.php |
+| 073 | simultaneous equations solver | Global/unspecified | Simultaneous Equation Solver — 2-variable elimination | fosmore.com.au | https://fosmore.com.au/pages/simultaneous-equation-solver |
+
+#### Direct-page verification notes
+
+- **069 — Circle:** OpenWorkStand was opened directly. It supports reverse calculation from radius, diameter, circumference or area; arc, sector, chord and segment; degrees/radians; unit labels; copy/CSV output; and browser-local processing. Its documented scope excludes ellipses and annuli, and the unit field labels rather than converts units. Treeet and Circle Tools appeared in search results but were not separately opened in this continuation.
+- **070 — Triangle area:** GetZenQuery was opened directly. It supports coordinate/shoelace and three-side/Heron modes, interactive coordinate visualization, triangle classification, and strict positive-side/triangle-inequality validation. ToolFoundry was also opened directly (already inventoried, not counted again): base/perpendicular-height, Heron and included-angle SAS modes; it explicitly explains why base+height alone cannot determine perimeter, and rejects impossible/degenerate side sets. The Standard Engine candidate remains search-indexed only.
+- **072 — Quadratic:** Clic Tools was opened directly. It documents exact reduced fractions/surds and complex roots, discriminant classification, vertex/axis, graph, sum/product, worked steps and a=0 linear fallback; it also states coefficient/discriminant numerical limits and a stable-root calculation approach.
+- **073 — Simultaneous systems:** 1Dollars.org was opened directly. It supports exact rational 2×2/3×3 Gauss–Jordan reduction, RREF, determinant, coefficient/augmented ranks, row operations, substitution checks, and unique/infinite/no-solution classification; nonlinear systems and systems above 3 variables are excluded. CalculateItNow was opened directly: it displays Gaussian-elimination/Cramer determinant outputs, rank tests and substitution checks, but documents double-precision arithmetic and a relative zero tolerance, which is a meaningful numerical limitation. FindMySum, SmartFinancialCalc, CalculatorEdge, Calculate.co.nz and Fosmore remain search-indexed candidates only in this round.
+
+#### Updated reconciliation
+
+- This continuation adds **10 exact-URL-unique candidate pages** after deduplication against the full report: ID069=2; ID070=2; ID071=0; ID072=1; ID073=5.
+- Combined Batch 15 inventory is now **111 unique URLs**. ID-level reference counts: 069=18; 070=24; 071=17; 072=19; 073=33 (sum 111; no cross-ID duplicate in this inventory).
+- New direct-page inspections in this continuation: OpenWorkStand (069), GetZenQuery (070), Clic Tools (072), 1Dollars.org and CalculateItNow (073). ToolFoundry (070) was re-opened but already present in the inventory and is not counted again. Other listed candidates remain search-indexed only.
+- Evidence remains Global/unspecified public-web discovery. It does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
+- Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
