@@ -3570,3 +3570,20 @@ The final exact request has now returned ten organic results: `overtime pay calc
 | 033 | 10 | 10 | 10 | 10 | 10 | 5/5 |
 
 **Batch 7 result:** 25/25 query-market pairs returned exactly ten organic results each; 250/250 organic rows are now archived across the Batch 7 raw tables and delayed-result supplements. No replacement keywords were used. These are provider-localized English desktop snapshots, not physical-location-verified or stable rankings. Batch 7 is complete. The First-20 Research Gate remains NOT PASS until all applicable pairs in the full gate are complete and evidence limitations are reconciled.
+
+
+## Batch 8 — IDs 034–038: Initial request ledger
+
+Canonical keywords were verified against `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`. All requests use the existing five-market protocol: Google organic, English (`en`), desktop, depth 10, `finalUrls=true`; no keyword substitutions.
+
+| ID | Tool | Canonical query | USA | UK | India | Canada | Australia |
+|---|---|---|---|---|---|---|---|
+| 034 | Discount Calculator | `discount calculator` | Requested | Requested | Requested | Requested | Requested |
+| 035 | Exchange Fee & Markup Calculator | `exchange fee & markup calculator` | Requested | Requested | Requested | Requested | Requested |
+| 036 | International Money Transfer Cost Calculator | `international money transfer cost calculator` | Requested | Requested | Requested | Requested | Requested |
+| 037 | Freelance Project Pricing Calculator | `freelance project pricing calculator` | Requested | Requested | Requested | Requested | Requested |
+| 038 | Freelancer Net Income After Costs Calculator | `freelancer net income after costs calculator` | Requested | Requested | Requested | Requested | Requested |
+
+**Request status:** 25/25 exact query-market requests were submitted in three batches (10 + 10 + 5). The initial provider responses for all 25 pairs stated that final-URL retrieval was still running and instructed an exact-parameter retry after 2–3 minutes at no extra charge. Accordingly, this ledger records request initiation only; it does not claim any SERP result rows have been captured. The next retrieval must repeat the same keyword, location code, language, device, depth and `finalUrls` setting. Batch 8 remains in progress until all 25 pairs return exactly 10 organic results and the complete raw tables are archived.
+
+**Market location codes:** USA 2840; UK 2826; India 2356; Canada 2124; Australia 2036.
