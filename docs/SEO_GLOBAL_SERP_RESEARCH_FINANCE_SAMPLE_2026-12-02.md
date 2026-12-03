@@ -2488,3 +2488,71 @@ The exact previously submitted finalUrls requests were retried without creating 
 **Verified progress:** IDs 015–018: 20/20 complete market-query sets and 200/200 organic rows archived. ID 014: UK 10/10 rows preserved as interim evidence; the other four markets remained in provider processing on repeated identical retrievals. Therefore Batch 4 stands at 20/25 complete market-query sets (plus one partial market capture), and is **NOT COMPLETE**. No ID 014 market result was inferred or fabricated. Batch 5 remains blocked.
 
 The report updates are committed to the existing draft branch for evidence preservation. This does not mean the work is being treated as complete, nor does it authorize merging or deployment. The overall PR remains open, draft, and unmerged while its remaining scope is unfinished.
+
+
+### Batch 4 — ID 014: mortgage payoff and extra payment calculator (final four-market retrieval)
+
+Provider-localized Google desktop SERP capture; language=en; depth=10; finalUrls=true. Retrieved by retrying the same previously submitted requests. Each market below contains exactly 10 organic rows, ordered by provider position. The UK 10/10 interim table is preserved in the preceding section; this addendum supplies the other four markets. These are provider-localized snapshots, not proof of physical searcher location or stable rankings.
+
+
+#### USA (locationCode 2840) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Additional Payment Calculator | www.bankrate.com | https://www.bankrate.com/mortgages/additional-mortgage-payment-calculator/ |
+| 2 | Mortgage Payoff Calculator | www.ramseysolutions.com | https://www.ramseysolutions.com/real-estate/mortgage-payoff-calculator?srsltid=AY6E963KnzVuO-XhsUjR46cQMpDOzeoqUwo9cUE3c2zWPRHoJA2pozC4 |
+| 3 | Amortization extra payment calculator | www.usbank.com | https://www.usbank.com/home-loans/mortgage/mortgage-calculators/amortization-calculator.html |
+| 4 | Mortgage Payoff Calculator | www.calculator.net | https://www.calculator.net/mortgage-payoff-calculator.html |
+| 5 | Extra Payment Calculator | www.53.com | https://www.53.com/content/fifth-third/en/personal-banking/planning/financial-calculators/27-extra-payment-calculator.html |
+| 6 | How Advantageous Are Extra Payments? | www.pennymac.com | https://www.pennymac.com/mortgage-calculators/how-advantageous-are-extra-payments |
+| 7 | Extra Payment Calculator \| With Lump Sum & Amortization | www.totalmortgage.com | https://www.totalmortgage.com/mortgage-calculators/extra-payment |
+| 8 | Extra Payment Mortgage Calculator: Making Additional ... | www.mortgagecalculator.org | https://www.mortgagecalculator.org/calculators/what-if-i-pay-more-calculator.php |
+| 9 | Mortgage Payoff Calculator | www.aarp.org | https://www.aarp.org/money/personal-finance/mortgage-payoff-calculator/ |
+| 10 | Extra Payments Calculator - My Home by Freddie Mac | myhome.freddiemac.com | https://myhome.freddiemac.com/resources/calculators/extra-payments |
+
+#### India (locationCode 2356) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mortgage Payoff Calculator | www.ramseysolutions.com | https://www.ramseysolutions.com/real-estate/mortgage-payoff-calculator?srsltid=AY6E960e2lSRwxFZ8bc-ZGdVaH1eeAeLvnoGtw9ImRwICVkSMv6IA8h1 |
+| 2 | Additional Payment Calculator | www.bankrate.com | https://www.bankrate.com/mortgages/additional-mortgage-payment-calculator/ |
+| 3 | Amortization extra payment calculator | www.usbank.com | https://www.usbank.com/home-loans/mortgage/mortgage-calculators/amortization-calculator.html |
+| 4 | Mortgage Payoff Calculator | www.calculator.net | https://www.calculator.net/mortgage-payoff-calculator.html |
+| 5 | Home Loan Prepayment Calculator | www.kotak.bank.in | https://www.kotak.bank.in/en/personal-banking/loans/home-loan/pre-payment-calculator.html |
+| 6 | Mortgage Payoff Calculator | www.aarp.org | https://www.aarp.org/money/personal-finance/mortgage-payoff-calculator/ |
+| 7 | Loan Prepayment Calculator - Save Interest & ... | 1finance.co.in | https://1finance.co.in/calculator/loan-prepayment |
+| 8 | Extra Payment Calculator \| With Lump Sum & Amortization | www.totalmortgage.com | https://www.totalmortgage.com/mortgage-calculators/extra-payment |
+| 9 | Mortgage Calculator With Extra Payments \| FREE Excel ... | www.youtube.com | https://www.youtube.com/watch?v=LTFCM4kqOjw |
+| 10 | Extra Payment Mortgage Calculator: Making Additional ... | www.mortgagecalculator.org | https://www.mortgagecalculator.org/calculators/what-if-i-pay-more-calculator.php |
+
+#### Canada (locationCode 2124) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mortgage Payoff Calculator | www.ramseysolutions.com | https://www.ramseysolutions.com/real-estate/mortgage-payoff-calculator?srsltid=AY6E962MawjHAGeroFnD6bDPRWIjgACJWxPrFf7tNN4vQ8VF0w0Chz67 |
+| 2 | Mortgage Payoff Calculator | www.calculator.net | https://www.calculator.net/mortgage-payoff-calculator.html |
+| 3 | Mortgage Calculator - Canada.ca | itools-ioutils.fcac-acfc.gc.ca | https://itools-ioutils.fcac-acfc.gc.ca/MC-CH/MortgageCalculator.aspx |
+| 4 | Extra Mortgage Payments Calculator | www.bmo.com | https://www.bmo.com/en-us/main/personal/mortgages/extra-payments-calculator/ |
+| 5 | Mortgage Calculator With Extra Payment Options | wowa.ca | https://wowa.ca/mortgage-calculator-extra-payment |
+| 6 | Extra Payment Mortgage Calculator: Making Additional ... | www.mortgagecalculator.org | https://www.mortgagecalculator.org/calculators/what-if-i-pay-more-calculator.php |
+| 7 | Additional Payment Calculator | www.bankrate.com | https://www.bankrate.com/mortgages/additional-mortgage-payment-calculator/ |
+| 8 | Mortgage Payment Calculator | www.getsmarteraboutmoney.ca | https://www.getsmarteraboutmoney.ca/calculators/mortgage-payment-calculator/ |
+| 9 | Mortgage Payoff Calculator | www.aarp.org | https://www.aarp.org/money/personal-finance/mortgage-payoff-calculator/ |
+| 10 | Amortization extra payment calculator | www.usbank.com | https://www.usbank.com/home-loans/mortgage/mortgage-calculators/amortization-calculator.html |
+
+#### Australia (locationCode 2036) — 10/10 organic results
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Extra Loan Repayments Calculator | www.ing.com.au | https://www.ing.com.au/home-loans/calculators/extra-loan-repayments.html |
+| 2 | Mortgage calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/home-loans/mortgage-calculator |
+| 3 | Home loan repayment calculator | www.peoplefirstbank.com.au | https://www.peoplefirstbank.com.au/calculators/home-loan-calculators/home-loan-repayment-calculator |
+| 4 | Extra Mortgage Repayments Calculator | www.boq.com.au | https://www.boq.com.au/personal/help-and-support/tools-calculators/extra-repayments-calculator |
+| 5 | Home loan repayments & offset calculator | www.amp.com.au | https://www.amp.com.au/home-loans/calculators/home-loan-repayment-and-offset-calculator |
+| 6 | Home loan calculators | www.macquarie.com.au | https://www.macquarie.com.au/home-loans/home-loan-calculators.html |
+| 7 | Extra Repayment Calculator | www.tmbank.com.au | https://www.tmbank.com.au/calculators-and-tools/extra-repayments |
+| 8 | Home loan repayment calculator | www.banksa.com.au | https://www.banksa.com.au/personal/home-loans/home-loan-calculators/loan-repayment-calculator |
+| 9 | Mortgage Repayment Calculator \| Home Loan Repayments | www.commbank.com.au | https://www.commbank.com.au/digital/home-loans/mortgage-repayment-calculator |
+| 10 | Home loan repayment calculator | www.anz.com.au | https://www.anz.com.au/personal/home-loans/calculators-tools/home-loan-repayment-calculator/ |
+
+**ID 014 reconciliation:** USA, UK, India, Canada and Australia now each have 10/10 organic rows (5/5 market-query pairs; 50/50 organic rows). Combined with IDs 015–018, Batch 4 is now 25/25 market-query pairs and 250/250 organic rows archived. Batch 4 is complete. This completes the SERP capture for IDs 014–018 only; it does not pass the broader First-20 Research Gate, which still requires the remaining applicable pairs and evidence review. Batch 5 may now proceed under the approved five-ID sequence.
