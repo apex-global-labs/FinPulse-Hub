@@ -5607,3 +5607,85 @@ A third focused sweep added **9 exact-URL-unique pages** after deduplication aga
 - **ORIGINAL PROVIDER-LOCALIZED GOOGLE TOP-10 / COUNTRY-SPECIFIC SERP GATE: NOT PASS / NOT VERIFIED.** This free-research PASS is not a substitute for complete market-specific ordered Google Top-10 captures and must not be described as a ranking audit or physical-location verification.
 - This decision does not pass the First-20 Research Gate, establish search volumes/CPC/traffic, or authorize implementation changes.
 - Batch 15 is not started in this update. No application code, calculator formulas, routes, metadata, sitemap or registry were changed.
+
+
+### Batch 15 — Free public-web discovery (2026-12-03, initial sweep)
+
+Canonical scope from `GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`:
+- 069 Circle Calculator — `circle calculator`
+- 070 Triangle Area Calculator — `triangle area calculator`
+- 071 Linear Equation Solver — `linear equation solver`
+- 072 Quadratic Equation Solver — `quadratic equation solver`
+- 073 Simultaneous Equations Solver — `simultaneous equations solver`
+
+#### Duplicate-filtered candidate pages
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 069 | circle calculator | Global/unspecified | Circle calculator: area, circumference, radius and diameter | omnikalc.com | https://omnikalc.com/en/math/circle-calculator |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | kitlantis.com | https://kitlantis.com/tools/circle-calculator |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | codeandmotions.com | https://codeandmotions.com/tools/circle-calculator |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | calcnio.com | https://www.calcnio.com/circle-calculator |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | altftool.com | https://www.altftool.com/tools/all/circle-calculator |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | openworkstand.com | https://www.openworkstand.com/circle-calculator |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | figuresure.com | https://figuresure.com/circle-calculator/ |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | toolsruby.com | https://www.toolsruby.com/circle-calculator |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | tools.nears.me | https://tools.nears.me/circle-calculator/ |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | myroutinetool.com | https://www.myroutinetool.com/circle-calculator/ |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | xengrowth.com | https://tools.xengrowth.com/tools/circle-calculator |
+| 069 | circle calculator | Global/unspecified | Circle Calculator | toolexe.com | https://toolexe.com/math/circle |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator | civaf.com | https://civaf.com/calculate/triangle-area-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Area of a Triangle Calculator | allonlinecalcs.com | https://allonlinecalcs.com/area-of-a-triangle-calculator |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator | simplenumbertools.com | https://www.simplenumbertools.com/calculators/triangle-area-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Calculator: Sides, Angles and Area Solver | kitquarter.com | https://www.kitquarter.com/calculators/triangle-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Area of Triangle with 3 Sides | this-calculator.com | https://this-calculator.com/area-of-triangle-with-3-sides.php |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator | hifreetools.com | https://www.hifreetools.com/calculators/triangle-area-calculator |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator | calculator.net | https://www.calculator.net/triangle-calculator.html |
+| 071 | linear equation solver | Global/unspecified | Solve Linear Equations With Steps | hexmath.com | https://hexmath.com/math/linear-equation-calculator |
+| 071 | linear equation solver | Global/unspecified | Linear equation solver | xunglee.com | https://www.xunglee.com/calculator/linear-equation-calculator/ |
+| 071 | linear equation solver | Global/unspecified | Linear Equation Solver | moneydeck.io | https://moneydeck.io/tools/linear-equation-solver |
+| 071 | linear equation solver | Global/unspecified | Linear Equation Solver | kakao.mobile | https://kakao.mobile/tools/linear-equation-solver/ |
+| 071 | linear equation solver | Global/unspecified | Linear Equation Solver | starlighttools.org | https://starlighttools.org/algebra/linear-equation-solver |
+| 071 | linear equation solver | Global/unspecified | Linear Equation Solver | calcbe.com | https://calcbe.com/en/calculators/linear-equation-solver/ |
+| 071 | linear equation solver | Global/unspecified | Linear Equation Solver | freetoolr.com | https://freetoolr.com/calculators/linear-equation-solver/ |
+| 071 | linear equation solver | Global/unspecified | Equation Solver: Solve for x | mathfied.com | https://mathfied.com/equation-solver/ |
+| 071 | linear equation solver | Global/unspecified | Linear Equation Solver | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/equation-solver/linear-equation-solver |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Calculator | pearson.com | https://www.pearson.com/channels/calculators/quadratic-equation-calculator |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Calculator | symbolab.com | https://www.symbolab.com/solver/quadratic-equation-calculator |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver | toolsphere.in | https://toolsphere.in/tools/quadratic-equation-solver |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver | cornertools.com | https://cornertools.com/quadratic-equation-solver |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver | citationeasy.com | https://www.citationeasy.com/en/tools/quadratic-equation-solver |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver | codanics.com | https://codanics.com/tools/quadratic-equation-solver/ |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver | smallstudytools.com | https://smallstudytools.com/quadratic-equation-solver/ |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver | quadraticequationsolver.com | https://www.quadraticequationsolver.com/ |
+| 073 | simultaneous equations solver | Global/unspecified | Simultaneous Equations Solver | calcbe.com | https://calcbe.com/en/calculators/simultaneous-equations/ |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver | realgraphpaper.com | https://realgraphpaper.com/system-of-equations-solver/ |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver | mathssolverai.org | https://mathssolverai.org/system-of-equations-solver |
+| 073 | simultaneous equations solver | Global/unspecified | Systems of Equations Solver | itutorzz.com | https://www.itutorzz.com/tools/systems-of-equations-solver |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver | equationcraft.com | https://equationcraft.com/system-of-equations-solver |
+| 073 | simultaneous equations solver | Global/unspecified | Simultaneous Equations Calculator | mathema.me | https://mathema.me/en/calculators/simultaneous-equations-calculator |
+| 073 | simultaneous equations solver | Global/unspecified | Simultaneous Equations Solver | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/equation-solver/simultaneous-equations |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Calculator | calculatorcampus.com | https://www.calculatorcampus.com/calculators/system-of-equations-calculator |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver | superdevtools.com | https://www.superdevtools.com/calculators/system-of-equations-solver |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver | alinra.com | https://alinra.com/tools/system-of-equations-solver |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver | us-calculator.com | https://us-calculator.com/system-of-equations-calculator |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver | doubtclip.com | https://www.doubtclip.com/tools/system-of-equations-solver |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver | solverai.app | https://solverai.app/tools/system-of-equations-solver |
+| 073 | simultaneous equations solver | Global/unspecified | Linear System Solver | myhandykit.com | https://www.myhandykit.com/linear-system-solver |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Calculator | 1dollars.org | https://www.1dollars.org/p/system-of-equations-calculator.html |
+
+#### Representative direct-page observations
+
+- **069 — Circle:** OmniKalc's live page accepts radius, diameter, circumference or area, derives all other measures, and adds arc length, sector area and chord for an optional angle. It documents degree-based sector fractions and full-precision π. Kitlantis separately explains radians, segment versus sector, and reverse-solving radius from area. These support distinguishing basic circle metrics from optional sector/segment features and explicitly stating angle units.
+- **070 — Triangle Area:** CivAF directly documents perpendicular height, Heron's formula for three sides, SAS using the included angle, and coordinate/shoelace area. AllOnlineCalcs exposes five distinct modes (base-height, three sides, two sides plus angle, coordinates, equilateral) and explains the triangle-inequality rejection condition. This shows that a basic base-height calculator and a multi-method area solver have different scope.
+- **071 — Linear Equation:** Mathway's direct equation page shows balancing steps, fraction clearing and substitution checks; HexMath's direct linear page covers variables on either side, brackets, decimals/fractions, and the distinction between no solution and an identity (all real values). Starlight's search-indexed page adds exact rational handling and coefficient-zero behavior. The key edge cases are zero variable coefficient, exact fractional answers and verification in the original equation.
+- **072 — Quadratic Equation:** Pearson's direct calculator page documents (D=b^2-4ac), exact radical/fraction roots, decimal output, optional complex roots, factoring, vertex and axis of symmetry; its examples distinguish two real, repeated and complex roots. This makes discriminant classification, (a\ne0), exact-vs-decimal display and complex-root policy important content requirements.
+- **073 — Simultaneous Equations:** CalcBE's direct solver supports elimination, substitution and graph views, fractions/decimals, and unique/no/infinite solution classification; MathsSolve's direct page additionally documents Cramer's rule and matrix methods, exact fractions, and answer substitution checks. The determinant-zero case and the distinction between parallel and coincident lines are important coverage points.
+
+#### Initial-sweep reconciliation
+
+- This sweep adds **51 exact-URL-unique candidate pages** after deduplication against the full report and within this batch.
+- ID counts: **069 = 12; 070 = 7; 071 = 9; 072 = 8; 073 = 15**. No URL is double-counted across IDs in this new inventory.
+- Representative direct-page review is completed for all five IDs; search-indexed candidates not explicitly opened are not described as direct-open verified.
+- All evidence is Global/unspecified public-web discovery. It does not establish country-specific ordered Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
+- Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
