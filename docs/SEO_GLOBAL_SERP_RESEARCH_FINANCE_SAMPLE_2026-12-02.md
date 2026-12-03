@@ -4870,3 +4870,55 @@ All 25 query-market requests were attempted with the established parameters: `fi
 Batch 11 is **in progress and blocked by insufficient OpenSEO credits**. The eight accepted jobs must be retrieved using the exact same parameters when the provider permits; the other 17 requests must be submitted only after sufficient credits are available. Do not start Batch 12 until all 25 Batch 11 market-query pairs have complete ordered positions 1–10 and their raw title, domain and final URL rows are archived. The separate First-20 Research Gate remains not passed.
 
 Provider caveat: these are provider-localized English desktop SERP snapshots, not independent proof of physical searcher location, Google interface-language setting, or stable rankings. No search volume, traffic, CPC or GSC metrics are inferred.
+
+
+## Batch 11 — Free public-web evidence fallback (2026-12-03)
+
+### Method and limitations
+
+OpenSEO paid credits were not purchased or replenished. As a zero-cost alternative, public web search was used with the five canonical Batch 11 queries and country qualifiers for USA, UK, India, Canada and Australia. Search-result pages were reviewed for directly relevant calculator or converter pages. The search interface does not expose a verifiable country-specific Google SERP location setting, stable organic position sequence, or a complete ordered top-10 result set for every query-market pair. Accordingly, these findings are recorded as **Free Web Research Evidence**, not as Google Top-10 captures and not as substitutes for the earlier OpenSEO snapshots.
+
+Market labels below describe an explicit country signal in the domain or page content (for example, .co.uk, .in, .ca, .com.au, or a page explicitly identifying itself as a country tool). A generic/global page is marked Global/unspecified. These labels do not prove that the page ranked in that country.
+
+### Candidate pages found
+
+| ID | Query | Market signal | Page title | Domain | URL |
+|---:|---|---|---|---|---|
+| 049 | decimal to fraction converter | Australia signal (.com.au) | Decimal to Fraction Calculator — DigiKey | digikey.com.au | https://www.digikey.com.au/en/resources/conversion-calculators/conversion-calculator-fractions |
+| 049 | decimal to fraction converter | India signal (.in; page says tool made for everyday use in India) | Decimal to Fraction Calculator — Namasivayam | namasivayam.in | https://namasivayam.in/decimaltofraction.html |
+| 049 | decimal to fraction converter | UK signal (.co.uk domain) | Decimal / Fraction Converter — UK Calculator | ukcalculator.com | https://ukcalculator.com/decimal-to-fraction-calculator.html |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Calculator — WholeCalc | wholecalc.com | https://www.wholecalc.com/math/decimal-to-fraction-calculator/ |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Converter — CalcCanopy | calccanopy.com | https://calccanopy.com/converters/decimal-to-fraction/ |
+| 050 | ratio calculator | India signal (.in; page says tool made for everyday use in India) | Ratio Calculator — Namasivayam | namasivayam.in | https://namasivayam.in/ratio.html |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/ratio-calculator |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — WholeCalc | wholecalc.com | https://www.wholecalc.com/math/ratio-calculator |
+| 050 | ratio calculator | US/education signal (.edu; country ranking not verified) | Ratio Calculator — America.edu | america.edu | https://america.edu/calculators/ratio/ |
+| 051 | proportion calculator | India signal (.in) | Proportion Calculator — DigiToolkit | digitoolkit.in | https://digitoolkit.in/calculators/proportion-calculator/ |
+| 051 | proportion calculator | UK signal (.co.uk; page describes itself as a UK tool) | Proportion Calculator — Online Calculators UK | onlinecalculators.co.uk | https://onlinecalculators.co.uk/proportion-calculator/ |
+| 051 | proportion calculator | Canada signal (.ca) | Ratio Calculator — CalculatorPlus Canada | calculatorplus.ca | https://calculatorplus.ca/tools/ratio-calculator/ |
+| 051 | proportion calculator | India signal (.in) | Ratio & Proportion Calculator — Krishna Tools | tools.akdwk.in | https://tools.akdwk.in/tool/ratio-proportion-calculator |
+| 051 | proportion calculator | Global/unspecified | Proportion Calculator — Proportions Calculator | proportionscalculator.com | https://www.proportionscalculator.com/ |
+| 052 | average calculator | UK signal (.com UK Calculator path) | Average Calculator — UK Calculator | ukcalculator.com | https://ukcalculator.com/average-calculator.html |
+| 052 | average calculator | Global/unspecified | Average Calculator — PercentPoint | percentpoint.com | https://percentpoint.com/average-calculator/ |
+| 052 | average calculator | Global/unspecified | Average Calculator — Hesapl | hesapl.com | https://hesapl.com/en/average-calculator |
+| 052 | average calculator | Global/unspecified | Average Calculator — OpenMultiURL | openmultiurl.com | https://openmultiurl.com/calculators/average-calculator/ |
+| 052 | average calculator | US/education signal (.edu; country ranking not verified) | Average Calculator — America.edu | america.edu | https://america.edu/calculators/average/ |
+| 053 | percentage change calculator | UK signal (.co.uk) | Percentage change calculator — Numwise | numwise.co.uk | https://numwise.co.uk/money/percentage-change-calculator/ |
+| 053 | percentage change calculator | UK signal (.co.uk) | Percentage change calculator for prices — MoneyPlanIt | moneyplanit.co.uk | https://www.moneyplanit.co.uk/calculators/percentage-change-calculator |
+| 053 | percentage change calculator | UK signal (.co.uk) | Percentage change calculator UK — CalcBrit | calcbrit.co.uk | https://calcbrit.co.uk/calculators/percentage-change/ |
+| 053 | percentage change calculator | India signal (.in) | Percentage Calculator — TaxClue | taxclue.in | https://taxclue.in/tools/percentage-calculator |
+| 053 | percentage change calculator | India signal (.in) | Percentage Change Calculator — PaisaTalk | paisatalk.in | https://www.paisatalk.in/calculators/percentage-change/ |
+| 053 | percentage change calculator | Canada signal (.ca; page labels itself Canada) | Percentage Calculator — How to Start Canada | howtostart.ca | https://howtostart.ca/tools/percentage-calculator/ |
+| 053 | percentage change calculator | Australia signal (.com.au) | Percentage Calculator — Australia Calculator | australiacalculator.com.au | https://www.australiacalculator.com.au/percentage-calculator |
+| 053 | percentage change calculator | India signal (.in) | Percentage Calculator — Calculator4You | calculator4you.in | https://calculator4you.in/calculators/percentage-calculator |
+
+### Fallback reconciliation
+
+- Directly relevant candidate pages recorded: 27.
+- Coverage by calculator ID: IDs 049–053 each have at least one relevant candidate page.
+- This evidence is useful for competitor discovery, page-feature comparison and later search-intent analysis.
+- It does **not** establish 25/25 market-query pairs, 250/250 ordered organic results, country-specific Google rankings, or a First-20 Research Gate pass.
+- Some markets have no clearly country-signalled result for a particular ID; global pages are not silently treated as local competitors.
+- No search volume, traffic, CPC, or Search Console metrics are inferred.
+
+Batch 11 remains **in progress** under the original evidence standard. The free-web fallback is a separate supplementary evidence layer; it does not overwrite or relabel the eight asynchronous OpenSEO requests or the 17 requests blocked by insufficient credits. No paid credits were purchased.
