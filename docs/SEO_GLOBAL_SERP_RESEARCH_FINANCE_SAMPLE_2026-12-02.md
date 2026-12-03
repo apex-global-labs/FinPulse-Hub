@@ -5198,3 +5198,40 @@ A second free search sweep found **11 new exact-URL-unique pages** beyond the in
 #### Evidence boundary
 
 All listed results remain candidate competitor pages, not ordered Google organic results. The ScienceQuest .in domain is a domain signal only, not evidence of ranking in India. No market-specific rank, traffic, volume, CPC or full Top-10 coverage is inferred. Batch 12 remains **IN PROGRESS**; no paid credits were used.
+
+
+### Batch 12 — Additional free-web discovery (2026-12-03, continuation 2)
+
+A third free search and direct-page review added **13 exact-URL-unique pages** after deduplication against the full research report. Each page below was opened and its visible tool/formula content reviewed. All are Global/unspecified; no country ranking is inferred.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/percent-error-calculator |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — Callculus | callculus.com | https://www.callculus.com/calculators/percent-error-calculator.php |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — KKJTech | tools.kkjtech.com | https://tools.kkjtech.com/rounding-calculator.html |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — WAZA TOOLS | waza.tools | https://waza.tools/en/tools/rounding-calculator/ |
+| 056 | significant figures calculator | Global/unspecified | Significant Figures Calculator — Ulkaa Tool | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/significant-figures-calculator |
+| 056 | significant figures calculator | Global/unspecified | Significant Figures Calculator — Calculus Calc | calculuscalc.com | https://www.calculuscalc.com/significant-figures-calculator/ |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Converter — Elecmetric | elecmetric.com | https://elecmetric.com/converters/scientific-notation-converter.html |
+| 057 | scientific notation converter | Global/unspecified | Engineering Notation Converter — MoneyDeck | moneydeck.io | https://moneydeck.io/tools/engineering-notation-converter |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Converter — OpenWorkstand | openworkstand.com | https://www.openworkstand.com/scientific-notation-converter |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Converter — emonster | emonster.tools | https://emonster.tools/en/math/scientific-notation/ |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Converter — Cubix | cubix.design | https://cubix.design/tools/scientific-notation-converter |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Converter — Science Gateway | sciencegateway.org | https://www.sciencegateway.org/tools/scientific-notation/ |
+| 058 | exponent calculator | Global/unspecified | Exponent Calculator — Josh Liljenquist | joshliljenquist.com | https://joshliljenquist.com/calculators/exponent-calculator/ |
+
+#### Direct-page content observations
+
+- **054 — Percent Error:** Pearson distinguishes percent error against an accepted value from percent difference between two measurements, offers optional signed direction and significant-figure display rounding, and explicitly treats a zero accepted value as undefined. Callculus documents absolute error, percent error using the absolute reference denominator, same-unit inputs, and a nonzero-reference requirement.
+- **055 — Rounding:** KKJTech exposes eight rounding modes, including half-up, half-down, half-even, ceiling, floor and truncation, with negative/scientific-notation input, custom precision, batch processing and error display. WAZA shows half-up, round-up, round-down and banker's results side by side; its negative-number behavior is described as magnitude-based for Excel-style ROUNDUP/ROUNDDOWN.
+- **056 — Significant Figures:** Ulkaa provides count, round, arithmetic and scientific-notation modes, digit-by-digit explanations, ambiguous whole-number trailing-zero handling, exact decimal arithmetic and the distinction between decimal-place and significant-figure propagation. Calculus Calc separately documents exact/countable values, trailing-zero ambiguity, and rounding only the final answer after retaining guard digits.
+- **057 — Scientific Notation:** Elecmetric converts scientific, engineering, E-notation and decimal forms and maps engineering exponents to SI prefixes; its page explicitly notes that typed trailing zeros are not preserved. MoneyDeck maps engineering exponents to SI unit prefixes and accepts decimal/E-notation/prefix inputs. OpenWorkstand documents scientific/E/engineering formats, typed significant figures and exact decimal arithmetic. emonster states its normalized mantissa and exponent constraints, significant-figure limits, zero representation and rounding assumptions. Cubix accepts and emits multiple notation styles and parses notation back to plain numbers. Science Gateway includes conversion plus arithmetic and adjustable significant figures.
+- **058 — Exponents:** Josh Liljenquist distinguishes exact BigInt integer powers from approximate real powers, documents zero-exponent conventions, treats 0⁰ and zero-to-negative powers as undefined, and explains why negative bases with non-integer exponents may leave the real domain.
+
+#### Updated Batch 12 count and evidence boundary
+
+- Continuation 2 adds **13** new exact-URL-unique pages.
+- Cumulative Batch 12 free-web discovery count is now **55** unique pages: ID 054 = 13, ID 055 = 14, ID 056 = 7, ID 057 = 13, ID 058 = 8.
+- The 55 pages are direct competitor/tool-page evidence and content observations, not ordered Google organic results or market-locked SERP captures. Domain suffixes and page language are not proof of ranking in a target country.
+- Batch 12 remains **IN PROGRESS** pending final evidence reconciliation and a scope-limited free-gate decision. The original provider-localized Google Top-10 gate remains separate and cannot be passed using public-web discovery.
+- No paid credits were used or purchased.
