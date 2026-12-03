@@ -5850,3 +5850,30 @@ The following pages were opened and inspected directly in this round:
 - New direct-page inspections this round: Computezy (069), PangPang (070), ToolNeko (072), CalcTask (073). HexMath (071) was directly inspected but was already inventoried. Nutilz remains search-indexed only.
 - Evidence remains Global/unspecified public-web discovery. It does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
 - Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
+
+
+### Batch 15 — Free public-web discovery (2026-12-03, continuation 6)
+
+#### Duplicate-filtered candidate pages
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 071 | linear equation solver | Global/unspecified; adjacent system-solver coverage | System of Equations Solver — exact fractions, arbitrary variables and Gauss–Jordan | bentools.net | https://www.bentools.net/education/linear-equation-solver/ |
+| 071 | linear equation solver | Global/unspecified | Linear Equation Solver — fractions, decimals, parentheses and solution checks | naruhodotutoring.com | https://naruhodotutoring.com/calc/algebra-linear-equation-solver.html |
+| 071 | linear equation solver | Global/unspecified; single equation and 2×2 mode | Linear Equation Solver — exact fractions, solution classification and substitution check | pickacalculator.com | https://pickacalculator.com/math/linear-equation-solver/ |
+| 071 | linear equation solver | Global/unspecified; combined equation modes | Math Solver — linear/quadratic equations and two-/three-variable systems | fixmint.cc | https://fixmint.cc/math-solver |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver — real/complex roots, discriminant, vertex and axis | tooooly.com | https://www.tooooly.com/en/tools/quadratic-solver/ |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver — exact fractions/surds, complex roots, vertex and graph | bentools.net | https://www.bentools.net/education/quadratic-equation-solver/ |
+
+#### Direct-page verification notes
+
+- **071 — Linear / adjacent system coverage:** Bentools' page is directly a system-of-equations solver, so it is retained as adjacent evidence rather than represented as a pure one-variable solver. It accepts arbitrary variable names, fractions/decimals/brackets, terms on both sides, up to 20 equations and 12 variables, and displays exact fractions plus decimals and reduced row-echelon form. It classifies unique/no/infinite solutions. Pick A Calculator directly supports one equation or a 2×2 pair, exact fractions, substitution checks, no/infinite cases and Cramer's rule. Fixmint directly supports linear, quadratic, two- and three-unknown equations, exact fractions, worked steps, graph and substitution check; it states word problems/calculus/inequalities are out of scope. Naruhodo remains search-indexed evidence only in this round.
+- **072 — Quadratic:** Tooooly directly documents real and complex roots, discriminant, vertex and axis, with browser-local computation. Bentools directly documents fractional/decimal coefficients, exact rational/surd/complex roots, discriminant, factored form, vertex, axis, y-intercept, sum/product of roots and graph. It explicitly explains a=0 as a linear equation and shows exact arithmetic for fractional coefficients.
+
+#### Updated reconciliation
+
+- This continuation adds **6 exact-URL-unique candidate pages** after deduplication against the complete report: ID071=4 (one adjacent system solver); ID072=2.
+- Combined Batch 15 inventory is now **101 unique URLs**. ID-level reference counts: 069=16; 070=22; 071=17; 072=18; 073=28 (sum 101; no cross-ID duplicate in this inventory).
+- Direct-page inspections in this round: Bentools system solver (adjacent ID071 evidence), Pick A Calculator (071), Fixmint (071), Tooooly (072), and Bentools Quadratic (072). Naruhodo remains search-indexed only.
+- Evidence remains Global/unspecified public-web discovery. It does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
+- Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
