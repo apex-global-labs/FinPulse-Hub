@@ -5689,3 +5689,41 @@ Canonical scope from `GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`:
 - Representative direct-page review is completed for all five IDs; search-indexed candidates not explicitly opened are not described as direct-open verified.
 - All evidence is Global/unspecified public-web discovery. It does not establish country-specific ordered Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
 - Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
+
+
+### Batch 15 — Free public-web discovery (2026-12-03, continuation 1)
+
+#### Duplicate-filtered candidate pages
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 069 | circle calculator | Global/unspecified | Circle Calculator — radius, diameter, circumference, area, arc, sector, segment | citationeasy.com | https://www.citationeasy.com/en/tools/circle-calculator |
+| 071 | linear equation solver | Global/unspecified | Linear Equation Solver — exact fractions, steps, checks and graph | iucalc.com | https://iucalc.com/math/linear-equation-solver/ |
+| 071 | linear equation solver | Global/unspecified | Linear Equation Solver — brackets, fractions, decimals and cases | wiztools123.com | https://wiztools123.com/tools/math-tools/linear-equation-solver |
+| 071 | linear equation solver | Global/unspecified | Linear Equation Solver — exact rational arithmetic and 2×2 mode | studywithstem.github.io | https://studywithstem.github.io/tools/mathematics/linear-equation-solver/ |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver — roots, discriminant, steps and graph | tools.singhinfotech.in | https://tools.singhinfotech.in/quadratic-equation-solver |
+| 072 | quadratic equation solver | Global/unspecified | Equation Solver — linear and quadratic equations with steps | smartberechnen.de | https://smartberechnen.de/en/equation-solver |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver — 2×2 and 3×3 Gaussian elimination | onlineminitools.com | https://onlineminitools.com/system-equations |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Calculator — 2×2 and 3×3 methods | hesapstan.com | https://www.hesapstan.com/en/calculators/math/system-of-equations-calculator |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver — elimination steps | redbison.dev | https://www.redbison.dev/system-of-equations-solver |
+| 073 | simultaneous equations solver | Global/unspecified | Simultaneous Equations Solver — 2×2/3×3 | tahaengineeringtools.com | https://tahaengineeringtools.com/calculators/simultaneous-equations-solver/ |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver — Gauss-Jordan steps | calculator-suite.ai | https://calculator-suite.ai/algebra/system-of-equations/ |
+| 073 | simultaneous equations solver | Global/unspecified | System of Equations Solver — 2×2 and 3×3 steps | solverbox.net | https://solverbox.net/system-of-equations-solver/ |
+| 073 | simultaneous equations solver | Global/unspecified | Equation Solver — simultaneous systems and exact roots | tools.zubaer.com | https://tools.zubaer.com/equation-solver |
+
+#### Direct-page verification notes
+
+The following pages were opened and inspected directly in this round:
+- **069 — Circle:** AllOnlineCalcs' direct page accepts radius, diameter, circumference or area and provides reverse formulas, arc/sector, chord and a worked example. It explicitly says its π calculations use full double precision; approximation policy should be stated clearly.
+- **071 — Linear:** CitationEasy's direct page accepts brackets, fractions and decimals, gives exact fractional answers, explains both-side operations, checks by substitution and plots the two sides. Its search-visible cases include no-solution and infinitely-many-solution examples.
+- **072 — Quadratic:** Pearson's direct page documents (a\ne0), discriminant classification, exact fraction/radical plus decimal answers, optional complex roots, factoring, vertex and axis; its worked examples cover two real, repeated and complex roots.
+- **073 — Simultaneous:** Pearson's direct page separates 2×2 elimination/substitution, 3×3 Gaussian elimination, classification and visualization. US-Calculator's direct page adds 2×2–4×4 scope, exact fractions, Cramer's rule, determinant/rank classification and explicit nonlinear exclusions. CalcBE's direct page documents fraction/decimal display, graph mode, vertical/horizontal lines and determinant-zero handling.
+
+#### Updated reconciliation
+
+- This continuation adds **13 exact-URL-unique candidate pages** after deduplication against the complete report.
+- Added IDs: 069=1; 071=3; 072=2; 073=7.
+- Combined Batch 15 inventory after initial sweep: **64 unique URLs**, subject to final cross-ID reconciliation. The earlier initial-sweep inventory contained 51 unique URLs.
+- Representative direct-page inspection has been expanded, with exact content observations retained above. Other candidate URLs remain search-indexed unless individually opened.
+- Public-web evidence remains global/unspecified; it is not ordered country-specific Google Top-10 evidence and does not verify physical searcher location, volume, CPC or traffic.
+- Batch 15 remains **IN PROGRESS**. No paid credits, application-code edits, formula/route/metadata/sitemap/registry changes.
