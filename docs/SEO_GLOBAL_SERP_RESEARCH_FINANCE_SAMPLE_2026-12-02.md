@@ -2847,3 +2847,155 @@ Only exact provider responses containing 10 organic rows are transcribed below. 
 | 023 | Pending | Pending | Pending | Pending | 10/10 | 1/5 |
 
 **Checkpoint:** 17/25 market-query sets retrieved and archived (170/250 organic rows). No partial market result was padded or inferred. Continue retrying the same original requests for every Pending cell. Batch 6 remains blocked until 25/25 sets and 250/250 rows are archived.
+
+
+## Batch 5 — final retrieval of the previously Pending requests
+
+**Capture parameters (unchanged):** same original keyword, country locationCode, `languageCode=en`, `device=desktop`, `depth=10`, `finalUrls=true`. These are provider-localized Google organic result snapshots; not proof of physical searcher location or stable rankings.
+
+### ID 019 — retirement savings calculator — UK (locationCode 2826) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Free pension calculator – estimate your retirement income | www.moneyhelper.org.uk | https://www.moneyhelper.org.uk/en/pensions-and-retirement/pensions-basics/pension-calculator |
+| 2 | Pension calculator \| Retirement planning | www.aviva.co.uk | https://www.aviva.co.uk/retirement/tools/my-retirement-planner/ |
+| 3 | Retirement calculator \| Retirement Planning Tools | www.scottishwidows.co.uk | https://www.scottishwidows.co.uk/retirement/calculators-tools.html |
+| 4 | Retirement planning calculator | www.expat.hsbc.com | https://www.expat.hsbc.com/retirement/planning-calculator/ |
+| 5 | What will your pension be worth when you retire? | www.nestpensions.org.uk | https://www.nestpensions.org.uk/schemeweb/nest/investing-your-pension/saving-for-your-future/pension-calculator.html |
+| 6 | Plan your retirement income: Overview | www.gov.uk | https://www.gov.uk/plan-retirement-income |
+| 7 | Pension Calculator | standardlife.co.uk | https://www.standardlife.co.uk/retirement/tools/pension-calculator |
+| 8 | Retirement Calculator - Disclaimer | www.mypension.com | https://www.mypension.com/dc-modeller/ |
+| 9 | Retirement Pension Tax Calculator | retirement.fidelity.co.uk | https://retirement.fidelity.co.uk/pension-tax-calculator/ |
+| 10 | Retirement Income Calculator | www.legalandgeneral.com | https://www.legalandgeneral.com/retirement/retirement-income-calculator/ |
+
+### ID 021 — roth vs traditional ira comparison — USA (locationCode 2840) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Compare Roth IRA vs. Traditional IRA | www.fidelity.com | https://www.fidelity.com/retirement/roth-ira/ira-comparison |
+| 2 | Roth IRA vs. Traditional IRA: Rules & Tax Benefits - Vanguard | investor.vanguard.com | https://investor.vanguard.com/investor-resources-education/iras/roth-vs-traditional-ira |
+| 3 | Traditional and Roth IRAs \| Internal Revenue Service | www.irs.gov | https://www.irs.gov/retirement-plans/traditional-and-roth-iras |
+| 4 | Roth IRA vs. Traditional IRA | www.schwab.com | https://www.schwab.com/ira/roth-vs-traditional-ira |
+| 5 | Which IRA is Right for Me? (Roth vs. Traditional) | www.missionsquare.com | https://www.missionsquare.com/resources/which-ira-is-right-for-me |
+| 6 | Roth IRA vs. Traditional IRA \| Compare IRAs | www.troweprice.com | https://www.troweprice.com/personal-investing/accounts/retirement/ira/roth-ira-vs-traditional-ira.html |
+| 7 | 8 FAQs on traditional vs. Roth IRAs | blog.massmutual.com | https://blog.massmutual.com/retiring-investing/iras-traditional-roth |
+| 8 | Roth IRA vs. Traditional IRA Calculator | www.moaa.org | https://www.moaa.org/content/benefits-and-discounts/finance/Calculators/roth-ira-vs.-traditional-ira-calculator/ |
+| 9 | Roth IRA vs. Traditional IRA: Key Differences and Which Is ... | www.sofi.com | https://www.sofi.com/invest/ira/roth-vs-traditional-ira/ |
+| 10 | What is the Difference Between a Traditional IRA and ... | www.youtube.com | https://www.youtube.com/watch?v=98kxnIcXOPg |
+
+### ID 021 — roth vs traditional ira comparison — India (locationCode 2356) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Compare Roth IRA vs. Traditional IRA | www.fidelity.com | https://www.fidelity.com/retirement/roth-ira/ira-comparison |
+| 2 | Roth IRA vs. Traditional IRA: Rules & Tax Benefits - Vanguard | investor.vanguard.com | https://investor.vanguard.com/investor-resources-education/iras/roth-vs-traditional-ira |
+| 3 | Traditional and Roth IRAs \| Internal Revenue Service | www.irs.gov | https://www.irs.gov/retirement-plans/traditional-and-roth-iras |
+| 4 | Roth IRA vs. Traditional IRA | www.schwab.com | https://www.schwab.com/ira/roth-vs-traditional-ira |
+| 5 | Roth IRA or Traditional IRA: Choosing the Right Retirement ... | www.investopedia.com | https://www.investopedia.com/retirement/roth-vs-traditional-ira-which-is-right-for-you/ |
+| 6 | Roth vs. traditional IRAs: Which should I choose? | www.empower.com | https://www.empower.com/the-currency/work/roth-ira-vs-traditional-ira |
+| 7 | 8 FAQs on traditional vs. Roth IRAs | blog.massmutual.com | https://blog.massmutual.com/retiring-investing/iras-traditional-roth |
+| 8 | What is the Difference Between a Traditional IRA and ... | www.youtube.com | https://www.youtube.com/watch?v=98kxnIcXOPg |
+| 9 | Roth IRA vs. Traditional IRA: Key Differences and Which Is ... | www.sofi.com | https://www.sofi.com/invest/ira/roth-vs-traditional-ira/ |
+| 10 | Roth vs. Traditional IRA: Which Is Right For You? | www.nerdwallet.com | https://www.nerdwallet.com/retirement/learn/roth-or-traditional-ira-account |
+
+### ID 021 — roth vs traditional ira comparison — Australia (locationCode 2036) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Roth IRA vs. Traditional IRA: Rules & Tax Benefits - Vanguard | investor.vanguard.com | https://investor.vanguard.com/investor-resources-education/iras/roth-vs-traditional-ira |
+| 2 | Compare Roth IRA vs. Traditional IRA | www.fidelity.com | https://www.fidelity.com/retirement/roth-ira/ira-comparison |
+| 3 | Roth IRA vs. Traditional IRA | www.schwab.com | https://www.schwab.com/ira/roth-vs-traditional-ira |
+| 4 | Traditional vs. Roth IRA Calculator | www.voya.com | https://www.voya.com/individuals/learn/roth-ira-calculator |
+| 5 | Which IRA is Right for Me? (Roth vs. Traditional) | www.missionsquare.com | https://www.missionsquare.com/resources/which-ira-is-right-for-me |
+| 6 | Roth vs. Traditional IRA: Which Is Right For You? | www.nerdwallet.com | https://www.nerdwallet.com/retirement/learn/roth-or-traditional-ira-account |
+| 7 | Roth IRA vs. Traditional IRA \| Compare IRAs | www.troweprice.com | https://www.troweprice.com/personal-investing/accounts/retirement/ira/roth-ira-vs-traditional-ira.html |
+| 8 | Question: Traditional IRA vs ROTh...which is better? | www.reddit.com | https://www.reddit.com/r/Bogleheads/comments/1r16yj7/question_traditional_ira_vs_rothwhich_is_better/ |
+| 9 | Traditional vs. Roth IRA: key differences & which to choose | www.prudential.com | https://www.prudential.com/financial-education/traditional-vs-roth-ira |
+| 10 | Traditional versus Roth | www.bogleheads.org | https://www.bogleheads.org/wiki/Traditional_versus_Roth |
+
+### ID 022 — inflation calculator — Canada (locationCode 2124) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Inflation Calculator | www.bankofcanada.ca | https://www.bankofcanada.ca/rates/related/inflation-calculator/ |
+| 2 | Inflation Calculator | www.minneapolisfed.org | https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator |
+| 3 | Inflation Calculator | www.calculator.net | https://www.calculator.net/inflation-calculator.html |
+| 4 | CPI Inflation Calculator | www.bls.gov | https://www.bls.gov/data/inflation_calculator.htm |
+| 5 | Inflation calculator | www.bankofengland.co.uk | https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator |
+| 6 | U.S. Inflation Calculator: 1635→2026, Department of Labor data | www.in2013dollars.com | https://www.in2013dollars.com/ |
+| 7 | Inflation Calculator | psacunion.ca | https://psacunion.ca/inflation-calculator |
+| 8 | Inflation Calculator \| Find US Dollar's Value From 1913-2026 | www.usinflationcalculator.com | https://www.usinflationcalculator.com/ |
+| 9 | Canada Inflation Calculator: Measure Purchasing Power ... | e2gold.ca | https://e2gold.ca/calculators/inflation-calculator/ |
+| 10 | Inflation Calculator (2026) | smartasset.com | https://smartasset.com/investing/inflation-calculator |
+
+### ID 023 — cd calculator — USA (locationCode 2840) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | CD Calculator - Free Calculator for Certificate of Deposits | www.bankrate.com | https://www.bankrate.com/banking/cds/cd-calculator/ |
+| 2 | CD Calculator | www.calculator.net | https://www.calculator.net/cd-calculator.html |
+| 3 | CD Calculator \| Estimate Your Certificate of Deposit Earnings ... | www.fm.bank | https://www.fm.bank/financial-education/calculators/cd-calculator |
+| 4 | Certificate of Deposit Calculator | www.artisansbank.com | https://www.artisansbank.com/calculator/cert-deposit |
+| 5 | High Yield CD Calculator | www.marcus.com | https://www.marcus.com/us/en/financial-calculators/high-yield-cd-calculator |
+| 6 | CD Calculator | www.nerdwallet.com | https://www.nerdwallet.com/banking/calculators/cd-calculator |
+| 7 | CD Maturity Calculator | www.huntington.com | https://www.huntington.com/Personal/Calculators-Educators/savings-calculators/cd-maturity |
+| 8 | CD Calculator \| Find Your Certificate of Deposit Returns | www.cit.com | https://www.cit.com/cit-bank/resources/calculators/certificate-of-deposit-calculator |
+| 9 | CD Maturity Calculator: Estimate Your CD Value | www.mtb.com | https://www.mtb.com/personal/savings-and-cds/savings-calculators/how-much-will-my-cd-be-worth-at-maturity |
+| 10 | See How Much You Can Earn With A CD \| CD Calculator | www.bannerbank.com | https://www.bannerbank.com/financial-resources/financial-calculators/certificate-of-deposit-calculator |
+
+### ID 023 — cd calculator — UK (locationCode 2826) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | CD Calculator - Free Calculator for Certificate of Deposits | www.bankrate.com | https://www.bankrate.com/banking/cds/cd-calculator/ |
+| 2 | CD Calculator | www.calculator.net | https://www.calculator.net/cd-calculator.html |
+| 3 | High Yield CD Calculator | www.marcus.com | https://www.marcus.com/us/en/financial-calculators/high-yield-cd-calculator |
+| 4 | CD Calculator Pro – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.redtrackr.cdcalc&hl=en_GB |
+| 5 | Certificate of Deposit Calculator | www.bankofengland-ar.com | https://www.bankofengland-ar.com/calculator/cert-deposit |
+| 6 | CD Calculator | www.nerdwallet.com | https://www.nerdwallet.com/banking/calculators/cd-calculator |
+| 7 | CD Calculator \| Find Your Certificate of Deposit Returns | www.cit.com | https://www.cit.com/cit-bank/resources/calculators/certificate-of-deposit-calculator |
+| 8 | CD Calculator - Lawrlwytho a gosod am ddim ar Windows | apps.microsoft.com | https://apps.microsoft.com/detail/9nwc7xt4lhk2?hl=cy-GB&gl=CH |
+| 9 | CD Calculator - Calc - App Store - Apple | apps.apple.com | https://apps.apple.com/es/app/cd-calculator-calc/id1540530189?l=en-GB |
+| 10 | Certificate of Deposit (CD) Calculator - Couch & Associates | www.couchtaxes.com | https://www.couchtaxes.com/cd-calculator |
+
+### ID 023 — cd calculator — India (locationCode 2356) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | CD Calculator - Free Calculator for Certificate of Deposits | www.bankrate.com | https://www.bankrate.com/banking/cds/cd-calculator/ |
+| 2 | CD Calculator | www.calculator.net | https://www.calculator.net/cd-calculator.html |
+| 3 | CD Calculator | www.nerdwallet.com | https://www.nerdwallet.com/banking/calculators/cd-calculator |
+| 4 | CD Calculator \| Find Your Certificate of Deposit Returns | www.cit.com | https://www.cit.com/cit-bank/resources/calculators/certificate-of-deposit-calculator |
+| 5 | High Yield CD Calculator | www.marcus.com | https://www.marcus.com/us/en/financial-calculators/high-yield-cd-calculator |
+| 6 | CD Calculator – Free Certificate of Deposit Interest Tool | www.vedantu.com | https://www.vedantu.com/calculator/cd |
+| 7 | CD Calculator Pro – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.redtrackr.cdcalculator&hl=en_IN |
+| 8 | Certificate of Deposit Calculator | www.artisansbank.com | https://www.artisansbank.com/calculator/cert-deposit |
+| 9 | CD Calculator | banzai.org | https://banzai.org/wellness/resources/cd-calculator |
+| 10 | How much will my CD be worth at Maturity? | www.associatedbank.com | https://www.associatedbank.com/education/articles/personal-finance/checking-and-savings/cd-worth-at-maturity |
+
+### ID 023 — cd calculator — Canada (locationCode 2124) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | CD Calculator - Free Calculator for Certificate of Deposits | www.bankrate.com | https://www.bankrate.com/banking/cds/cd-calculator/ |
+| 2 | CD Calculator | www.calculator.net | https://www.calculator.net/cd-calculator.html |
+| 3 | High Yield CD Calculator | www.marcus.com | https://www.marcus.com/us/en/financial-calculators/high-yield-cd-calculator |
+| 4 | CD Calculator | www.nerdwallet.com | https://www.nerdwallet.com/banking/calculators/cd-calculator |
+| 5 | CD Calculator - Calc - App Store - Apple | apps.apple.com | https://apps.apple.com/ca/app/cd-calculator-calc/id1540530189 |
+| 6 | CD Calculator \| Find Your Certificate of Deposit Returns | www.cit.com | https://www.cit.com/cit-bank/resources/calculators/certificate-of-deposit-calculator |
+| 7 | CD Calculator Interest APY - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.trithuc.cdcalculator&hl=en_CA |
+| 8 | Certificate of Deposit Calculator | www.artisansbank.com | https://www.artisansbank.com/calculator/cert-deposit |
+| 9 | CD Comparison Calculator | www.firstmerchants.com | https://www.firstmerchants.com/resources/learn/financial-calculators/savings-calculators/compare-two-cds |
+| 10 | CD Calculator : téléchargement et installation gratuits sous ... | apps.microsoft.com | https://apps.microsoft.com/detail/9nwc7xt4lhk2?hl=fr-CA&gl=UA |
+
+### Batch 5 final reconciliation
+
+| ID | USA | UK | India | Canada | Australia | Complete sets |
+|---:|---:|---:|---:|---:|---:|---:|
+| 019 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | 5/5 |
+| 020 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | 5/5 |
+| 021 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | 5/5 |
+| 022 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | 5/5 |
+| 023 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | 5/5 |
+
+**Final status:** all 25/25 query-market pairs now have exactly 10 organic rows (250/250). The nine previously Pending requests were retrieved using the exact original query and parameters; no replacement keyword search was introduced and no partial result was padded. This completes the Batch 5 capture/archive task. It does **not** by itself pass the First-20 Research Gate, which remains blocked on IDs 001–018 and full evidence reconciliation.
