@@ -6272,3 +6272,88 @@ Thirteen pages were directly opened in this round: ID079=2; ID080=4; ID081=3; ID
 - This is only the first Batch 17 discovery round. Continue free discovery, deduplicate against the full report again, and complete final evidence reconciliation before any gate decision.
 - Public-web competitor discovery does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic. Do not describe these candidate pages as ranking positions.
 - No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed. PR #80 remains Draft/Open/Unmerged.
+
+
+### Batch 17 — Free Research, continuation 2 (2026-12-03)
+
+#### Second-round full-report deduplication
+
+The complete report was fetched again. Candidate URLs were normalized and checked against the full report before addition. This round retains **26 exact-URL-unique, task-relevant candidate pages**. Pages whose primary content was outside the calculator intent or whose examples/functionality were not suitable for this research scope were not included.
+
+| ID | Calculator | New unique URLs |
+|---:|---|---:|
+| 079 | Complex Number Calculator | 3 |
+| 080 | Arithmetic & Geometric Sequence Calculator | 7 |
+| 081 | Series Sum Calculator | 9 |
+| 082 | Permutation Calculator | 4 |
+| 083 | Combination Calculator | 3 |
+| **Total** | | **26** |
+
+#### New candidate pages
+
+**079 — Complex Number Calculator (3)**
+- Pearson Complex Numbers Calculator — https://www.pearson.com/channels/calculators/complex-numbers-calculator
+- Cuemath Complex Number Calculator — https://www.cuemath.com/calculators/complex-number-calculator/
+- Symbolab Complex Numbers Calculator — https://www.symbolab.com/solver/complex-numbers-calculator
+
+**080 — Arithmetic & Geometric Sequence Calculator (7)**
+- Omni Calculator Arithmetic Sequence — https://www.omnicalculator.com/math/arithmetic-sequence
+- Omni Calculator Geometric Sequence — https://www.omnicalculator.com/math/geometric-sequence
+- StudyWithSTEM Arithmetic Sequence — https://studywithstem.github.io/tools/mathematics/arithmetic-sequence/
+- iDoMaths Arithmetic and Geometric Sequences — https://www.idomaths.com/arithmetic_geometric_sequences.php
+- Tools Hub Sequence & Series Calculator — https://the-tools-hub.net/en/tools/sequence-calculator/
+- Ponderloop Arithmetic and Geometric Sequence Calculator — https://www.ponderloop.com/tools/sequence-calculator/
+- Variety Calculators Number Sequence Calculator — https://varietycalculators.com/math/number-sequence-calculator/
+
+**081 — Series Sum Calculator (9)**
+- Mathway Sum of Series Calculator — https://www.mathway.com/Calculator/sum-of-series-calculator
+- Mathulate Sum of Series Calculator — https://www.mathulate.com/math/sum-of-series/
+- Pick A Calculator Series Sum — https://pickacalculator.com/math/series-sum-calculator/
+- Calculator Junction Series Sum — https://calculatorjunction.com/series-sum-calculator
+- Series Convergence Calculator — https://seriesconvergencecalculator.com/
+- IOTools Series Convergence Test — https://iotools.cloud/tool/series-convergence-test-calculator/
+- IOTools Infinite Series Sum — https://iotools.cloud/tool/infinite-series-sum-calculator/
+- NRTechStudio Infinite Series Sum — https://nrtechstudio.com/tools/infinite-series-sum-calculator/ (search-indexed; direct open unavailable)
+- Nears.me Series Sum Calculator — https://tools.nears.me/series-sum-calculator/
+
+**082 — Permutation Calculator (4)**
+- Cuemath Permutation Calculator — https://www.cuemath.com/calculators/permutation-calculator/
+- EntCS Permutation Calculator — https://entcs.org/tools/permutation-calculator
+- The Castle App Permutation and Combination Calculator — https://thecastleapp.in/permutation-combination-calculator/
+- HerHesap Permutation Calculator — https://herhesap.net/en/math/permutation-calculator
+
+**083 — Combination Calculator (3)**
+- Hesapstan Combination Calculator — https://www.hesapstan.com/en/calculators/math/combination-calculator
+- Mathulate Combination Calculator — https://www.mathulate.com/statistics/combination/
+- GoSmartCalc Permutation and Combination Calculator — https://gosmartcalc.com/en/math/permutation-combination
+
+#### Direct-page inspection and feature observations
+
+**25 of the 26 new candidate pages were directly opened and reviewed.** The NRTechStudio result remains search-indexed only because its page could not be opened.
+
+- **079 — Complex numbers:** Pearson covers arithmetic, powers of i, polar conversion, De Moivre powers, Argand plotting and optional step-by-step explanations. Cuemath's page focuses on the four basic binary operations and documents a small input-digit limit. Symbolab exposes complex-number operations and supporting algebra steps; the broader page also distinguishes polar/cartesian forms and complex-plane concepts.
+- **080 — Sequences:** Omni's arithmetic page supports nth-term calculation from known sequence values and sums of initial terms; its geometric page exposes the nth-term relation from the first term and common ratio. StudyWithSTEM adds four arithmetic modes (sequence/sum, which term, partial sum and common difference), supports negative/zero/decimal differences and shows substituted steps. iDoMaths supports arithmetic/geometric nth terms and sums, exact fractional inputs, and reconstruction from two indexed terms. Tools Hub documents exact BigInt handling for supported integer inputs and distinguishes approximate paths for other inputs. Ponderloop adds Fibonacci-like sequence handling, explicit and recursive formulas, exact results and worked examples. Variety Calculators supports arithmetic/geometric/Fibonacci-type sequences, pattern identification and next-term output.
+- **081 — Series sums:** Mathway accepts a general summation expression and routes users to stepwise series-sum examples. Mathulate covers finite arithmetic/geometric sums and infinite geometric convergence, including fractional ratios and the r = 1 boundary. Pick A Calculator accepts sigma notation and supports finite/infinite evaluation, exact fractions, p-series/ratio tests and partial sums. Calculator Junction covers power sums, arithmetic/geometric series and custom summations, with formula working, partial-sum charts and term tables. Series Convergence Calculator exposes divergence, geometric, p-series, ratio, root, comparison, condensation and alternating tests, and separates exact rule-based outcomes from estimated-limit checks. IOTools' convergence page reports a decisive rule and running partial sums; its infinite-series page documents supported closed-form families and convergence reasoning. Nears.me focuses on arithmetic/geometric partial sums, infinite geometric totals and harmonic numbers, with nth term, average and formula output. NRTechStudio remains search-indexed only; its indexed description indicates multiple convergence tests and partial sums, but no direct-page verification is claimed.
+- **082 — Permutations:** Cuemath focuses on nPr with the order-matters distinction and a documented input-size limit. EntCS covers nPr, repetition, repeated-letter arrangements, circular arrangements and optional arrangement listing with exact stepwise working. The Castle App compares nPr/nCr and includes factorial, circular and repeated-letter cases with exact large-number handling. HerHesap covers ordinary, repeated, word and circular permutations with exact results and explicit formula distinctions.
+- **083 — Combinations:** Hesapstan covers standard nCr without repetition, exact count, formula substitution, simplified working and a limited preview; it explicitly documents the absence of repetition mode and an input ceiling. Mathulate covers combinations with and without repetition, exact integer results and the empty-selection boundary case. GoSmartCalc presents nPr and nCr side by side, explains the order distinction and documents its ordinary floating-range input cap.
+
+#### Updated Batch 17 inventory checkpoint
+
+After the first two free discovery rounds and full-report deduplication, Batch 17 currently contains **51 unique ID-specific candidate URLs**:
+
+| ID | Calculator | Cumulative unique candidate URLs |
+|---:|---|---:|
+| 079 | Complex Number Calculator | 8 |
+| 080 | Arithmetic & Geometric Sequence Calculator | 15 |
+| 081 | Series Sum Calculator | 14 |
+| 082 | Permutation Calculator | 8 |
+| 083 | Combination Calculator | 6 |
+| **Total** | | **51** |
+
+The two rounds contributed 25 + 26 unique URLs. Direct-page reviews now cover every ID; only the NRTechStudio candidate is search-indexed only in this second round.
+
+This is an interim checkpoint, **not a completed Batch 17 gate**. Continue free discovery, deduplicate against the full report again, and perform final evidence reconciliation before deciding the scope-limited Free Research Gate.
+
+Public-web candidate discovery does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic. Do not describe these candidate pages as ranking positions.
+
+No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed. PR #80 remains Draft/Open/Unmerged.
