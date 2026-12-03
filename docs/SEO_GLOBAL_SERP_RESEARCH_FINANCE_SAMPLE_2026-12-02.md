@@ -2999,3 +2999,30 @@ Only exact provider responses containing 10 organic rows are transcribed below. 
 | 023 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | 5/5 |
 
 **Final status:** all 25/25 query-market pairs now have exactly 10 organic rows (250/250). The nine previously Pending requests were retrieved using the exact original query and parameters; no replacement keyword search was introduced and no partial result was padded. This completes the Batch 5 capture/archive task. It does **not** by itself pass the First-20 Research Gate, which remains blocked on IDs 001–018 and full evidence reconciliation.
+
+
+## Batch 6 — IDs 024–028: canonical query and initial request ledger
+
+Canonical queries were read from the existing `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md` (IDs 024–028); no keyword-map edits or replacement queries were made.
+
+| ID | Tool | Exact canonical keyword | USA | UK | India | Canada | Australia |
+|---:|---|---|---:|---:|---:|---:|---:|
+| 024 | APY Calculator | `apy calculator` | 2840 | 2826 | 2356 | 2124 | 2036 |
+| 025 | Tax Calculator | `tax calculator` | 2840 | 2826 | 2356 | 2124 | 2036 |
+| 026 | Income Tax Calculator | `income tax calculator` | 2840 | 2826 | 2356 | 2124 | 2036 |
+| 027 | Sales Tax Calculator | `sales tax calculator` | 2840 | 2826 | 2356 | 2124 | 2036 |
+| 028 | VAT / GST Calculator | `vat / gst calculator` | 2840 | 2826 | 2356 | 2124 | 2036 |
+
+**Capture parameters:** language `en`; device `desktop`; depth `10`; `finalUrls=true`; same OpenSEO project and country location codes as previous batches. Requests submitted in three provider calls (10 + 10 + 5), respecting the maximum of 10 queries per call.
+
+**Initial retrieval status:** all 25 requests were accepted for processing, but every result returned the provider's standard final-URL wait response: “Reading final URLs takes a few minutes.” No organic rows were returned in this initial retrieval. This is a pending state, not a failure and not a completed capture. Retry only the same 25 keyword/location/language/device requests with identical parameters; do not create replacement keyword searches. No rows have been fabricated or archived for this batch yet.
+
+| ID | USA | UK | India | Canada | Australia | Complete sets |
+|---:|---:|---:|---:|---:|---:|---:|
+| 024 | Pending | Pending | Pending | Pending | Pending | 0/5 |
+| 025 | Pending | Pending | Pending | Pending | Pending | 0/5 |
+| 026 | Pending | Pending | Pending | Pending | Pending | 0/5 |
+| 027 | Pending | Pending | Pending | Pending | Pending | 0/5 |
+| 028 | Pending | Pending | Pending | Pending | Pending | 0/5 |
+
+**Batch 6 checkpoint:** 0/25 query-market pairs complete; 0/250 organic rows archived. Batch 6 remains active. Batch 7 must not start until all 25/25 pairs and 250/250 rows are archived.
