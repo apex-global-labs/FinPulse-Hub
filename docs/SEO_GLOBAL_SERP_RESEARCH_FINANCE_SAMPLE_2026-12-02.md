@@ -5928,3 +5928,67 @@ This continuation records two multi-tool directory observations separately from 
 - Tools That Just Work presents a wide utility catalogue and emphasizes browser-local processing, offline availability and no sign-up. Individual tool-page behavior was not verified here.
 - Directory observations are **not** Google ranking evidence, do not add to the 111 unique ID-specific candidate-page count, and do not verify country-specific Top-10 results, search volume, CPC or traffic.
 - No application code, formulas, routes, metadata, sitemap or registry changed. No paid credits used. Batch 15 remains **IN PROGRESS** pending final free-research exhaustion and reconciliation.
+
+
+### Batch 15 — Free public-web discovery (2026-12-03, continuation 9)
+
+#### Duplicate-filtered candidate pages
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 069 | circle calculator | Global/unspecified; specialized arc/segment | Circle Arc & Segment Calculator — chord, arc, sagitta and segment area | engbench.com | https://engbench.com/arc.php |
+| 069 | circle calculator | Global/unspecified | Circle Sector, Segment, Chord and Arc Calculator — multi-pair input modes | 1728.org | https://www.1728.org/circsect.htm |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — base-height, Heron, SAS and coordinates | remotecalculator.com | https://remotecalculator.com/en/mathematics-statistics/areas-perimeters/triangle-area-calculator/ |
+| 070 | triangle area calculator | Global/unspecified | Triangle Area Calculator — five methods including ASA and coordinate shoelace | deepconverters.com | https://www.deepconverters.com/page/triangle-area-calculator |
+| 071 | linear equation solver | Global/unspecified; explicitly one variable | Linear Equation Solver — ax+b=cx+d, step-by-step and solution classification | anupress.com | https://anupress.com/tools/equation-solver/ |
+| 072 | quadratic equation solver | Global/unspecified | Quadratic Equation Solver — exact surds/complex roots, discriminant, vertex and numerical stability | calcopenly.com | https://www.calcopenly.com/math/quadratic-equation-solver |
+| 072 | quadratic equation solver | Global/unspecified; equation and system modes | Equation Solver — exact linear/quadratic/higher polynomial roots and systems | pencilbox.cc | https://pencilbox.cc/equation-solver/ |
+
+#### Direct-page verification notes
+
+- **069 — Circle:** Eng Bench was directly opened. It focuses on recovering circle/arc geometry from pairs such as chord+sagitta, radius+angle, radius+chord, radius+sagitta, radius+arc, and chord+arc; it reports sector and segment areas and documents validation cases including invalid chord/arc/sagitta ranges. 1728.org was directly opened: its page exposes multiple two-known-input modes (radius/angle, radius/chord, radius/segment height, radius/apothem, radius/arc, chord/segment height, chord/apothem, segment height/apothem, chord/arc), significant-figure display and linked formulas. The companion formula page explains arc, sector and segment geometry.
+- **070 — Triangle area:** RemoteCalculator was directly opened. It offers base-height, three-side Heron, two-side/included-angle and Cartesian-coordinate modes; reports perimeter, heights, semiperimeter, classifications and area-unit conversions; and explicitly requires degrees for the angle mode. DeepConverters appeared in search results with five methods (base-height, Heron/SSS, SAS, ASA and coordinate shoelace), but its page could not be opened in this session; classify it as search-indexed only.
+- **071 — Linear:** ANUPRESS was directly opened and is an unambiguous one-variable solver, not a system solver. It solves ax+b=cx+d, shows algebra steps, explains moving variable terms/constants and division, and explicitly distinguishes no-solution from infinitely-many-solutions cases. It states calculations run in-browser. This adds a second clearly one-variable direct-page example alongside previously reviewed one-variable tools; system-solver pages remain separately classified as adjacent coverage.
+- **072 — Quadratic:** CalcOpenly was directly opened. It provides exact fractions/surds/complex roots, discriminant class, vertex/axis, graph, worked derivation, and handles a=0 as linear. It also documents a cancellation-free numerical form for a small root beside a large root. Pencilbox was directly opened: it provides equation/system modes, exact polynomial roots including surds and complex values, and runs a self-hosted algebra engine in-browser; very large or non-polynomial systems may exceed its solver scope.
+- **073 — Simultaneous equations:** No new ID-specific URL was added in this round. Previously directly inspected pages such as UsefulVerse, CalcTask, 1Dollars.org and CalculateItNow provide evidence for Gaussian/Gauss–Jordan elimination, exact fractions, rank/determinant checks and unique/infinite/no-solution classification. Their scope and numerical limitations remain distinct and should not be conflated.
+
+#### Updated reconciliation
+
+- This continuation adds **7 exact-URL-unique candidate pages** after deduplication against the complete report: ID069=2; ID070=2; ID071=1; ID072=2; ID073=0.
+- Combined Batch 15 inventory is now **118 unique ID-specific URLs**. ID-level reference counts: 069=20; 070=26; 071=18; 072=21; 073=33 (sum 118; no cross-ID duplicate in this inventory).
+- Direct-page inspections in this continuation: Eng Bench and 1728.org (069), RemoteCalculator (070), ANUPRESS (071), CalcOpenly and Pencilbox (072). DeepConverters remains search-indexed only because direct open was inaccessible.
+- This round closes the remaining one-variable evidence gap for ID071 with an explicitly dedicated single-variable solver page. Broader system-solving pages are retained as adjacent, not substituted for single-variable evidence.
+- Evidence remains Global/unspecified public-web discovery. It does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
+- No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
+
+
+### Batch 15 — Final reconciliation and gate decision (2026-12-03)
+
+#### Inventory and coverage
+
+| ID | Calculator | Canonical query | Unique candidate URLs |
+|---:|---|---|---:|
+| 069 | Circle Calculator | circle calculator | 20 |
+| 070 | Triangle Area Calculator | triangle area calculator | 26 |
+| 071 | Linear Equation Solver | linear equation solver | 18 |
+| 072 | Quadratic Equation Solver | quadratic equation solver | 21 |
+| 073 | Simultaneous Equations Solver | simultaneous equations solver | 33 |
+| **Total** | | | **118** |
+
+- All five IDs have multiple query-relevant candidate pages in the consolidated inventory and representative direct-page inspections.
+- ID071 now has explicitly reviewed one-variable solvers (including ANUPRESS and kakaoCalc); multi-variable/system pages are separately identified as adjacent coverage, not treated as substitutes.
+- ID069 evidence spans core radius/diameter/area/circumference plus arc, sector, chord, segment and reverse-input geometry.
+- ID070 evidence spans base-height, Heron/SSS, SAS, ASA and coordinate/shoelace methods, with triangle validity and unit handling.
+- ID072 evidence spans rational/surd/complex roots, discriminant classes, vertex/axis, graphs, a=0 handling and numerical precision/stability.
+- ID073 evidence spans 2×2/3×3 systems, elimination/Gaussian/Gauss–Jordan, determinants/rank and unique/infinite/no-solution outcomes, with exact-vs-floating-point limitations noted.
+- The two multi-tool directories recorded in continuation 8 remain directory-level competitor evidence and are excluded from the 118 URL count.
+
+#### Gate decision
+
+**Free Research Gate: PASS (scope-limited).**
+
+This PASS means the planned free public-web discovery for Batch 15 has been reasonably exhausted, the complete report was deduplicated, each of the five IDs has relevant candidate-page coverage, and representative direct pages were reviewed. It does **not** mean every candidate page was opened or that the country-specific SERP evidence is complete.
+
+**Original Google country-specific Top-10 / ranking gate: NOT VERIFIED.** No ordered and location-verified Google Top-10 capture for the five target markets (USA, UK, India, Canada and Australia) is established by this free public-web discovery. Physical searcher location, search volume, CPC and traffic are also not verified. Candidate pages and direct-page observations must not be described as ranking positions.
+
+No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed. PR #80 remains Draft/Open/Unmerged pending its other authorized completion conditions.
