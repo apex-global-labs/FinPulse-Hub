@@ -2575,3 +2575,275 @@ Canonical query phrases were read from the existing `docs/GLOBAL_KEYWORD_INTENT_
 | 023 | cd calculator | Pending | Pending | Pending | Pending | Pending | 0/5 |
 
 **Batch 5 checkpoint:** 25/25 requests submitted; 0/25 complete result sets; 0 organic rows archived. Next step is to retry the exact same three request groups and parameters after provider processing. Do not create replacement queries or infer results. Batch 6 is blocked until all five IDs have five complete market tables (25/25 sets; 250/250 organic rows).
+
+
+## Batch 5 — Retrieved organic result tables (2026-12-03 checkpoint)
+
+Only exact provider responses containing 10 organic rows are transcribed below. The result positions, titles, domains and final URLs are preserved. All captures use English, desktop, depth=10, finalUrls=true and provider location codes; they are snapshots, not physical-location-verified or stable rankings.
+
+### ID 019 — retirement savings calculator — USA (locationCode 2840) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Retirement Calculator | www.nerdwallet.com | https://www.nerdwallet.com/investing/calculators/retirement-calculator |
+| 2 | Retirement Savings Calculator | www.schwab.com | https://www.schwab.com/retirement-planning-tools/retirement-calculator |
+| 3 | Retirement Income Calculator - Vanguard | investor.vanguard.com | https://investor.vanguard.com/tools-calculators/retirement-income-calculator |
+| 4 | Retirement Calculator | www.ramseysolutions.com | https://www.ramseysolutions.com/retirement/retirement-calculator?srsltid=AY6E960hrngM8SzAUkgwa4rfrshq8090mFeucjr0Yb-xM1JygwHrUXJx |
+| 5 | Calculate How Long Your Money Will Last in Retirement | www.umcu.org | https://www.umcu.org/learn/resources/calculators/how-long-will-my-retirement-savings-last-calculator |
+| 6 | Retirement Calculator: Estimate Savings, Age & Income ... | www.prudential.com | https://www.prudential.com/personal/retirement/calculator |
+| 7 | Retirement Calculator | www.solutions.bank | https://www.solutions.bank/calculators/retirement-calculator |
+| 8 | Retirement Calculators and Financial Planning Tools | www.tiaa.org | https://www.tiaa.org/public/tools-calculators |
+| 9 | Retirement monthly income calculator | www.ameriprise.com | https://www.ameriprise.com/financial-news-research/financial-calculators/retirement-income-calculator |
+| 10 | Retirement Plan Calculator | www.freedomfirst.com | https://www.freedomfirst.com/calculator/retirement-plan |
+
+### ID 019 — retirement savings calculator — India (locationCode 2356) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Retirement Planning Calculator in India | groww.in | https://groww.in/calculators/retirement-calculator |
+| 2 | Retirement Calculator | www.nerdwallet.com | https://www.nerdwallet.com/investing/calculators/retirement-calculator |
+| 3 | Retirement Calculator India: Corpus & Monthly SIP | www.hdfcfund.com | https://www.hdfcfund.com/calculators/retirement-calculator |
+| 4 | Retirement Savings Calculator | www.schwab.com | https://www.schwab.com/retirement-planning-tools/retirement-calculator |
+| 5 | Retirement planning calculator | www.finology.in | https://www.finology.in/Calculators/Invest/Retirement-Planning.aspx |
+| 6 | Annual Retirement Income Calculator | investor.sebi.gov.in | https://investor.sebi.gov.in/calc/retirement.html |
+| 7 | Retirement Income Calculator - Vanguard | investor.vanguard.com | https://investor.vanguard.com/tools-calculators/retirement-income-calculator |
+| 8 | Retirement Planning Calculator Online | www.sc.bank.in | https://www.sc.bank.in/priority/retirement-planning-calculator/ |
+| 9 | Retirement Calculator | www.ramseysolutions.com | https://www.ramseysolutions.com/retirement/retirement-calculator?srsltid=AY6E962ay4qncjP9tFE3clmlkWSScSbWZz7uVfQ9dSBbVvokog4BAd9M |
+| 10 | Retirement Planning Calculator | www.mutualfundssahihai.com | https://www.mutualfundssahihai.com/en/calculators/retirement-planning-calculator |
+
+### ID 019 — retirement savings calculator — Canada (locationCode 2124) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Retirement Savings Calculator | www.sunlife.ca | https://www.sunlife.ca/en/tools-and-resources/tools-and-calculators/retirement-savings-calculator/ |
+| 2 | Retirement Savings Calculator | mdm.ca | https://mdm.ca/learn/retirement-savings-calculator |
+| 3 | Free Canadian Retirement Calculator | www.wealthsimple.com | https://www.wealthsimple.com/en-ca/tool/retirement-calculator |
+| 4 | Canadian Retirement Income Calculator | www.canada.ca | https://www.canada.ca/en/services/benefits/publicpensions/cpp/retirement-income-calculator.html |
+| 5 | Retirement savings calculator | www.scotiabank.com | https://www.scotiabank.com/ca/en/personal/investing/retirement-savings-plans/retirement-savings-calculator.html |
+| 6 | Retirement Calculator \| TD Canada Trust | ix1.apps.td.com | https://ix1.apps.td.com/td-retirement-tool/ |
+| 7 | Retirement Savings Calculator | www.cibc.com | https://www.cibc.com/en/personal-banking/smart-advice/tools-calculators/retirement-savings-calculator.html |
+| 8 | Retirement Income calculator | www.canadalife.com | https://www.canadalife.com/investing-saving/retirement/retirement-income-calculator.html |
+| 9 | RRSP Savings Calculator | www.getsmarteraboutmoney.ca | https://www.getsmarteraboutmoney.ca/calculators/rrsp-savings-calculator/ |
+| 10 | Retirement calculator: Are you saving enough? | www.edwardjones.ca | https://www.edwardjones.ca/ca-en/market-news-insights/financial-calculators/retirement-calculator |
+
+### ID 019 — retirement savings calculator — Australia (locationCode 2036) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Retirement planner - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/plan-for-your-retirement/retirement-planner |
+| 2 | Retirement Income Calculator | www.australiansuper.com | https://www.australiansuper.com/education-advice/calculators/retirement-income-calculator |
+| 3 | Super projection & Retirement Savings Calculator | www.unisuper.com.au | https://www.unisuper.com.au/retirement/retirement-savings-calculator |
+| 4 | How much will you need to retire? | supercalcs.com.au | https://supercalcs.com.au/ris9/mst |
+| 5 | Retirement calculator \| Retirement planner \| ART | www.australianretirementtrust.com.au | https://www.australianretirementtrust.com.au/learn/tools/retirement-calculator |
+| 6 | Retirement Calculator Australia \| Estimate your super and ... | www.challenger.com.au | https://www.challenger.com.au/individual/help-and-support/tools-and-calculators/Retire-with-Confidence-tool |
+| 7 | Retirement income calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/retirement-income-sources/retirement-income-calculator |
+| 8 | Retirement Calculator \| Colonial First State | www.cfs.com.au | https://www.cfs.com.au/retirement-calculator |
+| 9 | Retirement Savings Calculator | www.ngssuper.com.au | https://www.ngssuper.com.au/insights/preparing-to-retire/retirement-savings-calculator |
+| 10 | Tools and calculators | aware.com.au | https://aware.com.au/member/what-we-offer/tools-and-calculators |
+
+### ID 020 — 401k contribution calculator — USA (locationCode 2840) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | 401K Calculator | www.calculator.net | https://www.calculator.net/401k-calculator.html |
+| 2 | Calculator: How 401(k) Contributions Affect Your Paycheck | www.americancentury.com | https://www.americancentury.com/plan/calculators/401k-contribution-calculator/ |
+| 3 | 401k Savings Calculator | www.mbcbank.com | https://www.mbcbank.com/calculator/retire-401k |
+| 4 | Your Contribution Maximizer | contributionmaximizer.com | https://contributionmaximizer.com/ |
+| 5 | 401(k) Calculator - Paycheck Tools | www.nationalpayrollweek.com | https://www.nationalpayrollweek.com/401k-calculator/ |
+| 6 | Paycheck Impact Calculator | www.nrsforu.com | https://www.nrsforu.com/rsc-preauth/tools-and-calculators/paycheck-impact-calculator/ |
+| 7 | 401(k) Contribution Calculator for 2026 and 2027 | www.modernwealthllc.com | https://www.modernwealthllc.com/calculators/401k-contribution/ |
+| 8 | 401(k) Calculator | www.lincolninvestment.com | https://www.lincolninvestment.com/FinancialCalculators/401k |
+| 9 | 401(k) Retirement Calculator | www.forbes.com | https://www.forbes.com/advisor/retirement/401k-calculator/ |
+| 10 | 401(k) Calculator - How Much Could Your 401(k) Be Worth? | smartasset.com | https://smartasset.com/retirement/401k-calculator |
+
+### ID 020 — 401k contribution calculator — UK (locationCode 2826) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | 401K Calculator | www.calculator.net | https://www.calculator.net/401k-calculator.html |
+| 2 | Calculator: How 401(k) Contributions Affect Your Paycheck | www.americancentury.com | https://www.americancentury.com/plan/calculators/401k-contribution-calculator/ |
+| 3 | Your Contribution Maximizer | contributionmaximizer.com | https://contributionmaximizer.com/ |
+| 4 | 401(k) Contribution Calculator \| John Hancock Retirement | myplan.johnhancock.com | https://myplan.johnhancock.com/us/en/calculators/increasing-contribution-calculator |
+| 5 | 401(k) Calculator | www.lincolninvestment.com | https://www.lincolninvestment.com/FinancialCalculators/401k |
+| 6 | 401k Savings Calculator | www.mbcbank.com | https://www.mbcbank.com/calculator/retire-401k |
+| 7 | 401k Savings Calculator | www.bankofengland-ar.com | https://www.bankofengland-ar.com/calculator/retire-401k |
+| 8 | 401(k) Savings Calculator | www.nerdwallet.com | https://www.nerdwallet.com/retirement/calculators/401k-calculator |
+| 9 | Federated Hermes \| Meeting the diverse and evolving needs ... | www.federatedhermes.com | https://www.federatedhermes.com/ |
+| 10 | Workplace pension contribution calculator | www.moneyhelper.org.uk | https://www.moneyhelper.org.uk/en/pensions-and-retirement/building-your-retirement-pot/workplace-pension-calculator |
+
+### ID 020 — 401k contribution calculator — India (locationCode 2356) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | 401K Calculator | www.calculator.net | https://www.calculator.net/401k-calculator.html |
+| 2 | Calculator: How 401(k) Contributions Affect Your Paycheck | www.americancentury.com | https://www.americancentury.com/plan/calculators/401k-contribution-calculator/ |
+| 3 | Your Contribution Maximizer | contributionmaximizer.com | https://contributionmaximizer.com/ |
+| 4 | 401(k) Calculator | www.mutualofamerica.com | https://www.mutualofamerica.com/retirement-savings/Retire |
+| 5 | 401(k) Contribution Calculator \| John Hancock Retirement | myplan.johnhancock.com | https://myplan.johnhancock.com/us/en/calculators/increasing-contribution-calculator |
+| 6 | 401(k) Calculator | www.lincolninvestment.com | https://www.lincolninvestment.com/FinancialCalculators/401k |
+| 7 | 401(k) Savings Calculator | www.nerdwallet.com | https://www.nerdwallet.com/retirement/calculators/401k-calculator |
+| 8 | 401(k) Retirement Calculator | www.forbes.com | https://www.forbes.com/advisor/retirement/401k-calculator/ |
+| 9 | Small Business Retirement Contribution Calculator | www.schwab.com | https://www.schwab.com/small-business-retirement-plans/calculators-tools-and-resources/contribution-calculator |
+| 10 | Self-Employed 401(k) Contributions Calculator | www.aarp.org | https://www.aarp.org/money/retirement/self-employed-401k-calculator/ |
+
+### ID 020 — 401k contribution calculator — Canada (locationCode 2124) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Calculator: How 401(k) Contributions Affect Your Paycheck | www.americancentury.com | https://www.americancentury.com/plan/calculators/401k-contribution-calculator/ |
+| 2 | 401(k) Contribution Calculator \| John Hancock Retirement | myplan.johnhancock.com | https://myplan.johnhancock.com/us/en/calculators/increasing-contribution-calculator |
+| 3 | 401(k) Calculator | www.mutualofamerica.com | https://www.mutualofamerica.com/retirement-savings/Retire |
+| 4 | Your Contribution Maximizer | contributionmaximizer.com | https://contributionmaximizer.com/ |
+| 5 | 401(k) Calculator | www.lincolninvestment.com | https://www.lincolninvestment.com/FinancialCalculators/401k |
+| 6 | Paycheck Impact Calculator | www.nrsforu.com | https://www.nrsforu.com/rsc-preauth/tools-and-calculators/paycheck-impact-calculator/ |
+| 7 | 401(k) Retirement Calculator | www.forbes.com | https://www.forbes.com/advisor/retirement/401k-calculator/ |
+| 8 | Canadian Retirement Income Calculator | www.canada.ca | https://www.canada.ca/en/services/benefits/publicpensions/cpp/retirement-income-calculator.html |
+| 9 | Retirement Account Contribution Accelerator | www.dinkytown.net | https://www.dinkytown.net/java/retirement-account-contribution-accelerator.html |
+| 10 | Retirement Calculator | www.ramseysolutions.com | https://www.ramseysolutions.com/retirement/retirement-calculator?srsltid=AY6E960uSJnmRPZO8izcMCogjer185F59zuhnRzd9m-Rwney-7xWZaC9 |
+
+### ID 020 — 401k contribution calculator — Australia (locationCode 2036) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Calculator: How 401(k) Contributions Affect Your Paycheck | www.americancentury.com | https://www.americancentury.com/plan/calculators/401k-contribution-calculator/ |
+| 2 | 401(k) Contribution Calculator \| John Hancock Retirement | myplan.johnhancock.com | https://myplan.johnhancock.com/us/en/calculators/increasing-contribution-calculator |
+| 3 | 401(k) Calculator | www.lincolninvestment.com | https://www.lincolninvestment.com/FinancialCalculators/401k |
+| 4 | 401(k) Calculator | www.mutualofamerica.com | https://www.mutualofamerica.com/retirement-savings/Retire |
+| 5 | Salary, Payroll, 401k, Tax and Health & Benefits Calculators | www.adp.com | https://www.adp.com/resources/tools/calculators |
+| 6 | Your Contribution Maximizer | contributionmaximizer.com | https://contributionmaximizer.com/ |
+| 7 | Super Contributions Calculator | www.australiansuper.com | https://www.australiansuper.com/education-advice/calculators/super-contributions-calculator |
+| 8 | 401K Calculator | www.calculator.net | https://www.calculator.net/401k-calculator.html |
+| 9 | 401(k) Contribution Calculator for 2026 and 2027 | www.modernwealthllc.com | https://www.modernwealthllc.com/calculators/401k-contribution/ |
+| 10 | 401(k) Retirement Calculator | www.forbes.com | https://www.forbes.com/advisor/retirement/401k-calculator/ |
+
+### ID 021 — roth vs traditional ira comparison — USA (locationCode 2840) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Compare Roth IRA vs. Traditional IRA | www.fidelity.com | https://www.fidelity.com/retirement/roth-ira/ira-comparison |
+| 2 | Roth IRA vs. Traditional IRA: Rules & Tax Benefits - Vanguard | investor.vanguard.com | https://investor.vanguard.com/investor-resources-education/iras/roth-vs-traditional-ira |
+| 3 | Traditional and Roth IRAs \| Internal Revenue Service | www.irs.gov | https://www.irs.gov/retirement-plans/traditional-and-roth-iras |
+| 4 | Roth IRA vs. Traditional IRA | www.schwab.com | https://www.schwab.com/ira/roth-vs-traditional-ira |
+| 5 | Which IRA is Right for Me? (Roth vs. Traditional) | www.missionsquare.com | https://www.missionsquare.com/resources/which-ira-is-right-for-me |
+| 6 | Roth IRA vs. Traditional IRA \| Compare IRAs | www.troweprice.com | https://www.troweprice.com/personal-investing/accounts/retirement/ira/roth-ira-vs-traditional-ira.html |
+| 7 | 8 FAQs on traditional vs. Roth IRAs | blog.massmutual.com | https://blog.massmutual.com/retiring-investing/iras-traditional-roth |
+| 8 | Roth IRA vs. Traditional IRA Calculator | www.moaa.org | https://www.moaa.org/content/benefits-and-discounts/finance/Calculators/roth-ira-vs.-traditional-ira-calculator/ |
+| 9 | Roth IRA vs. Traditional IRA: Key Differences and Which Is ... | www.sofi.com | https://www.sofi.com/invest/ira/roth-vs-traditional-ira/ |
+| 10 | What is the Difference Between a Traditional IRA and ... | www.youtube.com | https://www.youtube.com/watch?v=98kxnIcXOPg |
+
+### ID 021 — roth vs traditional ira comparison — UK (locationCode 2826) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Roth IRA vs. Traditional IRA: Rules & Tax Benefits - Vanguard | investor.vanguard.com | https://investor.vanguard.com/investor-resources-education/iras/roth-vs-traditional-ira |
+| 2 | Compare Roth IRA vs. Traditional IRA | www.fidelity.com | https://www.fidelity.com/retirement/roth-ira/ira-comparison |
+| 3 | Roth IRA vs. Traditional IRA | www.schwab.com | https://www.schwab.com/ira/roth-vs-traditional-ira |
+| 4 | Traditional vs. Roth IRA Calculator | www.voya.com | https://www.voya.com/individuals/learn/roth-ira-calculator |
+| 5 | Roth vs. Traditional IRA: Which Is Right For You? | www.nerdwallet.com | https://www.nerdwallet.com/retirement/learn/roth-or-traditional-ira-account |
+| 6 | Which IRA is Right for Me? (Roth vs. Traditional) | www.missionsquare.com | https://www.missionsquare.com/resources/which-ira-is-right-for-me |
+| 7 | Roth IRA vs. traditional IRA: Key differences and comparison | www.raisin.com | https://www.raisin.com/en-us/retirement/roth-ira-vs-traditional-ira/ |
+| 8 | Traditional versus Roth | www.bogleheads.org | https://www.bogleheads.org/wiki/Traditional_versus_Roth |
+| 9 | Traditional vs. Roth IRA: key differences & which to choose | www.prudential.com | https://www.prudential.com/financial-education/traditional-vs-roth-ira |
+| 10 | Traditional vs. Roth vs. SEP IRA: Differences? | www.investopedia.com | https://www.investopedia.com/ask/answers/08/roth-traditional-sep.asp |
+
+### ID 021 — roth vs traditional ira comparison — Canada (locationCode 2124) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Roth IRA vs. Traditional IRA: Rules & Tax Benefits - Vanguard | investor.vanguard.com | https://investor.vanguard.com/investor-resources-education/iras/roth-vs-traditional-ira |
+| 2 | Compare Roth IRA vs. Traditional IRA | www.fidelity.com | https://www.fidelity.com/retirement/roth-ira/ira-comparison |
+| 3 | Roth IRA vs. Traditional IRA | www.schwab.com | https://www.schwab.com/ira/roth-vs-traditional-ira |
+| 4 | Traditional and Roth IRAs \| Internal Revenue Service | www.irs.gov | https://www.irs.gov/retirement-plans/traditional-and-roth-iras |
+| 5 | Traditional vs. Roth IRA Calculator | www.voya.com | https://www.voya.com/individuals/learn/roth-ira-calculator |
+| 6 | Roth IRA vs. Traditional IRA: Key Differences and Which Is ... | www.sofi.com | https://www.sofi.com/invest/ira/roth-vs-traditional-ira/ |
+| 7 | Roth IRA vs. Traditional IRA : r/FinancialPlanning | www.reddit.com | https://www.reddit.com/r/FinancialPlanning/comments/1i9xlhr/roth_ira_vs_traditional_ira/ |
+| 8 | Roth vs. traditional IRAs: Which should I choose? | www.empower.com | https://www.empower.com/the-currency/work/roth-ira-vs-traditional-ira |
+| 9 | Roth vs. Traditional IRA: Which Is Right For You? | www.nerdwallet.com | https://www.nerdwallet.com/retirement/learn/roth-or-traditional-ira-account |
+| 10 | What is the Difference Between a Traditional IRA and ... | www.youtube.com | https://www.youtube.com/watch?v=98kxnIcXOPg |
+
+### ID 022 — inflation calculator — USA (locationCode 2840) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Inflation Calculator \| Find US Dollar's Value From 1913-2026 | www.usinflationcalculator.com | https://www.usinflationcalculator.com/ |
+| 2 | Inflation Calculator | www.calculator.net | https://www.calculator.net/inflation-calculator.html |
+| 3 | U.S. Inflation Calculator: 1635→2026, Department of Labor data | www.in2013dollars.com | https://www.in2013dollars.com/ |
+| 4 | Inflation Calculator | www.minneapolisfed.org | https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator |
+| 5 | Inflation calculator | www.bankofengland.co.uk | https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator |
+| 6 | CPI Inflation Calculator | www.bls.gov | https://www.bls.gov/data/inflation_calculator.htm |
+| 7 | Inflation Calculator | usafacts.org | https://usafacts.org/answers/inflation-calculator/ |
+| 8 | Inflation Calculator (2026) | smartasset.com | https://smartasset.com/investing/inflation-calculator |
+| 9 | Cost of Living Calculator: What is Your Dollar Worth Today? | aier.org | https://aier.org/cost-of-living-calculator/ |
+| 10 | The Inflation Calculator - Morgan Friedman | westegg.com | https://westegg.com/inflation/ |
+
+### ID 022 — inflation calculator — UK (locationCode 2826) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Inflation calculator | www.bankofengland.co.uk | https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator |
+| 2 | CPI Inflation Calculator | www.bls.gov | https://www.bls.gov/data/inflation_calculator.htm |
+| 3 | Inflation Calculator | www.calculator.net | https://www.calculator.net/inflation-calculator.html |
+| 4 | Free RPI Inflation Calculator UK | www.hl.co.uk | https://www.hl.co.uk/tools/calculators/inflation-calculator |
+| 5 | Calculate the effect of inflation | www.wesleyan.co.uk | https://www.wesleyan.co.uk/savings-and-investments/inflation-calculator |
+| 6 | Historical UK inflation rates and price conversion calculator | iamkate.com | https://iamkate.com/data/uk-inflation/ |
+| 7 | Inflation Calculator — UK & International (2000–2025) | governstack.co.uk | https://governstack.co.uk/tools/inflation-calculator |
+| 8 | Inflation calculator \| Measure the impact of inflation | www.aviva.co.uk | https://www.aviva.co.uk/retirement/aviva-pension/inflation-calculator/ |
+| 9 | Inflation Calculator \| USD, GBP, EUR & 8 Currencies — 1913 ... | www.globalinflationcalculator.com | https://www.globalinflationcalculator.com/ |
+| 10 | UK Inflation Calculator: GBP from 1751 to 2026 | www.in2013dollars.com | https://www.in2013dollars.com/UK-inflation |
+
+### ID 022 — inflation calculator — India (locationCode 2356) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Inflation Calculator | investor.sebi.gov.in | https://investor.sebi.gov.in/calculators/inflation_calculator.html |
+| 2 | Calculate Inflation in India | groww.in | https://groww.in/calculators/inflation-calculator |
+| 3 | Inflation Calculator | www.sbisecurities.in | https://www.sbisecurities.in/calculators/inflation-calculator |
+| 4 | Inflation calculator | www.bankofengland.co.uk | https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator |
+| 5 | Inflation Calculator | www.calculator.net | https://www.calculator.net/inflation-calculator.html |
+| 6 | CPI Inflation Calculator | www.bls.gov | https://www.bls.gov/data/inflation_calculator.htm |
+| 7 | Inflation Calculator - Calculate Future Value Online | mf.nipponindiaim.com | https://mf.nipponindiaim.com/knowledge-center/tools/inflation-calculator |
+| 8 | Calculate Inflation in India Online | www.motilaloswalmf.com | https://www.motilaloswalmf.com/calculators/inflation-calculator |
+| 9 | Inflation Calculator – Calculate Future Value Online | www.mutualfundssahihai.com | https://www.mutualfundssahihai.com/en/calculators/inflation-calculator |
+| 10 | Inflation Value Calculator — India | eztax.in | https://eztax.in/inflation-value-calculator |
+
+### ID 022 — inflation calculator — Australia (locationCode 2036) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Inflation Calculator \| RBA | www.rba.gov.au | https://www.rba.gov.au/calculator/ |
+| 2 | Inflation Calculator | www.calculator.net | https://www.calculator.net/inflation-calculator.html |
+| 3 | CPI Inflation Calculator | www.bls.gov | https://www.bls.gov/data/inflation_calculator.htm |
+| 4 | Inflation calculator | www.bankofengland.co.uk | https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator |
+| 5 | Inflation Calculator | www.minneapolisfed.org | https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator |
+| 6 | Australian Inflation Calculator | eresources.sl.nsw.gov.au | https://eresources.sl.nsw.gov.au/australian-inflation-calculator |
+| 7 | U.S. Inflation Calculator: 1635→2026, Department of Labor data | www.in2013dollars.com | https://www.in2013dollars.com/ |
+| 8 | Inflation calculator | www.rbnz.govt.nz | https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/inflation-calculator |
+| 9 | Inflation Calculator \| Find US Dollar's Value From 1913-2026 | www.usinflationcalculator.com | https://www.usinflationcalculator.com/ |
+| 10 | Inflation Calculator (2026) | smartasset.com | https://smartasset.com/investing/inflation-calculator |
+
+### ID 023 — cd calculator — Australia (locationCode 2036) — 10/10
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | CD Calculator | www.calculator.net | https://www.calculator.net/cd-calculator.html |
+| 2 | CD Calculator - Free Calculator for Certificate of Deposits | www.bankrate.com | https://www.bankrate.com/banking/cds/cd-calculator/ |
+| 3 | High Yield CD Calculator | www.marcus.com | https://www.marcus.com/us/en/financial-calculators/high-yield-cd-calculator |
+| 4 | CD Calculator | www.nerdwallet.com | https://www.nerdwallet.com/banking/calculators/cd-calculator |
+| 5 | CD Calculator - Calc - App Store - Apple | apps.apple.com | https://apps.apple.com/au/app/cd-calculator-calc/id1540530189 |
+| 6 | CD Calculator \| Find Your Certificate of Deposit Returns | www.cit.com | https://www.cit.com/cit-bank/resources/calculators/certificate-of-deposit-calculator |
+| 7 | CD Calculator Interest APY – Apps on ... | play.google.com | https://play.google.com/store/apps/details?id=com.trithuc.cdcalculator&hl=en_AU |
+| 8 | Certificate of Deposit Calculator | www.artisansbank.com | https://www.artisansbank.com/calculator/cert-deposit |
+| 9 | CD Calculator - Free download and install on Windows | apps.microsoft.com | https://apps.microsoft.com/detail/9nwc7xt4lhk2?hl=en-GB&gl=AU |
+| 10 | CD Calculator | banzai.org | https://banzai.org/wellness/resources/cd-calculator |
+
+### Batch 5 checkpoint reconciliation
+
+| ID | USA | UK | India | Canada | Australia | Complete sets |
+|---:|---:|---:|---:|---:|---:|---:|
+| 019 | 10/10 | Pending | 10/10 | 10/10 | 10/10 | 4/5 |
+| 020 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | 5/5 |
+| 021 | 10/10 | 10/10 | Pending | 10/10 | Pending | 3/5 |
+| 022 | 10/10 | 10/10 | 10/10 | Pending | 10/10 | 4/5 |
+| 023 | Pending | Pending | Pending | Pending | 10/10 | 1/5 |
+
+**Checkpoint:** 17/25 market-query sets retrieved and archived (170/250 organic rows). No partial market result was padded or inferred. Continue retrying the same original requests for every Pending cell. Batch 6 remains blocked until 25/25 sets and 250/250 rows are archived.
