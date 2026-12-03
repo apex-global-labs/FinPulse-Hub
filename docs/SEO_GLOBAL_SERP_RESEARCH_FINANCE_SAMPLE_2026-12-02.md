@@ -3428,3 +3428,60 @@ Capture settings for every pair: Google organic results, country location code a
 | 028 | 10 | 10 | 10 | 10 | 10 | 5/5 |
 
 **Batch 6 result:** 25/25 query-market pairs returned exactly 10 organic results; 250/250 organic rows are transcribed above. No substitute keywords were used. This completes Batch 6 only; the First-20 Research Gate remains NOT PASS until all 96 applicable pairs are complete and the evidence limitations are reconciled.
+
+
+## Batch 7 — IDs 029–033: request ledger and first retrieval checkpoint
+
+Canonical queries were read from `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`; no substitute queries were introduced. Settings: Google organic, depth 10, final URLs enabled, English (`en`), desktop; country codes USA 2840, UK 2826, India 2356, Canada 2124, Australia 2036.
+
+| ID | Tool | Canonical query | USA | UK | India | Canada | Australia |
+|---|---|---|---:|---:|---:|---:|---:|
+| 029 | Tax Refund Estimator | `tax refund estimator` | 2840 | 2826 | 2356 | 2124 | 2036 |
+| 030 | Salary Take-Home Calculator | `salary take-home calculator` | 2840 | 2826 | 2356 | 2124 | 2036 |
+| 031 | Paycheck Calculator | `paycheck calculator` | 2840 | 2826 | 2356 | 2124 | 2036 |
+| 032 | Payroll Calculator | `payroll calculator` | 2840 | 2826 | 2356 | 2124 | 2036 |
+| 033 | Overtime Pay Calculator | `overtime pay calculator` | 2840 | 2826 | 2356 | 2124 | 2036 |
+
+### Initial final-URL retrieval checkpoint
+
+**Request group 1**
+
+| ID | Market | Provider status | Organic rows returned |
+|---|---|---|---:|
+| 029 | USA | error | 0 |
+| 029 | UK | error | 0 |
+| 029 | India | error | 0 |
+| 029 | Canada | error | 0 |
+| 029 | Australia | error | 0 |
+| 030 | USA | error | 0 |
+| 030 | UK | error | 0 |
+| 030 | India | error | 0 |
+| 030 | Canada | error | 0 |
+| 030 | Australia | error | 0 |
+
+**Request group 2**
+
+| ID | Market | Provider status | Organic rows returned |
+|---|---|---|---:|
+| 031 | USA | error | 0 |
+| 031 | UK | error | 0 |
+| 031 | India | error | 0 |
+| 031 | Canada | error | 0 |
+| 031 | Australia | error | 0 |
+| 032 | USA | error | 0 |
+| 032 | UK | error | 0 |
+| 032 | India | error | 0 |
+| 032 | Canada | error | 0 |
+| 032 | Australia | error | 0 |
+
+**Request group 3**
+
+| ID | Market | Provider status | Organic rows returned |
+|---|---|---|---:|
+| 033 | USA | error | 0 |
+| 033 | UK | error | 0 |
+| 033 | India | error | 0 |
+| 033 | Canada | error | 0 |
+| 033 | Australia | error | 0 |
+
+**Checkpoint:** 0/25 pairs returned a complete ten-result organic set in the initial retrieval; 25/25 need exact-parameter retry if pending or incomplete. No partial set is represented as complete. Batch 7 remains active until all 25 pairs and 250 organic rows are archived.
