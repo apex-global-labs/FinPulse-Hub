@@ -4451,3 +4451,393 @@ All 25 market-query requests were submitted in three provider calls (10 + 10 + 5
 - Pending: **25/25**. Provider reports that final URL resolution takes a few minutes and requests an exact-parameter retry.
 - No results have been inferred, substituted, or marked complete. Only integer organic positions 1–10 with non-empty title, domain and final URL will count.
 - Batch 9 remains complete and is not being repeated. Batch 10 is the active batch; Batch 11 is blocked until Batch 10 reaches 25/25.
+
+
+## Batch 10 — final retrieval and completion (2026-12-03)
+
+All 25 market-query requests were rechecked with identical request parameters (`finalUrls:true`, `depth:10`, `languageCode:"en"`, `device:"desktop"`). Every pair now has a complete ordered organic positions 1–10 set. Batch 10 is **25/25 pairs and 250/250 organic rows complete**. The earlier first retrieval had a subset pending; exact retries resolved those without changing keywords or parameters.
+
+### ID 044 — emergency fund calculator — USA (locationCode 2840)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Emergency Fund Calculator: How Much Should I Have? | www.nerdwallet.com | https://www.nerdwallet.com/banking/learn/emergency-fund-calculator |
+| 2 | Emergency Fund Calculator: Find Out How Much You Need | www.sofi.com | https://www.sofi.com/calculators/emergency-fund-calculator/ |
+| 3 | Emergency Fund Calculator | usaaef.org | https://usaaef.org/budget-savings/savings/save-for-emergencies/how-much-should-i-save-for-emergencies/ |
+| 4 | Emergency Fund Calculator | www.navyfederal.org | https://www.navyfederal.org/makingcents/tools/emergency-fund-calculator.html |
+| 5 | Emergency Fund Calculator | www.empower.com | https://www.empower.com/calculators/emergency-fund |
+| 6 | Emergency Fund Calculator: Calculate Your Safety Net | www.pnc.com | https://www.pnc.com/es/calculators/wealth-management/safety-net-calculator.html |
+| 7 | Emergency Fund Calculator | www.53.com | https://www.53.com/content/fifth-third/en/personal-banking/planning/financial-calculators/emergency-fund-calculator.html |
+| 8 | Emergency Fund Calculator | www.flagstar.com | https://www.flagstar.com/personal/learn/calculators/savings/emergency-fund-calculator.html |
+| 9 | Emergency Fund Calculator \| Facet | facet.com | https://facet.com/calculators/emergency-fund-calculator/ |
+| 10 | Calculate Your Emergency Fund Amount the Easy Way | www.youtube.com | https://www.youtube.com/watch?v=FSinBdVqfBI |
+
+### ID 044 — emergency fund calculator — UK (locationCode 2826)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Emergency Fund Calculator \| Rainy Day Funds | www.hsbc.co.uk | https://www.hsbc.co.uk/financial-fitness/emergency-fund-calculator/ |
+| 2 | Calculate my emergency fund - Savings | www.lloydsbank.com | https://www.lloydsbank.com/savings/savings-calculator/emergency-rainy-day-fund.html |
+| 3 | Emergency fund calculator - Savings accounts | www.postoffice.co.uk | https://www.postoffice.co.uk/savings-accounts/savings-calculator/emergency-fund |
+| 4 | Emergency savings – how much is enough? | www.moneyhelper.org.uk | https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough |
+| 5 | Emergency Fund Calculator | savingtool.co.uk | https://savingtool.co.uk/emergency-fund-calculator |
+| 6 | Emergency Fund Calculator | www.navyfederal.org | https://www.navyfederal.org/makingcents/tools/emergency-fund-calculator.html |
+| 7 | Emergency Fund Calculator: Calculate Your Safety Net | www.pnc.com | https://www.pnc.com/es/calculators/wealth-management/safety-net-calculator.html |
+| 8 | Emergency Fund Calculator UK \| How Much Do You Need? | www.nisba.co.uk | https://www.nisba.co.uk/efc |
+| 9 | Emergency Fund Calculator: How Much Should I Have? | www.nerdwallet.com | https://www.nerdwallet.com/banking/learn/emergency-fund-calculator |
+| 10 | Emergency Fund Calculator & Financial Safety Planner | handyy.co.uk | https://handyy.co.uk/emergency-fund-calculator/ |
+
+### ID 044 — emergency fund calculator — India (locationCode 2356)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Emergency Fund Calculator Online | www.sbimf.com | https://www.sbimf.com/financial-planning-calculators/emergency-fund-calculator |
+| 2 | Emergency Fund Calculator | www.hdfcsec.com | https://www.hdfcsec.com/personal-finance/emergency-fund-calculator |
+| 3 | Emergency Fund Calculator: Plan Financial Security ... | www.sc.bank.in | https://www.sc.bank.in/emergency-calculator/ |
+| 4 | Emergency Fund Calculator – Plan Your Savings Corpus | www.pgimindia.com | https://www.pgimindia.com/mutual-funds/calculators/emergency-fund-calculator |
+| 5 | Emergency Fund Calculator India \| 3, 6, 9 & 12 Month Cover | www.finnovate.in | https://www.finnovate.in/emergency-fund-calculator |
+| 6 | Emergency Fund Calculator India | www.dealplexus.com | https://www.dealplexus.com/tools/emergency-fund-calculator |
+| 7 | Emergency Fund Calculator \| Free Online ... | flattrade.in | https://flattrade.in/calculator/emergency-fund/ |
+| 8 | Emergency Fund Calculator: How Much Should I Have? | www.nerdwallet.com | https://www.nerdwallet.com/banking/learn/emergency-fund-calculator |
+| 9 | Emergency Fund Calculator India – Months and Target \| nyvo | www.nyvo.money | https://www.nyvo.money/tools/emergency-fund-calculator |
+| 10 | Check out Emergency Fund Calculator | fi.money | https://fi.money/calculators/emergency-funds-calculator |
+
+### ID 044 — emergency fund calculator — Canada (locationCode 2124)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Emergency Fund Calculator | www.getsmarteraboutmoney.ca | https://www.getsmarteraboutmoney.ca/calculators/emergency-fund-calculator/ |
+| 2 | Emergency Fund Calculator | www.rbcroyalbank.com | https://www.rbcroyalbank.com/bank-accounts/savings-accounts/emergency-fund-calculator.html |
+| 3 | Setting up an emergency fund | www.canada.ca | https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/setting-up-emergency-funds.html |
+| 4 | Emergency Fund Calculator | usaaef.org | https://usaaef.org/budget-savings/savings/save-for-emergencies/how-much-should-i-save-for-emergencies/ |
+| 5 | Emergency Fund Calculator: Find Out How Much You Need | www.sofi.com | https://www.sofi.com/calculators/emergency-fund-calculator/ |
+| 6 | Emergency Fund Calculator | www.empower.com | https://www.empower.com/calculators/emergency-fund |
+| 7 | Emergency Fund Calculator \| Rainy Day Funds | www.hsbc.co.uk | https://www.hsbc.co.uk/financial-fitness/emergency-fund-calculator/ |
+| 8 | Emergency Fund Calculator: Calculate Your Safety Net | www.pnc.com | https://www.pnc.com/es/calculators/wealth-management/safety-net-calculator.html |
+| 9 | Emergency Fund Calculator | www.navyfederal.org | https://www.navyfederal.org/makingcents/tools/emergency-fund-calculator.html |
+| 10 | Emergency Savings Calculator | cfmws.ca | https://cfmws.ca/insurance-finance/financial-education/resources/calculators/emergency-savings-calculator |
+
+### ID 044 — emergency fund calculator — Australia (locationCode 2036)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Save for an emergency fund - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/saving/save-for-an-emergency-fund |
+| 2 | Emergency Fund Calculator | www.getsmarteraboutmoney.ca | https://www.getsmarteraboutmoney.ca/calculators/emergency-fund-calculator/ |
+| 3 | Emergency Fund Calculator Australia - AussieCalc | www.aussiecalc.au | https://www.aussiecalc.au/calculators/emergency-fund |
+| 4 | Emergency fund: how much should you save? | www.westpac.com.au | https://www.westpac.com.au/bank-accounts/savings-accounts/emergency-fund |
+| 5 | Emergency Fund Calculator | www.navyfederal.org | https://www.navyfederal.org/makingcents/tools/emergency-fund-calculator.html |
+| 6 | Emergency Fund Calculator \| Rainy Day Funds | www.hsbc.co.uk | https://www.hsbc.co.uk/financial-fitness/emergency-fund-calculator/ |
+| 7 | Emergency Fund Calculator: How Much Should I Have? | www.nerdwallet.com | https://www.nerdwallet.com/banking/learn/emergency-fund-calculator |
+| 8 | How much do you need in an emergency fund? | www.commbank.com.au | https://www.commbank.com.au/articles/financial-wellbeing/how-much-do-you-need-in-an-emergency-fund.html |
+| 9 | Calculate my emergency fund - Savings | www.lloydsbank.com | https://www.lloydsbank.com/savings/savings-calculator/emergency-rainy-day-fund.html |
+| 10 | Emergency Fund Calculator: Calculate Your Safety Net | www.pnc.com | https://www.pnc.com/es/calculators/wealth-management/safety-net-calculator.html |
+
+### ID 045 — net worth calculator — USA (locationCode 2840)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Net Worth Calculator: What is My Net Worth? | www.ramseysolutions.com | https://www.ramseysolutions.com/retirement/net-worth-calculator?srsltid=AY6E961GJXV63RUU1j5iJzoQRSl4aEjjWrZmegeGAAmh6g69sF-wbOna |
+| 2 | Net Worth Calculator: What Is My Net Worth? | www.nerdwallet.com | https://www.nerdwallet.com/investing/calculators/net-worth-calculator |
+| 3 | Net Worth Calculator \| Century Bank \| Santa Fe, NM | www.mycenturybank.com | https://www.mycenturybank.com/financial-calculators/net-worth |
+| 4 | Net Worth Calculator | www.aarp.org | https://www.aarp.org/money/retirement/net-worth-calculator/ |
+| 5 | Net Worth Calculator | www.visionretirement.com | https://www.visionretirement.com/net-worth-calculator |
+| 6 | Net Worth Calculator | www.empower.com | https://www.empower.com/tools/net-worth |
+| 7 | Calculate Your Net Worth Calculator | www.andrewsfcu.org | https://www.andrewsfcu.org/resources/financial-calculators/savings-spending-retirement/calculate-your-net-worth |
+| 8 | My team made a free calculator you can use to ... | www.facebook.com | https://www.facebook.com/OfficialGeorgeKamel/videos/my-team-made-a-free-calculator-you-can-use-to-calculate-your-net-worth-heres-a-l/1562717302017861/ |
+| 9 | Net Worth Calculator | www.schwabmoneywise.com | https://www.schwabmoneywise.com/net-worth-calculator |
+| 10 | Net Worth Calculator | www.raymondjames.com | https://www.raymondjames.com/addison-east/resources/calculators/net-worth |
+
+### ID 045 — net worth calculator — UK (locationCode 2826)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Net Worth Calculator: What is My Net Worth? | www.ramseysolutions.com | https://www.ramseysolutions.com/retirement/net-worth-calculator?srsltid=AY6E961-_sR0Lkpcaq_A7erkBpLID-WanYTPxNckcPy_JVXoF113QD15 |
+| 2 | Wealth Calculator | www.ons.gov.uk | https://www.ons.gov.uk/visualisations/dvc1802/calculator/index.html |
+| 3 | Free UK Net Worth & Wealth Calculator | lyfeguard.com | https://lyfeguard.com/tools/net-worth-calculator |
+| 4 | Net Worth Calculator UK · Free · See How You Compare | ukfinancecalculator.co.uk | https://ukfinancecalculator.co.uk/net-worth-calculator.html |
+| 5 | Net worth calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/managing-debt/net-worth-calculator |
+| 6 | Net Worth Calculator | www.getsmarteraboutmoney.ca | https://www.getsmarteraboutmoney.ca/calculators/net-worth-calculator/ |
+| 7 | Net Worth Calculator | investor.sebi.gov.in | https://investor.sebi.gov.in/calculators/Networth_Calculator.html |
+| 8 | Net Worth Calculator UK: Work Out Your Net Worth | emma-app.com | https://emma-app.com/net-worth-calculator |
+| 9 | Personal net worth calculator | www.ameriprise.com | https://www.ameriprise.com/financial-news-research/financial-calculators/net-worth-calculator |
+| 10 | Net Worth Calculator: What Is My Net Worth? | www.nerdwallet.com | https://www.nerdwallet.com/investing/calculators/net-worth-calculator |
+
+### ID 045 — net worth calculator — India (locationCode 2356)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Net Worth Calculator | investor.sebi.gov.in | https://investor.sebi.gov.in/calculators/Networth_Calculator.html |
+| 2 | Net Worth Calculator - Nippon India Mutual Fund | mf.nipponindiaim.com | https://mf.nipponindiaim.com/knowledge-center/tools/net-worth-calculator |
+| 3 | Net Worth Calculator: What is My Net Worth? | www.ramseysolutions.com | https://www.ramseysolutions.com/retirement/net-worth-calculator?srsltid=AY6E962NwjKe7OGBwKqtKbXXPfFnoa0yhxgpGzFqJ_fIKsPyb9Xxnt1Z |
+| 4 | Net Worth Calculator | investyadnya.in | https://investyadnya.in/net-worth-calculator |
+| 5 | Networth Calculator | www.advisorkhoj.com | https://www.advisorkhoj.com/tools-and-calculators/networth-calculator |
+| 6 | Personal net worth calculator | www.ameriprise.com | https://www.ameriprise.com/financial-news-research/financial-calculators/net-worth-calculator |
+| 7 | Net Worth Calculator - Track & Calculate Your Assets | fi.money | https://fi.money/calculators/calculate-net-worth |
+| 8 | Net Worth Calculator & Networth Planner - Eastern Financiers | www.easternfin.com | https://www.easternfin.com/tools-calculator/networth-calculator |
+| 9 | Net Worth Calculator: What Is My Net Worth? | www.nerdwallet.com | https://www.nerdwallet.com/investing/calculators/net-worth-calculator |
+| 10 | Net Worth Calculator \| Free Online ... | flattrade.in | https://flattrade.in/calculator/net-worth/ |
+
+### ID 045 — net worth calculator — Canada (locationCode 2124)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Net Worth Calculator | www.getsmarteraboutmoney.ca | https://www.getsmarteraboutmoney.ca/calculators/net-worth-calculator/ |
+| 2 | Net worth calculator | www.sunlife.ca | https://www.sunlife.ca/en/tools-and-resources/tools-and-calculators/net-worth-calculator/ |
+| 3 | Net worth calculator | mdm.ca | https://mdm.ca/learn/net-worth-calculator |
+| 4 | Net Worth Calculator | www.bmo.com | https://www.bmo.com/main/personal/financial-planning/net-worth-calculator/ |
+| 5 | Net Worth Calculator: What is My Net Worth? | www.ramseysolutions.com | https://www.ramseysolutions.com/retirement/net-worth-calculator?srsltid=AY6E963h1Of7uTPdhBVOPFeCSp_atyaY1PMSm2qAxoB1TEHNqKlRtKyG |
+| 6 | Net Worth Calculator | www.stridecu.ca | https://www.stridecu.ca/calculators/net-worth/ |
+| 7 | Net Worth \| CI Global Asset Management | www.cifinancial.com | https://www.cifinancial.com/ci-gam/ca/en/investor-resources/calculators-tools/net-worth.html |
+| 8 | Net worth calculator | www.educatorsfinancialgroup.ca | https://www.educatorsfinancialgroup.ca/networth-calculator/ |
+| 9 | Net worth calculator | www.neiinvestments.com | https://www.neiinvestments.com/resources/advisors-investors/calculators/net-worth-calculator.html |
+| 10 | Net Worth Calculator Canada | money.ca | https://money.ca/investing/net-worth/net-worth-calculator |
+
+### ID 045 — net worth calculator — Australia (locationCode 2036)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Net worth calculator - Moneysmart.gov.au | moneysmart.gov.au | https://moneysmart.gov.au/managing-debt/net-worth-calculator |
+| 2 | Net Worth Calculator: What is My Net Worth? | www.ramseysolutions.com | https://www.ramseysolutions.com/retirement/net-worth-calculator?srsltid=AY6E963McLJOyKrI59Om51cMAFPfMmw7XXuaqIPmvXLfgO16e-3vMntZ |
+| 3 | Net Worth Calculator | www.cwcu.com.au | https://www.cwcu.com.au/other-services/financial-tools/net-worth-calculator |
+| 4 | Net Worth Calculator | www.getsmarteraboutmoney.ca | https://www.getsmarteraboutmoney.ca/calculators/net-worth-calculator/ |
+| 5 | Calculate Your Net Worth Right Now | www.moneyhub.co.nz | https://www.moneyhub.co.nz/net-worth-calculator.html |
+| 6 | How to Determine Your Net Worth | www.commbank.com.au | https://www.commbank.com.au/brighter/financial-fitness/know/lesson-3-3.html |
+| 7 | Personal net worth calculator | www.ameriprise.com | https://www.ameriprise.com/financial-news-research/financial-calculators/net-worth-calculator |
+| 8 | Net Worth Calculator: What Is My Net Worth? | www.nerdwallet.com | https://www.nerdwallet.com/investing/calculators/net-worth-calculator |
+| 9 | Net worth calculator - what you own minus what you owe | wealth.link.com.au | https://wealth.link.com.au/net-worth-calculator |
+| 10 | Net Worth Calculator Australia | crownmoney.com.au | https://crownmoney.com.au/tools/net-worth |
+
+### ID 046 — basic arithmetic calculator — USA (locationCode 2840)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Basic Calculator | www.calculator.net | https://www.calculator.net/basic-calculator.html |
+| 2 | Basic Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/basic.php |
+| 3 | Simple Calculator - Free Online Calculator | www.online-calculator.com | https://www.online-calculator.com/simple-calculator/ |
+| 4 | Simple Calculator - free basic calculator online | calculator-1.com | https://calculator-1.com/simple/ |
+| 5 | Simple Calculator - SimpleCalc - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.everydaycalculation.casiocalculator&hl=en_US |
+| 6 | The Online Calculator | www.theonlinecalculator.com | https://www.theonlinecalculator.com/ |
+| 7 | TI-84 Calculator - 03 - Basic Arithmetic and Exponents | www.youtube.com | https://www.youtube.com/watch?v=zckSbI3eowU |
+| 8 | How to use a simple calculator | www.youtube.com | https://www.youtube.com/watch?v=Xe-OcfEmtyk |
+| 9 | Math Calculators | www.calculator.net | https://www.calculator.net/math-calculator.html |
+| 10 | Simple Arithmetic Calculator Options | www.facebook.com | https://www.facebook.com/fb-answers/simple-arithmetic-calculator-options/ |
+
+### ID 046 — basic arithmetic calculator — UK (locationCode 2826)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Basic Calculator | www.calculator.net | https://www.calculator.net/basic-calculator.html |
+| 2 | Basic Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/basic.php |
+| 3 | Simple Calculator - Free Online Calculator | www.online-calculator.com | https://www.online-calculator.com/simple-calculator/ |
+| 4 | Simple Calculator - free basic calculator online | calculator-1.com | https://calculator-1.com/simple/ |
+| 5 | Simple Calculator - SimpleCalc - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.everydaycalculation.casiocalculator&hl=en |
+| 6 | The Online Calculator | www.theonlinecalculator.com | https://www.theonlinecalculator.com/ |
+| 7 | How to use a simple calculator | www.youtube.com | https://www.youtube.com/watch?v=Xe-OcfEmtyk |
+| 8 | Simple Arithmetic Calculator Options | www.facebook.com | https://www.facebook.com/fb-answers/simple-arithmetic-calculator-options/ |
+| 9 | Math Calculators | www.calculator.net | https://www.calculator.net/math-calculator.html |
+| 10 | Let's build a Basic Arithmetic Calculator - For Beginners | www.youtube.com | https://www.youtube.com/watch?v=nsAFxnbKS-w |
+
+### ID 046 — basic arithmetic calculator — India (locationCode 2356)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Basic Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/basic.php |
+| 2 | Basic Calculator | www.calculator.net | https://www.calculator.net/basic-calculator.html |
+| 3 | Simple Calculator - Free Online Calculator | www.online-calculator.com | https://www.online-calculator.com/simple-calculator/ |
+| 4 | Simple Calculator - SimpleCalc - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.everydaycalculation.casiocalculator&hl=en |
+| 5 | Basic Calculator | leetcode.com | https://leetcode.com/problems/basic-calculator/ |
+| 6 | Simple Calculator - free basic calculator online | calculator-1.com | https://calculator-1.com/simple/ |
+| 7 | Simple Arithmetic Calculator using C (Functions & Switch ... | www.youtube.com | https://www.youtube.com/watch?v=hVlVHMBMXPA |
+| 8 | Basic Arithmetic and The Calculator | ojcsmath.edublogs.org | https://ojcsmath.edublogs.org/files/2020/06/AUSH0169.pdf |
+| 9 | Buy Basic Calculators Calculators Online at Best Prices In ... | www.flipkart.com | https://www.flipkart.com/pens-stationery/calculators/basic-calculators/pr?sid=dgv,qtq,qr0 |
+| 10 | Math Calculators | www.calculator.net | https://www.calculator.net/math-calculator.html |
+
+### ID 046 — basic arithmetic calculator — Canada (locationCode 2124)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Basic Calculator | www.calculator.net | https://www.calculator.net/basic-calculator.html |
+| 2 | Basic Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/basic.php |
+| 3 | Simple Calculator - Free Online Calculator | www.online-calculator.com | https://www.online-calculator.com/simple-calculator/ |
+| 4 | Simple Calculator - free basic calculator online | calculator-1.com | https://calculator-1.com/simple/ |
+| 5 | The Online Calculator | www.theonlinecalculator.com | https://www.theonlinecalculator.com/ |
+| 6 | Simple Calculator - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.pramod.simplecalculator&hl=en_CA |
+| 7 | How to use a simple calculator | www.youtube.com | https://www.youtube.com/watch?v=Xe-OcfEmtyk |
+| 8 | Math Calculators | www.calculator.net | https://www.calculator.net/math-calculator.html |
+| 9 | How to Calculate Faster than a Calculator - Mental Math #1 | www.youtube.com | https://www.youtube.com/watch?v=1wAr2Kbe-GM |
+| 10 | Grade 11 Math Literacy \| IEB & DBE | www.youtube.com | https://www.youtube.com/watch?v=Dv-4xNUp2lc |
+
+### ID 046 — basic arithmetic calculator — Australia (locationCode 2036)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Basic Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/basic.php |
+| 2 | Basic Calculator | www.calculator.net | https://www.calculator.net/basic-calculator.html |
+| 3 | Simple Calculator - Free Online Calculator | www.online-calculator.com | https://www.online-calculator.com/simple-calculator/ |
+| 4 | Simple Calculator - free basic calculator online | calculator-1.com | https://calculator-1.com/simple/ |
+| 5 | Simple Calculator - SimpleCalc – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.everydaycalculation.casiocalculator&hl=en_AU |
+| 6 | Grade 11 Math Literacy \| IEB & DBE | www.youtube.com | https://www.youtube.com/watch?v=Dv-4xNUp2lc |
+| 7 | The Online Calculator | www.theonlinecalculator.com | https://www.theonlinecalculator.com/ |
+| 8 | Math Calculators | www.calculator.net | https://www.calculator.net/math-calculator.html |
+| 9 | How to use a simple calculator | www.youtube.com | https://www.youtube.com/watch?v=Xe-OcfEmtyk |
+| 10 | Simple Arithmetic Calculator Options | www.facebook.com | https://www.facebook.com/fb-answers/simple-arithmetic-calculator-options/ |
+
+### ID 047 — fraction calculator — USA (locationCode 2840)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Fraction Calculator | www.calculator.net | https://www.calculator.net/fraction-calculator.html |
+| 2 | Visual Fraction Calculator | www.dadsworksheets.com | https://www.dadsworksheets.com/fraction-calculator.html |
+| 3 | Fraction Calculator | www.mathpapa.com | https://www.mathpapa.com/fraction-calculator.html |
+| 4 | Fractions Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/fractions.php |
+| 5 | Fractions Calculator | www.symbolab.com | https://www.symbolab.com/solver/fractions-calculator |
+| 6 | Fraction Calculator | www.youtube.com | https://www.youtube.com/watch?v=VO4gzKp3AEk |
+| 7 | Fraction Calculator | mathcracker.com | https://mathcracker.com/fraction-calculator |
+| 8 | Free Fraction Calculator Online - Better Analyst | betteranalyst.com | https://betteranalyst.com/fraction-calculator |
+| 9 | Fractions Calculator \| Add, Subtract, Multiply & Divide ... | www.mometrix.com | https://www.mometrix.com/academy/fractions-calculator/ |
+| 10 | Fraction Calculator — Add, Subtract, Multiply & Divide | brighterly.com | https://brighterly.com/calculator/fraction-calculator/ |
+
+### ID 047 — fraction calculator — UK (locationCode 2826)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Fraction Calculator | www.calculator.net | https://www.calculator.net/fraction-calculator.html |
+| 2 | Fraction Calculator | www.mathpapa.com | https://www.mathpapa.com/fraction-calculator.html |
+| 3 | Fractions Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/fractions.php |
+| 4 | Fraction calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=andrei.brusentcov.fractioncalculator.free&hl=en_GB |
+| 5 | Visual Fraction Calculator | www.dadsworksheets.com | https://www.dadsworksheets.com/fraction-calculator.html |
+| 6 | How to Calculate ANY Fraction Easily! | www.youtube.com | https://www.youtube.com/watch?v=EKoI1hYbpA4 |
+| 7 | Free Fraction Calculator | www.math-salamanders.com | https://www.math-salamanders.com/free-fraction-calculator.html |
+| 8 | Fractions Calculator | www.symbolab.com | https://www.symbolab.com/solver/fractions-calculator |
+| 9 | Fraction Calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=se.eldstorm.fractioncalculator&hl=en_GB |
+| 10 | Fractions using a Calculator | www.youtube.com | https://www.youtube.com/watch?v=Kw2rMjNWzfo |
+
+### ID 047 — fraction calculator — India (locationCode 2356)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Fraction Calculator | www.calculator.net | https://www.calculator.net/fraction-calculator.html |
+| 2 | Fraction calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=andrei.brusentcov.fractioncalculator.free&hl=en_IN |
+| 3 | Fraction Calculator | www.mathpapa.com | https://www.mathpapa.com/fraction-calculator.html |
+| 4 | Fractions Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/fractions.php |
+| 5 | How to Calculate ANY Fraction Easily! | www.youtube.com | https://www.youtube.com/watch?v=EKoI1hYbpA4 |
+| 6 | Visual Fraction Calculator | www.dadsworksheets.com | https://www.dadsworksheets.com/fraction-calculator.html |
+| 7 | Fraction Calculator Quick – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.evmodu.fraction_calculator_quick&hl=en_IN |
+| 8 | Fractions Calculator | www.symbolab.com | https://www.symbolab.com/solver/fractions-calculator |
+| 9 | Fractions using a Calculator | www.youtube.com | https://www.youtube.com/watch?v=Kw2rMjNWzfo |
+| 10 | Fraction calculator : Addition, Subtraction, Multiplication ... | physicscatalyst.com | https://physicscatalyst.com/calculators/maths/fraction-calculator.php |
+
+### ID 047 — fraction calculator — Canada (locationCode 2124)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Fraction Calculator | www.calculator.net | https://www.calculator.net/fraction-calculator.html |
+| 2 | Fraction Calculator | www.mathpapa.com | https://www.mathpapa.com/fraction-calculator.html |
+| 3 | Fraction calculator - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=andrei.brusentcov.fractioncalculator.free&hl=en_CA |
+| 4 | Fractions Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/fractions.php |
+| 5 | Visual Fraction Calculator | www.dadsworksheets.com | https://www.dadsworksheets.com/fraction-calculator.html |
+| 6 | Fractions Calculator | www.symbolab.com | https://www.symbolab.com/solver/fractions-calculator |
+| 7 | How to Calculate ANY Fraction Easily! | www.youtube.com | https://www.youtube.com/watch?v=EKoI1hYbpA4 |
+| 8 | Free Fraction Calculator | www.math-salamanders.com | https://www.math-salamanders.com/free-fraction-calculator.html |
+| 9 | Fraction Calculator & Solver - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.ba.fractioncalculator&hl=en_CA |
+| 10 | Fraction calculator : Addition, Subtraction, Multiplication ... | physicscatalyst.com | https://physicscatalyst.com/calculators/maths/fraction-calculator.php |
+
+### ID 047 — fraction calculator — Australia (locationCode 2036)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Fraction Calculator | www.calculator.net | https://www.calculator.net/fraction-calculator.html |
+| 2 | Fraction Calculator | www.mathpapa.com | https://www.mathpapa.com/fraction-calculator.html |
+| 3 | Fraction calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=andrei.brusentcov.fractioncalculator.free&hl=en_AU |
+| 4 | Fractions Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/fractions.php |
+| 5 | Visual Fraction Calculator | www.dadsworksheets.com | https://www.dadsworksheets.com/fraction-calculator.html |
+| 6 | Fractions Calculator | www.symbolab.com | https://www.symbolab.com/solver/fractions-calculator |
+| 7 | Free Fraction Calculator | www.math-salamanders.com | https://www.math-salamanders.com/free-fraction-calculator.html |
+| 8 | How to Calculate ANY Fraction Easily! | www.youtube.com | https://www.youtube.com/watch?v=EKoI1hYbpA4 |
+| 9 | Fractions Calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=stephenssoftware.basiccalculator&hl=en_AU |
+| 10 | How to calculate with fractions | www.youtube.com | https://www.youtube.com/watch?v=9TI6EyCu0_g |
+
+### ID 048 — mixed number calculator — USA (locationCode 2840)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mixed Numbers Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/mixednumbers.php |
+| 2 | Fraction Calculator | www.calculator.net | https://www.calculator.net/fraction-calculator.html |
+| 3 | Mixed Number Calculator \| Add, Subtract, Multiply & Divide | www.mometrix.com | https://www.mometrix.com/academy/mixed-number-calculator/ |
+| 4 | Improper Fractions to Mixed Numbers with Calculator | www.youtube.com | https://www.youtube.com/watch?v=VjKSOd-jkPQ |
+| 5 | Mixed Fraction Calculator - Fractions and Whole Numbers | vizgpt.ai | https://vizgpt.ai/tools/mixed-numbers-calculator |
+| 6 | Fractions and Mixed Numbers | www.mathcelebrity.com | https://www.mathcelebrity.com/fraction.php |
+| 7 | Mixed Number Calculator - Steps and Conversions | coddy.tech | https://coddy.tech/math/calculators/mixed-number-calculator |
+| 8 | Mixed Number Calculator - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.calculatorio.mixed_numbers&hl=en_US |
+| 9 | Add or Subtract Mixed Numbers with a Calculator | www.youtube.com | https://www.youtube.com/watch?v=r7kI_NBlB9A |
+| 10 | Free Mixed Number Calculator Online - Better Analyst | betteranalyst.com | https://betteranalyst.com/mixed-number |
+
+### ID 048 — mixed number calculator — UK (locationCode 2826)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mixed Numbers Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/mixednumbers.php |
+| 2 | Mixed Number Calculator \| Add, Subtract, Multiply & Divide | www.mometrix.com | https://www.mometrix.com/academy/mixed-number-calculator/ |
+| 3 | Fraction Calculator | www.calculator.net | https://www.calculator.net/fraction-calculator.html?c2d1=0.8&ctype=2&x=0&y=0 |
+| 4 | Improper Fractions to Mixed Numbers with Calculator | www.youtube.com | https://www.youtube.com/watch?v=VjKSOd-jkPQ |
+| 5 | Fractions and Mixed Numbers | www.mathcelebrity.com | https://www.mathcelebrity.com/fraction.php |
+| 6 | Use a Calculator for Mixed Numbers | www.youtube.com | https://www.youtube.com/watch?v=NGz6VEwIZAY |
+| 7 | Mixed Fraction Calculator - Fractions and Whole Numbers | vizgpt.ai | https://vizgpt.ai/tools/mixed-numbers-calculator |
+| 8 | Mixed Number Calculator - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.calculatorio.mixed_numbers |
+| 9 | Improper Fractions to Mixed Numbers Conversion | www.alcula.com | https://www.alcula.com/calculators/math/improper-to-mixed-numbers/ |
+| 10 | Free Mixed Number Calculator Online - Better Analyst | betteranalyst.com | https://betteranalyst.com/mixed-number |
+
+### ID 048 — mixed number calculator — India (locationCode 2356)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mixed Numbers Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/mixednumbers.php |
+| 2 | Fraction Calculator | www.calculator.net | https://www.calculator.net/fraction-calculator.html |
+| 3 | Improper Fractions to Mixed Numbers with Calculator | www.youtube.com | https://www.youtube.com/watch?v=VjKSOd-jkPQ |
+| 4 | Mixed Number Calculator \| Add, Subtract, Multiply & Divide | www.mometrix.com | https://www.mometrix.com/academy/mixed-number-calculator/ |
+| 5 | Free Mixed Number Calculator Online - Better Analyst | betteranalyst.com | https://betteranalyst.com/mixed-number |
+| 6 | Use a Calculator for Mixed Numbers | www.youtube.com | https://www.youtube.com/watch?v=NGz6VEwIZAY |
+| 7 | Mixed Number Calculator: Convert & Simplify | www.mathway.com | https://www.mathway.com/Calculator/mixed-number-calculator |
+| 8 | Fraction & Mixed Number Calculator \| Padasalai Tools | www.padasalai.app | https://www.padasalai.app/tools/fraction-mixed-number-calculator |
+| 9 | Mixed Number Calculator | www.inchcalculator.com | https://www.inchcalculator.com/mixed-number-calculator/ |
+| 10 | Add or Subtract Mixed Numbers with a Calculator | www.youtube.com | https://www.youtube.com/watch?v=r7kI_NBlB9A |
+
+### ID 048 — mixed number calculator — Canada (locationCode 2124)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mixed Numbers Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/mixednumbers.php |
+| 2 | Fraction Calculator | www.calculator.net | https://www.calculator.net/fraction-calculator.html?c2d1=0.8&ctype=2&x=0&y=0 |
+| 3 | Mixed Number Calculator \| Add, Subtract, Multiply & Divide | www.mometrix.com | https://www.mometrix.com/academy/mixed-number-calculator/ |
+| 4 | Improper Fractions to Mixed Numbers with Calculator | www.youtube.com | https://www.youtube.com/watch?v=VjKSOd-jkPQ |
+| 5 | Fractions and Mixed Numbers | www.mathcelebrity.com | https://www.mathcelebrity.com/fraction.php |
+| 6 | Add or Subtract Mixed Numbers with a Calculator | www.youtube.com | https://www.youtube.com/watch?v=r7kI_NBlB9A |
+| 7 | Mixed Fraction Calculator - Fractions and Whole Numbers | vizgpt.ai | https://vizgpt.ai/tools/mixed-numbers-calculator |
+| 8 | Mixed Number Calculator - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.calculatorio.mixed_numbers |
+| 9 | Improper Fractions to Mixed Numbers Conversion | www.alcula.com | https://www.alcula.com/calculators/math/improper-to-mixed-numbers/ |
+| 10 | Improper Fraction Calculator | www.math-salamanders.com | https://www.math-salamanders.com/improper-fraction-calculator.html |
+
+### ID 048 — mixed number calculator — Australia (locationCode 2036)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Mixed Numbers Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/mixednumbers.php |
+| 2 | Mixed Number Calculator \| Add, Subtract, Multiply & Divide | www.mometrix.com | https://www.mometrix.com/academy/mixed-number-calculator/ |
+| 3 | Fraction Calculator | www.calculator.net | https://www.calculator.net/fraction-calculator.html |
+| 4 | Improper Fractions to Mixed Numbers with Calculator | www.youtube.com | https://www.youtube.com/watch?v=VjKSOd-jkPQ |
+| 5 | Fractions and Mixed Numbers | www.mathcelebrity.com | https://www.mathcelebrity.com/fraction.php |
+| 6 | Mixed Fraction Calculator - Fractions and Whole Numbers | vizgpt.ai | https://vizgpt.ai/tools/mixed-numbers-calculator |
+| 7 | Mixed Number Calculator - Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.calculatorio.mixed_numbers |
+| 8 | Change Fractions to Mixed Numbers on a Casio Calculator | www.youtube.com | https://www.youtube.com/watch?v=LjB1vIW-qzE |
+| 9 | Mixed Number Calculator - Steps and Conversions | coddy.tech | https://coddy.tech/math/calculators/mixed-number-calculator |
+| 10 | Improper Fractions to Mixed Numbers Conversion | www.alcula.com | https://www.alcula.com/calculators/math/improper-to-mixed-numbers/ |
+
+### Batch 10 final reconciliation
+
+- IDs 044–048: **5/5 calculator IDs complete**.
+- Market-query pairs: **25/25 complete** across USA, UK, India, Canada and Australia.
+- Organic rows: **250/250**, ten ordered positions per pair.
+- Pending: **0**.
+- Only integer organic positions 1–10 with non-empty title, domain and final URL were counted; no placeholder or inferred rows.
+- Provider-localized English desktop SERP snapshots; they do not independently verify physical searcher location, Google interface-language setting, or stable rankings. No search volume, traffic, CPC or GSC metrics are inferred.
+- Batch 10 is complete. Batch 11 may now begin under the five-ID batch sequence. This does not by itself pass the separate First-20 Research Gate.
