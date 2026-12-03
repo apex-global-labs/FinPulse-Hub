@@ -2556,3 +2556,22 @@ Provider-localized Google desktop SERP capture; language=en; depth=10; finalUrls
 | 10 | Home loan repayment calculator | www.anz.com.au | https://www.anz.com.au/personal/home-loans/calculators-tools/home-loan-repayment-calculator/ |
 
 **ID 014 reconciliation:** USA, UK, India, Canada and Australia now each have 10/10 organic rows (5/5 market-query pairs; 50/50 organic rows). Combined with IDs 015–018, Batch 4 is now 25/25 market-query pairs and 250/250 organic rows archived. Batch 4 is complete. This completes the SERP capture for IDs 014–018 only; it does not pass the broader First-20 Research Gate, which still requires the remaining applicable pairs and evidence review. Batch 5 may now proceed under the approved five-ID sequence.
+
+
+## Batch 4 final completion — 2026-12-03
+
+The previously pending ID 014 requests were retrieved from the same provider request parameters (English, desktop, depth 10, finalUrls=true). USA, India, Canada and Australia each returned exactly 10 organic rows; their full ordered tables are recorded in the ID 014 addendum immediately above. Together with the already archived UK 10/10 table and IDs 015–018, Batch 4 is verified at 25/25 market-query pairs and 250/250 organic rows. Batch 4 is complete. This does not by itself pass the First-20 Research Gate.
+
+## Batch 5 — IDs 019–023 request ledger
+
+Canonical query phrases were read from the existing `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`; no intent-map changes were made. Five markets (USA 2840, UK 2826, India 2356, Canada 2124, Australia 2036), English, desktop, depth=10 and finalUrls=true were submitted in three provider calls (10 + 10 + 5 requests). All 25 requests were accepted for processing but returned the provider's “Reading final URLs takes a few minutes” pending response on initial retrieval. No organic rows were available to archive at this checkpoint.
+
+| ID | Canonical query | USA | UK | India | Canada | Australia | Retrieved sets |
+|---:|---|---|---|---|---|---|---:|
+| 019 | retirement savings calculator | Pending | Pending | Pending | Pending | Pending | 0/5 |
+| 020 | 401k contribution calculator | Pending | Pending | Pending | Pending | Pending | 0/5 |
+| 021 | roth vs traditional ira comparison | Pending | Pending | Pending | Pending | Pending | 0/5 |
+| 022 | inflation calculator | Pending | Pending | Pending | Pending | Pending | 0/5 |
+| 023 | cd calculator | Pending | Pending | Pending | Pending | Pending | 0/5 |
+
+**Batch 5 checkpoint:** 25/25 requests submitted; 0/25 complete result sets; 0 organic rows archived. Next step is to retry the exact same three request groups and parameters after provider processing. Do not create replacement queries or infer results. Batch 6 is blocked until all five IDs have five complete market tables (25/25 sets; 250/250 organic rows).
