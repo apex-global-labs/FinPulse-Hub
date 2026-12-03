@@ -5401,3 +5401,29 @@ A third free search sweep added **8 new exact-URL-unique pages** after deduplica
 - Direct-page review now covers representative sources across all five IDs, including the additional Nth Root, Factorial and GCD pages. Other listed candidate URLs remain indexed-page candidates unless explicitly opened.
 - These are global/unspecified competitor pages, not country-specific Google result positions. No rank, search volume, CPC, traffic or physical searcher location is inferred.
 - Batch 13 remains **IN PROGRESS**. Further free discovery and final evidence reconciliation are pending. No paid credits or application changes.
+
+
+### Batch 13 — Additional free-web discovery (2026-12-03, continuation 3)
+
+A fourth focused sweep for the thinner square-root query family surfaced **5 new exact-URL-unique pages** after deduplication against the full report.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — Calculus Calc | calculuscalc.com | https://www.calculuscalc.com/square-root-calculator/ |
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — Tolioo | tolioo.com | https://www.tolioo.com/tools/square-root-calculator |
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — Cash Fundamentals | cashfundamentals.com | https://www.cashfundamentals.com/square-root-calculator/ |
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — I Love Utility Tools | iloveutilitytools.com | https://iloveutilitytools.com/en/education/square-root-calculator/ |
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — InstantCalcs | instantcalcs.com | https://www.instantcalcs.com/math/square-root-calculator |
+
+#### Direct-page observations
+
+- **059 — Square Root:** Calculus Calc combines square, cube and general nth-root simplification and shows why a radicand is reduced by extracting the largest perfect-power factor; it also distinguishes odd negative roots from even negative roots with imaginary results. Tolioo emphasizes a perfect-square check, nearest perfect squares, and a power-back check. InstantCalcs adds a configurable precision range and nearest-perfect-square context. Cash Fundamentals and I Love Utility Tools show simplified radical and decimal forms, with their own stated input and output assumptions.
+- The search result for one apparent square-root domain was excluded after opening because the live domain content was an unrelated retail storefront; it was not archived as competitor evidence.
+
+#### Updated Batch 13 count and status
+
+- Continuation 3 adds **5** new exact-URL-unique pages, all under ID 059.
+- Cumulative Batch 13 free-web candidate inventory: **81 unique URLs** (initial sweep 41 + continuation 1 27 + continuation 2 8 + continuation 3 5).
+- The focused search did not reveal additional unique candidate pages for IDs 060–063 beyond those already recorded in this pass.
+- Direct-page review is representative, not a claim that every candidate URL has been opened. All evidence remains global/unspecified competitor-page evidence, not market-specific Google rank evidence.
+- Batch 13 remains **IN PROGRESS** until the final deduplication and evidence-scope reconciliation. No paid credits or application changes.
