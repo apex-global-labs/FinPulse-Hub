@@ -5427,3 +5427,22 @@ A fourth focused sweep for the thinner square-root query family surfaced **5 new
 - The focused search did not reveal additional unique candidate pages for IDs 060–063 beyond those already recorded in this pass.
 - Direct-page review is representative, not a claim that every candidate URL has been opened. All evidence remains global/unspecified competitor-page evidence, not market-specific Google rank evidence.
 - Batch 13 remains **IN PROGRESS** until the final deduplication and evidence-scope reconciliation. No paid credits or application changes.
+
+
+### Batch 13 — Final free-evidence reconciliation and gate decision (2026-12-03)
+
+#### Reconciliation
+
+- The four free public-web discovery rounds produced **81 exact-URL-unique candidate pages** after deduplication against the complete report.
+- ID-level references: **059 = 13; 060 = 13; 061 = 17; 062 = 14; 063 = 25**. These ID assignments total 82 because one combined Pearson root-calculator page is relevant to both square-root and nth-root intents; it is counted only once in the 81-URL unique inventory.
+- All five canonical IDs have multiple directly relevant calculator pages. Representative direct-page reviews were completed for every ID; remaining URLs are retained as search-indexed candidates unless separately opened. No candidate is described as direct-open verified without a page review.
+- Formula/content distinctions recorded include: principal square root vs equation roots; exact radical vs rounded decimal; odd/even negative-radicand domains; root-index validation and real-vs-complex root scope; exact integer factorial vs gamma extension; BigInt limits, trailing zeros and Stirling estimates; GCD signed-input handling, multi-number reduction, Euclidean steps, Bézout output, and all-zero conventions.
+- No country-specific Google ranking, ordered Top-10, physical searcher location, search volume, CPC or traffic evidence was established by these public-web searches.
+- No paid credits were purchased or used.
+
+#### Final decision
+
+- **BATCH 13 FREE RESEARCH GATE: PASS (SCOPE-LIMITED).** Free discovery is complete for IDs 059–063: all five IDs have multiple directly relevant competitor pages, representative direct-page evidence, and documented feature/formula/domain distinctions. The 81-URL inventory is deduplicated across the report.
+- **ORIGINAL PROVIDER-LOCALIZED GOOGLE TOP-10 / COUNTRY-SPECIFIC SERP GATE: NOT PASS / NOT VERIFIED.** This free-research PASS is not 25 market-specific Google Top-10 captures and does not establish ranking or physical searcher location.
+- This decision does not pass the First-20 Research Gate, establish search volumes/CPC/traffic, or authorize implementation changes.
+- Batch 14 is not started in this update. No application code, calculator formulas, routes, metadata, sitemap or registry were changed.
