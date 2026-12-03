@@ -5992,3 +5992,82 @@ This PASS means the planned free public-web discovery for Batch 15 has been reas
 **Original Google country-specific Top-10 / ranking gate: NOT VERIFIED.** No ordered and location-verified Google Top-10 capture for the five target markets (USA, UK, India, Canada and Australia) is established by this free public-web discovery. Physical searcher location, search volume, CPC and traffic are also not verified. Candidate pages and direct-page observations must not be described as ranking positions.
 
 No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed. PR #80 remains Draft/Open/Unmerged pending its other authorized completion conditions.
+
+
+### Batch 16 — Free Research, continuation 1 (2026-12-03)
+
+#### Canonical IDs and query mapping
+
+Verified against `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`:
+
+| ID | Tool | Canonical query |
+|---:|---|---|
+| 074 | Polynomial Calculator | `polynomial calculator` |
+| 075 | Logarithm Calculator | `logarithm calculator` |
+| 076 | Matrix Operations Calculator | `matrix operations calculator` |
+| 077 | Matrix Determinant Calculator | `matrix determinant calculator` |
+| 078 | Matrix Inverse Calculator | `matrix inverse calculator` |
+
+#### First free discovery inventory
+
+All candidate URLs below were exact-URL deduplicated against the complete research report before addition. This continuation adds **28 URL references**, with no exact URL collision against the existing report and no cross-ID duplicate in this continuation.
+
+**074 — Polynomial Calculator (5)**
+
+1. Pearson Factoring Calculator — https://www.pearson.com/channels/calculators/factoring-calculator
+2. FreeToolr Polynomial Calculator — https://freetoolr.com/calculators/polynomial-calculator/
+3. QiLing Tools Polynomial Calculator — https://qilingtools.com/en/math/polynomial
+4. ToolLarder Polynomial Tools — https://toollarder.com/en/science-math/polynomial-tools
+5. HighCalc Polynomial Calculator — https://highcalc.com/polynomial-calculator/
+
+**075 — Logarithm Calculator (5)**
+
+1. QiLing Tools Logarithm Calculator — https://qilingtools.com/en/math/logarithm
+2. NumberBench Log Calculator — https://numberbench.com/log-calculator
+3. Ulkaa Change of Base Calculator — https://tool.ulkaa.com/mathematics/logarithm-calculator/change-of-base-calculator
+4. StudyWithSTEM Logarithm Calculator — https://studywithstem.github.io/tools/mathematics/logarithm-calculator/
+5. Galaxy of Tools Logarithm Calculator — https://galaxyoftools.com/logarithm-calculator/
+
+**076 — Matrix Operations Calculator (7)**
+
+1. Pearson Matrix Calculator — https://www.pearson.com/channels/calculators/matrix-calculator
+2. Matrix Operations — https://matrix-operations.com/
+3. CalcRegistry Matrix Calculator — https://www.calcregistry.com/calculators/mathematics/matrix-calculator
+4. ToolLarder Matrix Operations — https://toollarder.com/en/science-math/matrix-operations
+5. MatrixCalc — https://matrixcalc.net/
+6. Ulkaa Matrix Calculator — https://tool.ulkaa.com/mathematics/matrix-calculator
+7. WPCalc Matrix Calculator — https://wpcalc.com/en/mathematics/matrix-calculator/
+
+**077 — Matrix Determinant Calculator (5)**
+
+1. StudyWithSTEM Determinant Calculator — https://studywithstem.github.io/tools/mathematics/determinant-calculator/
+2. Standard Deviation Calculator Determinant — https://standarddeviationcalculator.net/determinant-calculator/
+3. MatrixStep Determinant Calculator — https://www.matrixstep.net/en/determinant/
+4. DVBeetle Determinant Calculator — https://blog.dvbeetle.com/en/utility/determinant/
+5. CalculateMatrix Determinant — https://calculatematrix.com/matrix-calculators/determinant
+
+**078 — Matrix Inverse Calculator (6)**
+
+1. FreeToolCabin Matrix Inverse — https://freetoolcabin.com/matrix-inverse-calculator/
+2. MoneyDeck Matrix Inverse — https://moneydeck.io/tools/matrix-inverse-calculator
+3. MatrixStep Inverse Matrix Calculator — https://www.matrixstep.net/en/inverse/
+4. MatrixCalc Inverse Calculator — https://matrixcalc.net/matrix-inverse-calculator
+5. FreeFast Calculator Matrix Inverse — https://freefastcalculator.com/education/matrix-inverse-calculator
+6. iDoMaths Inverse Matrix Calculator — https://www.idomaths.com/inverse_matrix.php
+
+#### Direct-page inspection and evidence notes
+
+- **074 — Polynomial:** Pearson's directly inspected page covers GCF extraction, quadratic formula, rational-root theorem for higher degrees, synthetic division, exact factor form, complex roots for irreducible quadratics, graphing and step-by-step explanation; its documented exponent ceiling is 8. FreeToolr directly exposes polynomial arithmetic, evaluation, division remainder, derivative, roots, complex roots, factor form, degree and checks. QiLing directly documents real/complex roots, exact rational roots, repeated-root multiplicity, arithmetic, long division, derivative and antiderivative, with degree up to 12. HighCalc directly shows add/subtract/multiply/divide, exact results, worked steps, degree, derivative, integral and graph. ToolLarder is search-indexed candidate evidence in this round.
+- **075 — Logarithm:** QiLing directly provides arbitrary-base log, ln, common log, base-2 log, power and reverse-solving modes, with change-of-base explanation and domain-relevant base presets. NumberBench directly supports evaluating any base and solving for the argument or base, with change-of-base working and check. Ulkaa directly documents log/ln/log10/log2, antilog and solving (b^x=y), including positive-base and base-not-one constraints. StudyWithSTEM directly documents evaluate, solve and log-law modes with exact-power recognition. Galaxy of Tools directly offers logarithm, antilog and solve modes and states local-browser processing.
+- **076 — Matrix operations:** Pearson directly lists addition, subtraction, multiplication, scalar multiplication, transpose, determinant, inverse, RREF and solving (Ax=b), with exact fractions and optional Gaussian-elimination steps. Matrix-Operations directly catalogs arithmetic, determinant, inverse, minors/cofactors/adjugate, rank, equations, eigen operations and decompositions. ToolLarder directly lists add/subtract/multiply/determinant/inverse/transpose/rank/trace and matrix-size constraints. MatrixCalc directly offers operations up to 50×50 and optional steps; Ulkaa directly covers add, multiply, inverse, LU/QR and matrix analysis; WPCalc directly documents add/subtract/multiply/transpose/inverse/determinant/rank/trace/RREF and solving (Ax=b), with exact results and optional steps. CalcRegistry remains search-indexed only.
+- **077 — Determinant:** StudyWithSTEM directly documents 2×2–4×4 determinants, cofactor expansion, Gaussian-elimination cross-check and Sarrus for 3×3. Standard Deviation Calculator directly shows cofactor and Sarrus methods for small matrices, row reduction for larger matrices up to 8×8, exact fractions and invertibility interpretation. Search-indexed candidates additionally describe determinant by cofactor, Sarrus, row reduction and pivot tracking; they are not counted as direct inspections here.
+- **078 — Inverse:** FreeToolCabin directly documents square matrices up to 8×8, exact fractions, Gauss–Jordan or adjugate methods, singular-matrix detection and identity verification. MoneyDeck directly exposes exact and decimal inverses, determinant, invertibility and each Gauss–Jordan row operation. MatrixStep directly documents ([A|I]) row reduction and determinant-nonzero condition. MatrixCalc directly offers Gauss–Jordan, adjugate and Montante methods with exact fractions. FreeFast directly shows inverse, determinant, transpose, adjugate, (AA^{-1}=I) check and row operations. iDoMaths directly documents up to 6×6, exact fractions, cofactor/row-reduction determinant and adjugate/Gauss–Jordan inverse methods, plus singularity handling.
+
+#### Reconciliation checkpoint
+
+- New exact-URL-unique candidate references: **28** (074=5, 075=5, 076=7, 077=5, 078=6).
+- These 28 URLs were compared against all URLs in the complete report (not only the immediately preceding batch) before addition.
+- Directly opened representative pages: 074=4; 075=5; 076=6; 077=2; 078=6. Other listed candidates are search-indexed only.
+- This is an initial continuation, **not a completed Batch 16 gate**. Continue free discovery and perform another full-report deduplication before deciding the scope-limited Free Research Gate.
+- Public-web candidate discovery does not establish country-specific Google Top-10 ordering, physical searcher location, search volume, CPC or traffic. Do not describe candidate pages as ranking positions.
+- No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
