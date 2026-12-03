@@ -5446,3 +5446,85 @@ A fourth focused sweep for the thinner square-root query family surfaced **5 new
 - **ORIGINAL PROVIDER-LOCALIZED GOOGLE TOP-10 / COUNTRY-SPECIFIC SERP GATE: NOT PASS / NOT VERIFIED.** This free-research PASS is not 25 market-specific Google Top-10 captures and does not establish ranking or physical searcher location.
 - This decision does not pass the First-20 Research Gate, establish search volumes/CPC/traffic, or authorize implementation changes.
 - Batch 14 is not started in this update. No application code, calculator formulas, routes, metadata, sitemap or registry were changed.
+
+
+## Batch 14 — IDs 064–068: Initial free public-web discovery (2026-12-03)
+
+Canonical query seeds were read from the existing 220-ID Global Keyword Intent Map. This first free search sweep produced **58 exact-URL-unique candidate pages** after deduplication against the complete report.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — US-Calculator | us-calculator.com | https://us-calculator.com/lcm-calculator |
+| 064 | lcm calculator | Global/unspecified | GCF & LCM Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/gcf-lcm-calculator |
+| 064 | lcm calculator | Global/unspecified | Least Common Multiple Calculator — ILoveCALCS | ilovecalcs.com | https://ilovecalcs.com/math/least-common-multiple-calculator |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — leastcommonmultiple.com | leastcommonmultiple.com | https://leastcommonmultiple.com/ |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — ZeroTell | zerotell.com | https://zerotell.com/calculator/lcm-calculator |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — Kitpebble | kitpebble.com | https://kitpebble.com/calculators/lcm-calculator |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — Calculators House | calculatorshouse.com | https://www.calculatorshouse.com/lcm-calculator/ |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — ToolkitCalc | toolkitcalc.com | https://www.toolkitcalc.com/calculators/least-common-multiple-calculator |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — Universal Calc Tools | universalcalctools.com | https://www.universalcalctools.com/math/least-common-multiple-calculator |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — AllOnlineCalcs | allonlinecalcs.com | https://allonlinecalcs.com/lcm-calculator |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — Real Graph Paper | realgraphpaper.com | https://www.realgraphpaper.com/lcm-calculator/ |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — Elecmetric | elecmetric.com | https://elecmetric.com/calculators/lcm-calculator/ |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — AsaanDesk | asaandesk.com | https://asaandesk.com/calculators/lcm-calculator |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — CalcCanopy | calccanopy.com | https://calccanopy.com/calculators/lcm-calculator/ |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — NeftCal | neftcal.com | https://www.neftcal.com/lcm-calculator.html |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — Lumen Calculator | lumencalculator.com | https://lumencalculator.com/least-common-multiple-calculator/ |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — stdlib.tools | stdlib.tools | https://stdlib.tools/prime-calculator |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — CitationEasy | citationeasy.com | https://www.citationeasy.com/en/tools/prime-number-checker |
+| 065 | prime number checker | Global/unspecified | Prime Checker and Factorizer — CoderTools | codertools.milinds.dev | https://codertools.milinds.dev/tools/math/prime-factorizer/ |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — Galaxy of Tools | galaxyoftools.com | https://galaxyoftools.com/prime-number-checker/ |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — UniKit | unikit.cc | https://unikit.cc/en/tools/prime-checker/ |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — DexartTools | dexarttools.com | https://dexarttools.com/tool/prime-number-checker |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — Maaz Zindani | maazzindani.com | https://www.maazzindani.com/tools/prime-number-checker/ |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — Calcist | calcist.com | https://www.calcist.com/prime-number-checker/ |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — EasyConvert | easyconvert.app | https://easyconvert.app/prime-number-checker |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — Calculator Junction | calculatorjunction.com | https://calculatorjunction.com/prime-number-checker |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — Xenuto Tools | xenuto.com | https://www.xenuto.com/en/tools/prime-checker/ |
+| 065 | prime number checker | Global/unspecified | Prime Number Checker — Utiluse | utiluse.com | https://utiluse.com/prime-number-checker/ |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — United Calculator | unitedcalculator.com | https://unitedcalculator.com/calculator/prime-factorization-calculator/ |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — CZOA Tools | czoa.com | https://czoa.com/tools/prime-factor-gcd-lcm |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — BoxTool | boxtool.app | https://boxtool.app/en/tools/prime-factorization/ |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — CleverQuestLab | cleverquestlab.com | https://cleverquestlab.com/tools/prime-factorization-calculator |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — Calculator Junction | calculatorjunction.com | https://www.calculatorjunction.com/prime-factorization-calculator |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — RedBison | redbison.dev | https://redbison.dev/prime-factorization-calculator |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — Ulkaa Tool | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/prime-factorization-calculator |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — Clic.tools | clic.tools | https://www.clic.tools/en/tools/prime-factorization/ |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — Kilotoolkit | kilotoolkit.com | https://kilotoolkit.com/tools/prime-factorization-calculator |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — AltFTool | altftool.com | https://www.altftool.com/tools/all/prime-factorization-calculator |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — BroBroGo | brobrogo.com | https://www.brobrogo.com/en/tools/prime-factorization-calculator/ |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — TutorAura | tutoraura.com | https://www.tutoraura.com/tools/prime-factorization-calculator |
+| 066 | prime factorization calculator | Global/unspecified | Prime Factorization Calculator — CalcOpenly | calcopenly.com | https://www.calcopenly.com/math/prime-factorization-calculator |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — US-Calculator | us-calculator.com | https://us-calculator.com/modulo-calculator |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — MoneyDeck | moneydeck.io | https://moneydeck.io/tools/modulo-calculator |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — Statculator | statculator.com | https://statculator.com/math/modulo-calculator/ |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — Toolzent | toolzent.com | https://toolzent.com/modulo-calculator/ |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — 1001.tools | 1001.tools | https://1001.tools/en/tools/modulo-calculator/ |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — CalcPoint | calcpoint.net | https://calcpoint.net/modulo-calculator |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — FindMySum | findmysum.com | https://findmysum.com/math/modulo-calculator |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — Calcatalog | calcatalog.com | https://calcatalog.com/modulo-calculator/ |
+| 067 | modulo / remainder calculator | Global/unspecified | Modulo Calculator — HifreeTools | hifreetools.com | https://hifreetools.com/calculators/modulo-calculator |
+| 067 | modulo / remainder calculator | Global/unspecified | Quotient and Remainder Calculator — Calculator Junction | calculatorjunction.com | https://calculatorjunction.com/quotient-remainder-calculator |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/pythagorean-theorem-calculator |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — Clic.tools | clic.tools | https://www.clic.tools/en/tools/pythagorean-theorem-calculator/ |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — NathanTools | nathantools.com | https://nathantools.com/calculators/pythagorean-theorem-calculator |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — Treeet | treeet.com | https://treeet.com/pythagorean-theorem-calculator/ |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — ToolsFYI | toolsfyi.com | https://www.toolsfyi.com/tools/calculators-and-converters/pythagorean-theorem-calculator |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — J-Kit | jkit.tools | https://jkit.tools/en/tools/pythagorean-theorem-calculator |
+| 068 | pythagorean theorem calculator | Global/unspecified | Pythagorean Theorem Calculator — PythagoreanTheorem.net | pythagoreantheorem.net | https://pythagoreantheorem.net/pythagorean-theorem-calculator/ |
+
+### Direct-page content observations
+
+- **064 — LCM:** US-Calculator and Elecmetric show multiple-input LCM, pairwise GCD identity and prime-factorization/highest-prime-power methods. Elecmetric documents negative, zero and repeated values, 100-digit input, exact arithmetic, and multiple explanatory modes; US-Calculator restricts decimal and zero inputs and applies absolute values to negatives. Pearson combines GCF/LCM with fraction simplification and LCD/fraction addition modes. This confirms the need to document the supported input domain and the zero convention.
+- **065 — Prime Number Checker:** stdlib.tools combines prime/composite/neither classification, factorization, divisors, adjacent primes and range listing; it distinguishes 0 and 1 from primes. Calcist describes trial division followed by deterministic Miller–Rabin for a bounded range and probable-prime status for larger numbers. Maaz Zindani includes smallest factor, prime neighbours and a bounded prime-range table. Galaxy of Tools adds factor tree, division ladder and Pollard-rho factorization. A checker must distinguish a mathematically proven prime verdict from a probable-prime result for values beyond its deterministic range.
+- **066 — Prime Factorization:** Ulkaa's direct page accepts 2 or more up to 24 digits and shows exponent form, factor tree, divisors, divisor sum and repeated-division steps. CleverQuestLab accepts expressions and hundreds-digit inputs, exposes cancellation/time limits and divisor summaries. Calculator Junction states a narrower positive-integer cap and provides Basic/Detailed modes. CZOA documents a 63-bit positive-integer limit, BigInt, Miller–Rabin and Pollard-rho. The page set demonstrates materially different size limits and factorization timeouts; these should not be implied universally.
+- **067 — Modulo/Remainder:** US-Calculator's direct page explicitly computes floored, truncated and Euclidean conventions side by side, rejects zero modulus, and shows the identity a = nq + r; its negative example demonstrates that -17 mod 5 can yield 3 under floored/Euclidean rules and -2 under truncation. MoneyDeck, Statculator, Toolzent and 1001.tools similarly emphasize programming-language differences for negative operands. FindMySum adds modular exponentiation and modular inverse, which are adjacent features beyond a basic remainder calculator.
+- **068 — Pythagorean Theorem:** Pearson's direct page supports hypotenuse, missing-leg and right-triangle-check modes, exact radicals, decimal display, unit labels, steps and a live diagram. Clic.tools adds locally processed inputs and an exact-radical output; NathanTools adds angles, area and perimeter; Treeet checks right/acute/obtuse classification against the longest side. The domain constraint is essential: a missing leg requires hypotenuse greater than the known leg, and the theorem applies only to right triangles.
+
+### Evidence limits and status
+
+- Newly discovered exact-URL-unique candidate pages in this initial sweep: **58**; per ID: 064=16, 065=12, 066=13, 067=10, 068=7.
+- Direct-page reviews were completed for representative pages across all five IDs (including the opened sources referenced in this appendix); remaining listed URLs are search-indexed candidates unless separately opened.
+- These are free public-web competitor pages, not ordered Google organic results or market-locked SERP captures. No country-specific rank, physical searcher location, search volume, CPC or traffic is claimed.
+- Batch 14 is **IN PROGRESS**. Continue free searches, deduplicate and verify additional pages before deciding the scope-limited Free Research Gate.
+- No paid credits were used or purchased. No application code, formulas, routes, metadata, sitemap or registry were changed.
