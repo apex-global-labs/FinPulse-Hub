@@ -6423,3 +6423,45 @@ All five IDs have directly inspected competitor pages. The third round added 8 n
 **Original Google Top-10 / ranking gate: NOT VERIFIED.** Public-web discovery and direct-page inspection do not establish ordered Google Top-10 results by country, physical searcher location, stable rankings, search volume, CPC or traffic. Those metrics remain unverified unless separately captured from an appropriate source with the required provenance.
 
 No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed. PR #80 remains Draft/Open/Unmerged.
+
+
+### Batch 18 — IDs 084–088: evidence recovery reconciliation (2026-12-03)
+
+#### Scope and preservation
+
+- Previous master inventory from Batches 15–17 remains **225 unique URLs**. This baseline is not modified.
+- Batch 18 covers IDs 084–088 only and remains **evidence-only**. IDs 086–088 remain protected from content rewrite.
+- The provisional Batch 18 candidate set was 65 entries: 64 in-scope and 1 out-of-scope.
+- Exact URL recovery from preserved conversation evidence and repository evidence yielded **9 verified/recovered URLs**. The remaining **55 in-scope candidates are Unrecoverable / Unverified** because their exact URL literals were not present in accessible preserved evidence.
+- The 9 recovered URLs were reconciled against the previous 225-URL master; **0 exact-URL overlaps** were found.
+
+#### Recovered exact URLs
+
+| ID | Calculator | Recovered URL | Evidence status |
+|---:|---|---|---|
+| 084 | Probability Calculator | https://mathlark.com/statistics/probability-calculator/ | Direct page evidence |
+| 085 | Mean / Median / Mode Calculator | https://studywithstem.github.io/tools/mathematics/mean-median-mode/ | Direct page evidence |
+| 085 | Mean / Median / Mode Calculator | https://globalcalc.net/c/au/mean-median-mode-calculator/ | Direct page evidence |
+| 086 | Variance & Standard Deviation Calculator | https://statculator.com/descriptive-statistics/variance-calculator/ | Direct page evidence |
+| 086 | Variance & Standard Deviation Calculator | https://clearcalc.org/en-gb/calculators/standard-deviation | Direct page evidence |
+| 087 | Z-Score Calculator | https://www.calculatepilot.com/math/z-score-calculator.html | Direct page evidence |
+| 087 | Z-Score Calculator | https://statisticsai.app/tools/z-score-calculator | Direct page evidence |
+| 088 | Correlation Calculator | https://www.pearson.com/channels/calculators/correlation-coefficient-calculator | Direct page evidence |
+| 088 | Correlation Calculator | https://nabuo.org/statistics-calculators/correlation/ | Direct page evidence |
+
+#### Unrecovered candidate disposition
+
+- **55 in-scope candidate URLs:** `Unrecoverable / Unverified`. Exact URL literals could not be recovered from accessible prior-conversation evidence, the preserved research report, or the inspected PR #80 repository/commit evidence.
+- **1 candidate:** excluded as out-of-scope; it is not included in the 55.
+- No guessed, reconstructed, or substitute URLs have been added.
+- The 55 unresolved candidates are not treated as zero-value findings; they remain explicitly unresolved and may be reconsidered only if new source evidence is found.
+
+#### Evidence limitations and gate decision
+
+- Direct-page evidence exists for all five IDs through the nine recovered URLs.
+- Country-specific Google Top-10 positions, physical searcher location, search volume, CPC and traffic are **NOT VERIFIED**. Competitor-page discovery/direct inspection is not Google ranking evidence.
+- No paid credits were used.
+- No application code, calculator logic, routes, metadata, sitemap, or registry were changed.
+- **Batch 18 Free Research Gate: PENDING — NOT PASS.**
+- The previous 225-URL master and nine recovered URLs remain separately identified. Do not merge the nine into the old master unless the project’s inventory policy explicitly calls for a later consolidated master update.
+- **Batch 19 is not started and must remain blocked** until the Batch 18 gate is explicitly resolved.
