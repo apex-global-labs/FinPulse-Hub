@@ -6357,3 +6357,69 @@ This is an interim checkpoint, **not a completed Batch 17 gate**. Continue free 
 Public-web candidate discovery does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic. Do not describe these candidate pages as ranking positions.
 
 No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed. PR #80 remains Draft/Open/Unmerged.
+
+
+### Batch 17 — Free Research, continuation 3 and final reconciliation (2026-12-03)
+
+#### Third-round full-report deduplication
+
+The complete report was fetched again and all third-round candidates were checked against every URL already archived in the report. After exact-URL deduplication, **8 new unique, in-scope candidate pages** remain:
+
+| ID | Calculator | New unique URLs |
+|---:|---|---:|
+| 079 | Complex Number Calculator | 2 |
+| 080 | Arithmetic & Geometric Sequence Calculator | 0 |
+| 081 | Series Sum Calculator | 2 |
+| 082 | Permutation Calculator | 3 |
+| 083 | Combination Calculator | 1 |
+| **Total** | | **8** |
+
+#### New candidate pages
+
+**079 — Complex Number Calculator (2)**
+- Calcipedia Complex Number Calculator — https://www.calcipedia.org/calculators/complex-number-calculator/
+- Scientifi Calc Complex Number Calculator — https://scientificalc.com/algebra/complex-number-calculator/
+
+**081 — Series Sum Calculator (2)**
+- PercentPoint Summation Calculator — https://percentpoint.com/summation-calculator/
+- HexMath Summation Calculator — https://hexmath.com/math/summation-calculator
+
+**082 — Permutation Calculator (3)**
+- acalculator Permutation Calculator — https://www.acalculator.org/statistics/permutation-calculator
+- kakaoCalc Permutation Calculator — https://kakao.mobile/tools/permutation-calculator/
+- Clogik Tools Permutation Calculator — https://tools.clogik.com/permutation-calculator
+
+**083 — Combination Calculator (1)**
+- CalcoraBase Combination Calculator — https://www.calcorabase.com/calculators/statistics/combination-calculator/
+
+No new exact-URL-unique candidate survived deduplication for ID080 in this round; the relevant new search results matched URLs already present in the report.
+
+#### Direct-page inspection and feature observations
+
+**All 8 new candidate pages were directly opened and reviewed.**
+
+- **079 — Complex numbers:** Calcipedia provides add/subtract/multiply/divide modes, property inspection (conjugate, inverse, modulus and argument), and rectangular/polar conversions. Scientifi Calc supports arithmetic, powers, conjugates, modulus/argument, square roots and rectangular, polar and exponential result forms, with worked steps; it distinguishes integer-power De Moivre handling from principal-value handling for other exponents.
+- **081 — Series sums:** PercentPoint evaluates finite sigma sums over inclusive integer bounds, offers constants and powers through the cube plus user-entered polynomials, and shows exact totals with closed-form power-sum steps. HexMath accepts sigma notation from arbitrary starting indices, covers finite polynomial and geometric sums (including supported infinite geometric sums), and supplies worked explanations; its page explicitly separates this task from general convergence testing.
+- **082 — Permutations:** acalculator presents exact nPr, repetition and repeated-word modes, substituted factorial formulas and exact whole-number output with scientific notation for very large results. kakaoCalc offers no-repetition, repetition and word-arrangement modes, exact counts, optional enumeration for small cases and a related nCr comparison. Clogik Tools provides nPr with a repetition toggle, multiplied-out factors, exact BigInt results, stepwise formula substitution and repeated-letter word examples.
+- **083 — Combinations:** CalcoraBase exposes nCr with an optional repetition mode, compares nCr with nPr, shows factorial working, and explains symmetry and the Pascal-triangle relationship using committee and repeated-choice examples.
+
+#### Final Batch 17 inventory and gate reconciliation
+
+After three free discovery rounds and full-report exact-URL deduplication, Batch 17 contains **59 unique ID-specific candidate URLs**:
+
+| ID | Calculator | Cumulative unique candidate URLs |
+|---:|---|---:|
+| 079 | Complex Number Calculator | 10 |
+| 080 | Arithmetic & Geometric Sequence Calculator | 15 |
+| 081 | Series Sum Calculator | 16 |
+| 082 | Permutation Calculator | 11 |
+| 083 | Combination Calculator | 7 |
+| **Total** | | **59** |
+
+All five IDs have directly inspected competitor pages. The third round added 8 new unique pages; 080 had no net-new URL after full-report deduplication. The new pages were all directly opened, and no search-indexed-only item is being counted in this round.
+
+**Free Research Gate: PASS — scope-limited.** This closes the free public-web competitor-discovery and representative direct-page review for IDs079–083. It does not certify exhaustive competitor coverage or a country-specific Google SERP.
+
+**Original Google Top-10 / ranking gate: NOT VERIFIED.** Public-web discovery and direct-page inspection do not establish ordered Google Top-10 results by country, physical searcher location, stable rankings, search volume, CPC or traffic. Those metrics remain unverified unless separately captured from an appropriate source with the required provenance.
+
+No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed. PR #80 remains Draft/Open/Unmerged.
