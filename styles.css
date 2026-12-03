@@ -94,3 +94,4 @@ main{max-width:1240px}
 .global-context-controls .btn{width:100%;min-height:38px}
 @media(max-width:760px){header{flex-wrap:wrap;gap:10px}.global-context{margin-left:auto}.global-context[open] .global-context-controls{right:0}}
 @media(max-width:420px){.global-context{width:100%}.global-context>summary{text-align:center}.global-context[open] .global-context-controls{left:0;right:0;width:auto}}
+

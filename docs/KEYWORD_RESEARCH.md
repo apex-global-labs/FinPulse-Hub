@@ -1,10 +1,10 @@
 # FinPulse Hub — Keyword Research & SEO Validation Plan
 
-- **Version:** 1.1
-- **Updated:** 2026-11-18
-- **Status:** Finance keyword evidence retained; separate search-demand validation remains required for the added math/statistics and date/time tool families
+- **Version:** 1.2
+- **Updated:** 2026-12-01
+- **Status:** Global English intent map created for all 220 stable IDs; search-volume, competition, trend and SERP evidence remain unverified except for the small historical finance sample below.
 
-## Scope note (2026-11-19)\n\nThe production portfolio now contains 115 tools: 45 finance, 45 math/statistics and 25 date/time. The keyword figures below remain a finance-focused directional sample; they do not validate demand or traffic potential for every one of the 115 tools. Research the math/statistics and date/time families separately before making traffic forecasts.\n\n## 1. Target market assumption
+## Scope note (2026-11-19)\n\nThe candidate portfolio contains 220 tools across finance, math/statistics, date/time, everyday life, developer/text, education, construction, health/wellness and health/activity. The keyword figures below remain a finance-focused directional sample; they do not validate demand or traffic potential for all 220 tools. Build a one-primary-intent-per-canonical-URL map and validate each family before making traffic forecasts.\n\n## 1. Target market assumption
 
 Until a market decision is made, research is based on **global English search demand**, with country-specific validation planned for the United States, United Kingdom, Canada, Australia, India and Bangladesh. Search intent and tax/payroll conventions are not interchangeable across these markets.
 
@@ -64,7 +64,7 @@ The following are directional third-party keyword estimates observed in November
 
 ## 4. Research workflow before final URL/content freeze
 
-For each of the 45 registry entries:
+For each of the 220 registry entries:
 1. Record exact keyword, country, language, source and date.
 2. Collect volume range, keyword difficulty, trend, SERP features and intent.
 3. Inspect at least the first-page competitors and note their calculator features.
@@ -83,3 +83,28 @@ For tax/payroll tools, show jurisdiction, tax year, source, effective date and l
 ## 6. Analytics and measurement
 
 After launch, measure actual Search Console impressions/clicks, index coverage, query/page CTR, performance and calculator interaction completion. Never send entered financial values to analytics. Traffic, ranking, AdSense approval and income cannot be guaranteed.
+
+
+## 7. Global 220-tool coverage status (2026-12-01)
+
+- Default target: worldwide English search; English remains the default language.
+- One primary query intent must map to each stable tool ID/canonical URL. Related synonyms belong in the same page unless a genuinely distinct user task justifies a separate route.
+- Existing third-party volume figures above are historical directional evidence from November 2026 and cover only a small finance keyword sample. Do not extrapolate them to the full portfolio.
+- The 220-ID map must include primary intent, supporting variants, intent type, geo/unit sensitivity, overlap/cannibalization notes, evidence source/date and demand status.
+- Mark volume, difficulty, trend and SERP features as “not verified” until a dated source is recorded. No fabricated volumes, rankings, traffic forecasts or AdSense income estimates.
+- Priority global clusters for validation: financial calculators with jurisdiction sensitivity; common math/statistics utilities; date/time/time-zone tools; developer/text utilities; education tools; construction estimators with unit conversion; neutral health/activity time and distance calculators.
+
+
+## 8. Global 220-ID intent map created (2026-12-01)
+
+- Canonical first-pass map: [SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md](SEO_GLOBAL_220_TOOL_INTENT_MAP_2026-12-01.md).
+- Coverage: 220/220 stable IDs, sourced from `tool-category-mapping.json` and the 220-tool scorecard; exactly one draft primary task intent per ID.
+- The primary phrases are source/name-derived candidate intents, not validated keyword opportunities. Search volume, difficulty, trend, country share and SERP features remain **Not verified** until dated evidence is collected.
+- Use the map to prevent keyword cannibalization and to guide priority research; do not mass-edit titles or descriptions solely to insert these draft phrases.
+- Global priority remains worldwide English, with jurisdiction-specific research for tax/payroll and clear locale/unit handling for currency, date/time, construction and converters.
+- Google Search Central confirms Google can render JavaScript and index rendered HTML, while recommending clear canonical signals in the original HTML where possible and noting server/static rendering can improve speed and crawler compatibility. See the official references in the intent map.
+
+
+## 8. 220-ID global intent map
+
+The canonical seed map is maintained in `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`. It covers all 220 stable tool IDs with one primary English intent per canonical URL and geo/locale sensitivity notes. It is not a volume report: demand, difficulty, SERP features and rankings remain unverified until dated, country-specific evidence is recorded.

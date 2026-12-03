@@ -2,6 +2,10 @@ name: Candidate Lighthouse and CLS Audit
 on:
   pull_request:
     branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+      - '.github/workflows/**'
   workflow_dispatch:
 permissions:
   contents: read
@@ -26,6 +30,17 @@ jobs:
             sleep 1
           done
           curl --fail --silent http://127.0.0.1:4173/ > /dev/null
+      - name: Collect mobile Chrome CPU profiles and trace
+        run: |
+          node scripts/mobile-tbt-profile.cjs
+      - name: Upload mobile TBT profiling evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: finpulse-mobile-tbt-profiles
+          path: tbt-profiles/*
+          if-no-files-found: error
+          retention-days: 30
       - name: Audit mobile homepage and final tool route
         run: |
           mkdir -p lighthouse-reports

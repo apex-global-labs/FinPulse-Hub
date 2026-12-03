@@ -20,7 +20,51 @@ await page.goto(base+"?tool=meeting-time-planner");await page.getByRole("heading
 await page.goto(base+"?tool=calendar-month");await page.getByRole("heading",{name:"Calendar Month View",exact:true}).waitFor();assert.ok(await page.locator("#graph .calendar-table tbody tr").count()>=4);assert.equal(await page.locator("#graph .calendar-table thead th").count(),7);assert.ok(await page.locator("#formula-panel ol li").count()>=4);
 await page.goto(base+"?tool=recurring-date");await page.getByRole("heading",{name:"Recurring Date Calculator",exact:true}).waitFor();assert.ok(await page.locator("#breakdown-panel tbody tr").count()>0);
 await page.close()});
-await t.test("mobile viewport has no horizontal overflow",async()=>{const page=await browser.newPage({viewport:{width:375,height:812},isMobile:true,hasTouch:true,bypassCSP:true});await page.goto(base);const d=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));assert.ok(d.scroll<=d.width+1,JSON.stringify(d));await page.getByLabel("Find a calculator").fill("Savings Goal");await page.locator("#tool-links a").first().click();await page.getByRole("heading",{name:"Savings Goal Calculator",exact:true}).waitFor();const target=page.getByRole("spinbutton",{name:"Savings target"});await target.fill("30000");await page.locator("#reset").click();await page.locator(".history-item").nth(1).click();assert.equal(await target.inputValue(),"30000");assert.ok(await page.locator("#related-tools a").count()>0);assert.match(await page.locator("#embed-code").inputValue(),/<iframe/);await page.locator("#theme-toggle").click();assert.equal(await page.locator("html").getAttribute("data-theme"),"dark");await page.addScriptTag({content:axeSource});const darkAudit=await page.evaluate(async()=>await axe.run(document,{runOnly:{type:"tag",values:["wcag2a","wcag2aa","wcag21a","wcag21aa"]}}));assert.deepEqual(darkAudit.violations.map(v=>({id:v.id,impact:v.impact,description:v.help,nodes:v.nodes.map(n=>({html:n.html,summary:n.failureSummary}))})),[]);await page.keyboard.press("Escape");await page.waitForFunction(()=>document.querySelector("#f-goal").value==="20000");await target.press("Enter");assert.notEqual(await page.locator(".result .value").innerText(),"—");await page.close()});
+await t.test("mobile viewport has no horizontal overflow",async()=>{
+const page=await browser.newPage({viewport:{width:375,height:812},isMobile:true,hasTouch:true,bypassCSP:true});
+const collect=async(route)=>page.evaluate(routeName=>{
+ const describe=el=>{
+  if(!el)return null;
+  const r=el.getBoundingClientRect(),s=getComputedStyle(el);
+  return {tag:el.tagName.toLowerCase(),id:el.id,className:typeof el.className==="string"?el.className:"",position:s.position,left:s.left,right:s.right,top:s.top,bottom:s.bottom,width:s.width,minWidth:s.minWidth,maxWidth:s.maxWidth,overflowX:s.overflowX,transform:s.transform,contain:s.contain,rect:{left:+r.left.toFixed(2),right:+r.right.toFixed(2),width:+r.width.toFixed(2)},scrollWidth:el.scrollWidth,clientWidth:el.clientWidth};
+ };
+ const pseudo=el=>["::before","::after"].map(p=>{const s=getComputedStyle(el,p);return{pseudo:p,content:s.content,display:s.display,position:s.position,width:s.width,minWidth:s.minWidth,left:s.left,right:s.right,transform:s.transform};});
+ const all=[...document.querySelectorAll("body *")];
+ const viewportWidth=window.visualViewport?.width||innerWidth;
+ const outside=all.map(describe).filter(x=>x&&x.rect.width>0&&(x.rect.left< -1||x.rect.right>viewportWidth+1));
+ const scrollContainers=all.map(el=>({el,data:describe(el)})).filter(x=>x.data&&x.data.scrollWidth>x.data.clientWidth+1).map(x=>({...x.data,scrollDelta:x.data.scrollWidth-x.data.clientWidth}));
+ const positioned=all.map(describe).filter(x=>x&&x.rect.width>0&&(["fixed","absolute"].includes(x.position)||x.transform!=="none"));
+ const root={width:viewportWidth,layoutViewportWidth:innerWidth,html:describe(document.documentElement),body:describe(document.body),pseudo:{html:pseudo(document.documentElement),body:pseudo(document.body)},outside:outside.sort((a,b)=>Math.max(Math.abs(b.rect.left),Math.abs(b.rect.right-viewportWidth))-Math.max(Math.abs(a.rect.left),Math.abs(a.rect.right-viewportWidth))).slice(0,40),scrollContainers:scrollContainers.sort((a,b)=>b.scrollDelta-a.scrollDelta).slice(0,30),positioned:positioned.slice(0,60)};
+ console.log("[MOBILE_OVERFLOW_DIAGNOSTIC]",JSON.stringify({route:routeName,...root}));
+ return {route:routeName,viewport:viewportWidth,layoutViewportWidth:innerWidth,documentScrollWidth:document.documentElement.scrollWidth,bodyScrollWidth:document.body.scrollWidth,diagnostic:root};
+},route);
+await page.goto(base);
+await page.waitForLoadState("networkidle");
+const home=await collect("homepage");
+await page.goto(base+"?tool=savings");
+await page.getByRole("heading",{name:"Savings Goal Calculator",exact:true}).waitFor();
+const tool=await collect("calculator:savings");
+assert.ok(home.documentScrollWidth<=home.viewport+1,"homepage horizontal overflow: "+JSON.stringify(home));
+assert.ok(tool.documentScrollWidth<=tool.viewport+1,"calculator horizontal overflow: "+JSON.stringify(tool));
+await page.locator("#reset").click();
+const target=page.getByRole("spinbutton",{name:"Savings target"});
+await target.fill("30000");
+await page.locator("#reset").click();
+await page.locator(".history-item").nth(1).click();
+assert.equal(await target.inputValue(),"30000");
+assert.ok(await page.locator("#related-tools a").count()>0);
+assert.match(await page.locator("#embed-code").inputValue(),/<iframe/);
+await page.locator("#theme-toggle").click();
+assert.equal(await page.locator("html").getAttribute("data-theme"),"dark");
+await page.addScriptTag({content:axeSource});
+const darkAudit=await page.evaluate(async()=>await axe.run(document,{runOnly:{type:"tag",values:["wcag2a","wcag2aa","wcag21a","wcag21aa"]}}));
+assert.deepEqual(darkAudit.violations.map(v=>({id:v.id,impact:v.impact,description:v.help,nodes:v.nodes.map(n=>({html:n.html,summary:n.failureSummary}))})),[]);
+await page.keyboard.press("Escape");
+await page.waitForFunction(()=>document.querySelector("#f-goal").value==="20000");
+await target.press("Enter");
+assert.notEqual(await page.locator(".result .value").innerText(),"—");
+await page.close()
+});
 await t.test("all 25 Date & Time tools render their guides and pass WCAG checks",async()=>{
 const page=await browser.newPage({viewport:{width:1280,height:800},bypassCSP:true});
 await page.goto(base);
