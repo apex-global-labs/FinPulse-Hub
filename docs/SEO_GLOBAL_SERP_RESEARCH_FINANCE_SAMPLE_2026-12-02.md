@@ -5558,3 +5558,33 @@ A second free search sweep added **9 new exact-URL-unique pages** after deduplic
 - Direct-page review now includes additional Modulo and Pythagorean sources; earlier representative reviews for LCM, Prime Checker and Prime Factorization remain in the initial appendix.
 - All results remain Global/unspecified public-web evidence, not country-specific Google ranking. Remaining candidate URLs are not automatically treated as opened pages.
 - Batch 14 remains **IN PROGRESS** pending final evidence reconciliation. No paid credits or application changes.
+
+
+### Batch 14 — Additional free-web discovery (2026-12-03, continuation 2)
+
+A third focused sweep added **9 exact-URL-unique pages** after deduplication against the full report.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — 1Dollars | 1dollars.org | https://www.1dollars.org/p/lcm-calculator.html |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — API Tool Calls | apitoolcalls.com | https://apitoolcalls.com/lcm-calculator/ |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — Calculator Campus | calculatorcampus.com | https://www.calculatorcampus.com/calculators/least-common-multiple-calculator |
+| 064 | lcm calculator | Global/unspecified | LCM & GCF Calculator — Calc Tools | calc.uttily.com | https://calc.uttily.com/lcm-gcf-calculator |
+| 064 | lcm calculator | Global/unspecified | GCD & LCM Calculator — JLV DevTools | tools.jlvextension.com | https://tools.jlvextension.com/gcd-lcm-calculator/ |
+| 064 | lcm calculator | Global/unspecified | LCM Calculator — leastcommon-denominator.com | leastcommon-denominator.com | https://leastcommon-denominator.com/lcm/ |
+| 064 | lcm calculator | Global/unspecified | Least Common Multiple Calculator — FreeTooler | freetooler.com | https://www.freetooler.com/math/common-multiple/ |
+| 064 | lcm calculator | Global/unspecified | GCD and LCM Calculator — MicroDeck | microdeck.tools | https://microdeck.tools/tools/factors-gcd-lcm-calculator/ |
+| 066 | prime factorization calculator | Global/unspecified | Factor Tree Calculator — Ulkaa Tool | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/prime-factorization-calculator/factor-tree-calculator |
+
+#### Additional direct-page observations
+
+- **064 — LCM:** 1Dollars accepts 2–20 signed integers, uses exact BigInt arithmetic, and displays pairwise GCD steps, prime powers, common multiples and divisibility checks. Calculator Campus supports 2–32 signed integers with 64-digit inputs, exact pairwise folding, optional factor explanations and a documented zero-input convention. API Tool Calls shows BigInt, absolute-value handling for negative inputs and LCM zero by convention. Calc Tools combines GCF/LCM with prime factorization and Euclidean steps; its input description focuses on positive integers. These variations reinforce that zero, signs, decimals, input count and integer-size limits must be stated precisely.
+- **066 — Prime Factorization:** Ulkaa's separate Factor Tree page is a distinct presentation route from its prime-factorization landing page; it includes exponent form, divisor list/count/sum, repeated-division steps, exact BigInt handling up to 24 digits, and an is-it-prime mode. It is recorded as a separate URL, not a new provider or a ranking claim.
+
+#### Updated Batch 14 discovery count
+
+- Continuation 2 adds **9** exact-URL-unique pages: [object Object].
+- Cumulative Batch 14 free-web candidate inventory: **76 unique URLs** (initial sweep 58 + continuation 1 9 + continuation 2 9).
+- Direct-page review covers representative sources for all five IDs, including the additional LCM and Factor Tree pages. Other listed URLs remain search-indexed candidates unless explicitly opened.
+- These are global/unspecified public-web pages, not ordered market-specific Google results. No country ranking, physical searcher location, search volume, CPC or traffic is inferred.
+- Batch 14 remains **IN PROGRESS** pending final deduplication and scope reconciliation. No paid credits or application changes.
