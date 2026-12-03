@@ -6071,3 +6071,56 @@ All candidate URLs below were exact-URL deduplicated against the complete resear
 - This is an initial continuation, **not a completed Batch 16 gate**. Continue free discovery and perform another full-report deduplication before deciding the scope-limited Free Research Gate.
 - Public-web candidate discovery does not establish country-specific Google Top-10 ordering, physical searcher location, search volume, CPC or traffic. Do not describe candidate pages as ranking positions.
 - No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
+
+
+### Batch 16 — Free Research, continuation 2 (2026-12-03)
+
+#### Additional full-report deduplication
+
+The complete report was fetched again and all candidate URLs in this round were normalized and compared against its existing URL inventory before addition. Eight new exact-URL-unique references were retained; the remaining candidates were already present in the report and were not counted again.
+
+| ID | Tool | New unique URLs |
+|---:|---|---:|
+| 074 | Polynomial Calculator | 2 |
+| 075 | Logarithm Calculator | 1 |
+| 076 | Matrix Operations Calculator | 3 |
+| 077 | Matrix Determinant Calculator | 0 |
+| 078 | Matrix Inverse Calculator | 2 |
+| **Total** | | **8** |
+
+#### New candidate pages
+
+**074 — Polynomial**
+- Starlight Tools Polynomial Factoring: https://starlighttools.org/algebra/polynomial-factoring-calculator
+- 1Dollars Polynomial Factoring: https://www.1dollars.org/p/factoring-calculator.html (search-indexed; direct open unavailable)
+
+**075 — Logarithm**
+- Elecmetric Log Solver: https://elecmetric.com/calculators/log-solver/
+
+**076 — Matrix Operations**
+- FreeToolr Matrix Calculator: https://freetoolr.com/calculators/matrix-calculator/
+- RedBison Matrix Calculator: https://redbison.dev/matrix-calculator
+- EasyConvert Matrix Calculator: https://easyconvert.app/matrix-calculator
+
+**078 — Matrix Inverse**
+- Toolexe Matrix Inverse: https://toolexe.com/math/matrix-inverse
+- Utiluse Inverse Matrix Calculator: https://utiluse.com/matrix-calculator/inverse/
+
+No new ID077 URL survived full-report deduplication in this continuation; the previously collected determinant pages remain the evidence set.
+
+#### Direct-page verification and feature observations
+
+- **074 — Polynomial:** Starlight was directly opened. It uses exact rational arithmetic, accepts integer/finite-decimal/fraction coefficients, identifies repeated rational factors, performs synthetic division, preserves unresolved higher-degree factors instead of overclaiming complete factorization, and verifies the result by exact multiplication. It documents a degree-8 input ceiling. The 1Dollars page was search-indexed but could not be opened in this session.
+- **075 — Logarithm:** Elecmetric was directly opened. Its missing-value solver accepts any two of base, argument and logarithm and solves for the third; it includes change-of-base, antilog and base-solving logic, exact-answer status, invalid/no-answer cases and consistency checks. Its examples cover bases below 1 as well as standard bases. StudyWithSTEM's previously indexed page was also directly opened in this continuation: it documents positive-argument and positive-base-not-1 restrictions, evaluation/solve/log-law modes and inverse checks.
+- **076 — Matrix operations:** RedBison and EasyConvert were directly opened. Both cover common matrix operations including determinant, inverse, RREF, rank and transpose, with exact rational arithmetic and row-operation detail; EasyConvert also includes powers/eigenvalues and documents 6×6 size limits. FreeToolr's page was directly opened, with its search-indexed description documenting operations through 10×10 and exact rational determinant/elimination work.
+- **077 — Determinant:** StudyWithSTEM's dedicated determinant page was directly opened again for deeper review. It covers 2×2–4×4 cofactor expansion, exact decimal-to-fraction conversion, Gaussian-elimination pivot-product cross-check, Sarrus for 3×3, triangular-matrix shortcut and singularity interpretation. No new unique URL was added because this page already exists in the report.
+- **078 — Matrix inverse:** Toolexe was directly opened and documents exact BigInt rational arithmetic, stepwise Gauss–Jordan, singular/near-singular examples and fraction/decimal output. iDoMaths was directly opened and documents exact fractions through 6×6, determinant by cofactor or row reduction, inverse by adjugate or Gauss–Jordan, and singularity explanation. Utiluse was directly opened and documents exact rational arithmetic, [A | I] row reduction, determinant-zero singularity, and matrix operations through 6×6.
+
+#### Updated Batch 16 inventory checkpoint
+
+- Cumulative unique candidate URL references after this continuation: **36** (074=7; 075=6; 076=10; 077=5; 078=8).
+- New references in this continuation: **8** after full-report deduplication.
+- Direct-page inspections in this continuation: Starlight, Elecmetric, StudyWithSTEM Logarithm, StudyWithSTEM Determinant, RedBison, Toolexe, iDoMaths, FreeToolr Matrix, EasyConvert and Utiluse. The 1Dollars result remains search-indexed only.
+- This is still an interim research checkpoint, not the final Batch 16 gate. More free discovery and final coverage reconciliation remain.
+- Candidate-page evidence is not ordered Google SERP evidence. Country-specific Top-10 ranking, physical searcher location, search volume, CPC and traffic remain NOT VERIFIED.
+- No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
