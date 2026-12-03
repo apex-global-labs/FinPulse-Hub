@@ -5114,3 +5114,57 @@ A final broad public-web sweep targeted the thinner IDs and surfaced **13 additi
 - It does **not** complete the original provider-localized Google Top-10 capture requirement. Seventeen of the 25 OpenSEO requests were rejected for insufficient credits; the eight accepted asynchronous requests do not cover the whole batch. Public web search does not supply reproducible country-specific Google result order or physical-location proof.
 - Therefore this report can be marked **FREE RESEARCH GATE: PASS (scope-limited)**, but **ORIGINAL GOOGLE TOP-10 / PROVIDER SERP GATE: NOT PASS / NOT VERIFIED**. Do not collapse these two gates or represent the free research as full Google SERP completion.
 - No paid credits were purchased or used. Batch 12 is not started. First-20 original SERP Research Gate remains not passed.
+
+
+## Batch 12 — IDs 054–058: Free public-web competitor discovery (2026-12-03)
+
+Canonical queries were taken from `GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`. This first free search sweep produced **31 exact-URL-unique candidate pages** after deduplication against the full report. Every row is Global/unspecified except the one explicit UK page signal; none of these labels asserts Google ranking or market-local SERP placement.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — MiniTool | minitool.io | https://minitool.io/tools/percent-error-calculator |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — CalcoTools | calcotools.com | https://calcotools.com/percent-error-calculator |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — Kitpebble | kitpebble.com | https://kitpebble.com/calculators/percent-error-calculator |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — Ulkaa Tool | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/percentage-calculator/percent-error |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — Utilorca | utilorca.com | https://utilorca.com/percent-error-calculator/ |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — ToolSahla | toolsahla.com | https://toolsahla.com/en/percent-error-calculator/ |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — HifreeTools | hifreetools.com | https://www.hifreetools.com/calculators/percent-error-calculator |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — CalculatorHive | calculatorhive.tools | https://calculatorhive.tools/calculators/math/percent-error.html |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — PercentPoint | percentpoint.com | https://percentpoint.com/percent-error-calculator/ |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — NumberBench | numberbench.com | https://numberbench.com/percent-error-calculator |
+| 054 | percent error calculator | Global/unspecified | Percent Error Calculator — Ponderloop | ponderloop.com | https://www.ponderloop.com/tools/percent-error-calculator/ |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — Codanics | codanics.com | https://codanics.com/tools/rounding-calculator/ |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — OpenWorkstand | openworkstand.com | https://www.openworkstand.com/rounding-calculator |
+| 055 | rounding calculator | UK (.co.uk) | Round a Number — Hopi | hopi.co.uk | https://hopi.co.uk/rounding-calculator/ |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — Kitlantis | kitlantis.com | https://kitlantis.com/tools/rounding-calculator |
+| 055 | rounding calculator | Global/unspecified | Rounding & Significant Figures Calculator — Valtrinity | valtrinity.com | https://www.valtrinity.com/tools/rounding-calculator/ |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/rounding-calculator |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — Calcist | calcist.com | https://calcist.com/rounding-calculator/ |
+| 056 | significant figures calculator | Global/unspecified | Significant Figures Calculator — 1Dollars | 1dollars.org | https://www.1dollars.org/p/significant-figures-calculator.html |
+| 056 | significant figures calculator | Global/unspecified | Significant Figures Calculator — TaimurTools | taimurtools.com | https://taimurtools.com/tools/significant-figures-calculator.html |
+| 056 | significant figures calculator | Global/unspecified | Significant Figures Calculator — Calcist | calcist.com | https://www.calcist.com/significant-figures-calculator/ |
+| 056 | significant figures calculator | Global/unspecified | Significant Figures Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/significant-figures-calculator |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/scientific-notation-calculator |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Calculator — MoneyDeck | moneydeck.io | https://moneydeck.io/tools/scientific-notation-calculator |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Calculator — Calcist | calcist.com | https://www.calcist.com/scientific-notation-calculator/ |
+| 058 | exponent calculator | Global/unspecified | Exponent Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/exponent-calculator |
+| 058 | exponent calculator | Global/unspecified | Exponent Calculator — online-tool.ing | online-tool.ing | https://online-tool.ing/en/math/exponent-calculator |
+| 058 | exponent calculator | Global/unspecified | Exponent Calculator — Factonisam | factonisam.com | https://factonisam.com/calculators/exponent-calculator/ |
+| 058 | exponent calculator | Global/unspecified | Exponent Calculator — Mathway | mathway.com | https://www.mathway.com/Calculator/exponent-calculator |
+| 058 | exponent calculator | Global/unspecified | Exponent Calculator — Elecmetric | elecmetric.com | https://elecmetric.com/calculators/exponent-calculator/ |
+| 058 | exponent calculator | Global/unspecified | Exponent Calculator — AltFTool | altftool.com | https://www.altftool.com/tools/all/exponent-calculator |
+
+### Feature and content observations
+
+- **054 — Percent Error:** Pages distinguish unsigned percent error from signed percent error (direction high/low), absolute error in original units, relative error and percent difference. PercentPoint supports multiple trials by averaging measured values first; Ponderloop reports mean absolute percent error across several trials. Multiple pages explicitly state that an accepted/reference value of zero makes conventional percent error undefined. This is a high-value formula/edge-case distinction for content QA.
+- **055 — Rounding:** Competitors cover decimal places, significant figures, place-value rounding (tens/hundreds), nearest multiples, and several tie-breaking rules (half-up/away-from-zero, half-to-even/banker's, half-down). Pearson and OpenWorkstand emphasize exact decimal arithmetic to avoid binary floating-point surprises; Pearson also exposes negative rounding direction, fractions/scientific-notation inputs and preservation of trailing zeros.
+- **056 — Significant Figures:** Pages explain leading zeros, captive zeros, trailing-zero ambiguity in whole numbers, and decimal-point/scientific-notation disambiguation. TaimurTools includes arithmetic rules: multiplication/division retain the fewest significant figures, while addition/subtraction use decimal places. Pearson separates count, round and arithmetic modes.
+- **057 — Scientific Notation:** Pearson and Calcist support decimal↔scientific conversion, E notation, normalization, engineering notation, and operations on scientific-notation values. Pearson accepts multiple typed forms (including e notation and multiplication symbols), explains decimal movement, and documents its supported exponent range; MoneyDeck adds SI-prefix context and significant-figure selection.
+- **058 — Exponents:** Pages cover positive, zero, negative and fractional exponents, roots, exponent laws and step-by-step working. Pearson also includes symbolic simplification and scientific-notation conversion. Elecmetric explicitly documents real-domain restrictions for negative bases with fractional exponents, 0⁰ and zero to a negative power; AltFTool distinguishes exact integer/fraction results from approximations.
+
+### Evidence limits and batch status
+
+- Newly added exact-URL-unique pages in this sweep: 31; duplicate URLs were excluded.
+- These are free public-web discovery results and page-content observations, not ordered Google organic results. No country-specific rank, physical searcher location, complete Top-10 set, search volume, CPC or traffic is claimed.
+- Batch 12 is **IN PROGRESS**. This is an initial sweep, not a PASS. Continue free searches, deduplicate, and append only new relevant pages/observations before evaluating the scope-limited free research gate.
+- No paid credits were used or purchased. Original provider-localized SERP gate remains separate and cannot be passed using these broad web-search results.
