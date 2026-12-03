@@ -5319,3 +5319,55 @@ Canonical query seeds were read from the existing 220-ID Global Keyword Intent M
 - These are free public-web competitor pages, not ordered Google organic results or market-locked SERP captures. No country-specific rank, physical searcher location, search volume, CPC or traffic is claimed.
 - Batch 13 is **IN PROGRESS**. Continue free searches, deduplicate and verify more pages before deciding the scope-limited Free Research Gate.
 - No paid credits were used or purchased. No application code, formulas, routes, metadata, sitemap or registry were changed.
+
+
+### Batch 13 — Additional free-web discovery (2026-12-03, continuation 1)
+
+A second free search sweep added **27 new exact-URL-unique pages** after deduplication against the full report and the initial Batch 13 appendix.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 059 | square root calculator | Global/unspecified | Root Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/square-cube-nth-root-calculator |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — Ulkaa Tool | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/square-root-calculator/cube-root-calculator |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — US-Calculator | us-calculator.com | https://us-calculator.com/cube-root-calculator |
+| 060 | cube root calculator | Global/unspecified | Root Calculator — Treeet | treeet.com | https://treeet.com/root-calculator/ |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — CalcFluent | calcfluent.com | https://calcfluent.com/algebra/cube-root-calculator/ |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — CalculatorFox | calculatorfox.org | https://calculatorfox.org/cube-root-calculator |
+| 061 | nth root calculator | Global/unspecified | Nth Root Calculator — MoneyDeck | moneydeck.io | https://moneydeck.io/tools/nth-root-calculator |
+| 061 | nth root calculator | Global/unspecified | Radicals Calculator — CalConverters | calconverters.com | https://calconverters.com/en/calculators/algebra/radicals |
+| 061 | nth root calculator | Global/unspecified | Radical Calculator — RadicalCalculator.com | radicalcalculator.com | https://radicalcalculator.com/ |
+| 061 | nth root calculator | Global/unspecified | Root Calculator — ToolkitCalc | toolkitcalc.com | https://www.toolkitcalc.com/calculators/root-calculator |
+| 061 | nth root calculator | Global/unspecified | Root Calculator — WebTools Raturi | webtools.raturi.in | https://webtools.raturi.in/root-calculator/ |
+| 061 | nth root calculator | Global/unspecified | Root Calculator — Calcu.fit | calcu.fit | https://calcu.fit/root-calculator/ |
+| 061 | nth root calculator | Global/unspecified | Nth Root Simplifier — Simplify Radicals Calculator | simplifyradicalscalculator.com | https://simplifyradicalscalculator.com/tools/nth-root-simplifier/ |
+| 061 | nth root calculator | Global/unspecified | Root Calculator — Pearson | pearson.com | https://www.pearson.com/channels/calculators/square-cube-nth-root-calculator |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — Kakao Mobile | kakao.mobile | https://kakao.mobile/tools/factorial-calculator/ |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — NathanTools | nathantools.com | https://nathantools.com/calculators/factorial-calculator |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — Mathfied | mathfied.com | https://mathfied.com/factorial-calculator/ |
+| 063 | gcd calculator | Global/unspecified | LCM & GCD Calculator — Zerethon | tools.zerethon.com | https://tools.zerethon.com/lcm-gcd-calculator |
+| 063 | gcd calculator | Global/unspecified | GCD Calculator — Free ToolBase | free-toolbase.com | https://free-toolbase.com/en/gcd-calculator/ |
+| 063 | gcd calculator | Global/unspecified | GCD Calculator — TestsAndTools | testsandtools.com | https://testsandtools.com/calculators/math-statistics-calculators/gcd-calculator/ |
+| 063 | gcd calculator | Global/unspecified | GCF and LCM Calculator — ALink Tools | tools.alinkgram.com | https://tools.alinkgram.com/gcf-lcm-calculator/ |
+| 063 | gcd calculator | Global/unspecified | GCD Calculator — Real Graph Paper | realgraphpaper.com | https://www.realgraphpaper.com/gcd-calculator/ |
+| 063 | gcd calculator | Global/unspecified | GCD Calculator — Ulkaa Tool | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/lcm-gcf-calculator/gcd-calculator |
+| 063 | gcd calculator | Global/unspecified | GCD Calculator — TooleCalculator | toolecalculator.com | https://toolecalculator.com/tools/gcd-calculator |
+| 063 | gcd calculator | Global/unspecified | GCD Calculator — GetZenQuery | getzenquery.com | https://www.getzenquery.com/tools/gcd-calculator/ |
+| 063 | gcd calculator | Global/unspecified | HCF (GCD) Calculator — Numarly | numarly.com | https://www.numarly.com/calculators/math-calculators/HCF-GCD-Calculator |
+| 063 | gcd calculator | Global/unspecified | GCD Calculator — HCFCalculator | hcfcalculator.com | https://hcfcalculator.com/gcd-calculator |
+| 063 | gcd calculator | Global/unspecified | GCD Calculator — NexaCalc | nexacalculator.net | https://nexacalculator.net/math/gcd-calculator/ |
+
+#### Additional page-content observations
+
+- **059 — Square Root:** Pearson's combined root tool provides square, cube and general nth-root modes, prime-factorisation steps for whole numbers, and separate treatment for negative inputs depending on odd/even index. This gives a useful cross-check against dedicated square-root pages; it is a combined tool page, not a separate square-root-only product.
+- **060 — Cube Root:** Ulkaa's dedicated cube-root route and the new pages from US-Calculator, Treeet, CalcFluent and CalculatorFox reinforce a recurring content pattern: support for negative real inputs, exact/simplified radical when possible, a decimal approximation, and a power-back/perfect-cube check. Some pages additionally accept fractions and provide worked simplification.
+- **061 — Nth Root:** MoneyDeck distinguishes the principal real root from the full set of complex roots; CalConverters and RadicalCalculator provide selectable index modes and explain even/odd negative-radicand behavior. ToolkitCalc and WebTools Raturi describe integer-index constraints and verification; Calcu.fit adds fraction inputs and optional complex output for even roots of negatives. These pages make it important to state whether the tool returns only a principal real root or a broader complex solution set.
+- **062 — Factorial:** Kakao Mobile and NathanTools extend non-integer inputs through Γ(n+1), while Mathfied documents exact integer factorial output plus a gamma-based decimal mode. This reinforces the need to separate exact integer n! from approximate gamma evaluation, and to define behavior at negative integers.
+- **063 — GCD:** The new pages broaden observed input and output variants: Zerethon and ALink Tools combine GCD/LCM for lists; TestsAndTools adds Bézout coefficients for the first pair and states JavaScript safe-integer limits; Real Graph Paper documents negative inputs and zero conventions; Ulkaa adds prime-exponent tables and Euclidean division steps; TooleCalculator documents BigInt and a specific all-zero convention. Positive-only and signed-input tools coexist, so input policy must be explicit.
+
+#### Updated Batch 13 discovery count
+
+- Continuation 1 added **27** exact-URL-unique pages: 059=1, 060=5, 061=8, 062=3, 063=11.
+- Cumulative Batch 13 free-web candidate inventory: **68 unique URLs** (initial sweep 41 + continuation 1 27).
+- Representative direct-page review is complete across all five IDs; additional indexed candidates have been retained as candidates rather than mislabeled as opened pages.
+- All results remain Global/unspecified public-web evidence. No country-specific Google rank, physical searcher location, search volume, CPC or traffic is inferred.
+- Batch 13 remains **IN PROGRESS** pending further free discovery and final evidence reconciliation. No paid credits or application changes.
