@@ -5254,3 +5254,68 @@ A third free search and direct-page review added **13 exact-URL-unique pages** a
 - **ORIGINAL PROVIDER-LOCALIZED GOOGLE TOP-10 / COUNTRY-SPECIFIC SERP GATE: NOT PASS / NOT VERIFIED.** This PASS must not be represented as 25 complete market-specific Google Top-10 captures, a ranking audit, or evidence of physical searcher location.
 - This decision closes Batch 12's free discovery work only. It does not pass the First-20 Research Gate, establish search volumes/CPC/traffic, or authorize implementation changes.
 - Batch 13 is not started in this update. No application code, calculator formulas, routes, metadata, sitemap, or registry were changed.
+
+
+## Batch 13 — IDs 059–063: Initial free public-web discovery (2026-12-03)
+
+Canonical query seeds were read from the existing 220-ID Global Keyword Intent Map. The first free search sweep found **41 exact-URL-unique candidate pages** after deduplication against the complete report. Results are Global/unspecified; no domain or language signal is treated as proof of country ranking.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — Ulkaa Tool | tool.ulkaa.com | https://tool.ulkaa.com/mathematics/square-root-calculator |
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — Maaz Zindani | maazzindani.com | https://www.maazzindani.com/tools/square-root/ |
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — Mathway | mathway.com | https://www.mathway.com/Calculator/square-root-calculator/ |
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — HifreeTools | hifreetools.com | https://www.hifreetools.com/calculators/square-root-calculator |
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — Elecmetric | elecmetric.com | https://elecmetric.com/calculators/square-root-calculator/ |
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — wpcalc | wpcalc.com | https://wpcalc.com/en/mathematics/square-root-calculator-simplify-radicals/ |
+| 059 | square root calculator | Global/unspecified | Square Root Calculator — Stepsolvers | stepsolvers.com | https://stepsolvers.com/calculators/square-root-calculator |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — ToolsFYI | toolsfyi.com | https://www.toolsfyi.com/tools/calculators-and-converters/cube-root-calculator |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — WebAppDesk | webappdesk.com | https://webappdesk.com/math/cube-root-calculator/ |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — Effortless Math | effortlessmath.com | https://www.effortlessmath.com/math-topics/cube-root-calculator/ |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — Findit City | tools.findit.city | https://tools.findit.city/en/cube-root-calculator |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — Elecmetric | elecmetric.com | https://elecmetric.com/calculators/cube-root-calculator/ |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — Tooldeon | tooldeon.com | https://tooldeon.com/cube-root-calculator/ |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — CalculatorMatters | calculatormatters.com | https://calculatormatters.com/math/cube-root-calculator/ |
+| 060 | cube root calculator | Global/unspecified | Cube Root Calculator — Numerith | numerith.com | https://numerith.com/calculators/cube-root-calculator |
+| 061 | nth root calculator | Global/unspecified | Nth Root Calculator — Lingo Jam | lingo-jam.com | https://lingo-jam.com/nth-root-calculator |
+| 061 | nth root calculator | Global/unspecified | Nth Root Calculator — Mihsaba | mihsaba.com | https://www.mihsaba.com/en/calculator/nth-root-calculator |
+| 061 | nth root calculator | Global/unspecified | Nth Root Calculator — Elecmetric | elecmetric.com | https://elecmetric.com/calculators/nth-root-calculator/ |
+| 061 | nth root calculator | Global/unspecified | Root Calculator — Calxy | calxy.net | https://www.calxy.net/math/root-calculator |
+| 061 | nth root calculator | Global/unspecified | Nth Root Calculator — OneCalc | onecalc.app | https://onecalc.app/en/nth-root/ |
+| 061 | nth root calculator | Global/unspecified | Nth Root Calculator — Calculator Junction | calculatorjunction.com | https://www.calculatorjunction.com/nth-root-calculator |
+| 061 | nth root calculator | Global/unspecified | Root Calculator — MultiCalculators | multicalculators.com | https://multicalculators.com/root-calculator/ |
+| 061 | nth root calculator | Global/unspecified | Root Calculator — Calcup | calcup.ru | https://calcup.ru/en/math/root |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — Ponderloop | ponderloop.com | https://www.ponderloop.com/tools/factorial-calculator/ |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — CitationEasy | citationeasy.com | https://www.citationeasy.com/en/tools/factorial-calculator |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — UniTools | theunitools.com | https://theunitools.com/en/math/factorial-calculator |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — ZTools | ztools-docs.zaions.com | https://ztools-docs.zaions.com/docs/tools/math/factorial/ |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — Cleanor | cleanor.app | https://cleanor.app/tools/factorial-calculator |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — Kordu | kordu.tools | https://www.kordu.tools/tools/math/factorial-calculator/ |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — Galaxy of Tools | galaxyoftools.com | https://galaxyoftools.com/factorial-calculator/ |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — CalculatorFox | calculatorfox.org | https://calculatorfox.org/factorial-calculator |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — Pikkit | pikkit.net | https://pikkit.net/tools/factorial-calculator/ |
+| 062 | factorial calculator | Global/unspecified | Factorial Calculator — DexartTools | dexarttools.com | https://dexarttools.com/tool/factorial-calculator |
+| 063 | gcd calculator | Global/unspecified | GCF Calculator — 1Dollars | 1dollars.org | https://www.1dollars.org/p/gcf-calculator.html |
+| 063 | gcd calculator | Global/unspecified | GCD Calculator — BQTools | bqtools.com | https://www.bqtools.com/calculators/greatest-common-divisor-calculator/ |
+| 063 | gcd calculator | Global/unspecified | GCF Calculator — ToolNeko | toolneko.com | https://toolneko.com/en/tools/greatest-common-factor-calculator/ |
+| 063 | gcd calculator | Global/unspecified | GCD & LCM Calculator — KuleUI | kuleui.com | https://www.kuleui.com/tools/productivity/gcd-lcm-calculator |
+| 063 | gcd calculator | Global/unspecified | GCD and LCM Calculator — 5l5l | tools.5l5l.net | https://tools.5l5l.net/gcd/en/ |
+| 063 | gcd calculator | Global/unspecified | GCD Calculator — OneToolkit | onetoolkit.tools | https://onetoolkit.tools/tools/calculator/gcd-calculator/ |
+| 063 | gcd calculator | Global/unspecified | Prime Factorization, GCD and LCM — NyankoTools | nyankotools.com | https://nyankotools.com/en/tools/prime-factorization/ |
+| 063 | gcd calculator | Global/unspecified | GCF Calculator — Calculators360 | calculators360.com | https://www.calculators360.com/gcf-calculator/ |
+
+### Direct-page observations and content distinctions
+
+- **059 — Square Root:** Ulkaa Tool's page exposes exact simplified radicals alongside a decimal, supports integer/decimal/fraction inputs, and documents principal square-root behavior, prime-factor steps and negative-radicand imaginary results. Mathway separately describes exact form for perfect squares and exact-plus-decimal output for non-perfect squares, with worked simplification and fraction examples. Other sampled pages add prime-factorisation, perfect-square detection and configurable decimal precision.
+- **060 — Cube Root:** ToolsFYI accepts positive, negative and zero values, displays a power-back check and warns about fixed-decimal/floating-point limits. Elecmetric and Effortless Math show exact simplified radicals and decimal approximations, preserve negative signs for real cube roots, accept fractions/decimals, and explain factor groups of three. Findit City adds fraction simplification and decimal-bound checking. These distinctions matter because cube roots of negative reals remain real, unlike even roots.
+- **061 — Nth Root:** Mihsaba restricts the index to positive integers and explains that negative radicands have real roots only for odd indices; its power-back check may differ slightly due to floating-point precision. Elecmetric supports exact input forms, a broad integer-index range, simplified radicals and a real-domain warning for negative inputs with even indices. Lingo Jam documents explicit rejection of zero/negative/fractional indices and finite-number limits.
+- **062 — Factorial:** Ponderloop and CitationEasy distinguish n!, double factorial and extra outputs such as digit count, trailing zeros and Stirling approximation. Ponderloop caps its standard factorial input to non-negative integers and explicitly says negative/fractional inputs require a gamma-function extension. CitationEasy describes gamma support for decimals; UniTools focuses on exact arbitrary-precision integer output and trailing-zero counts. This is an important scope boundary: ordinary integer factorial and gamma-extended factorial are not interchangeable calculator modes.
+- **063 — GCD:** 1Dollars and ToolNeko accept multiple signed integers and show Euclidean steps; ToolNeko normalizes signs and defines the zero/nonzero case while rejecting all-zero lists. BQTools accepts 2–100 integers, negative values and zeros, uses BigInt and documents its all-zero display convention. Calculators360 adds prime-factorization, factor-list and LCM context, but its input instructions are positive whole numbers. Input-domain and all-zero conventions vary materially between competitors.
+
+### Evidence limits and status
+
+- Newly discovered exact-URL-unique candidate pages in this initial sweep: **41**; per ID: 059=7, 060=8, 061=8, 062=10, 063=8.
+- Direct-page review was completed for representative pages across all five IDs; the complete candidate list also includes pages surfaced by indexed page content that still require additional direct-open verification where needed.
+- These are free public-web competitor pages, not ordered Google organic results or market-locked SERP captures. No country-specific rank, physical searcher location, search volume, CPC or traffic is claimed.
+- Batch 13 is **IN PROGRESS**. Continue free searches, deduplicate and verify more pages before deciding the scope-limited Free Research Gate.
+- No paid credits were used or purchased. No application code, formulas, routes, metadata, sitemap or registry were changed.
