@@ -4020,3 +4020,66 @@ Batch 9 covers canonical IDs 039–043 from the existing Global Keyword Intent M
 **Initial retrieval checkpoint:** 25/25 requests submitted; 0/25 complete top-10 result sets returned on the first retrieval. All 25 responses reported that final URLs were still being collected and instructed an exact-parameter retry after 2–3 minutes at no extra charge. No organic rows are recorded as complete at this checkpoint. Retry only these exact requests; do not alter keywords or market parameters.
 
 The intended result validation is strict: retain only rows with integer organic positions 1–10 and non-empty title, domain, and final URL. A pair is complete only when all ten positions are present. These are provider-localized, English-language, desktop snapshots; they do not independently prove physical searcher location or stable Google rankings. No volume, traffic, CPC, or Search Console metric is inferred.
+
+
+## Batch 9 — first retrieval update (2026-12-03)
+
+The exact same 25 requests were retried. Three market-query pairs returned complete ordered organic positions 1–10 (30 valid rows); the other 22 remain Pending and must be retried without changing parameters.
+
+### ID 041 — Business ROI Calculator
+
+**Canada (locationCode 2124)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Return on Investment (ROI) Calculator | www.calculator.net | https://www.calculator.net/roi-calculator.html |
+| 2 | Return on Investment (ROI) Calculator | www.bdc.ca | https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/financial-tools/return-on-total-assets |
+| 3 | Return on Investment (ROI) Calculator - QuickBooks - Intuit | quickbooks.intuit.com | https://quickbooks.intuit.com/ca/resources/tools/roi-calculator/ |
+| 4 | ROI Calculator \| Measure Your Business Profitability | www.pinelabs.com | https://www.pinelabs.com/roi-calculator |
+| 5 | ROI Calculator - Return on Investment | www.omnicalculator.com | https://www.omnicalculator.com/finance/roi |
+| 6 | How to Calculate Return On Investment ROI for Your ... | www.youtube.com | https://www.youtube.com/watch?v=UE2qSnV8ea8 |
+| 7 | ROI Calculator | terracor.ca | https://terracor.ca/roicalculator |
+| 8 | ROI Calculator \| Return on Investment Calculator | www.pipedrive.com | https://www.pipedrive.com/en/tools/roi-calculator |
+| 9 | Return on investment calculator: Find your ROI \| Swoop CA | swoopfunding.com | https://swoopfunding.com/ca/business-loan-calculator/return-on-investment-calculator/ |
+| 10 | Return On Investment (ROI) calculator (Sales ... - Sage | www.sage.com | https://www.sage.com/en-ca/blog/roi-calculator/ |
+
+### ID 043 — Rental Yield Calculator
+
+**Canada (locationCode 2124)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Rental Yield Calculator | www.calculatestuff.com | https://www.calculatestuff.com/financial/rental-yield-calculator |
+| 2 | Rental yield calculator | www.ing.com.au | https://www.ing.com.au/home-loans/calculators/rental-yield-calculator.html |
+| 3 | Rental Property Calculator 2026 | wowa.ca | https://wowa.ca/calculators/rental-property-calculator |
+| 4 | Free Rental Yield Calculator \| For Property Investment | www.landlordvision.co.uk | https://www.landlordvision.co.uk/rental-yield-calculator.html |
+| 5 | Rental Yield Calculator \| How to Work Out Rental Yield | www.savills.co.uk | https://www.savills.co.uk/resources-and-tools/rental-yield-calculator.aspx |
+| 6 | Rental yield calculator | www.moneysupermarket.com | https://www.moneysupermarket.com/mortgages/rental-yield-calculator/ |
+| 7 | Rental Yield Calculator Ontario \| Free ROI Tool | insightscpa.ca | https://insightscpa.ca/tools/rental-yield-calculator/ |
+| 8 | Free Online Rental Yield Calculator | www.foxtons.co.uk | https://www.foxtons.co.uk/landlord/yield-calculator |
+| 9 | Buy to let rental yield calculator | www.themortgageworks.co.uk | https://www.themortgageworks.co.uk/our-mortgages/rental-yield-calculator |
+| 10 | Rental Yield Calculator | eztax.in | https://eztax.in/rental-yield-calculator |
+
+**Australia (locationCode 2036)** — 10/10 organic results captured.
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Rental yield calculator | www.ing.com.au | https://www.ing.com.au/home-loans/calculators/rental-yield-calculator.html |
+| 2 | Rental Yield Calculator | www.ianritchie.com.au | https://www.ianritchie.com.au/rental-yield-calculator |
+| 3 | Rental Yield Calculator | www.propertygain.com.au | https://www.propertygain.com.au/rental-yield-calculator |
+| 4 | How to calculate rental yield | www.westpac.com.au | https://www.westpac.com.au/home-loans/investing-in-property/rental-yield |
+| 5 | Rental Yield Calculator Australia 2026 | propertyinvestmentprofessionals.com.au | https://propertyinvestmentprofessionals.com.au/tools/rental-yield-calculator |
+| 6 | Rental Yield Calculator | www.hudsonproperty.com.au | https://www.hudsonproperty.com.au/rental-yield-calculator |
+| 7 | Rental Yield Calculator - Australia | connectskillsinstitute.edu.au | https://connectskillsinstitute.edu.au/rental-yield-calculator-australia/ |
+| 8 | Rental Yield Calculator Australia (2026): Gross & Net Yield | www.rentalyieldcalculator.com.au | https://www.rentalyieldcalculator.com.au/ |
+| 9 | Rental Yield Calculator | www.realpropertymanager.com.au | https://www.realpropertymanager.com.au/rental-yield-calculator |
+| 10 | Rental Yield Calculator | www.idealpropertyco.com.au | https://www.idealpropertyco.com.au/rental-yield-calculator |
+
+### Batch 9 checkpoint reconciliation
+
+- Complete market-query pairs: **3/25** (ID 041 Canada; ID 043 Canada and Australia).
+- Valid organic rows archived in this update: **30/250**.
+- Remaining Pending: **22/25**.
+- IDs 039, 040, and 042 remain Pending in all five markets; ID 041 remains Pending in USA, UK, India, Australia; ID 043 remains Pending in USA, UK, India.
+- Strict validation applied: only integer positions 1–10 with non-empty title, domain and final URL were counted. No placeholder rows included.
+- Retry only the 22 Pending requests with identical parameters. Do not start Batch 10 until Batch 9 is 25/25 complete.
