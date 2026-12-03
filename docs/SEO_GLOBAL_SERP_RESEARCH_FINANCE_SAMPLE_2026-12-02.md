@@ -5045,3 +5045,38 @@ A further free search round found the following **16 URLs not previously present
 - This is supplementary free-web source discovery only. No result position, complete Top-10 set, Google market localization, search volume, CPC, traffic or physical searcher location is asserted.
 - Batch 11 remains **IN PROGRESS**. The original OpenSEO request set is still incomplete because 17 of 25 requests were not accepted under the remaining credit balance; no paid credits were purchased. The eight accepted asynchronous requests are not replaced by this supplementary evidence.
 - Batch 12 remains not started. First-20 Research Gate remains not passed.
+
+
+### Batch 11 — Free-web evidence for IDs 050–052 (2026-12-03, continuation 3)
+
+The next discovery round focused on the three IDs with comparatively fewer distinct candidate pages in the report. Exact-URL comparison against the report found **14 new URLs** (duplicates excluded).
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — Maaz Zindani | maazzindani.com | https://www.maazzindani.com/tools/ratio-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — ToolNeko | toolneko.com | https://toolneko.com/en/tools/ratio-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — ToollyX | toollyx.com | https://toollyx.com/math-tools/ratio-calculator |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — A1ToolHub | a1toolhub.com | https://a1toolhub.com/tools/ratio-calculator |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — CalcTen | calcten.com | https://calcten.com/math/ratio-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — RoviDev | rovidev.com | https://rovidev.com/en/tools/ratio-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — kakaoCalc | kakao.mobile | https://kakao.mobile/tools/ratio-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — QTool.io | qtool.io | https://www.qtool.io/ratio-calculator.html |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — 500Toolbox | 500toolbox.com | https://www.500toolbox.com/tools/math/ratio-calculator |
+| 051 | proportion calculator | Global/unspecified | Proportion Calculator — WholeCalc | wholecalc.com | https://www.wholecalc.com/math/proportion-calculator |
+| 051 | proportion calculator | Global/unspecified | Proportion Calculator — CodeASystem | codeasystem.com | https://codeasystem.com/tools/calculators/proportion-calculator/ |
+| 051 | proportion calculator | Global/unspecified | Proportion Calculator — Proportion Calculator | proportion-calculator.net | https://proportion-calculator.net/ |
+| 051 | proportion calculator | Global/unspecified | Proportion Calculator — AspectRatio.online | aspectratio.online | https://aspectratio.online/proportion-calculator |
+| 052 | average calculator | Global/unspecified | Average Calculator — Maaz Zindani | maazzindani.com | https://www.maazzindani.com/tools/average-calculator/ |
+
+#### Page-content observations from search-indexed page text
+
+- **ID 050 — Ratio:** Newly found pages commonly combine ratio simplification, solving a missing term, and splitting totals. ToolNeko additionally describes two- or three-term ratios and decimal support; ToollyX presents up to four parts with each part's fraction/decimal/percentage share; CalcTen documents scale-factor and split-share outputs. These are feature-level observations, not proof of ranking or demand.
+- **ID 051 — Proportion:** WholeCalc shows cross-products and both ratio values as a check; CodeASystem documents positive-value bounds and floating-point display precision; Proportion Calculator describes any one of A/B/C/D as the unknown and includes exact-fraction inputs. These details suggest useful editorial differentiators around input domain, zero/negative handling, exactness and verification.
+- **ID 052 — Average:** Maaz Zindani's page distinguishes ordinary average, weighted average, and geometric/harmonic mean; its input guidance says words and blank cells are skipped while zeros count. PercentPoint includes mean, median, mode, range, count and sorted values, with optional weights. These are content observations only.
+
+#### Evidence boundary and status
+
+- Only newly discovered URLs are listed; repeat appearances from previous appendices are excluded.
+- All rows remain Global/unspecified. A page found by a broad web search is not a country-specific Google ranking observation.
+- This supplementary free-web research does not complete the 25 provider-localized top-10 captures for Batch 11. Batch 11 remains **IN PROGRESS**; Batch 12 remains not started; First-20 Research Gate remains not passed.
+- No paid credits were purchased or used.
