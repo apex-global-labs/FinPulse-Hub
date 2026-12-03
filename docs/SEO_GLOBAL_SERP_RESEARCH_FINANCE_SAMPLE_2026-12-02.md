@@ -4083,3 +4083,348 @@ The exact same 25 requests were retried. Three market-query pairs returned compl
 - IDs 039, 040, and 042 remain Pending in all five markets; ID 041 remains Pending in USA, UK, India, Australia; ID 043 remains Pending in USA, UK, India.
 - Strict validation applied: only integer positions 1–10 with non-empty title, domain and final URL were counted. No placeholder rows included.
 - Retry only the 22 Pending requests with identical parameters. Do not start Batch 10 until Batch 9 is 25/25 complete.
+
+
+## Batch 9 — final retrieval and completion (2026-12-03)
+
+The remaining 22 Pending market-query requests were retrieved using the exact original request settings (finalUrls true, depth 10, English, desktop). All 22 returned a complete ordered set of organic positions 1–10. Combined with the three pairs archived in the first retrieval update, Batch 9 is now 25/25 pairs and 250/250 organic rows complete.
+
+### ID 039 — markup calculator — USA (locationCode 2840)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Markup Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/markup |
+| 2 | Markup Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/markup-calculator.php |
+| 3 | Free Markup Calculator | logmyhours.com | https://logmyhours.com/markup-calculator |
+| 4 | Markup Calculator (Online Tool) | www.retaildogma.com | https://www.retaildogma.com/markup-calculator/ |
+| 5 | Markup Calculator: Price From Cost, Markup to Margin | www.replo.app | https://www.replo.app/tools/markup-calculator |
+| 6 | Free Markup Calculator – Price, Profit & Margin | www.timecamp.com | https://www.timecamp.com/helpers/markup-calculator/ |
+| 7 | Free Markup Calculator: Selling Price, Markup % & Margin | toggl.com | https://toggl.com/online-tools/markup-calculator |
+| 8 | Markup calculator | www.freshbooks.com | https://www.freshbooks.com/tools/markup-calculator?srsltid=AY6E962VGB61cBBNuRVk9ofkWz4ryoLq7JYHh6tomA6JcNvcka1lf6d- |
+| 9 | Customizable Markup Calculator | www.marketbeat.com | https://www.marketbeat.com/calculators/markup-calculator/ |
+| 10 | Free Markup Calculator | www.mooninvoice.com | https://www.mooninvoice.com/markup-calculator |
+
+### ID 039 — markup calculator — UK (locationCode 2826)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Markup Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/markup |
+| 2 | Free Markup Calculator | www.xero.com | https://www.xero.com/uk/calculators/markup-calculator/ |
+| 3 | Free Markup Calculator – Price, Profit & Margin | www.timecamp.com | https://www.timecamp.com/helpers/markup-calculator/ |
+| 4 | Markup Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/markup-calculator.php |
+| 5 | Free Markup Calculator: Selling Price, Markup % & Margin | toggl.com | https://toggl.com/online-tools/markup-calculator |
+| 6 | Markup Calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.calcon.markup_calculator&hl=en_GB |
+| 7 | Free Markup Calculator - Portant | www.portant.co | https://www.portant.co/markup-calculator/ |
+| 8 | Markup calculator: price, profit and margin | zigaflow.com | https://zigaflow.com/resources/markup-calculator |
+| 9 | Customizable Markup Calculator | www.marketbeat.com | https://www.marketbeat.com/calculators/markup-calculator/ |
+| 10 | Markup calculator | www.freshbooks.com | https://www.freshbooks.com/tools/markup-calculator?srsltid=AY6E96067owGPFlAdegiJyGJJSMiYwcrzW-I6BAq0gC8RMC0n_Z11tqU |
+
+### ID 039 — markup calculator — India (locationCode 2356)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Markup Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/markup |
+| 2 | Markup Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/markup-calculator.php |
+| 3 | Free Markup Calculator – Price, Profit & Margin | www.timecamp.com | https://www.timecamp.com/helpers/markup-calculator/ |
+| 4 | Markup calculator | www.freshbooks.com | https://www.freshbooks.com/tools/markup-calculator?srsltid=AY6E963i228IiELlxbNOQwsgE6np9niLfq2hcSFzG2Lruvz3dwD8LXfp |
+| 5 | Free Markup Calculator: Selling Price, Markup % & Margin | toggl.com | https://toggl.com/online-tools/markup-calculator |
+| 6 | Markup Calculator (Online Tool) | www.retaildogma.com | https://www.retaildogma.com/markup-calculator/ |
+| 7 | Markup calculator (and how to calculate markup) - Sage | www.sage.com | https://www.sage.com/en-us/blog/markup-calculator/ |
+| 8 | Free Markup Calculator | www.mooninvoice.com | https://www.mooninvoice.com/markup-calculator |
+| 9 | Free Markup Calculator: Percentage, Margin & Selling Price | founderpath.com | https://founderpath.com/free-tools/markup-calculator |
+| 10 | Instantly Calculate Markup, Selling Price & Examples | www.vedantu.com | https://www.vedantu.com/calculator/financial-markup |
+
+### ID 039 — markup calculator — Canada (locationCode 2124)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Markup Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/markup |
+| 2 | Markup Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/markup-calculator.php |
+| 3 | Free Markup Calculator – Price, Profit & Margin | www.timecamp.com | https://www.timecamp.com/helpers/markup-calculator/ |
+| 4 | Free Markup Calculator: Selling Price, Markup % & Margin | toggl.com | https://toggl.com/online-tools/markup-calculator |
+| 5 | Markup calculator | www.freshbooks.com | https://www.freshbooks.com/tools/markup-calculator?srsltid=AY6E961TTu6NxK8gZlRJ7Lx-zOAWJxnxeo_PpACS9-xzuy6_j_ciFwTg |
+| 6 | Free Markup Calculator | logmyhours.com | https://logmyhours.com/markup-calculator |
+| 7 | Markup Calculator (Free, CAD) | www.reinvestwealth.com | https://www.reinvestwealth.com/en-ca/markup-calculator |
+| 8 | Customizable Markup Calculator | www.marketbeat.com | https://www.marketbeat.com/calculators/markup-calculator/ |
+| 9 | Margin Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/margin |
+| 10 | Markup calculator (and how to calculate markup) - Sage | www.sage.com | https://www.sage.com/en-us/blog/markup-calculator/ |
+
+### ID 039 — markup calculator — Australia (locationCode 2036)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Markup Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/markup |
+| 2 | Free Markup Calculator | www.xero.com | https://www.xero.com/au/calculators/markup-calculator/ |
+| 3 | Markup Calculator | www.calculatorsoup.com | https://www.calculatorsoup.com/calculators/financial/markup-calculator.php |
+| 4 | Free Markup Calculator – Price, Profit & Margin | www.timecamp.com | https://www.timecamp.com/helpers/markup-calculator/ |
+| 5 | Free Markup Calculator: Selling Price, Markup % & Margin | toggl.com | https://toggl.com/online-tools/markup-calculator |
+| 6 | Markup Calculator (Australia) — Cost to Price ... - 2Estimate | 2estimate.com.au | https://2estimate.com.au/markup-calculator |
+| 7 | Markup calculator | www.freshbooks.com | https://www.freshbooks.com/tools/markup-calculator?srsltid=AY6E962L12tjByidol0S4XslEiW3V27C8JJIouaR7b3-WZ4SDY_1UIxf |
+| 8 | Markup Calculator – Apps on Google Play | play.google.com | https://play.google.com/store/apps/details?id=com.calcon.markup_calculator&hl=en_NZ |
+| 9 | Margin & Markup Calculator Australia \| Price, Cost, Profit | reversevatcalculator.co.uk | https://reversevatcalculator.co.uk/au/margin-markup-calculator |
+| 10 | Markup Calculator (Online Tool) | www.retaildogma.com | https://www.retaildogma.com/markup-calculator/ |
+
+### ID 040 — break-even calculator — USA (locationCode 2840)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Break-even point calculator - Small Business Administration | www.sba.gov | https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/ |
+| 2 | Break-even Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/break-even |
+| 3 | Break-Even Point Calculator | www.yotpo.com | https://www.yotpo.com/tools/break-even-point-calculator/ |
+| 4 | Breakeven Analysis Calculator | www.calcxml.com | https://www.calcxml.com/calculators/breakeven-analysis |
+| 5 | Breakeven Analysis \| Break Even Point Calculator | www.bonvenubank.com | https://www.bonvenubank.com/financial-calculators/business-calculators/breakeven-analysis-calculator |
+| 6 | Break Even Calculator \| Experian Business Express | www.experian.co.uk | https://www.experian.co.uk/blogs/latest-thinking/small-business/break-even-calculator/ |
+| 7 | Breakeven Analysis Calculator | www.dinkytown.net | https://www.dinkytown.net/java/breakeven-analysis-calculator.html |
+| 8 | Free Break-Even Calculator & Pricing Tool | www.liveplan.com | https://www.liveplan.com/free-tools/break-even-calculator?srsltid=AY6E961DveWoVCIjEsJRnJCBdLLjwXMlEJ1R2R7oNQq4tPS7hTu5jyU2 |
+| 9 | The Best Break Even Calculator for Social Security | www.youtube.com | https://www.youtube.com/watch?v=VtpxHmd0oAQ |
+| 10 | Break Even Calculator | www.communityamerica.com | https://www.communityamerica.com/calculators/business-break-even |
+
+### ID 040 — break-even calculator — UK (locationCode 2826)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Break Even Calculator \| Experian Business Express | www.experian.co.uk | https://www.experian.co.uk/blogs/latest-thinking/small-business/break-even-calculator/ |
+| 2 | Break-even Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/break-even |
+| 3 | Break-Even Point Calculator | www.yotpo.com | https://www.yotpo.com/tools/break-even-point-calculator/ |
+| 4 | Breakeven Analysis Calculator | www.calcxml.com | https://www.calcxml.com/calculators/breakeven-analysis |
+| 5 | Break-even point calculator - Small Business Administration | www.sba.gov | https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/ |
+| 6 | Break-even Point Analysis Calculator Online with graph 🥇 | www.pmcalculators.com | https://www.pmcalculators.com/break-even-point-calculator/ |
+| 7 | Break-Even Calculator - UK accounting & tax tools | myaccountingtools.co.uk | https://myaccountingtools.co.uk/break-even-calculator.html |
+| 8 | Break Even Calculator (Free) | www.dualentry.com | https://www.dualentry.com/break-even-calculator |
+| 9 | Break-Even Calculator 2026/27 - PayToolkit | paytoolkit.co.uk | https://paytoolkit.co.uk/break-even-calculator/ |
+| 10 | Break-Even Point Calculator for UK Business Viability | outrise.co.uk | https://outrise.co.uk/break-even-point-calculator/ |
+
+### ID 040 — break-even calculator — India (locationCode 2356)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Break-even Point Calculator | www.zoho.com | https://www.zoho.com/in/inventory/break-even-point-calculator/ |
+| 2 | Breakeven Analysis Calculator | www.calcxml.com | https://www.calcxml.com/calculators/breakeven-analysis |
+| 3 | Break-even point calculator - Small Business Administration | www.sba.gov | https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/ |
+| 4 | Break-even Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/break-even |
+| 5 | Break Even Calculator \| Experian Business Express | www.experian.co.uk | https://www.experian.co.uk/blogs/latest-thinking/small-business/break-even-calculator/ |
+| 6 | How to Calculate Breakeven Point - RazorpayX | razorpay.com | https://razorpay.com/x/break-even-point-calculator/ |
+| 7 | Free Break-Even Calculator & Pricing Tool | www.liveplan.com | https://www.liveplan.com/free-tools/break-even-calculator?srsltid=AY6E96052ja4T5saHwUJZKM9Buc-P6RWsXg29b-RrHfdPGWDqQwquCPD |
+| 8 | Break-Even Calculator 2026 | fincalculator.in | https://fincalculator.in/break-even-calculator |
+| 9 | Online Free Break-Even Point Calculator | www.enerpize.com | https://www.enerpize.com/calculators/break-even-point |
+| 10 | Solving Break-Even problems on the BA II Plus Calculator | www.youtube.com | https://www.youtube.com/watch?v=h4scWN_ZdmE |
+
+### ID 040 — break-even calculator — Canada (locationCode 2124)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Breakeven Analysis Calculator | www.calcxml.com | https://www.calcxml.com/calculators/breakeven-analysis |
+| 2 | Break-even point calculator - Small Business Administration | www.sba.gov | https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/ |
+| 3 | Break-even Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/break-even |
+| 4 | Break Even Calculator \| Credit Unions - Honest Money | honestmoney.ca | https://honestmoney.ca/breakeven-calculator |
+| 5 | Break-Even Point Calculator | www.yotpo.com | https://www.yotpo.com/tools/break-even-point-calculator/ |
+| 6 | Break Even Calculator \| Experian Business Express | www.experian.co.uk | https://www.experian.co.uk/blogs/latest-thinking/small-business/break-even-calculator/ |
+| 7 | Break-even Point Calculator | www.zoho.com | https://www.zoho.com/ca/inventory/break-even-point-calculator/ |
+| 8 | Breakeven Analysis Calculator | www.dinkytown.net | https://www.dinkytown.net/java/breakeven-analysis-calculator.html |
+| 9 | Free Break-Even Calculator & Pricing Tool | www.liveplan.com | https://www.liveplan.com/free-tools/break-even-calculator?srsltid=AY6E960__0gV9grGO5foyrNDaLYhrt3fWBHh6d38KmTOqPIZ5OPblPa9 |
+| 10 | Solving Break-Even problems on the BA II Plus Calculator | www.youtube.com | https://www.youtube.com/watch?v=h4scWN_ZdmE |
+
+### ID 040 — break-even calculator — Australia (locationCode 2036)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Breakeven Analysis Calculator | www.calcxml.com | https://www.calcxml.com/calculators/breakeven-analysis |
+| 2 | How to use our break even calculator | www.nab.com.au | https://www.nab.com.au/business/small-business/moments/manage/cash-flow-tax/how-to-break-even |
+| 3 | Break-Even Point Calculator | www.yotpo.com | https://www.yotpo.com/tools/break-even-point-calculator/ |
+| 4 | Break-even Calculator | www.omnicalculator.com | https://www.omnicalculator.com/finance/break-even |
+| 5 | Break-even point calculator - Small Business Administration | www.sba.gov | https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/ |
+| 6 | Break Even Calculator | protradeunited.com.au | https://protradeunited.com.au/break-even-calculator/ |
+| 7 | Break Even Calculator \| Experian Business Express | www.experian.co.uk | https://www.experian.co.uk/blogs/latest-thinking/small-business/break-even-calculator/ |
+| 8 | Break-Even Point Calculator | www.scalesuite.com.au | https://www.scalesuite.com.au/tools/breakeven-point-calculator |
+| 9 | Break-even Point Analysis Calculator Online with graph 🥇 | www.pmcalculators.com | https://www.pmcalculators.com/break-even-point-calculator/ |
+| 10 | Breakeven analysis calculator \| SBDC | www.smallbusiness.wa.gov.au | https://www.smallbusiness.wa.gov.au/document/breakeven-analysis-calculator |
+
+### ID 041 — business roi calculator — USA (locationCode 2840)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Return on Investment (ROI) Calculator | www.calculator.net | https://www.calculator.net/roi-calculator.html |
+| 2 | Return on Investment (ROI) Calculator | www.bdc.ca | https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/financial-tools/return-on-total-assets |
+| 3 | ROI: Return on Investment Meaning and Calculation ... | www.investopedia.com | https://www.investopedia.com/articles/basics/10/guide-to-calculating-roi.asp |
+| 4 | ROI Calculator - Return on Investment | www.omnicalculator.com | https://www.omnicalculator.com/finance/roi |
+| 5 | ROI Calculator \| Measure Your Business Profitability | www.pinelabs.com | https://www.pinelabs.com/roi-calculator |
+| 6 | ROI Calculator - Return on Investment Calculator | jupid.com | https://jupid.com/roi-calculator |
+| 7 | How to Calculate Return On Investment ROI for Your ... | www.youtube.com | https://www.youtube.com/watch?v=UE2qSnV8ea8 |
+| 8 | Return On Investment (ROI) calculator (Sales ... - Sage | www.sage.com | https://www.sage.com/en-us/blog/roi-calculator/ |
+| 9 | Return on investment calculator: Find your ROI | swoopfunding.com | https://swoopfunding.com/us/business-loan-calculator/return-on-investment-calculator/ |
+| 10 | ROI (Return on Investment) Calculator for Buying a Business | www.bizbuysell.com | https://www.bizbuysell.com/learning-center/calculators/roi/ |
+
+### ID 041 — business roi calculator — UK (locationCode 2826)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Return on Investment (ROI) Calculator | www.calculator.net | https://www.calculator.net/roi-calculator.html |
+| 2 | Return on Investment Calculator \| Experian Business Express | www.experian.co.uk | https://www.experian.co.uk/blogs/latest-thinking/small-business/return-on-investment-calculator/ |
+| 3 | ROI Calculator - Return on Investment | www.omnicalculator.com | https://www.omnicalculator.com/finance/roi |
+| 4 | ROI Calculator \| Measure Your Business Profitability | www.pinelabs.com | https://www.pinelabs.com/roi-calculator |
+| 5 | Return on Investment (ROI) Calculator | www.bdc.ca | https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/financial-tools/return-on-total-assets |
+| 6 | ROI Calculator: Calculate Your Return on Investments | www.getchip.uk | https://www.getchip.uk/investing/tools/roi-calculator |
+| 7 | Return on investment calculator: Find your ROI | swoopfunding.com | https://swoopfunding.com/uk/business-loan-calculator/return-on-investment-calculator/ |
+| 8 | ROI Calculator | www.nolanbusinesssolutions.co.uk | https://www.nolanbusinesssolutions.co.uk/roi-calculator |
+| 9 | ROI Calculator | www.businessmakeover.eu | https://www.businessmakeover.eu/tools/roi-calculator- |
+| 10 | Return On Investment (ROI) Calculator | chacc.co.uk | https://chacc.co.uk/return-on-investment-calculator/ |
+
+### ID 041 — business roi calculator — India (locationCode 2356)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | ROI Calculator (Return on Investment) | groww.in | https://groww.in/calculators/roi-calculator |
+| 2 | ROI Calculator \| Measure Your Business Profitability | www.pinelabs.com | https://www.pinelabs.com/roi-calculator |
+| 3 | Return on Investment (ROI) Calculator | www.calculator.net | https://www.calculator.net/roi-calculator.html |
+| 4 | ROI Calculator - Return on Investment | www.omnicalculator.com | https://www.omnicalculator.com/finance/roi |
+| 5 | Return on Investment (ROI) Calculator | razorpay.com | https://razorpay.com/roi-calculator/ |
+| 6 | How to Calculate Return On Investment ROI for Your ... | www.youtube.com | https://www.youtube.com/watch?v=UE2qSnV8ea8 |
+| 7 | ROI Calculator Online – Calculate Return on Investment | payu.in | https://payu.in/roi-calculator/ |
+| 8 | ROI Calculator | www.businessmakeover.eu | https://www.businessmakeover.eu/tools/roi-calculator- |
+| 9 | Business Return on Investment (ROI) & Payback Calculator | www.dbizsolutions.in | https://www.dbizsolutions.in/tools/roi-calculator |
+| 10 | ROI Calculator Online \| Free Return on Investment ... | blog.petpooja.com | https://blog.petpooja.com/free-tools/roi-calculator-free/ |
+
+### ID 041 — business roi calculator — Australia (locationCode 2036)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Return on Investment (ROI) Calculator | www.calculator.net | https://www.calculator.net/roi-calculator.html |
+| 2 | ROI: Return on Investment Meaning and Calculation ... | www.investopedia.com | https://www.investopedia.com/articles/basics/10/guide-to-calculating-roi.asp |
+| 3 | Return on investment calculator: Find your ROI \| Swoop AU | swoopfunding.com | https://swoopfunding.com/au/business-loan-calculator/return-on-investment-calculator/ |
+| 4 | ROI Calculator - Return on Investment | www.omnicalculator.com | https://www.omnicalculator.com/finance/roi |
+| 5 | Return on Investment (ROI) Calculator | www.bdc.ca | https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/financial-tools/return-on-total-assets |
+| 6 | Return on Investment Calculator \| Experian Business Express | www.experian.co.uk | https://www.experian.co.uk/blogs/latest-thinking/small-business/return-on-investment-calculator/ |
+| 7 | ROI Calculator - Return on Investment Calculator | jupid.com | https://jupid.com/roi-calculator |
+| 8 | ROI Calculator \| Measure Your Business Profitability | www.pinelabs.com | https://www.pinelabs.com/roi-calculator |
+| 9 | How to Calculate Return on Investment (ROI) Free Tools | acxpa.com.au | https://acxpa.com.au/glossary/roi/ |
+| 10 | How to Calculate Return On Investment ROI for Your ... | www.youtube.com | https://www.youtube.com/watch?v=UE2qSnV8ea8 |
+
+### ID 042 — cash flow projection calculator — USA (locationCode 2840)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Projected Cash Flow Calculator | www.communityamerica.com | https://www.communityamerica.com/calculators/business-projected-cash-flow |
+| 2 | Cash Flow Projection Calculator | www.axosbank.com | https://www.axosbank.com/commercial/calculators/projecting-cash-flow |
+| 3 | Business Cash Flow Calculator | www.key.com | https://www.key.com/small-business/tools-resources/calculators/business-cash-flow.html |
+| 4 | Rental Cashflow Calculator | cashflowcalc.com | https://cashflowcalc.com/ |
+| 5 | Cash flow calculator | www.xero.com | https://www.xero.com/us/calculators/cash-flow-calculator/ |
+| 6 | What is my projected cash flow? | www.calcxml.com | https://www.calcxml.com/calculators/bud10 |
+| 7 | Cash Flow Calculator | www.cfoselections.com | https://www.cfoselections.com/resources/cash-flow-calculator/ |
+| 8 | Cash flow calculator | www.waveapps.com | https://www.waveapps.com/tools/cash-flow-calculator |
+| 9 | Calculate Cash Flow Projections \| OKCU | www.okcu.org | https://www.okcu.org/personal/resources/calculators/business-calculators/projecting-your-cash-flow |
+| 10 | Cash Flow Calculator | www.merrilledge.com | http://www.merrilledge.com/retirement/cash-flow-calc |
+
+### ID 042 — cash flow projection calculator — UK (locationCode 2826)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Cash flow calculator | www.xero.com | https://www.xero.com/uk/calculators/cash-flow-calculator/ |
+| 2 | Projected Cash Flow Calculator | www.communityamerica.com | https://www.communityamerica.com/calculators/business-projected-cash-flow |
+| 3 | Cash Flow Projection Calculator | www.axosbank.com | https://www.axosbank.com/commercial/calculators/projecting-cash-flow |
+| 4 | What is my projected cash flow? | www.calcxml.com | https://www.calcxml.com/calculators/bud10 |
+| 5 | Lifetime Cash-Flow Forecast Calculator - Efficient Portfolio | www.efficientportfolio.co.uk | https://www.efficientportfolio.co.uk/tools/life-time-cash-flow-forecast/ |
+| 6 | Cash flow calculator | www.waveapps.com | https://www.waveapps.com/tools/cash-flow-calculator |
+| 7 | Free Cash Flow Forecasting ROI Calculator | www.theaccessgroup.com | https://www.theaccessgroup.com/en-gb/finance/software/cash-flow-forecasting/roi-calculator/ |
+| 8 | Cash Flow Projection - Monthly Template - Getting Started | www.youtube.com | https://www.youtube.com/watch?v=LS6qzlLDzJw |
+| 9 | Business Cash Flow Calculator | www.key.com | https://www.key.com/small-business/tools-resources/calculators/business-cash-flow.html |
+| 10 | Cash Flow Calculator: See How Payment Terms Impacts ... | www.liveplan.com | https://www.liveplan.com/free-tools/cash-flow-calculator?srsltid=AY6E9609rXE4iPhcr1R2T9Ara6uMacdUDh2an5vVatykzneiiT1VgPtH |
+
+### ID 042 — cash flow projection calculator — India (locationCode 2356)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Projected Cash Flow Calculator | www.communityamerica.com | https://www.communityamerica.com/calculators/business-projected-cash-flow |
+| 2 | Cash Flow Projection Calculator | www.axosbank.com | https://www.axosbank.com/commercial/calculators/projecting-cash-flow |
+| 3 | Online Free Cash Flow Statement Generator | tallysolutions.com | https://tallysolutions.com/business-tools-templates/cash-flow-generator/?srsltid=AY6E962LRCkPISlBlO2zv0uUcNXJFZCIHWu7tWdtR_-CA-NaqWB64g3v |
+| 4 | Business Cash Flow Calculator \| Track & Optimize Finances | tipalti.com | https://tipalti.com/resources/learn/cash-flow-calculator/ |
+| 5 | Calculate your cash flow | www.xero.com | https://www.xero.com/calculators/cash-flow-calculator/ |
+| 6 | Cash Flow Projection – The Complete Guide | www.highradius.com | https://www.highradius.com/resources/Blog/cash-flow-projection-guide/ |
+| 7 | Cash flow calculator | mdm.ca | https://mdm.ca/learn/cashflow-calculator |
+| 8 | Business Cash Flow Calculator | www.key.com | https://www.key.com/small-business/tools-resources/calculators/business-cash-flow.html |
+| 9 | Cash flow calculator | www.bdc.ca | https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/cash-flow-calculator |
+| 10 | What is my projected cash flow? | www.calcxml.com | https://www.calcxml.com/calculators/bud10 |
+
+### ID 042 — cash flow projection calculator — Canada (locationCode 2124)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Projected Cash Flow Calculator | www.communityamerica.com | https://www.communityamerica.com/calculators/business-projected-cash-flow |
+| 2 | Cash Flow Projection Calculator | www.axosbank.com | https://www.axosbank.com/commercial/calculators/projecting-cash-flow |
+| 3 | Cash flow calculator | www.bdc.ca | https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/cash-flow-calculator |
+| 4 | Cash Flow Calculator | www.getsmarteraboutmoney.ca | https://www.getsmarteraboutmoney.ca/calculators/cash-flow-calculator/ |
+| 5 | Cash flow calculator | www.xero.com | https://www.xero.com/ca/calculators/cash-flow-calculator/ |
+| 6 | Business Cash Flow Calculator | www.key.com | https://www.key.com/small-business/tools-resources/calculators/business-cash-flow.html |
+| 7 | Cash flow Calculator | www.bmo.com | https://www.bmo.com/main/personal/financial-planning/cashflow-calculator/ |
+| 8 | Cash flow forecast calculator | www.anz.co.nz | https://www.anz.co.nz/business/bizhub/money-management-for-business/cash-flow-management/cash-flow-forecast-calculator/ |
+| 9 | Budget and Cash Flow Calculator | www.cibc.com | https://www.cibc.com/en/personal-banking/smart-advice/tools-calculators/budget-cash-flow-calculator.html |
+| 10 | Monthly Cash Flow Calculator | www.rbcroyalbank.com | https://www.rbcroyalbank.com/loans-line-of-credit/cash-flow-calculator.html |
+
+### ID 042 — cash flow projection calculator — Australia (locationCode 2036)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Cash flow forecast calculator | www.anz.co.nz | https://www.anz.co.nz/business/bizhub/money-management-for-business/cash-flow-management/cash-flow-forecast-calculator/ |
+| 2 | Cash flow forecast calculator \| SBDC | www.smallbusiness.wa.gov.au | https://www.smallbusiness.wa.gov.au/document/cash-flow-forecast-calculator |
+| 3 | Calculate your cash flow | www.xero.com | https://www.xero.com/au/calculators/cash-flow-calculator/ |
+| 4 | Projected Cash Flow Calculator | www.communityamerica.com | https://www.communityamerica.com/calculators/business-projected-cash-flow |
+| 5 | Cash Flow Projection Calculator | www.axosbank.com | https://www.axosbank.com/commercial/calculators/projecting-cash-flow |
+| 6 | Cash flow calculator | www.bdc.ca | https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/cash-flow-calculator |
+| 7 | Cash Flow Forecast Calculator Australia | www.aadtaxation.com.au | https://www.aadtaxation.com.au/calculators/cashflow-forecast-calculator/ |
+| 8 | Set up a cash flow statement | business.gov.au | https://business.gov.au/finance/cash-flow/set-up-a-cash-flow-statement |
+| 9 | Free Household Cashflow Calculator | hudsonfinancialplanning.com.au | https://hudsonfinancialplanning.com.au/resources/education-reports/household-cashflow-projection-value-of-advice/ |
+| 10 | What is my projected cash flow? | www.calcxml.com | https://www.calcxml.com/calculators/bud10 |
+
+### ID 043 — rental yield calculator — USA (locationCode 2840)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Free Rental Yield Calculator \| For Property Investment | www.landlordvision.co.uk | https://www.landlordvision.co.uk/rental-yield-calculator.html |
+| 2 | Rental yield calculator | www.ing.com.au | https://www.ing.com.au/home-loans/calculators/rental-yield-calculator.html |
+| 3 | Rental Yield Calculator | www.calculatestuff.com | https://www.calculatestuff.com/financial/rental-yield-calculator |
+| 4 | Rental yield calculator | www.moneysupermarket.com | https://www.moneysupermarket.com/mortgages/rental-yield-calculator/ |
+| 5 | Rental Yield Calculator \| How to Work Out Rental Yield | www.savills.co.uk | https://www.savills.co.uk/resources-and-tools/rental-yield-calculator.aspx |
+| 6 | Free Rental Yield Calculator | www.landlordstudio.com | https://www.landlordstudio.com/calculators/free-rental-yield-calculator |
+| 7 | Rental Yield Calculator | www.turbotenant.com | https://www.turbotenant.com/landlord-toolbox/rental-yield-calculator/ |
+| 8 | Rental Yield Calculator | www.ianritchie.com.au | https://www.ianritchie.com.au/rental-yield-calculator |
+| 9 | Rental Property Yield Calculator - Rental Resources | rentpost.com | https://rentpost.com/resources/tools/rental-property-yield-calculator/ |
+| 10 | Free Online Rental Yield Calculator | www.foxtons.co.uk | https://www.foxtons.co.uk/landlord/yield-calculator |
+
+### ID 043 — rental yield calculator — UK (locationCode 2826)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Free Rental Yield Calculator \| For Property Investment | www.landlordvision.co.uk | https://www.landlordvision.co.uk/rental-yield-calculator.html |
+| 2 | Rental yield calculator | www.moneysupermarket.com | https://www.moneysupermarket.com/mortgages/rental-yield-calculator/ |
+| 3 | Rental Yield Calculator \| How to Work Out Rental Yield | www.savills.co.uk | https://www.savills.co.uk/resources-and-tools/rental-yield-calculator.aspx |
+| 4 | Buy to let rental yield calculator | www.themortgageworks.co.uk | https://www.themortgageworks.co.uk/our-mortgages/rental-yield-calculator |
+| 5 | Rental Yield Calculator - Investments Made Simpler | propertydata.co.uk | https://propertydata.co.uk/yield-calculator |
+| 6 | Free Online Rental Yield Calculator | www.foxtons.co.uk | https://www.foxtons.co.uk/landlord/yield-calculator |
+| 7 | Rental Yield Calculator \| Instantly Compare Property ... | www.reedsrains.co.uk | https://www.reedsrains.co.uk/landlords/yield-calculator |
+| 8 | How to calculate your rental yield | www.axa.co.uk | https://www.axa.co.uk/landlord-insurance/how-to-calculate-rental-yield/ |
+| 9 | Rental Yield Calculator UK | www.charcol.co.uk | https://www.charcol.co.uk/mortgage-calculators/rental-yield-calculator/ |
+| 10 | Rental Yield Calculator | ereproperty.com | https://ereproperty.com/knowledge-base/calculators/rental-yield-calculator/ |
+
+### ID 043 — rental yield calculator — India (locationCode 2356)
+
+| Position | Title | Domain | Final URL |
+|---:|---|---|---|
+| 1 | Rental Yield Calculator | eztax.in | https://eztax.in/rental-yield-calculator |
+| 2 | Rental Yield Calculator India | housivity.com | https://housivity.com/rental-yield-calculator |
+| 3 | Rental Property Yield and Return on Investment Calculator | inves21.com | https://inves21.com/calculator/rental-yield-calculator |
+| 4 | Rental yield calculator | www.ing.com.au | https://www.ing.com.au/home-loans/calculators/rental-yield-calculator.html |
+| 5 | Free Rental Yield Calculator \| For Property Investment | www.landlordvision.co.uk | https://www.landlordvision.co.uk/rental-yield-calculator.html |
+| 6 | Rental Yield & Property Income Calculator 2026 | fincalculator.in | https://fincalculator.in/rental-yield-calculator |
+| 7 | Rental Yield Calculator | www.calculatestuff.com | https://www.calculatestuff.com/financial/rental-yield-calculator |
+| 8 | Rental yield calculator | www.moneysupermarket.com | https://www.moneysupermarket.com/mortgages/rental-yield-calculator/ |
+| 9 | Rental Yield Calculator India — Gross & Net Yield Analysis | www.dealplexus.com | https://www.dealplexus.com/tools/rental-yield-calculator |
+| 10 | Free Online Rental Yield Calculator | www.foxtons.co.uk | https://www.foxtons.co.uk/landlord/yield-calculator |
+
+### Batch 9 final reconciliation
+
+- IDs 039–043: 5/5 calculator IDs complete.
+- Market-query pairs: 25/25 complete across USA, UK, India, Canada and Australia (the three pairs from the initial retrieval update are already archived above).
+- Full organic rows: 250/250 (22 new pairs = 220 rows; earlier update = 30 rows).
+- Pending requests: 0.
+- Only integer organic positions 1–10 with non-empty title, domain and final URL were included; no placeholders or inferred rows.
+- Provider-localized English desktop SERP snapshots; they do not independently verify physical searcher location, Google interface-language setting, or stable rankings. No search volume, traffic, CPC or GSC metrics are inferred.
+- Batch 9 is complete. Batch 10 may now begin under the five-ID batch sequence. The First-20 Research Gate remains separate and is not yet declared PASS.
