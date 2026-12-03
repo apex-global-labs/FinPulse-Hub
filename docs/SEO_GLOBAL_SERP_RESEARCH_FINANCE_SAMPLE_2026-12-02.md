@@ -5910,3 +5910,21 @@ The following pages were opened and inspected directly in this round:
 - New direct-page inspections in this continuation: OpenWorkStand (069), GetZenQuery (070), Clic Tools (072), 1Dollars.org and CalculateItNow (073). ToolFoundry (070) was re-opened but already present in the inventory and is not counted again. Other listed candidates remain search-indexed only.
 - Evidence remains Global/unspecified public-web discovery. It does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic.
 - Batch 15 remains **IN PROGRESS** pending further free discovery and final reconciliation. No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed.
+
+
+### Batch 15 — Cross-ID competitor-directory evidence (2026-12-03, continuation 8)
+
+This continuation records two multi-tool directory observations separately from the per-ID candidate inventory. Their directory URLs are **not** counted as additional ID-specific calculator pages, to avoid inflating the 111-page total or assigning one broad directory URL to multiple IDs.
+
+| Directory | Direct/search evidence | Relevant coverage observed | Evidence classification |
+|---|---|---|---|
+| NovaCalculator Mathematics | https://www.novacalculator.com/mathematics/ | 599 math calculators across 25 subcategories; visible catalogue includes Circle Calculator, Triangle Area Calculator, Linear Equation, Quadratic Formula Calculator, and Simultaneous Equations Solver. Site states tools show formulas and step-by-step work and run in-browser. | Directory page directly opened and inspected |
+| Tools That Just Work | https://toolsthatjustwork.com/ | Search-indexed catalogue lists dedicated tools including MTH-32 Circle Calculator, MTH-33 Triangle Calculator, MTH-05 Quadratic Solver, and MTH-19 Simultaneous Equations Solver; homepage directly confirms a broad local/browser-based tools collection and no-sign-up positioning. | Catalogue details search-indexed; homepage directly opened |
+
+#### Research interpretation
+
+- These directories reinforce that competitors may target both individual calculator intents and broad math-tool discovery through category hubs, internal linking and multi-tool libraries.
+- NovaCalculator's visible directory spans specialized circle and triangle subtopics as well as algebra/system solvers. Its stated formula/step content suggests a content-depth comparison dimension, but no individual NovaCalculator tool page was successfully opened in this continuation.
+- Tools That Just Work presents a wide utility catalogue and emphasizes browser-local processing, offline availability and no sign-up. Individual tool-page behavior was not verified here.
+- Directory observations are **not** Google ranking evidence, do not add to the 111 unique ID-specific candidate-page count, and do not verify country-specific Top-10 results, search volume, CPC or traffic.
+- No application code, formulas, routes, metadata, sitemap or registry changed. No paid credits used. Batch 15 remains **IN PROGRESS** pending final free-research exhaustion and reconciliation.
