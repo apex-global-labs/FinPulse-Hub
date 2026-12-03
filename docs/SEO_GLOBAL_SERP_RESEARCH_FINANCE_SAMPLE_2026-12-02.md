@@ -5588,3 +5588,22 @@ A third focused sweep added **9 exact-URL-unique pages** after deduplication aga
 - Direct-page review covers representative sources for all five IDs, including the additional LCM and Factor Tree pages. Other listed URLs remain search-indexed candidates unless explicitly opened.
 - These are global/unspecified public-web pages, not ordered market-specific Google results. No country ranking, physical searcher location, search volume, CPC or traffic is inferred.
 - Batch 14 remains **IN PROGRESS** pending final deduplication and scope reconciliation. No paid credits or application changes.
+
+
+### Batch 14 — Final free-evidence reconciliation and gate decision (2026-12-03)
+
+#### Reconciliation
+
+- Three free public-web discovery rounds produced **76 exact-URL-unique candidate pages** after deduplication against the complete report.
+- ID-level counts: **064 = 24; 065 = 12; 066 = 14; 067 = 15; 068 = 11**. These sum to 76 unique URLs; no URL is double-counted across IDs in this inventory.
+- All five canonical IDs have multiple directly relevant calculator/tool pages. Representative direct-page reviews were completed for each ID. The remaining URLs are retained as indexed candidates unless their pages were separately opened; candidate presence is not described as direct-open verification.
+- The evidence distinctions recorded include: LCM multi-input pairwise GCD vs prime-power methods and zero/sign/input-size conventions; prime/composite/neither classification and deterministic vs probable-prime boundaries; prime factorization with factor trees, divisor statistics, exact integer limits and computation timeouts; floored/truncated/Euclidean modulo differences for negative operands and zero-divisor handling; Pythagorean missing-side modes, right/acute/obtuse/invalid triangle checks, exact radicals, unit labels and output precision.
+- Free public-web search did not establish complete ordered Google Top-10 results for any defined set of market/device/language captures. It also cannot verify physical searcher location. No search volume, CPC or traffic metrics are claimed.
+- No paid credits were purchased or used.
+
+#### Final decision
+
+- **BATCH 14 FREE RESEARCH GATE: PASS (SCOPE-LIMITED).** The free discovery objective is complete for IDs 064–068: five of five IDs have multiple directly relevant competitor pages, representative direct-page reviews, and recorded feature/formula/domain distinctions. The inventory contains 76 exact-URL-unique pages.
+- **ORIGINAL PROVIDER-LOCALIZED GOOGLE TOP-10 / COUNTRY-SPECIFIC SERP GATE: NOT PASS / NOT VERIFIED.** This free-research PASS is not a substitute for complete market-specific ordered Google Top-10 captures and must not be described as a ranking audit or physical-location verification.
+- This decision does not pass the First-20 Research Gate, establish search volumes/CPC/traffic, or authorize implementation changes.
+- Batch 15 is not started in this update. No application code, calculator formulas, routes, metadata, sitemap or registry were changed.
