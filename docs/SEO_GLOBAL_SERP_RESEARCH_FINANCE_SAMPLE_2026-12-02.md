@@ -4922,3 +4922,49 @@ Market labels below describe an explicit country signal in the domain or page co
 - No search volume, traffic, CPC, or Search Console metrics are inferred.
 
 Batch 11 remains **in progress** under the original evidence standard. The free-web fallback is a separate supplementary evidence layer; it does not overwrite or relabel the eight asynchronous OpenSEO requests or the 17 requests blocked by insufficient credits. No paid credits were purchased.
+
+
+### Batch 11 — Free web research continuation (search evidence collected 2026-12-03)
+
+Additional public-web searches were run for the five canonical queries with USA, UK, India, Canada and Australia qualifiers. The following directly relevant result pages were returned and inspected. Their country labels indicate only an explicit page/domain signal or an explicit statement in the page; they are **not** evidence of a country-specific Google ranking or SERP position.
+
+| ID | Query | Market/content signal | Result title | Domain | URL |
+|---:|---|---|---|---|---|
+| 049 | decimal to fraction converter | India (.in) | Decimal to Fraction Converter — AMTools | amtools.in | https://amtools.in/tools/decimal-to-fraction.html |
+| 049 | decimal to fraction converter | UK (.com UK calculator) | Decimal / Fraction Converter — UK Calculator | ukcalculator.com | https://ukcalculator.com/decimal-to-fraction-calculator.html |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Calculator — WholeCalc | wholecalc.com | https://www.wholecalc.com/math/decimal-to-fraction-calculator/ |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Converter — CalcCanopy | calccanopy.com | https://calccanopy.com/converters/decimal-to-fraction/ |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Converter — NumberBench | numberbench.com | https://numberbench.com/decimal-to-fraction-converter |
+| 049 | decimal to fraction converter | Global/unspecified | Decimal to Fraction Converter — NathanTools | nathantools.com | https://nathantools.com/calculators/decimal-to-fraction |
+| 050 | ratio calculator | India (.in; page explicitly says made for everyday use in India) | Ratio Calculator — Namasivayam | namasivayam.in | https://namasivayam.in/ratio.html |
+| 050 | ratio calculator | UK (.co.uk; page says UK) | Ratio Calculator — UtilHub | utilhub.co.uk | https://utilhub.co.uk/tools/ratio-calculator/ |
+| 050 | ratio calculator | Canada (.ca) | Ratio Calculator — CalculatorPlus | calculatorplus.ca | https://calculatorplus.ca/tools/ratio-calculator/ |
+| 050 | ratio calculator | UK (.com UK calculator) | Ratio Calculator — UK Calculator | ukcalculator.com | https://ukcalculator.com/ratio-calculator.html |
+| 050 | ratio calculator | UK (.co.uk; page says UK) | Ratio Calculator — Online Calculators UK | onlinecalculators.co.uk | https://onlinecalculators.co.uk/ratio-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — MiniTool | minitool.io | https://minitool.io/tools/ratio-calculator |
+| 051 | proportion calculator | UK (.co.uk; page says UK) | Proportion Calculator — Online Calculators UK | onlinecalculators.co.uk | https://onlinecalculators.co.uk/proportion-calculator/ |
+| 051 | proportion calculator | Global/unspecified | Proportion Calculator — Proportions Calculator | proportionscalculator.com | https://www.proportionscalculator.com/ |
+| 051 | proportion calculator | US domain signal (.us; country ranking not verified) | Proportion Calculator — Proportions Calculator US | proportionscalculator.us | https://proportionscalculator.us/ |
+| 051 | proportion calculator | India (.in subdomain) | Ratio & Proportion Calculator — Krishna Tools | tools.akdwk.in | https://tools.akdwk.in/tool/ratio-proportion-calculator |
+| 052 | average calculator | Bangladesh (.bd) | Average Calculator — Calculators.bd | calculators.bd | https://calculators.bd/average-calculator/ |
+| 052 | average calculator | India (.in; page explicitly says made for everyday use in India) | Average Calculator — Namasivayam | namasivayam.in | https://namasivayam.in/averagecalculator.html |
+| 052 | average calculator | UK (.com UK calculator) | Average Calculator — UK Calculator | ukcalculator.com | https://ukcalculator.com/average-calculator.html |
+| 052 | average calculator | UK (.co.uk) | Average Calculator — AverageCalculator.co.uk | averagecalculator.co.uk | https://averagecalculator.co.uk/ |
+| 052 | average calculator | Global/unspecified | Average Calculator — RapidTables | rapidtables.com | https://www.rapidtables.com/calc/math/average-calculator.html |
+| 052 | average calculator | Global/unspecified | Average Calculator — avgcalc | avgcalc.com | https://avgcalc.com/ |
+| 052 | average calculator | Global/unspecified | Average Calculator — AverageCalculatorOnline | averagecalculatoronline.com | https://averagecalculatoronline.com/ |
+| 053 | percentage change calculator | UK (.co.uk) | Percentage change calculator — CalcBrit | calcbrit.co.uk | https://calcbrit.co.uk/calculators/percentage-change/ |
+| 053 | percentage change calculator | UK (.co.uk) | Percentage Change Calculator — MoneyPlanIt | moneyplanit.co.uk | https://www.moneyplanit.co.uk/calculators/percentage-change-calculator |
+| 053 | percentage change calculator | UK (.co.uk) | Percentage change calculator — Numwise | numwise.co.uk | https://numwise.co.uk/money/percentage-change-calculator/ |
+| 053 | percentage change calculator | India (.in) | Percentage Change Calculator — Megho | megho.in | https://megho.in/tools/percentage-change-calculator |
+| 053 | percentage change calculator | Global/unspecified | Percentage Change Calculator — NumberEmpire | numberempire.com | https://www.numberempire.com/percent-change-calculator.php |
+| 053 | percentage change calculator | Global/unspecified | Percentage Change Calculator — IODuke | ioduke.com | https://www.ioduke.com/tools/calculators/percentage/change |
+| 053 | percentage change calculator | Global/unspecified | Percentage Change Calculator — Treeet | treeet.com | https://treeet.com/percentage-change-calculator/ |
+
+#### Additional free-web evidence notes
+
+- Additional directly relevant candidate pages recorded in this continuation: 29.
+- This is a source-discovery list, not an ordered SERP export. Search-result order, location personalization and complete top-10 coverage are not asserted.
+- Evidence is uneven by market. A country-specific page/domain signal is not equivalent to proof that the page is visible or ranks in that market.
+- The India/UK/Canada/US/Australia labels must not be converted into D cells in the existing market matrix unless the project's evidence rules accept direct page relevance separately from ranking. They remain candidate competitor evidence only.
+- No paid credits were purchased or used for this continuation. The OpenSEO credit balance and pending-job status have not been changed by these public-web searches.
