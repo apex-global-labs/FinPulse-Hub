@@ -6194,3 +6194,81 @@ Rationale: three targeted free discovery rounds have been completed; the complet
 **Original country-specific Google Top-10 / ranking gate: NOT VERIFIED.** This free public-web discovery does not establish ordered, location-verified Google Top-10 results for USA, UK, India, Canada or Australia. It also does not verify physical searcher location, search volume, CPC, traffic or ranking positions. Candidate pages must not be represented as ranked Google results.
 
 No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed. PR #80 remains Draft/Open/Unmerged pending its other authorized completion conditions.
+
+
+### Batch 17 — Free Research, first discovery round (2026-12-03)
+
+#### Canonical IDs and query mapping
+
+Verified against the existing 220-ID Global Keyword Intent Map:
+
+| ID | Tool | Canonical query |
+|---:|---|---|
+| 079 | Complex Number Calculator | `complex number calculator` |
+| 080 | Arithmetic & Geometric Sequence Calculator | `arithmetic & geometric sequence calculator` |
+| 081 | Series Sum Calculator | `series sum calculator` |
+| 082 | Permutation Calculator | `permutation calculator` |
+| 083 | Combination Calculator | `combination calculator` |
+
+#### First free discovery inventory
+
+Candidate URLs were normalized and checked against the complete report before addition. This first round adds **25 exact-URL-unique, query-relevant references**. Only general mathematics/calculator pages were retained for the permutation and combination topics; pages whose content centered on wagering or gambling examples were excluded from this research inventory.
+
+**079 — Complex Number Calculator (5)**
+
+1. Zubaer Tools Complex Number Calculator — https://tools.zubaer.com/complex-number-calculator
+2. FindMySum Complex Number Calculator — https://findmysum.com/math/complex-number-calculator
+3. CalculatorSoup Complex Number Calculator — https://www.calculatorsoup.com/calculators/algebra/complex-number-calculator.php
+4. Omni Calculator Complex Numbers — https://www.omnicalculator.com/math/complex-number
+5. MathSolverFree Complex Number Calculator — https://mathsolverfree.com/complex-number-calculator
+
+**080 — Arithmetic & Geometric Sequence Calculator (8)**
+
+1. Calculus Calc Sequence Calculator — https://www.calculuscalc.com/sequence-calculator/
+2. StudyWithSTEM Sequence Calculator — https://studywithstem.github.io/tools/mathematics/sequence-calculator/
+3. Phademy Sequence Calculator — https://www.phademy.com/sequence-calculator.html
+4. QiLing Tools Sequence Calculator — https://qilingtools.com/en/math/sequence
+5. openWorkstand Sequence Calculator — https://www.openworkstand.com/sequence-calculator
+6. UtilsWorld Sequence Calculator — https://utilsworld.com/sequence/
+7. SortedSums Sequence Calculator — https://sortedsums.com/sequence-calculator/
+8. FigureSure Number Sequence Calculator — https://figuresure.com/number-sequence-calculator/
+
+**081 — Series Sum Calculator (5)**
+
+1. Calcist Series Calculator — https://www.calcist.com/series-calculator/
+2. MoneyDeck Series Convergence Calculator — https://moneydeck.io/tools/series-convergence-calculator
+3. NumberBench Sum of Series Calculator — https://numberbench.com/sum-of-series-calculator
+4. Pearson Series Calculator — https://www.pearson.com/channels/calculators/series-calculator
+5. CalculatorSoup Series Calculator — https://www.calculatorsoup.com/calculators/algebra/series-calculator.php
+
+**082 — Permutation Calculator (4)**
+
+1. StudyWithSTEM Permutation Calculator — https://studywithstem.github.io/tools/mathematics/permutation-calculator/
+2. WPCalc Permutation and Combination Calculator — https://wpcalc.com/en/statistics/permutation-and-combination-calculator/
+3. openWorkstand Permutation and Combination Calculator — https://www.openworkstand.com/permutation-calculator
+4. Calzye Permutations Calculator — https://calzye.com/calculators/permutations/ (search-indexed; direct open unavailable)
+
+**083 — Combination Calculator (3)**
+
+1. Utilorca Combination Calculator — https://utilorca.com/combination-calculator/
+2. mathismaths.com Binomial Coefficient Calculator — https://mathismaths.com/tools/binomial-coefficient-calculator/
+3. Calcivo Combination Calculator — https://calcivo.site/combination-calculator
+
+#### Direct-page inspection and feature observations
+
+Thirteen pages were directly opened in this round: ID079=2; ID080=4; ID081=3; ID082=3; ID083=3. The remaining candidates are search-indexed only unless otherwise noted.
+
+- **079 — Complex numbers:** Zubaer Tools directly exposes arithmetic (+, −, ×, ÷), powers, conjugate/modulus, square roots and all nth roots, rectangular/polar/exponential conversions, degree/radian selection, step-by-step working and an Argand diagram. FindMySum directly documents two-number operations, powers/roots, polar input, angle-unit selection and exact fractional rectangular inputs. The comparison checklist should distinguish exact rational arithmetic from approximate transcendental outputs, principal root vs all roots, and quadrant-correct argument handling.
+- **080 — Sequences:** Calculus Calc directly covers arithmetic/geometric nth terms, finite sums, term lists, exact fractions where possible and geometric infinite sums only for |r|<1. StudyWithSTEM adds pattern detection from supplied terms, live results, formula/term/sum output and a chart. Phademy directly explains negative common differences, ratios below one and the r=1 constant-sequence case. QiLing adds solving from two indexed terms, formula mode, Fibonacci/recurrence and exact fraction output. These are distinct capabilities; pattern detection or recurrence must not be assumed to exist in the FinPulse runtime without checking it.
+- **081 — Series sums:** Calcist directly offers arithmetic/geometric finite sums, user-entered general terms, exact fractional results and selected convergence tests with reasons. Pearson directly separates general series, finite sigma sums, geometric series and a convergence-test helper, with partial sums, tables/graphs and explanations. MoneyDeck directly shows partial sums, a convergence verdict, the deciding test and numerical diagnostics; it explicitly warns that estimated limits are not formal proof. This distinction between exact closed-form sums and numerical convergence estimates is important.
+- **082 — Permutations:** StudyWithSTEM directly covers nPr, n^r, circular arrangements, repeated-letter arrangements, exact large integers, substituted formula steps and listing arrangements. WPCalc directly provides nPr, nCr, factorials, with/without-repetition formulas, integer constraints and result interpretation. openWorkstand directly lists nPr, nCr, repetition variants, circular arrangements, repeated-word arrangements, exact big integers and a Pascal row. Calzye is search-indexed only in this round.
+- **083 — Combinations:** Utilorca directly exposes order selection, optional repeated choices, exact integer results, input validation, zero-choice conventions and committee/role examples. mathismaths.com directly provides exact C(n,k), symmetry reduction and a Pascal-rule cross-check. Calcivo directly documents nCr with/without replacement, exact step-by-step factorial substitution, symmetry and Pascal-triangle relationships.
+
+#### First-round reconciliation checkpoint
+
+- New exact-URL-unique candidate references: **25** (079=5; 080=8; 081=5; 082=4; 083=3).
+- All 25 URLs were checked against the complete report; no exact URL collision was found.
+- Direct-page inspections: **13**; search-indexed-only candidates: **12** (including Calzye).
+- This is only the first Batch 17 discovery round. Continue free discovery, deduplicate against the full report again, and complete final evidence reconciliation before any gate decision.
+- Public-web competitor discovery does not establish ordered country-specific Google Top-10 rankings, physical searcher location, search volume, CPC or traffic. Do not describe these candidate pages as ranking positions.
+- No paid credits used. No application code, formulas, routes, metadata, sitemap or registry changed. PR #80 remains Draft/Open/Unmerged.
