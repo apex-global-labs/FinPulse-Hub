@@ -5235,3 +5235,22 @@ A third free search and direct-page review added **13 exact-URL-unique pages** a
 - The 55 pages are direct competitor/tool-page evidence and content observations, not ordered Google organic results or market-locked SERP captures. Domain suffixes and page language are not proof of ranking in a target country.
 - Batch 12 remains **IN PROGRESS** pending final evidence reconciliation and a scope-limited free-gate decision. The original provider-localized Google Top-10 gate remains separate and cannot be passed using public-web discovery.
 - No paid credits were used or purchased.
+
+
+### Batch 12 — Final free-evidence reconciliation and gate decision (2026-12-03)
+
+#### Reconciliation
+
+- Reviewed all five canonical queries (IDs 054–058) against the appended candidate-page register and deduplicated by exact URL.
+- Final unique direct-page evidence: **55 URLs** — ID 054: 13; ID 055: 14; ID 056: 7; ID 057: 13; ID 058: 8.
+- Each of the five IDs has multiple directly relevant calculator/converter pages and recorded formula, input, precision, or edge-case observations.
+- Direct-page review was performed for the 13 URLs in continuation 2; earlier appendices retain the candidate URLs and content observations from the prior free-search rounds.
+- The additional free searches did not produce reproducible market-locked ordered Google Top-10 result sets. Search-index visibility, domain suffixes, and page language are not substitutes for that evidence.
+- No paid credits were purchased or used.
+
+#### Final decision
+
+- **BATCH 12 FREE RESEARCH GATE: PASS (SCOPE-LIMITED).** The free public-web discovery objective is met for IDs 054–058: five of five IDs have direct relevant page evidence, 55 unique URLs are recorded, and the principal formula/content distinctions and edge cases are documented.
+- **ORIGINAL PROVIDER-LOCALIZED GOOGLE TOP-10 / COUNTRY-SPECIFIC SERP GATE: NOT PASS / NOT VERIFIED.** This PASS must not be represented as 25 complete market-specific Google Top-10 captures, a ranking audit, or evidence of physical searcher location.
+- This decision closes Batch 12's free discovery work only. It does not pass the First-20 Research Gate, establish search volumes/CPC/traffic, or authorize implementation changes.
+- Batch 13 is not started in this update. No application code, calculator formulas, routes, metadata, sitemap, or registry were changed.
