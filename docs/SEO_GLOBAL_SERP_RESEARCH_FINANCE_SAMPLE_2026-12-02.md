@@ -5080,3 +5080,37 @@ The next discovery round focused on the three IDs with comparatively fewer disti
 - All rows remain Global/unspecified. A page found by a broad web search is not a country-specific Google ranking observation.
 - This supplementary free-web research does not complete the 25 provider-localized top-10 captures for Batch 11. Batch 11 remains **IN PROGRESS**; Batch 12 remains not started; First-20 Research Gate remains not passed.
 - No paid credits were purchased or used.
+
+
+### Batch 11 — Final free-web discovery sweep (2026-12-03)
+
+A final broad public-web sweep targeted the thinner IDs and surfaced **13 additional exact-URL-unique pages** after deduplication against the complete report.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 050 | ratio calculator | Global/unspecified | Ratio and Proportion Calculator — CometBits | cometbits.com | https://cometbits.com/tools/ratio-and-proportion-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio & Proportion Calculator — SuCalc | sucalc.com | https://sucalc.com/math/ratio-proportion-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Free Ratio Calculator — ToolWorld Online | toolworldonline.com | https://www.toolworldonline.com/tools/ratio-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — PercentPoint | percentpoint.com | https://percentpoint.com/ratio-calculator/ |
+| 050 | ratio calculator | Global/unspecified | Ratio Calculator — Calculators360 | calculators360.com | https://www.calculators360.com/ratio-calculator/ |
+| 051 | proportion calculator | Global/unspecified | Proportion Calculator — OmneTools | omnetools.online | https://omnetools.online/tool/proportion-calculator/ |
+| 053 | percentage change calculator | UK (.uk) | Percentage Calculator — Calculator.uk.net | calculator.uk.net | https://calculator.uk.net/percentage-calculator/ |
+| 053 | percentage change calculator | UK (.co.uk) | Percentage Calculator — EverydayTools UK | everydaytoolsuk.co.uk | https://everydaytoolsuk.co.uk/percentage |
+| 053 | percentage change calculator | UK (.uk) | Percentage Calculator — UKCalc | ukcalc.uk | https://www.ukcalc.uk/percentage-calculator/ |
+| 053 | percentage change calculator | UK (.uk) | Percentage Calculator — CalcHub | calchub.uk | https://calchub.uk/calculators/percentage/ |
+| 053 | percentage change calculator | UK (.co.uk) | Percentage Calculator — PercentageCalculator.co.uk | percentagecalculator.co.uk | https://www.percentagecalculator.co.uk/ |
+| 053 | percentage change calculator | UK (.co.uk) | Percentage Calculator — Calculio | calculio.co.uk | https://calculio.co.uk/calculators/percentage-calculator |
+| 053 | percentage change calculator | UK (.org) | Percentage Change Calculator — ClearCalc | clearcalc.org | https://clearcalc.org/en-gb/calculators/percentage-change |
+
+#### Direct page-content observations
+
+- **ID 050 — Ratio:** CometBits combines a missing-term proportion solver with a privacy/local-processing claim. SuCalc includes solve, reduce, scale, compare, unit-rate and percentage conversion modes. ToolWorld documents exact decimal-ratio simplification (up to six fractional digits) and explicitly warns that proportion outputs use floating-point arithmetic. PercentPoint supports ratios with more than two terms and splits totals. Calculators360 includes missing-value solving, simplification, total splitting, and percentage shares.
+- **ID 051 — Proportion:** OmneTools supports solving for any missing term, checking a complete proportion, direct/inverse proportion, multi-term ratio scaling and splitting a total. This is direct feature evidence from the page text.
+- **ID 053 — Percentage Change:** The UK-focused pages distinguish percentage change from percentage difference and percentage points; Calculator.uk.net and UKCalc show worked examples and multiple percentage modes. EverydayTools UK states a positive starting-value requirement for percentage change. ClearCalc additionally requires a positive original and nonnegative new value. These differences are relevant to edge-case editorial review.
+
+#### Batch 11 free-evidence closure assessment
+
+- This completes the **free public-web discovery sweep** for Batch 11: all five IDs have direct relevant page evidence, and the report contains a broad candidate competitor set with deduplicated URLs and several documented feature/edge-case observations.
+- It does **not** complete the original provider-localized Google Top-10 capture requirement. Seventeen of the 25 OpenSEO requests were rejected for insufficient credits; the eight accepted asynchronous requests do not cover the whole batch. Public web search does not supply reproducible country-specific Google result order or physical-location proof.
+- Therefore this report can be marked **FREE RESEARCH GATE: PASS (scope-limited)**, but **ORIGINAL GOOGLE TOP-10 / PROVIDER SERP GATE: NOT PASS / NOT VERIFIED**. Do not collapse these two gates or represent the free research as full Google SERP completion.
+- No paid credits were purchased or used. Batch 12 is not started. First-20 original SERP Research Gate remains not passed.
