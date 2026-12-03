@@ -5168,3 +5168,33 @@ Canonical queries were taken from `GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`.
 - These are free public-web discovery results and page-content observations, not ordered Google organic results. No country-specific rank, physical searcher location, complete Top-10 set, search volume, CPC or traffic is claimed.
 - Batch 12 is **IN PROGRESS**. This is an initial sweep, not a PASS. Continue free searches, deduplicate, and append only new relevant pages/observations before evaluating the scope-limited free research gate.
 - No paid credits were used or purchased. Original provider-localized SERP gate remains separate and cannot be passed using these broad web-search results.
+
+
+### Batch 12 — Additional free-web discovery (2026-12-03, continuation 1)
+
+A second free search sweep found **11 new exact-URL-unique pages** beyond the initial Batch 12 list.
+
+| ID | Query | Page/market signal | Title | Domain | URL |
+|---:|---|---|---|---|---|
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — Ponderloop | ponderloop.com | https://www.ponderloop.com/tools/rounding-calculator/ |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — Toolbench | toolbench.me | https://toolbench.me/tools/rounding-calculator |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — MySmartCoPilot | mysmartcopilot.com | https://mysmartcopilot.com/tools/rounding-calculator/ |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — ToolNeko | toolneko.com | https://toolneko.com/en/tools/rounding-calculator/ |
+| 055 | rounding calculator | Global/unspecified | Rounding Calculator — CalculatorMatters | calculatormatters.com | https://calculatormatters.com/math/rounding-calculator/ |
+| 056 | significant figures calculator | Global/unspecified | Significant Figures Calculator — SignificantFiguresCalculator.com | significantfigscalculator.com | https://significantfigscalculator.com/ |
+| 057 | scientific notation converter | India (.in) | Scientific Notation Converter — ScienceQuest | sciencequest.in | https://sciencequest.in/tools/scientific-notation-converter/ |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Calculator — NumberBench | numberbench.com | https://numberbench.com/scientific-notation-calculator |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Calculator — CalculatorSoup | calculatorsoup.com | https://www.calculatorsoup.com/calculators/math/scientificnotation.php |
+| 057 | scientific notation converter | Global/unspecified | Scientific Notation Calculator — Maaz Zindani | maazzindani.com | https://www.maazzindani.com/tools/scientific-notation-calculator/ |
+| 058 | exponent calculator | Global/unspecified | Exponent Calculator — NumberBench | numberbench.com | https://numberbench.com/exponent-calculator |
+
+#### Additional page-content observations
+
+- **055 — Rounding:** Ponderloop and Toolbench expose several tie rules side by side and use exact decimal arithmetic; MySmartCoPilot additionally supports lists of values and compares the accumulated totals under each rounding mode. ToolNeko provides explicit negative-number behavior across half-away, half-toward-zero, half-even, ceiling, floor and truncation.
+- **056 — Significant Figures:** SignificantFiguresCalculator.com explains that trailing zeros without a decimal are ambiguous and that exact counts/constants have unlimited significant figures; it distinguishes decimal-place propagation for addition/subtraction from significant-figure propagation for multiplication/division.
+- **057 — Scientific Notation:** ScienceQuest preserves typed trailing zeros (so 0.000456 and 0.0004560 retain different precision), converts scientific/E/engineering notation and SI prefixes, and shows the decimal-shift steps. NumberBench adds arithmetic on mantissa/exponent pairs; CalculatorSoup also supports arithmetic and optional significant-figure handling.
+- **058 — Exponents:** NumberBench adds inverse solving modes: solve for an unknown base or exponent as well as the result. It documents logarithm-based exponent solving and real-number restrictions for negative bases with non-integer exponents.
+
+#### Evidence boundary
+
+All listed results remain candidate competitor pages, not ordered Google organic results. The ScienceQuest .in domain is a domain signal only, not evidence of ranking in India. No market-specific rank, traffic, volume, CPC or full Top-10 coverage is inferred. Batch 12 remains **IN PROGRESS**; no paid credits were used.
