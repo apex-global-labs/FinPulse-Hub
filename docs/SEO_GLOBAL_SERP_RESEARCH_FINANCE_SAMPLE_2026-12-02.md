@@ -4841,3 +4841,32 @@ All 25 market-query requests were rechecked with identical request parameters (`
 - Only integer organic positions 1–10 with non-empty title, domain and final URL were counted; no placeholder or inferred rows.
 - Provider-localized English desktop SERP snapshots; they do not independently verify physical searcher location, Google interface-language setting, or stable rankings. No search volume, traffic, CPC or GSC metrics are inferred.
 - Batch 10 is complete. Batch 11 may now begin under the five-ID batch sequence. This does not by itself pass the separate First-20 Research Gate.
+
+
+## Batch 11 — IDs 049–053 request ledger and initial retrieval checkpoint (2026-12-03)
+
+Canonical keywords verified against `docs/GLOBAL_KEYWORD_INTENT_MAP_220_2026-12-01.md`:
+
+| ID | Calculator | Exact query |
+|---:|---|---|
+| 049 | Decimal to Fraction Converter | `decimal to fraction converter` |
+| 050 | Ratio Calculator | `ratio calculator` |
+| 051 | Proportion Calculator | `proportion calculator` |
+| 052 | Average Calculator | `average calculator` |
+| 053 | Percentage Change Calculator | `percentage change calculator` |
+
+All 25 query-market requests were attempted with the established parameters: `finalUrls:true`, `depth:10`, `languageCode:"en"`, `device:"desktop"`; location codes USA 2840, UK 2826, India 2356, Canada 2124, Australia 2036. Requests were submitted in groups of 10, 10 and 5.
+
+### Initial retrieval status
+
+- 8 requests (ID049 across all five markets; ID050 USA, UK and India) were accepted as asynchronous final-URL jobs and returned the provider message to retry the exact same arguments after 2–3 minutes.
+- 17 requests (ID050 Canada and Australia; IDs051–053 across all five markets) returned `INSUFFICIENT_CREDITS`.
+- OpenSEO account balance checked after the calls: 1 credit remaining.
+- Valid complete Top-10 sets archived at this checkpoint: 0/25; organic rows archived: 0/250.
+- No substitute keywords, guessed results, or inferred metrics used.
+
+### Checkpoint decision
+
+Batch 11 is **in progress and blocked by insufficient OpenSEO credits**. The eight accepted jobs must be retrieved using the exact same parameters when the provider permits; the other 17 requests must be submitted only after sufficient credits are available. Do not start Batch 12 until all 25 Batch 11 market-query pairs have complete ordered positions 1–10 and their raw title, domain and final URL rows are archived. The separate First-20 Research Gate remains not passed.
+
+Provider caveat: these are provider-localized English desktop SERP snapshots, not independent proof of physical searcher location, Google interface-language setting, or stable rankings. No search volume, traffic, CPC or GSC metrics are inferred.
