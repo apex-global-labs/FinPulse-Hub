@@ -52,7 +52,7 @@ test("mobile search stays directly below the sticky header with Global Settings 
         "search bar should sit immediately below the header");
       assert.ok(initial.scrollWidth <= initial.clientWidth + 1, "mobile layout must not overflow horizontally");
 
-      const searchForm = page.locator("#tool-search-form");
+      const searchForm = page.locator("#tool-search-bar");
       const searchInput = page.locator("#search");
       const searchButton = page.locator(".tool-search-submit");
       await searchButton.waitFor();
