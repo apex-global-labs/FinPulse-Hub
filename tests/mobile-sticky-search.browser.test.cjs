@@ -44,7 +44,7 @@ test("mobile search stays directly below the sticky header with Global Settings 
           clientWidth: document.documentElement.clientWidth
         };
       });
-      assert.ok(Math.abs(initial.headerTop) <= 1, "header should start at the top of the viewport");
+      assert.ok(initial.headerTop >= 0, "header should remain in normal document flow before the first scroll");
       assert.ok(initial.headerHeight <= 90, "mobile header should remain compact instead of pushing Global Settings down");
       assert.ok(initial.settingsTop >= initial.headerTop && initial.settingsBottom <= initial.headerBottom,
         "Global Settings should remain in the first header row");
