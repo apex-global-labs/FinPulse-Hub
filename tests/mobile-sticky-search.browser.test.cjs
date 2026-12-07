@@ -52,8 +52,21 @@ test("mobile search stays directly below the sticky header with Global Settings 
         "search bar should sit immediately below the header");
       assert.ok(initial.scrollWidth <= initial.clientWidth + 1, "mobile layout must not overflow horizontally");
 
-      await page.locator("#search").fill("Savings Goal");
-      assert.equal(await page.locator("#search").inputValue(), "Savings Goal");
+      const searchForm = page.locator("#tool-search-form");
+      const searchInput = page.locator("#search");
+      const searchButton = page.locator(".tool-search-submit");
+      await searchButton.waitFor();
+      assert.equal(await searchButton.innerText(), "Search");
+      assert.equal(await searchButton.isVisible(), true, "a visible Search button should be available");
+      await searchInput.fill("Mortgage Calculator");
+      await searchButton.click();
+      await page.waitForFunction(() => [...document.querySelectorAll("#tool-links a")].some(a => a.textContent.trim() === "Mortgage Calculator"));
+      assert.equal(await searchInput.inputValue(), "Mortgage Calculator");
+      assert.ok(await page.locator("#tool-links a").filter({ hasText: "Mortgage Calculator" }).count() > 0,
+        "clicking Search should show matching calculator links");
+      await searchInput.fill("Savings Goal");
+      await searchForm.press("Enter");
+      await page.waitForFunction(() => [...document.querySelectorAll("#tool-links a")].some(a => a.textContent.toLowerCase().includes("savings goal")));
       await page.evaluate(() => window.scrollTo(0, 900));
       await page.waitForFunction(() => window.scrollY > 100);
       const scrolled = await page.evaluate(() => {
