@@ -375,7 +375,7 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
  top:64px;
  z-index:19;
  display:grid;
- grid-template-columns:minmax(120px,180px) minmax(0,1fr);
+ grid-template-columns:minmax(120px,180px) minmax(0,1fr) auto;
  align-items:center;
  gap:12px;
  padding:9px max(13px,calc((100vw - 1180px)/2));
@@ -422,9 +422,9 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
 .tool-search-submit{
  min-height:42px;
  padding:0 18px;
- border:1px solid var(--green);
+ border:1px solid #176b45;
  border-radius:8px;
- background:var(--green);
+ background:#176b45;
  color:#fff;
  font:inherit;
  font-size:13px;
