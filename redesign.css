@@ -375,7 +375,7 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
  top:64px;
  z-index:19;
  display:grid;
- grid-template-columns:minmax(120px,180px) minmax(0,1fr);
+ grid-template-columns:minmax(120px,180px) minmax(0,1fr) auto;
  align-items:center;
  gap:12px;
  padding:9px max(13px,calc((100vw - 1180px)/2));
@@ -415,4 +415,26 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
  #tool-search-bar input{min-height:40px;padding:9px 10px}
  .home-route main>aside{grid-template-columns:minmax(0,1fr)}
  .home-route main>aside>small{grid-column:auto}
+}
+
+
+/* Visible submit action for the sticky calculator search. */
+.tool-search-submit{
+ min-height:42px;
+ padding:0 18px;
+ border:1px solid #176b45;
+ border-radius:8px;
+ background:#176b45;
+ color:#fff;
+ font:inherit;
+ font-size:13px;
+ font-weight:750;
+ cursor:pointer;
+ white-space:nowrap;
+}
+.tool-search-submit:hover{filter:brightness(.94)}
+.tool-search-submit:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media(max-width:650px){
+ #tool-search-bar{grid-template-columns:78px minmax(0,1fr) auto}
+ .tool-search-submit{min-height:40px;padding:0 11px;font-size:12px}
 }
