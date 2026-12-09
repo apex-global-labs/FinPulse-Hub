@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>try{document.documentElement.dataset.theme=localStorage.getItem("finpulse-theme-v1")==="dark"?"dark":"light"}catch(e){}</script><meta name="google-site-verification" content="8fuhNgt2wYzYkhslL69sNfC5l1v-7NF4NUTamzw9PZ8" /><meta name="description" content="Contact FinPulse Hub for feedback, bug reports, tool suggestions or business inquiries."><meta name="theme-color" content="#10251f"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://www.googletagservices.com https://partner.googleadservices.com; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://api.frankfurter.dev https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net; img-src 'self' data: https://*.googlesyndication.com https://*.doubleclick.net https://*.gstatic.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.safeframe.googlesyndication.com"><title>Contact — FinPulse Hub</title><link rel="canonical" href="https://apex-global-labs.github.io/FinPulse-Hub/contact.html"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310251f'/%3E%3Ctext x='32' y='44' font-family='Arial, sans-serif' font-size='34' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="redesign.css"></head><body>
+<header><a class="brand" href="https://apex-global-labs.github.io/FinPulse-Hub/" aria-label="FinPulse Hub homepage"><b>F</b> FinPulse <strong>Hub</strong></a><nav><a href="index.html#tools">Calculators</a><a href="index.html#tool-directory">All tools</a><a href="about.html">About</a><button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">Dark mode</button></nav></header>
+<main style="max-width:760px;margin:40px auto;padding:0 22px;display:block">
+<section class="seo-content">
+<h1>Contact</h1>
+<p>FinPulse Hub is operated by Apex Global Labs, based in Dhaka, Bangladesh.</p>
+<h3>Email</h3>
+<p>For questions, feedback, bug reports, tool suggestions, or advertising/business inquiries, please email:</p>
+<p><a href="mailto:mitushar000@gmail.com">mitushar000@gmail.com</a></p>
+<p>We try to respond to every message, though response times may vary.</p>
+<h3>Before you write in about a calculation</h3>
+<p>FinPulse Hub's tools provide educational estimates only, not professional advice &mdash; see our <a href="terms.html">Terms of Use</a>. If you've found what looks like a calculation error, please include the tool name and the inputs you used so it can be checked.</p>
+</section>
+</main>
+<footer><a class="brand" href="https://apex-global-labs.github.io/FinPulse-Hub/"><b>F</b> FinPulse <strong>Hub</strong></a><nav class="footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><span>© <span id="year"></span> FinPulse Hub</span></footer>
+<script>
+(function(){
+  function applyTheme(t){
+    var next=t==="dark"?"dark":"light";
+    document.documentElement.dataset.theme=next;
+    var b=document.getElementById("theme-toggle");
+    if(b){b.textContent=next==="dark"?"Light mode":"Dark mode";b.setAttribute("aria-pressed",String(next==="dark"))}
+    try{localStorage.setItem("finpulse-theme-v1",next)}catch(e){}
+  }
+  applyTheme(document.documentElement.dataset.theme);
+  var btn=document.getElementById("theme-toggle");
+  if(btn)btn.addEventListener("click",function(){applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark")});
+  var y=document.getElementById("year");if(y)y.textContent=new Date().getFullYear();
+})();
+</script>
+</body></html>
