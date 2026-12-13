@@ -468,3 +468,10 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  header>.brand{font-size:14px}
  .tool-search-bar{padding-inline:9px}
 }
+
+
+/* Keep the mobile sticky search offset exactly aligned with the compact header. */
+@media(max-width:650px){
+ header{height:78px;min-height:78px}
+ #tool-search-bar{top:78px}
+}
