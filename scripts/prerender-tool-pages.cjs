@@ -34,6 +34,16 @@ async function main(){
    assert.ok(sw&&faq,"Missing schema nodes: "+id);sw.url=canonical;faq.url=canonical;
    html=html.replace(ld[0],'<script id="tool-structured-data" type="application/ld+json">'+JSON.stringify(graph)+'</script>');
    assert.match(html,/<title>[^<]+<\/title>/i);assert.match(html,/<meta name="description" content="[^"]+"/i);
+   const title=(html.match(/<title>([\s\S]*?)<\/title>/i)||[])[1];
+   const description=(html.match(/<meta name="description" content="([^"]+)"/i)||[])[1];
+   assert.ok(title&&description,"Missing unique title/description: "+id);
+   const ogImage="https://apex-global-labs.github.io/FinPulse-Hub/assets/finpulse-social.svg";
+   const socialMeta=[["property","og:type","website"],["property","og:site_name","FinPulse Hub"],["property","og:title",title],["property","og:description",description],["property","og:url",canonical],["property","og:image",ogImage],["property","og:image:width","1200"],["property","og:image:height","630"],["property","og:image:alt","FinPulse Hub — "+name+" online calculator"],["name","twitter:card","summary_large_image"],["name","twitter:title",title],["name","twitter:description",description],["name","twitter:image",ogImage]];
+   html=html.replace(/<meta\s+property="og:[^"]+"[^>]*>/gi,"").replace(/<meta\s+name="twitter:[^"]+"[^>]*>/gi,"");
+   const socialTags=socialMeta.map(([kind,key,value])=>"<meta "+kind+"=\""+key+"\" content=\""+escapeHtml(value)+"\">").join("");
+   html=html.replace("</head>",socialTags+"</head>");
+   assert.match(html,/property="og:title"/);assert.match(html,/property="og:description"/);assert.match(html,/property="og:url"/);assert.match(html,/property="og:image"/);assert.match(html,/name="twitter:card"/);
+   
    assert.match(html,/<h1>[\s\S]*?<\/h1>/i);assert.match(html,/id="formula-panel"/);assert.match(html,/class="[^"]*seo-content/);
    assert.equal((html.match(/<h1\b/gi)||[]).length,1,"Exactly one H1 required: "+id);
    const out=path.join(OUT,"tools",id,"index.html");await fs.mkdir(path.dirname(out),{recursive:true});await fs.writeFile(out,html);
