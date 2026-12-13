@@ -1,0 +1,64 @@
+"use strict";
+const fs=require("node:fs/promises"),path=require("node:path"),http=require("node:http"),assert=require("node:assert/strict");
+const {chromium}=require("playwright");
+const ROOT=path.resolve(__dirname,".."),OUT=path.join(ROOT,"_site"),SITE="https://apex-global-labs.github.io/FinPulse-Hub/";
+const MIME={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".json":"application/json; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".webp":"image/webp"};
+const inside=(a,b)=>{const r=path.relative(a,b);return !r.startsWith("..")&&!path.isAbsolute(r)};
+async function handler(req,res){try{const u=new URL(req.url,"http://localhost"),pathname=decodeURIComponent(u.pathname),base=pathname.startsWith("/tools/")?OUT:ROOT,file=path.resolve(base,"."+pathname);if(!inside(base,file))throw Error();let f=file;try{if((await fs.stat(f)).isDirectory())f=path.join(f,"index.html")}catch{}const data=await fs.readFile(f);res.writeHead(200,{"content-type":MIME[path.extname(f)]||"application/octet-stream"});res.end(data)}catch{res.writeHead(404);res.end("Not found")}}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function slug(id){if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id))throw Error("Unsafe tool id: "+id);return id}
+async function main(){
+ const mapping=JSON.parse(await fs.readFile(path.join(ROOT,"tool-category-mapping.json"),"utf8")),tools=mapping.tools;
+ assert.ok(Array.isArray(tools)&&tools.length===220,"Expected exactly 220 mapped tools");
+ const ids=tools.map(t=>slug(t.id));assert.equal(new Set(ids).size,220,"Tool IDs must be unique");
+ await fs.mkdir(path.join(OUT,"tools"),{recursive:true});
+ const server=http.createServer(handler);await new Promise(r=>server.listen(0,"127.0.0.1",r));
+ const origin="http://127.0.0.1:"+server.address().port,browser=await chromium.launch({headless:true}),routes=[];
+ try{
+  for(const tool of tools){
+   const id=tool.id,name=tool.name,canonical=SITE+"tools/"+id+"/",page=await browser.newPage({viewport:{width:1365,height:950}}),errors=[];
+   page.on("pageerror",e=>errors.push(e.message));
+   await page.goto(origin+"/?tool="+encodeURIComponent(id),{waitUntil:"domcontentloaded"});
+   await page.locator("#app .heading h2").waitFor({timeout:30000});await page.locator("#formula-panel").waitFor();await page.locator(".seo-content").waitFor();
+   await page.waitForFunction(()=>{const n=document.querySelector("#tool-structured-data");try{return !!n&&JSON.parse(n.textContent)["@graph"]?.length>=2}catch{return false}},{timeout:15000});
+   assert.equal(await page.locator("#app .heading h2").innerText(),name,"Registry/mapping name mismatch: "+id);
+   let html=await page.content();
+   html=html.replace(/<html([^>]*)>/i,'<html$1 data-static-prerender="true" data-static-canonical="'+canonical+'" data-tool-id="'+id+'">');
+   html=html.replace("<head>",'<head><base href="../../"><script src="../../seo-prerender-bootstrap.js"></script>');
+   html=html.replace(/<link rel="canonical" href="[^"]*">/i,'<link rel="canonical" href="'+canonical+'">');
+   html=html.replace("<h1>Online Math Calculator</h1>","<div class=\"calc-home-title\">Online Math Calculator</div>");
+   html=html.replace("<h1>Make better sense<br><em>of your money.</em></h1>","<div class=\"hero-title\">Make better sense<br><em>of your money.</em></div>");
+   html=html.replace(/(<div class="heading">[\s\S]*?)<h2>([\s\S]*?)<\/h2>/i,"$1<h1>$2</h1>");
+   const ld=html.match(/<script id="tool-structured-data" type="application\/ld\+json">([\s\S]*?)<\/script>/i);assert.ok(ld,"Missing JSON-LD: "+id);
+   const graph=JSON.parse(ld[1]),sw=graph["@graph"].find(x=>x["@type"]==="SoftwareApplication"),faq=graph["@graph"].find(x=>x["@type"]==="FAQPage");
+   assert.ok(sw&&faq,"Missing schema nodes: "+id);sw.url=canonical;faq.url=canonical;
+   html=html.replace(ld[0],'<script id="tool-structured-data" type="application/ld+json">'+JSON.stringify(graph)+'</script>');
+   assert.match(html,/<title>[^<]+<\/title>/i);assert.match(html,/<meta name="description" content="[^"]+"/i);
+   const title=(html.match(/<title>([\s\S]*?)<\/title>/i)||[])[1];
+   const description=(html.match(/<meta name="description" content="([^"]+)"/i)||[])[1];
+   assert.ok(title&&description,"Missing unique title/description: "+id);
+   const ogImage="https://apex-global-labs.github.io/FinPulse-Hub/assets/finpulse-social.svg";
+   const socialMeta=[["property","og:type","website"],["property","og:site_name","FinPulse Hub"],["property","og:title",title],["property","og:description",description],["property","og:url",canonical],["property","og:image",ogImage],["property","og:image:width","1200"],["property","og:image:height","630"],["property","og:image:alt","FinPulse Hub — "+name+" online calculator"],["name","twitter:card","summary_large_image"],["name","twitter:title",title],["name","twitter:description",description],["name","twitter:image",ogImage]];
+   html=html.replace(/<meta\s+property="og:[^"]+"[^>]*>/gi,"").replace(/<meta\s+name="twitter:[^"]+"[^>]*>/gi,"");
+   const socialTags=socialMeta.map(([kind,key,value])=>"<meta "+kind+"=\""+key+"\" content=\""+escapeHtml(value)+"\">").join("");
+   html=html.replace("</head>",socialTags+"</head>");
+   assert.match(html,/property="og:title"/);assert.match(html,/property="og:description"/);assert.match(html,/property="og:url"/);assert.match(html,/property="og:image"/);assert.match(html,/name="twitter:card"/);
+   
+   assert.match(html,/<h1>[\s\S]*?<\/h1>/i);assert.match(html,/id="formula-panel"/);assert.match(html,/class="[^"]*seo-content/);
+   assert.equal((html.match(/<h1\b/gi)||[]).length,1,"Exactly one H1 required: "+id);
+   const out=path.join(OUT,"tools",id,"index.html");await fs.mkdir(path.dirname(out),{recursive:true});await fs.writeFile(out,html);
+   assert.equal(errors.length,0,"Browser errors for "+id+": "+errors.join("; "));routes.push({id,name,canonical,bytes:Buffer.byteLength(html)});await page.close();
+  }
+  const existing=await fs.readFile(path.join(ROOT,"sitemap.xml"),"utf8"),info=[...existing.matchAll(/<loc>(https:\/\/apex-global-labs\.github\.io\/FinPulse-Hub\/(?:about|contact|privacy|terms)\.html)<\/loc>/g)].map(m=>m[1]);
+  const urls=[SITE,...info,...routes.map(x=>x.canonical)];assert.equal(new Set(urls).size,urls.length,"Duplicate sitemap URLs");
+  const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>"  <url><loc>"+escapeHtml(u)+"</loc></url>").join("\n")+"\n</urlset>\n";
+  await fs.writeFile(path.join(OUT,"sitemap.xml"),sitemap);await fs.writeFile(path.join(OUT,"seo-landing-pages-manifest.json"),JSON.stringify({count:routes.length,generatedAt:new Date().toISOString(),routes},null,2));
+  for(const sample of [routes[0],routes[54],routes[109],routes[164],routes[219]]){
+   const p=await browser.newPage({javaScriptEnabled:false});await p.goto(origin+"/tools/"+sample.id+"/",{waitUntil:"domcontentloaded"});
+   assert.equal(await p.locator("h1").first().innerText(),sample.name);assert.ok(await p.locator("#formula-panel").count());assert.ok(await p.locator(".seo-content").count());assert.ok(await p.locator("#tool-structured-data").count());
+   assert.equal(await p.locator('link[rel="canonical"]').getAttribute("href"),sample.canonical);await p.close();
+  }
+  console.log("STATIC_SEO_BUILD_OK",JSON.stringify({generated:routes.length,sitemapUrls:urls.length,representativeNoJsChecks:5,output:"_site/tools"}));
+ }finally{await browser.close();await new Promise(r=>server.close(r))}
+}
+main().catch(e=>{console.error(e);process.exitCode=1});

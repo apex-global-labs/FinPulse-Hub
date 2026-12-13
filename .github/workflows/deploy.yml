@@ -19,13 +19,24 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install browser for static SEO generation
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Prepare static site
         run: |
           mkdir -p _site
-          cp index.html route-class.js styles.css redesign.css home-calculator-core.js home-calculator.js tool-category-mapping.json app.js finance-core.js smart-ui.js global-context.js tax-data.js tax-state-data.js tax-engine.js asset-data.js math-core.js math-tools.js advanced-math-core.js advanced-math-tools.js date-time-core.js date-time-tools.js unit-converter-core.js unit-converter-tools.js developer-tools.js education-lifestyle-tools.js qrcode.js lifestyle-tools.js health-activity-tools.js health-wellness-tools.js sitemap.xml robots.txt about.html contact.html privacy.html terms.html i18n-strings.json _site/
+          cp index.html route-class.js styles.css redesign.css home-calculator-core.js home-calculator.js tool-category-mapping.json app.js finance-core.js smart-ui.js global-context.js tax-data.js tax-state-data.js tax-engine.js asset-data.js math-core.js math-tools.js advanced-math-core.js advanced-math-tools.js date-time-core.js date-time-tools.js unit-converter-core.js unit-converter-tools.js developer-tools.js education-lifestyle-tools.js qrcode.js lifestyle-tools.js health-activity-tools.js health-wellness-tools.js i18n-strings.json seo-prerender-bootstrap.js sitemap.xml robots.txt about.html contact.html privacy.html terms.html _site/
+          if [ -d assets ]; then cp -R assets _site/assets; fi
           touch _site/.nojekyll
+      - name: Generate and verify 220 static SEO landing pages
+        run: node scripts/prerender-tool-pages.cjs
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -33,3 +44,7 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify all live SEO routes, metadata, internal links, sitemap and robots.txt
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        run: node scripts/verify-deployed-pages.cjs "$PAGES_URL"
