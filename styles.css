@@ -99,3 +99,11 @@ main{max-width:1240px}
 .footer-links{display:flex;gap:16px;font-size:10px;font-weight:700;color:var(--muted)}
 .footer-links a:hover{color:var(--green)}
 @media(max-width:620px){.footer-links{gap:10px;flex-wrap:wrap;justify-content:center}}
+
+/* Static SEO content must remain inside the mobile calculator column. */
+#app,.tool-page-layout,.tool-primary-column,.seo-content{min-width:0;max-width:100%;}
+.seo-content{overflow-wrap:anywhere;}
+.seo-content ol,.seo-content ul{box-sizing:border-box;max-width:100%;padding-inline-start:22px;margin-inline:0;}
+.seo-content li,.seo-content p,.seo-content details,.seo-content summary{min-width:0;max-width:100%;overflow-wrap:anywhere;}
+.seo-formula-detail{min-width:0;max-width:100%;overflow-wrap:anywhere;}
+.seo-formula-detail *{max-width:100%;overflow-wrap:anywhere;}
