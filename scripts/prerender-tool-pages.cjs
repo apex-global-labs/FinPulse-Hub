@@ -26,7 +26,9 @@ async function main(){
    html=html.replace(/<html([^>]*)>/i,'<html$1 data-static-prerender="true" data-static-canonical="'+canonical+'" data-tool-id="'+id+'">');
    html=html.replace("<head>",'<head><base href="../../"><script src="../../seo-prerender-bootstrap.js"></script>');
    html=html.replace(/<link rel="canonical" href="[^"]*">/i,'<link rel="canonical" href="'+canonical+'">');
-   html=html.replace(/<h2>([\s\S]*?)<\/h2>/i,"<h1>$1</h1>");
+   html=html.replace("<h1>Online Math Calculator</h1>","<div class=\"calc-home-title\">Online Math Calculator</div>");
+   html=html.replace("<h1>Make better sense<br><em>of your money.</em></h1>","<div class=\"hero-title\">Make better sense<br><em>of your money.</em></div>");
+   html=html.replace(/(<div class="heading">[\\s\\S]*?)<h2>([\\s\\S]*?)<\\/h2>/i,"$1<h1>$2</h1>");
    const ld=html.match(/<script id="tool-structured-data" type="application\/ld\+json">([\s\S]*?)<\/script>/i);assert.ok(ld,"Missing JSON-LD: "+id);
    const graph=JSON.parse(ld[1]),sw=graph["@graph"].find(x=>x["@type"]==="SoftwareApplication"),faq=graph["@graph"].find(x=>x["@type"]==="FAQPage");
    assert.ok(sw&&faq,"Missing schema nodes: "+id);sw.url=canonical;faq.url=canonical;
