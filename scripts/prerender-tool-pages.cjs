@@ -4,7 +4,7 @@ const {chromium}=require("playwright");
 const ROOT=path.resolve(__dirname,".."),OUT=path.join(ROOT,"_site"),SITE="https://apex-global-labs.github.io/FinPulse-Hub/";
 const MIME={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".json":"application/json; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".webp":"image/webp"};
 const inside=(a,b)=>{const r=path.relative(a,b);return !r.startsWith("..")&&!path.isAbsolute(r)};
-async function handler(req,res){try{const u=new URL(req.url,"http://localhost"),file=path.resolve(ROOT,"."+decodeURIComponent(u.pathname));if(!inside(ROOT,file))throw Error();let f=file;try{if((await fs.stat(f)).isDirectory())f=path.join(f,"index.html")}catch{}const data=await fs.readFile(f);res.writeHead(200,{"content-type":MIME[path.extname(f)]||"application/octet-stream"});res.end(data)}catch{res.writeHead(404);res.end("Not found")}}
+async function handler(req,res){try{const u=new URL(req.url,"http://localhost"),pathname=decodeURIComponent(u.pathname),base=pathname.startsWith("/tools/")?OUT:ROOT,file=path.resolve(base,"."+pathname);if(!inside(base,file))throw Error();let f=file;try{if((await fs.stat(f)).isDirectory())f=path.join(f,"index.html")}catch{}const data=await fs.readFile(f);res.writeHead(200,{"content-type":MIME[path.extname(f)]||"application/octet-stream"});res.end(data)}catch{res.writeHead(404);res.end("Not found")}}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function slug(id){if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id))throw Error("Unsafe tool id: "+id);return id}
 async function main(){
