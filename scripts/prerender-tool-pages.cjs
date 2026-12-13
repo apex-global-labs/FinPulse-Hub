@@ -44,6 +44,7 @@ async function main(){
    html=html.replace("</head>",socialTags+"</head>");
    assert.match(html,/property="og:title"/);assert.match(html,/property="og:description"/);assert.match(html,/property="og:url"/);assert.match(html,/property="og:image"/);assert.match(html,/name="twitter:card"/);
    
+   let keptPrimaryH1=false;html=html.replace(/<h1(\b[^>]*)>([\s\S]*?)<\/h1>/gi,(tag,attrs,body)=>{if(!keptPrimaryH1){keptPrimaryH1=true;return tag;}return "<h2"+attrs+">"+body+"</h2>";});
    assert.match(html,/<h1>[\s\S]*?<\/h1>/i);assert.match(html,/id="formula-panel"/);assert.match(html,/class="[^"]*seo-content/);
    assert.equal((html.match(/<h1\b/gi)||[]).length,1,"Exactly one H1 required: "+id);
    const out=path.join(OUT,"tools",id,"index.html");await fs.mkdir(path.dirname(out),{recursive:true});await fs.writeFile(out,html);
