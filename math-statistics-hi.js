@@ -99,6 +99,7 @@
   };
 
   const optionLabels = {"+":"जोड़ें","-":"घटाएँ","×":"गुणा करें","÷":"भाग दें",add:"जोड़ें",subtract:"घटाएँ",multiply:"गुणा करें",divide:"भाग दें",nearest:"निकटतम",up:"ऊपर की ओर",down:"नीचे की ओर",truncate:"काटें",population:"समष्टि",sample:"नमूना",arithmetic:"समांतर",geometric:"गुणोत्तर",and:"और (AND)",or:"या (OR)",neither:"दोनों में से कोई नहीं",90:"90%",95:"95%",99:"99%"};
+  const directoryLabels = {"Math & Statistics":"गणित और सांख्यिकी","Basic Math & Number Tools":"मूल गणित और संख्या टूल","Advanced Math & Number Theory":"उन्नत गणित और संख्या सिद्धांत","Geometry":"ज्यामिति","Algebra & Linear Algebra":"बीजगणित और रैखिक बीजगणित","Statistics & Probability":"सांख्यिकी और प्रायिकता"};
   const resultLabels = {
     "basic-arithmetic":"गणना का परिणाम","fraction":"सरल भिन्न","mixed-number":"रूपांतरण परिणाम","decimal-fraction":"निकटतम भिन्न",
     "ratio":"सरल अनुपात","proportion":"अज्ञात मान","average":"अंकगणितीय माध्य","percentage-change":"प्रतिशत परिवर्तन",
@@ -223,5 +224,5 @@
   if (typeof root.addEventListener === "function") {
     root.addEventListener("finpulse:global-context-change", applyAll);
   }
-  root.FinPulseHindiMathStatistics = Object.freeze({ toolCount: Object.keys(translations).length, translations, optionLabels });
+  root.FinPulseHindiMathStatistics = Object.freeze({ toolCount: Object.keys(translations).length, translations, optionLabels, directoryLabels });
 })(window);
