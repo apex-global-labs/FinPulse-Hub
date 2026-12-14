@@ -1,0 +1,17 @@
+"use strict";
+const fs = require("node:fs");
+const path = require("node:path");
+const siteUrl = new URL((process.env.SITE_URL || "https://apex-global-labs.github.io/FinPulse-Hub/").replace(/\/?$/, "/"));
+if (siteUrl.protocol !== "https:") throw new Error("SITE_URL must use HTTPS");
+const root = process.argv[2] || path.resolve(__dirname, "../_site");
+const oldOrigin = "https://apex-global-labs.github.io/FinPulse-Hub/";
+const indexPath = path.join(root, "index.html");
+const robotsPath = path.join(root, "robots.txt");
+let html = fs.readFileSync(indexPath, "utf8").split(oldOrigin).join(siteUrl.href);
+if (html.includes(oldOrigin)) throw new Error("Legacy origin remains in homepage metadata");
+fs.writeFileSync(indexPath, html);
+let robots = fs.readFileSync(robotsPath, "utf8");
+robots = robots.replace(/^Sitemap:\s*.*$/m, "Sitemap: " + new URL("sitemap.xml", siteUrl).href);
+if (!/^User-agent:\s*\*\s*\nAllow:\s*\/\s*$/m.test(robots)) throw new Error("robots.txt must keep public crawl access enabled");
+fs.writeFileSync(robotsPath, robots);
+console.log("SITE_ORIGIN_CONFIGURED", JSON.stringify({ siteUrl: siteUrl.href }));
