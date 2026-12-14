@@ -156,7 +156,7 @@
   const translateError = message => {
     if (errorMessages[message]) return errorMessages[message];
     const match = String(message).match(/^(.+) must be (finite|not be negative|greater than zero|a safe whole number)$/);
-    if (!match) return message;
+    if (!match) return null;
     const name = fieldErrorNames[match[1]] || match[1];
     const rule = {"finite":"एक सीमित मान होना चाहिए","not be negative":"ऋणात्मक नहीं होना चाहिए","greater than zero":"शून्य से अधिक होना चाहिए","a safe whole number":"एक सुरक्षित पूर्ण संख्या होनी चाहिए"}[match[2]];
     return name + " " + rule + "।";
