@@ -53,7 +53,13 @@ async function main() {
   await mapLimit(tools, 8, async tool => {
     const legacy = new URL(base.href); legacy.searchParams.set("tool", tool.id); await get(legacy);
   });
-  const home = await get(base); assert.ok((await home.text()).includes("FinPulse"), "Homepage content missing");
+  const home = await get(base), homeHtml = await home.text(); assert.ok(homeHtml.includes("FinPulse"), "Homepage content missing");
+  assert.equal(attr(homeHtml, /<link\s+rel="canonical"\s+href="([^"]+)"/i), base.href, "Homepage canonical mismatch");
+  assert.equal(attr(homeHtml, /<meta\s+property="og:url"\s+content="([^"]+)"/i), base.href, "Homepage OG URL mismatch");
+  const homeGraph = homeHtml.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/i);
+  assert.ok(homeGraph, "Homepage JSON-LD missing");
+  const homeSchema = JSON.parse(homeGraph[1]);
+  assert.ok(homeSchema["@graph"].every(node => node.url === base.href || node.url === new URL("assets/finpulse-logo.svg", base).href), "Homepage JSON-LD origin mismatch");
   console.log("LIVE_PAGES_VERIFICATION_PASS", JSON.stringify({ staticRoutes: routes.length, uniqueTitles: titles.size, uniqueDescriptions: descriptions.size, sitemapCalculatorRoutes: routes.length, internalLinks: links.size, legacyQueryRoutes: tools.length, robotsTxt: true }));
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });
