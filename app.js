@@ -218,7 +218,7 @@ function seoMarkup(d){
  const formulaHtml=formulaMarkup(d);
  const howTo=fields.length?fields.map((f,i)=>"<li><strong>"+escapeHtml(f[1])+"</strong>: enter the value that matches your situation"+(f[3]==="select"?"; choose the appropriate option from the list.":".")+"</li>").join(""):"<li>Enter the text, date, time or options requested by the tool, then review the result.</li>";
  const exampleInputs=fields.slice(0,6).map(f=>"<li><strong>"+escapeHtml(f[1])+"</strong>: "+escapeHtml(String(f[2]))+"</li>").join("");
- const faqs=batchFaqs&&batchFaqs.length?batchFaqs:[
+ const faqs=(d.seo?.faqs&&d.seo.faqs.length?d.seo.faqs:(batchFaqs[d.id]&&batchFaqs[d.id].length?batchFaqs[d.id]:null))||[
   ["What does "+d.n+" calculate?",d.desc],
   ["Which inputs are needed for "+d.n+"?", "Use these calculator fields: "+fieldNames+"."],
   ["How does "+d.n+" produce its result?", "It uses the calculator's displayed formula and calculation steps below, based on the values you enter. "+d.desc],
