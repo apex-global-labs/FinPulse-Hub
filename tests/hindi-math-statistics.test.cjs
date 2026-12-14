@@ -41,6 +41,7 @@ test("Hindi mode translates select options, result headings, metric labels and F
  assert.deepEqual(Array.from(basic.f[1][4]),["+","-","×","÷"]);
  assert.equal(context.FinPulseHindiMathStatistics.optionLabels["+"] ,"जोड़ें");
  assert.equal(context.FinPulseHindiMathStatistics.errorMessages["Cannot divide by zero"],"शून्य से भाग नहीं दिया जा सकता।");
+ assert.equal(context.FinPulseHindiMathStatistics.translateError("Denominator must be greater than zero"),"हर शून्य से अधिक होना चाहिए।");
  const result=basic.run({a:12,b:4,op:"+"});
  assert.equal(result.main,"16");
  assert.equal(result.label,"गणना का परिणाम");
