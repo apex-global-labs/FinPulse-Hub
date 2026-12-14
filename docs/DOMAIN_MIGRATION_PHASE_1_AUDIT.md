@@ -10,7 +10,7 @@
 
 The repository already contains a static SEO landing-page build for 220 tools. The deployment workflow generates `/tools/<id>/` pages, rewrites their canonical and social metadata, generates a deployment sitemap, and verifies all 220 pages. The current source files and build script still use the GitHub Pages URL as the site origin. Therefore, the migration is primarily an origin/configuration migration, not a need to rebuild the calculator portfolio or invent new tool routes.
 
-**Phase 1 audit status: source inspection completed for the key migration surfaces listed below.** Runtime/production verification and route-by-route crawl evidence still need a dedicated test run; this document does not claim that all 220 live URLs have been independently fetched in this audit.
+**Phase 1 audit status: source inspection and live production verification completed.** The latest successful GitHub Pages deployment ran the repository's live verifier against the current production URL and reported 220/220 static routes, 220/220 legacy query routes, 220 unique titles, 220 unique descriptions, 220 sitemap calculator routes, 475 internal links, and a valid robots.txt. The Phase 1 PR commit also passed Finance Calculator CI and Candidate Lighthouse/CLS Audit. These checks validate the existing GitHub Pages site; they do not validate the not-yet-active custom domain.
 
 ## 1. Existing site and architecture
 
@@ -124,7 +124,15 @@ Before any migration release, retain these checks and add custom-domain-specific
 - [x] Homepage, generated-page, sitemap, robots, social and schema origin dependencies documented.
 - [x] Redirect limitations and SEO-preservation risks documented.
 - [x] Phase 2 work separated from Phase 1 audit.
-- [ ] Live HTTP crawl of all 220 current production landing routes and representative legacy routes.
-- [ ] Fresh full CI/test evidence attached to this audit.
+- [x] Live production verification: all 220 static SEO routes and all 220 legacy query routes returned successfully; 220 unique titles, 220 unique descriptions, 220 sitemap calculator routes, 475 internal links and robots.txt passed.
+- [x] Fresh Finance Calculator CI passed on the Phase 1 PR commit (`9cfe9ead58bbec3af4ac49555e01f8da9dd97548`), GitHub Actions run #1694.
+- [x] Candidate Lighthouse and CLS Audit passed on the same Phase 1 PR commit, GitHub Actions run #1303.
 
-**Completion note:** Source-level audit work is documented. Phase 1 is not marked 100% accepted until the two unchecked runtime/evidence items above are completed. No production files or live settings were changed by this audit.
+### Verification evidence
+
+- Production Pages deployment: [GitHub Actions run #1695](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/49223373221) — successful deployment of `main` commit `fd4e8d6a41840718b8376254baffdc77766b82b7`.
+- Live verifier output: `LIVE_PAGES_VERIFICATION_PASS {"staticRoutes":220,"uniqueTitles":220,"uniqueDescriptions":220,"sitemapCalculatorRoutes":220,"internalLinks":475,"legacyQueryRoutes":220,"robotsTxt":true}`.
+- Phase 1 branch Finance Calculator CI: [run #1694](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/49237326052) — success.
+- Phase 1 branch Lighthouse/CLS: [run #1303](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/49237326064) — success.
+
+**Completion note:** Phase 1 source audit, live production route verification, and CI/Lighthouse evidence are complete. This does not mean the custom domain is active or tested. No production files, DNS records, GitHub Pages settings, calculator logic, or live deployment were changed by the Phase 1 audit branch. PR #88 remains Draft and unmerged; Phase 2 has not started.
