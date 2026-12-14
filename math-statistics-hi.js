@@ -100,6 +100,57 @@
 
   const optionLabels = {"+":"जोड़ें","-":"घटाएँ","×":"गुणा करें","÷":"भाग दें",add:"जोड़ें",subtract:"घटाएँ",multiply:"गुणा करें",divide:"भाग दें",nearest:"निकटतम",up:"ऊपर की ओर",down:"नीचे की ओर",truncate:"काटें",population:"समष्टि",sample:"नमूना",arithmetic:"समांतर",geometric:"गुणोत्तर",and:"और (AND)",or:"या (OR)",neither:"दोनों में से कोई नहीं",90:"90%",95:"95%",99:"99%"};
   const directoryLabels = {"Math & Statistics":"गणित और सांख्यिकी","Basic Math & Number Tools":"मूल गणित और संख्या टूल","Advanced Math & Number Theory":"उन्नत गणित और संख्या सिद्धांत","Geometry":"ज्यामिति","Algebra & Linear Algebra":"बीजगणित और रैखिक बीजगणित","Statistics & Probability":"सांख्यिकी और प्रायिकता"};
+  const errorMessages = {
+    "Cannot divide by zero":"शून्य से भाग नहीं दिया जा सकता।",
+    "Choose a valid operation":"मान्य संक्रिया चुनें।",
+    "Denominator cannot be zero":"हर शून्य नहीं हो सकता।",
+    "Numerator must be from 0 to less than denominator":"अंश 0 से हर से कम होना चाहिए।",
+    "Maximum denominator is too large":"अधिकतम हर बहुत बड़ा है।",
+    "At least one ratio term must be non-zero":"अनुपात का कम-से-कम एक पद शून्येतर होना चाहिए।",
+    "Enter at least one value":"कम-से-कम एक मान दर्ज करें।",
+    "Percentage change is undefined when the original value is zero":"मूल मान शून्य होने पर प्रतिशत परिवर्तन परिभाषित नहीं होता।",
+    "Percent error is undefined when the expected value is zero":"अपेक्षित मान शून्य होने पर प्रतिशत त्रुटि परिभाषित नहीं होती।",
+    "Decimal places must be from 0 to 12":"दशमलव स्थान 0 से 12 के बीच होने चाहिए।",
+    "Rounded value exceeds numeric range":"पूर्णांकित मान समर्थित संख्यात्मक सीमा से बाहर है।",
+    "Choose a rounding mode":"पूर्णांकन विधि चुनें।",
+    "Significant figures must be from 1 to 15":"सार्थक अंकों की संख्या 1 से 15 के बीच होनी चाहिए।",
+    "Result is outside the supported numeric range":"परिणाम समर्थित संख्यात्मक सीमा से बाहर है।",
+    "Root index must be from 1 to 99":"मूल का सूचकांक 1 से 99 के बीच होना चाहिए।",
+    "Even root of a negative number is not real":"ऋणात्मक संख्या का सम मूल वास्तविक संख्या नहीं है।",
+    "Factorial input must be an integer from 0 to 170":"फैक्टोरियल के लिए 0 से 170 के बीच पूर्णांक दर्ज करें।",
+    "Result exceeds safe integer range":"परिणाम सुरक्षित पूर्णांक सीमा से अधिक है।",
+    "Number exceeds the supported primality-check limit":"संख्या अभाज्यता-जाँच की समर्थित सीमा से अधिक है।",
+    "Enter an integer of at least 2":"कम-से-कम 2 का पूर्णांक दर्ज करें।",
+    "Number exceeds the supported factorization limit":"संख्या गुणनखंडन की समर्थित सीमा से अधिक है।",
+    "Divisor cannot be zero":"भाजक शून्य नहीं हो सकता।",
+    "At least one side must be positive":"कम-से-कम एक भुजा धनात्मक होनी चाहिए।",
+    "Enter a whole number":"पूर्ण संख्या दर्ज करें।",
+    "Discriminant exceeds numeric range":"विविक्तकर संख्यात्मक सीमा से अधिक है।",
+    "No unique solution: determinant is zero":"अद्वितीय हल नहीं है: determinant शून्य है।",
+    "Enter a non-zero coefficient":"शून्येतर गुणांक दर्ज करें।",
+    "Base cannot be 1":"आधार 1 नहीं हो सकता।",
+    "Choose a matrix operation":"मैट्रिक्स संक्रिया चुनें।",
+    "Matrix is singular and has no inverse":"मैट्रिक्स singular है और उसका inverse नहीं है।",
+    "Cannot divide by zero complex number":"शून्य सम्मिश्र संख्या से भाग नहीं दिया जा सकता।",
+    "Choose an operation":"एक संक्रिया चुनें।",
+    "Term number must be 1–100000":"पद संख्या 1 से 100000 के बीच होनी चाहिए।",
+    "Term exceeds numeric range":"पद समर्थित संख्यात्मक सीमा से बाहर है।",
+    "Term count must be 1–100000":"पदों की संख्या 1 से 100000 के बीच होनी चाहिए।",
+    "Series result exceeds numeric range":"श्रेणी का परिणाम संख्यात्मक सीमा से अधिक है।",
+    "Require 0 ≤ r ≤ n ≤ 170":"0 ≤ r ≤ n ≤ 170 की शर्त पूरी होनी चाहिए।",
+    "Probabilities must be between 0 and 1":"प्रायिकताएँ 0 और 1 के बीच होनी चाहिए।",
+    "Choose a probability mode":"प्रायिकता मोड चुनें।",
+    "Enter values":"मान दर्ज करें।",
+    "Enter no more than 10,000 values":"10,000 से अधिक मान दर्ज न करें।",
+    "Choose sample or population variance":"नमूना या समष्टि प्रसरण चुनें।",
+    "Sample variance requires at least two values":"नमूना प्रसरण के लिए कम-से-कम दो मान आवश्यक हैं।",
+    "Enter at least two matched pairs":"कम-से-कम दो मेल खाते युग्म दर्ज करें।",
+    "Enter no more than 10,000 matched pairs":"10,000 से अधिक मेल खाते युग्म दर्ज न करें।",
+    "Correlation undefined when either variable has no variation":"किसी एक चर में परिवर्तन न होने पर सहसंबंध परिभाषित नहीं होता।",
+    "All X values cannot be equal":"सभी X मान समान नहीं हो सकते।",
+    "Sample size must be at least 2":"नमूना आकार कम-से-कम 2 होना चाहिए।",
+    "Choose 90%, 95% or 99%":"90%, 95% या 99% में से चुनें।"
+  };
   const resultLabels = {
     "basic-arithmetic":"गणना का परिणाम","fraction":"सरल भिन्न","mixed-number":"रूपांतरण परिणाम","decimal-fraction":"निकटतम भिन्न",
     "ratio":"सरल अनुपात","proportion":"अज्ञात मान","average":"अंकगणितीय माध्य","percentage-change":"प्रतिशत परिवर्तन",
@@ -224,5 +275,5 @@
   if (typeof root.addEventListener === "function") {
     root.addEventListener("finpulse:global-context-change", applyAll);
   }
-  root.FinPulseHindiMathStatistics = Object.freeze({ toolCount: Object.keys(translations).length, translations, optionLabels, directoryLabels });
+  root.FinPulseHindiMathStatistics = Object.freeze({ toolCount: Object.keys(translations).length, translations, optionLabels, directoryLabels, errorMessages });
 })(window);
