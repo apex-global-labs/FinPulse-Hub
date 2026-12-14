@@ -35,3 +35,13 @@ Work in sizeable inventory-ordered batches on this continuation branch. Run stru
 - Continuation branch created from PR #84 head: `ae65b7b6f2c561290704a61b91b333d8d2bac667`.
 - This commit records the verified baseline and execution controls only. Translation content has not yet been added on this branch.
 - No merge, production deployment, or locale activation has occurred.
+
+## Math & Statistics category status audit (2026-12-14)
+
+A category-scoped parse of the Hindi status records in `translations/tool-content.json`, cross-checked against `translations/tool-catalogue.json`, confirms the project plan's exact split:
+- Math & Statistics: 45 tools total.
+- Hindi `draft`: 25 tools.
+- Hindi `not-started`: 20 tools.
+
+The stable-ID inventory and quality finding are recorded in `docs/MATH_STATISTICS_HINDI_STATUS_2026-12-14.md`. The 25 draft records contain existing Hindi fields, but they are not yet complete: the audit found 91 non-key source-identical English text occurrences (some are protected formulas/technical expressions; the rest require Hindi completion). Do not begin the 20 not-started Math & Statistics records until the first 25 pass the field-completeness gate.
+
