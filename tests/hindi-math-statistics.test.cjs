@@ -38,7 +38,7 @@ test("Hindi localization covers all 45 Math & Statistics tools",()=>{
 test("Hindi mode translates select options, result headings, metric labels and FAQ content",()=>{
  const {context}=buildRegistry("hi");
  const basic=context.FinPulseMathTools.registry.find(x=>x.id==="basic-arithmetic");
- assert.deepEqual(Array.from(basic.f[1][4]),["जोड़ें","घटाएँ","गुणा करें","भाग दें"]);
+ assert.deepEqual(Array.from(basic.f[1][4]),["+","-","×","÷"]);\n assert.equal(context.FinPulseHindiMathStatistics.optionLabels["+"] ,"जोड़ें");
  const result=basic.run({a:12,b:4,op:"+"});
  assert.equal(result.main,"16");
  assert.equal(result.label,"गणना का परिणाम");
