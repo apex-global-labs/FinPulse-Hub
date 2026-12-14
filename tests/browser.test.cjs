@@ -136,4 +136,45 @@ test("Batch 11 all 15 tools expose five-step guides, four FAQs, three presets an
 
 test("Final release audit: all 220 unique tool routes render and pass WCAG 2.1 A/AA",async()=>{const page=await browser.newPage({viewport:{width:1365,height:900},bypassCSP:true}),base="http://127.0.0.1:"+server.address().port;await page.goto(base);const links=await page.locator("#tool-links a").evaluateAll(as=>as.map(a=>a.getAttribute("href")));assert.equal(links.length,220);assert.equal(new Set(links).size,220);const titles=new Set(),descriptions=new Set(),canonicals=new Set();for(const href of links){await page.goto(base+href);await page.addScriptTag({content:axeSource});await page.locator("#app .heading h2").waitFor();await page.locator("#tool-structured-data").waitFor({state:"attached"});const heading=await page.locator("#app .heading h2").innerText();const meta=await page.evaluate(()=>({title:document.title,description:document.querySelector('meta[name="description"]')?.content||"",canonical:document.querySelector('link[rel="canonical"]')?.href||"",schema:JSON.parse(document.querySelector("#tool-structured-data")?.textContent||"null")}));assert.ok(meta.title.startsWith("Free ")&&meta.title.includes(heading),href+" CTR title");assert.ok(meta.description.length>80&&meta.description.length<=160,href+" meta description");assert.ok(!descriptions.has(meta.description),href+" unique meta description");descriptions.add(meta.description);assert.ok(!titles.has(meta.title),href+" unique title");titles.add(meta.title);const graph=meta.schema?.["@graph"]||[];assert.ok(graph.some(x=>x["@type"]==="SoftwareApplication"),href+" SoftwareApplication schema");const faq=graph.find(x=>x["@type"]==="FAQPage")?.mainEntity||[];assert.ok(faq.length>=1,href+" FAQPage schema");assert.equal(faq.length,await page.locator(".seo-content details").count(),href+" FAQ content parity");assert.equal(graph[0].url,meta.canonical,href+" schema canonical URL");assert.ok(!canonicals.has(meta.canonical),href+" unique canonical URL");canonicals.add(meta.canonical);const audit=await page.evaluate(async()=>await axe.run(document,{runOnly:{type:"tag",values:["wcag2a","wcag2aa","wcag21a","wcag21aa"]}}));assert.deepEqual(audit.violations.map(v=>({id:v.id,impact:v.impact,description:v.help})),[],href+" accessibility");}await page.close();});
 
+
+test("Hindi Math & Statistics renders localized inputs, formulas, FAQs, results and restores English",async()=>{
+ const page=await browser.newPage({viewport:{width:1280,height:800},bypassCSP:true}),base="http://127.0.0.1:"+server.address().port;
+ await page.goto(base+"?tool=basic-arithmetic");
+ await page.locator("#global-context-panel").evaluate(el=>{el.open=true});
+ await page.locator("#global-locale").selectOption("hi");
+ await page.getByRole("heading",{name:"मूल अंकगणित कैलकुलेटर",exact:true}).waitFor();
+ assert.equal(await page.locator("label[for='f-a']").innerText(),"पहली संख्या");
+ assert.equal(await page.locator("#f-op option").nth(0).innerText(),"जोड़ें");
+ assert.equal(await page.locator("#f-op option").nth(0).getAttribute("value"),"+");
+ assert.match(await page.locator("#formula-panel").innerText(),/सूत्र/);
+ assert.ok(await page.locator(".seo-content details").count()>=2);
+ assert.match(await page.title(),/ऑनलाइन कैलकुलेटर/);
+ await page.locator("#f-a").fill("12");await page.locator("#f-b").fill("4");await page.locator("#form").evaluate(form=>form.requestSubmit());
+ await page.waitForFunction(()=>document.querySelector(".result .value")?.textContent==="16");
+ assert.equal(await page.locator(".result .label").innerText(),"गणना का परिणाम");
+ await page.goto(base+"?tool=matrix-operations");
+ await page.getByRole("heading",{name:"मैट्रिक्स संक्रिया कैलकुलेटर",exact:true}).waitFor();
+ assert.equal(await page.locator("#f-operation option").nth(0).innerText(),"जोड़ें");
+ assert.equal(await page.locator("#f-operation option").nth(0).getAttribute("value"),"add");
+ await page.locator("#f-operation").selectOption("multiply");
+ await page.goto(base+"?tool=probability");
+ await page.getByRole("heading",{name:"प्रायिकता कैलकुलेटर",exact:true}).waitFor();
+ assert.equal(await page.locator("#f-mode option").nth(1).getAttribute("value"),"or");
+ await page.goto(base+"?tool=fraction");
+ await page.getByRole("heading",{name:"भिन्न कैलकुलेटर",exact:true}).waitFor();
+ await page.locator("#f-denominator").fill("0");await page.locator("#form").evaluate(form=>form.requestSubmit());
+ await page.getByText("हर शून्य नहीं हो सकता।",{exact:true}).waitFor();
+ await page.goto(base+"?tool=mean-median-mode");
+ await page.getByRole("heading",{name:"माध्य, माध्यिका और बहुलक कैलकुलेटर",exact:true}).waitFor();
+ assert.equal(await page.locator("label[for='f-x1']").innerText(),"मान 1");
+ await page.locator("#global-context-panel").evaluate(el=>{el.open=true});await page.locator("#global-locale").selectOption("en");
+ await page.getByRole("heading",{name:"Mean Median Mode Calculator",exact:true}).waitFor();
+ assert.equal(await page.locator("label[for='f-x1']").innerText(),"X1");
+ await page.goto(base+"/math-statistics-guide-hi.html");
+ await page.getByRole("heading",{name:"गणित और सांख्यिकी: सूत्र, उदाहरण और ऑनलाइन कैलकुलेटर",exact:true}).waitFor();
+ assert.equal(await page.locator("html").getAttribute("lang"),"hi");
+ assert.match(await page.title(),/गणित और सांख्यिकी गाइड/);
+ await page.close();
+});
+
 test.after(async()=>{if(browser)await browser.close();if(server)await new Promise(r=>server.close(r))});
