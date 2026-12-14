@@ -160,7 +160,8 @@ test("Hindi Math & Statistics renders localized inputs, formulas, FAQs, results 
  await page.goto(base+"?tool=probability");
  await page.getByRole("heading",{name:"प्रायिकता कैलकुलेटर",exact:true}).waitFor();
  assert.equal(await page.locator("#f-mode option").nth(1).getAttribute("value"),"or");
- await page.goto(base+"?tool=fraction");\n await page.getByRole("heading",{name:"भिन्न कैलकुलेटर",exact:true}).waitFor();\n await page.locator("#f-denominator").fill("0");await page.locator("#form").evaluate(form=>form.requestSubmit());\n await page.getByText("हर शून्य नहीं हो सकता।",{exact:true}).waitFor();\n await page.goto(base+"?tool=mean-median-mode");
+ await page.goto(base+"?tool=fraction");\n await page.getByRole("heading",{name:"भिन्न कैलकुलेटर",exact:true}).waitFor();\n await page.locator("#f-denominator").fill("0");await page.locator("#form").evaluate(form=>form.requestSubmit());\n await page.getByText("हर शून्य नहीं हो सकता।",{exact:true}).waitFor();
+ await page.goto(base+"?tool=mean-median-mode");
  await page.getByRole("heading",{name:"माध्य, माध्यिका और बहुलक कैलकुलेटर",exact:true}).waitFor();
  assert.equal(await page.locator("label[for='f-x1']").innerText(),"मान 1");
  await page.locator("#global-context-panel").evaluate(el=>{el.open=true});await page.locator("#global-locale").selectOption("en");
