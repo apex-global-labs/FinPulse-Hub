@@ -12,9 +12,9 @@ This batch covers the 25 tools in `math-tools.js` and 20 tools in `advanced-math
 ## Remaining before this batch is complete
 - Hindi select-option display labels are wired without changing option values; general placeholders and supplemental UI strings still need review.
 - Added Hindi formula explanations and calculation steps for all 45 tool IDs, plus a standalone Hindi Math & Statistics guide.
-- Review and complete remaining result/metric labels, breakdown labels, result notes, and edge-case validation messages.
+- Review remaining result/metric labels, breakdown labels, result notes, placeholders, and broader app-shell strings.
 - Added individual Hindi SEO introductions and two tool-specific FAQs for all 45 tools; translated the SEO guide structure and added a Hindi guide URL to navigation and sitemap.
-- Math tool names are localized in the directory; category/subcategory and broader app-shell strings still need review.
+- Math tool names plus category/subcategory filters are localized in the directory; broader app-shell strings still need review.
 - Added automated localization regression tests for all 45 IDs, locale switching, select values, formulas, FAQs and result labels; CI/browser/accessibility execution is pending.
 - Verify Hindi and English switching on representative basic arithmetic, matrix, probability, and statistics tools.
 
