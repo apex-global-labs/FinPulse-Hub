@@ -36,12 +36,12 @@ Work in sizeable inventory-ordered batches on this continuation branch. Run stru
 - This commit records the verified baseline and execution controls only. Translation content has not yet been added on this branch.
 - No merge, production deployment, or locale activation has occurred.
 
-## Math & Statistics category status audit (2026-12-14)
+## Math & Statistics — consolidated 45-tool Hindi batch
 
-A category-scoped parse of the Hindi status records in `translations/tool-content.json`, cross-checked against `translations/tool-catalogue.json`, confirms the project plan's exact split:
-- Math & Statistics: 45 tools total.
-- Hindi `draft`: 25 tools.
-- Hindi `not-started`: 20 tools.
-
-The stable-ID inventory and quality finding are recorded in `docs/MATH_STATISTICS_HINDI_STATUS_2026-12-14.md`. The 25 draft records contain existing Hindi fields, but they are not yet complete: the audit found 91 non-key source-identical English text occurrences (some are protected formulas/technical expressions; the rest require Hindi completion). Do not begin the 20 not-started Math & Statistics records until the first 25 pass the field-completeness gate.
-
+- 45 tools identified from the canonical category inventory.
+- Hindi draft fields have now been populated for all 45 tools in one consolidated batch: the original 25 Draft records were extended and the 20 Not-started records received draft fields.
+- The 45 records remain `draft`; no native/domain review, approval, publication, merge, or deployment is claimed.
+- The source `source` objects, other locale records, tool IDs and calculator implementation files remain unchanged. The content edit is limited to `translations/tool-content.json`.
+- The final ten tools had only title/category metadata in the content inventory, so their Hindi draft fields were authored from the corresponding definitions in `advanced-math-tools.js`; these need explicit source-parity and rendered-page review.
+- Remaining gates: language quality review, source-parity and formula regression, repository structural/browser translation tests, accessibility checks, and native Hindi review.
+- Detailed audit: `docs/MATH_STATISTICS_HINDI_STATUS_2026-12-14.md`.
