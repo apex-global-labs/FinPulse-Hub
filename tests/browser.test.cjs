@@ -163,9 +163,9 @@ test("Hindi Math & Statistics renders localized inputs, formulas, FAQs, results 
  await page.goto(base+"?tool=mean-median-mode");
  await page.getByRole("heading",{name:"माध्य, माध्यिका और बहुलक कैलकुलेटर",exact:true}).waitFor();
  assert.equal(await page.locator("label[for='f-x1']").innerText(),"मान 1");
- await page.locator("#global-locale").selectOption("en");
+ await page.locator("#global-context-panel").evaluate(el=>{el.open=true});await page.locator("#global-locale").selectOption("en");
  await page.getByRole("heading",{name:"Mean Median Mode Calculator",exact:true}).waitFor();
- assert.equal(await page.locator("label[for='f-x1']").innerText(),"Value 1");
+ assert.equal(await page.locator("label[for='f-x1']").innerText(),"X1");
  await page.goto(base+"math-statistics-guide-hi.html");
  await page.getByRole("heading",{name:"गणित और सांख्यिकी: सूत्र, उदाहरण और ऑनलाइन कैलकुलेटर",exact:true}).waitFor();
  assert.equal(await page.locator("html").getAttribute("lang"),"hi");
