@@ -51,6 +51,52 @@
     "linear-regression": ["रैखिक प्रतिगमन कैलकुलेटर", "पाँच युग्मित प्रेक्षणों पर न्यूनतम वर्ग रेखा फिट करें।"],
     "confidence-interval": ["विश्वास अंतराल कैलकुलेटर", "नमूना माध्य के लिए z-आधारित विश्वास अंतराल का अनुमान लगाएँ।"]
   };
+  const fieldLabels = {
+    "basic-arithmetic": {a:"पहली संख्या",op:"संक्रिया",b:"दूसरी संख्या"},
+    "fraction": {numerator:"अंश",denominator:"हर"},
+    "mixed-number": {whole:"पूर्ण संख्या",numerator:"भिन्न का अंश",denominator:"हर"},
+    "decimal-fraction": {value:"दशमलव मान",maxDen:"अधिकतम हर"},
+    "ratio": {a:"पहला पद",b:"दूसरा पद"},
+    "proportion": {a:"A",b:"B",c:"C"},
+    "average": {a:"मान 1",b:"मान 2",c:"मान 3"},
+    "percentage-change": {old:"मूल मान",new:"नया मान"},
+    "percent-error": {actual:"प्रेक्षित मान",expected:"अपेक्षित मान"},
+    "rounding": {value:"संख्या",places:"दशमलव स्थान",mode:"पूर्णांकन विधि"},
+    "significant-figures": {value:"संख्या",figures:"सार्थक अंकों की संख्या"},
+    "scientific-notation": {value:"संख्या",figures:"सार्थक अंकों की संख्या"},
+    "exponent": {base:"आधार",exponent:"घात"},
+    "square-root": {value:"संख्या"},
+    "cube-root": {value:"संख्या"},
+    "nth-root": {value:"संख्या",index:"मूल का सूचकांक"},
+    "factorial": {n:"पूर्ण संख्या (n)"},
+    "gcd": {a:"पहला पूर्णांक",b:"दूसरा पूर्णांक"},
+    "lcm": {a:"पहला पूर्णांक",b:"दूसरा पूर्णांक"},
+    "prime-checker": {n:"पूर्ण संख्या"},
+    "prime-factorization": {n:"गुणनखंड करने की पूर्ण संख्या"},
+    "modulo": {a:"भाज्य",b:"भाजक"},
+    "pythagorean": {a:"भुजा A",b:"भुजा B"},
+    "circle": {radius:"त्रिज्या"},
+    "triangle-area": {base:"आधार",height:"लंबवत ऊँचाई"},
+    "linear-equation": {a:"गुणांक A",b:"स्थिरांक B"},
+    "quadratic-equation": {a:"गुणांक A",b:"गुणांक B",c:"गुणांक C"},
+    "simultaneous-equations": {a:"समीकरण 1 — X गुणांक",b:"समीकरण 1 — Y गुणांक",c:"समीकरण 1 — परिणाम",d:"समीकरण 2 — X गुणांक",e:"समीकरण 2 — Y गुणांक",g:"समीकरण 2 — परिणाम"},
+    "polynomial-calculator": {a:"x³ का गुणांक",b:"x² का गुणांक",c:"x का गुणांक",d:"स्थिरांक",x:"x पर मान निकालें"},
+    "logarithm": {value:"धनात्मक मान",base:"लघुगणक का आधार"},
+    "matrix-operations": {a:"A11",b:"A12",c:"A21",d:"A22",e:"B11",g:"B12",h:"B21",j:"B22"},
+    "matrix-determinant": {a:"A11",b:"A12",c:"A21",d:"A22"},
+    "matrix-inverse": {a:"A11",b:"A12",c:"A21",d:"A22"},
+    "complex-number": {a:"पहला वास्तविक भाग",b:"पहला काल्पनिक भाग",c:"दूसरा वास्तविक भाग",d:"दूसरा काल्पनिक भाग"},
+    "sequence-calculator": {a:"पहला पद",r:"समान अंतर / अनुपात",n:"पद संख्या"},
+    "series-sum": {a:"पहला पद",r:"समान अंतर / अनुपात",n:"पदों की संख्या"},
+    "permutation": {n:"कुल वस्तुएँ (n)",r:"चुनी गई वस्तुएँ (r)"},
+    "combination": {n:"कुल वस्तुएँ (n)",r:"चुनी गई वस्तुएँ (r)"},
+    "probability": {a:"A की प्रायिकता (0–1)",b:"B की प्रायिकता (0–1)"},
+    "variance-standard-deviation": {kind:"डेटा का प्रकार",x1:"X1",x2:"X2",x3:"X3",x4:"X4",x5:"X5"},
+    "z-score": {x:"प्रेक्षित मान",mean:"माध्य",sd:"मानक विचलन"},
+    "correlation": {x1:"X1",x2:"X2",x3:"X3",x4:"X4",x5:"X5",y1:"Y1",y2:"Y2",y3:"Y3",y4:"Y4",y5:"Y5"},
+    "linear-regression": {x1:"X1",x2:"X2",x3:"X3",x4:"X4",x5:"X5",y1:"Y1",y2:"Y2",y3:"Y3",y4:"Y4",y5:"Y5"},
+    "confidence-interval": {mean:"नमूना माध्य",sd:"नमूना मानक विचलन",n:"नमूना आकार",level:"विश्वास स्तर (%)"}
+  };
   const apply = registry => {
     if (!Array.isArray(registry)) return;
     registry.forEach(tool => {
@@ -64,6 +110,14 @@
       const locale = root.FinPulseGlobalContext?.get().locale || "en";
       tool.n = locale === "hi" ? item[0] : tool.__finpulseEnglishCopy.n;
       tool.desc = locale === "hi" ? item[1] : tool.__finpulseEnglishCopy.desc;
+      const labels = fieldLabels[tool.id] || {};
+      (tool.f || []).forEach(field => {
+        if (!Array.isArray(field) || typeof field[0] !== "string") return;
+        if (!Object.prototype.hasOwnProperty.call(field, "__finpulseEnglishLabel")) {
+          Object.defineProperty(field, "__finpulseEnglishLabel", { value: field[1], configurable: false });
+        }
+        if (labels[field[0]]) field[1] = locale === "hi" ? labels[field[0]] : field.__finpulseEnglishLabel;
+      });
     });
   };
   const applyAll = () => {
