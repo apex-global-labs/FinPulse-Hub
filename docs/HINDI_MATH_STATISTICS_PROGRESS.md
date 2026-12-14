@@ -26,7 +26,7 @@ This batch covers the 25 tools in `math-tools.js` and 20 tools in `advanced-math
 - Hindi guide page: created, linked in navigation, and added to sitemap.
 - Names and short descriptions: 45/45 translated and wired.
 - Input-field labels: 45/45 translated and wired.
-- Full tool-content localization: partial; shared app-shell, all result/breakdown labels, placeholders and error edge cases remain to be checked.
+- Tool-specific Hindi content: implemented across all 45 tools; shared app-shell strings and some specialized result/breakdown labels remain to be reviewed.
 - Calculation regression: not run.
 - Browser/live verification: not run.
 - Merge/deployment: intentionally not performed; keep this work on the feature branch until the full batch passes.
