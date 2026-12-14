@@ -7,7 +7,7 @@ test("Hindi localization does not alter calculator outputs or registry identity"
 
 test("Hindi mode translates validation errors for date and unit tools",()=>{
  const age=all.find(x=>x.id==="age-calculator");
- assert.throws(()=>age.run({birth:"bad",asOf:"2024-01-01"}),e=>/[\\u0900-\\u097F]/.test(e.message));
+ assert.throws(()=>age.run({birth:"bad",asOf:"2024-01-01"}),e=>/[\u0900-\u097F]/.test(e.message));
  const temperature=all.find(x=>x.id==="temperature-converter");
- assert.throws(()=>temperature.run({value:-300,from:"K",to:"C",direction:"forward"}),e=>/[\\u0900-\\u097F]/.test(e.message));
+ assert.throws(()=>temperature.run({value:-300,from:"K",to:"C",direction:"forward"}),e=>/[\u0900-\u097F]/.test(e.message));
 });
