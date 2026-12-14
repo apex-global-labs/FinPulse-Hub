@@ -150,7 +150,16 @@
     "Correlation undefined when either variable has no variation":"किसी एक चर में परिवर्तन न होने पर सहसंबंध परिभाषित नहीं होता।",
     "All X values cannot be equal":"सभी X मान समान नहीं हो सकते।",
     "Sample size must be at least 2":"नमूना आकार कम-से-कम 2 होना चाहिए।",
-    "Choose 90%, 95% or 99%":"90%, 95% या 99% में से चुनें।"
+    "Choose 90%, 95% or 99%":"90%, 95% या 99% में से चुनें।","Every value is a solution; no unique answer":"हर मान हल है; कोई अद्वितीय हल नहीं है।","No solution":"कोई हल नहीं है।"
+  };
+  const fieldErrorNames = {"Value":"मान","First number":"पहली संख्या","Second number":"दूसरी संख्या","Numerator":"अंश","Denominator":"हर","Whole number":"पूर्ण संख्या","Base":"आधार","Exponent":"घात","Root index":"मूल सूचकांक","First term":"पहला पद","Second term":"दूसरा पद","A":"A","B":"B","C":"C","Positive value":"धनात्मक मान","Logarithm base":"लघुगणक का आधार","Sample size":"नमूना आकार","Term number":"पद संख्या","Term count":"पदों की संख्या"};
+  const translateError = message => {
+    if (errorMessages[message]) return errorMessages[message];
+    const match = String(message).match(/^(.+) must be (finite|not be negative|greater than zero|a safe whole number)$/);
+    if (!match) return message;
+    const name = fieldErrorNames[match[1]] || match[1];
+    const rule = {"finite":"एक सीमित मान होना चाहिए","not be negative":"ऋणात्मक नहीं होना चाहिए","greater than zero":"शून्य से अधिक होना चाहिए","a safe whole number":"एक सुरक्षित पूर्ण संख्या होनी चाहिए"}[match[2]];
+    return name + " " + rule + "।";
   };
   const resultLabels = {
     "basic-arithmetic":"गणना का परिणाम","fraction":"सरल भिन्न","mixed-number":"रूपांतरण परिणाम","decimal-fraction":"निकटतम भिन्न",
@@ -276,5 +285,5 @@
   if (typeof root.addEventListener === "function") {
     root.addEventListener("finpulse:global-context-change", applyAll);
   }
-  root.FinPulseHindiMathStatistics = Object.freeze({ toolCount: Object.keys(translations).length, translations, optionLabels, directoryLabels, errorMessages });
+  root.FinPulseHindiMathStatistics = Object.freeze({ toolCount: Object.keys(translations).length, translations, optionLabels, directoryLabels, errorMessages, translateError });
 })(window);
