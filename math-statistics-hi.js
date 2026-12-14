@@ -212,8 +212,6 @@
           Object.defineProperty(field, "__finpulseEnglishLabel", { value: field[1], configurable: false });
         }
         if (labels[field[0]]) field[1] = locale === "hi" ? labels[field[0]] : field.__finpulseEnglishLabel;
-        if (Array.isArray(field[4])) field[4].forEach((option, index) => { if (typeof option === "string" && optionLabels[option] && locale === "hi") field[4][index] = optionLabels[option]; else if (field.__finpulseEnglishOptions && locale !== "hi") field[4][index] = field.__finpulseEnglishOptions[index]; });
-        if (Array.isArray(field[4]) && !field.__finpulseEnglishOptions) Object.defineProperty(field, "__finpulseEnglishOptions", { value: field[4].map(x => Object.keys(optionLabels).find(k => optionLabels[k] === x) || x), configurable: false });
       });
     });
   };
@@ -225,5 +223,5 @@
   if (typeof root.addEventListener === "function") {
     root.addEventListener("finpulse:global-context-change", applyAll);
   }
-  root.FinPulseHindiMathStatistics = Object.freeze({ toolCount: Object.keys(translations).length, translations });
+  root.FinPulseHindiMathStatistics = Object.freeze({ toolCount: Object.keys(translations).length, translations, optionLabels });
 })(window);
