@@ -61,11 +61,11 @@ test("switching back to English restores original names, labels, options and res
 });
 
 test("Hindi localization loads after math registries and its guide is discoverable",()=>{
- const html=fs.readFileSync("index.html","utf8"),sitemap=fs.readFileSync("sitemap.xml","utf8"),pkg=JSON.parse(fs.readFileSync("package.json","utf8"));
+ const html=fs.readFileSync("index.html","utf8"),sitemap=fs.readFileSync("sitemap.xml","utf8"),guide=fs.readFileSync("math-statistics-guide-hi.html","utf8"),pkg=JSON.parse(fs.readFileSync("package.json","utf8"));
  assert.ok(html.indexOf('src="advanced-math-tools.js"')<html.indexOf('src="math-statistics-hi.js"'));
  assert.ok(html.indexOf('src="math-statistics-hi.js"')<html.indexOf('src="app.js"'));
  assert.ok(html.includes('href="math-statistics-guide-hi.html"'));
- assert.ok(sitemap.includes("math-statistics-guide-hi.html"));
+ assert.ok(sitemap.includes("math-statistics-guide-hi.html"));\n const guideIds=[...guide.matchAll(/index\\.html\\?tool=([a-z0-9-]+)#tools/g)].map(x=>x[1]);\n assert.equal(guideIds.length,45);assert.equal(new Set(guideIds).size,45);
  assert.ok(pkg.scripts.check.includes("math-statistics-hi.js"));
  assert.ok(pkg.scripts.test.includes("hindi-math-statistics.test.cjs"));
 });
