@@ -56,11 +56,23 @@
     registry.forEach(tool => {
       const item = translations[tool.id];
       if (!item) return;
-      tool.n = item[0];
-      tool.desc = item[1];
+      if (!tool.__finpulseEnglishCopy) {
+        Object.defineProperty(tool, "__finpulseEnglishCopy", {
+          value: { n: tool.n, desc: tool.desc }, configurable: false
+        });
+      }
+      const locale = root.FinPulseGlobalContext?.get().locale || "en";
+      tool.n = locale === "hi" ? item[0] : tool.__finpulseEnglishCopy.n;
+      tool.desc = locale === "hi" ? item[1] : tool.__finpulseEnglishCopy.desc;
     });
   };
-  apply(root.FinPulseMathTools && root.FinPulseMathTools.registry);
-  apply(root.FinPulseAdvancedMathTools && root.FinPulseAdvancedMathTools.registry);
+  const applyAll = () => {
+    apply(root.FinPulseMathTools && root.FinPulseMathTools.registry);
+    apply(root.FinPulseAdvancedMathTools && root.FinPulseAdvancedMathTools.registry);
+  };
+  applyAll();
+  if (typeof root.addEventListener === "function") {
+    root.addEventListener("finpulse:global-context-change", applyAll);
+  }
   root.FinPulseHindiMathStatistics = Object.freeze({ toolCount: Object.keys(translations).length, translations });
 })(window);
