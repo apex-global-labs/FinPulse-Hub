@@ -49,8 +49,8 @@ async function main(){
    await normalized.setContent(html,{waitUntil:"domcontentloaded"});
    await normalized.evaluate(()=>{const headings=[...document.querySelectorAll("h1")];for(const h of headings.slice(1)){const replacement=document.createElement("h2");for(const attr of [...h.attributes])replacement.setAttribute(attr.name,attr.value);replacement.innerHTML=h.innerHTML;h.replaceWith(replacement);}});
    html=await normalized.content();await normalized.close();
-   assert.match(html,/<h1\\b[^>]*>[\\s\\S]*?<\\/h1>/i);assert.match(html,/id="formula-panel"/);assert.match(html,/class="[^"]*seo-content/);
-   assert.equal((html.match(/<h1\\b/gi)||[]).length,1,"Exactly one H1 required: "+id);
+   assert.match(html,/<h1\b[^>]*>[\s\S]*?<\/h1>/i);assert.match(html,/id="formula-panel"/);assert.match(html,/class="[^"]*seo-content/);
+   assert.equal((html.match(/<h1\b/gi)||[]).length,1,"Exactly one H1 required: "+id);
    const out=path.join(OUT,"tools",id,"index.html");await fs.mkdir(path.dirname(out),{recursive:true});await fs.writeFile(out,html);
    assert.equal(errors.length,0,"Browser errors for "+id+": "+errors.join("; "));routes.push({id,name,canonical,bytes:Buffer.byteLength(html)});await page.close();
   }
