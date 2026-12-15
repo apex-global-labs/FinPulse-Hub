@@ -17,16 +17,16 @@
 ## Phase 1 — Technical foundation and crawlability
 
 - [x] 220-tool registry and static landing-page generation already merged to main.
-- [ ] Align homepage, all informational pages, calculator canonicals, Open Graph URLs and JSON-LD to one canonical host.
-- [ ] Link all 220 calculators from the homepage using crawlable static `/tools/<id>/` links.
+- [ ] Align homepage, all informational pages, calculator canonicals, Open Graph URLs and JSON-LD to one canonical host (implemented in PR #91; exact-head verification pending).
+- [ ] Link all 220 calculators from the homepage using crawlable static `/tools/<id>/` links (implemented in PR #91; exact-head verification pending).
 - [ ] Publish a sitemap containing only canonical URLs: homepage, four information/legal pages and 220 calculator pages.
-- [ ] Keep `robots.txt` open to public crawling and point it to the canonical sitemap.
+- [ ] Keep `robots.txt` open to public crawling and point it to the canonical sitemap (implemented in PR #91; exact-head verification pending).
 - [ ] Verify all 220 tool pages, four information pages, canonical URLs, metadata, schema, internal links and legacy query routes in CI and after deployment.
 - [ ] Confirm HTTPS, DNS and Googlebot access for the www host; repair apex DNS separately before considering an apex canonical.
 - [ ] Add a Domain property for `finpulsehub.net` in Search Console and verify with Google's DNS TXT record. Current connected account only exposes the legacy GitHub Pages property; the new domain property is not yet visible.
 - [ ] Submit `https://www.finpulsehub.net/sitemap.xml` and inspect representative URLs.
 
-**Current implementation:** Pull request #91 contains the www canonical cutover, static internal links, a 225-URL sitemap, stronger live verification, and CI coverage for the 220-page SEO build. Do not release unless CI and live verification pass.
+**Current implementation:** Pull request #91 contains the www canonical cutover, static internal links, a 241-URL sitemap, 10 category hubs, a guide index, five supporting guides, stronger live verification, and CI coverage for the 220 calculator pages plus category/guide routes. The latest exact-head CI is being repaired after the route format changed from legacy query links to canonical static paths. Do not release unless all CI and live verification pass.
 
 ## Phase 2 — Keyword mapping and useful page content
 
