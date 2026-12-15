@@ -79,3 +79,6 @@
 - OpenSEO Search Console connection currently exposes only `https://apex-global-labs.github.io/FinPulse-Hub/`; the custom-domain property `sc-domain:finpulsehub.net` is not yet visible. The owner must add/verify the domain property in Search Console using the DNS TXT value Google provides, then it can be selected here.
 - OpenSEO currently lists no connected Google Analytics accounts. GA4 property creation/selection and its Measurement ID are required before analytics can be configured.
 - No paid credits, ads, backlink packages or services have been used or authorized.
+
+- [x] Documented a no-cost, ethical authority outreach approach in `docs/SEO_AUTHORITY_OUTREACH.md`. No outreach emails or paid placements have been sent.
+- [x] Completed a repository-evidence AdSense/privacy readiness review in `docs/ADSENSE_READINESS_AUDIT.md`; verdict is not yet ready to apply.
