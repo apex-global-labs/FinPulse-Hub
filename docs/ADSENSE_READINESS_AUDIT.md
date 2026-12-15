@@ -11,7 +11,7 @@
 - Privacy Policy describes browser-side calculator inputs, local storage, the Frankfurter public reference-rate request, GitHub Pages hosting and potential Google AdSense advertising.
 - Privacy Policy discloses that Google and advertising partners may use cookies/similar technologies, links to Google's partner-site data explanation and Google Ads Settings, and offers an opt-out link.
 - The homepage's Content Security Policy permits certain Google advertising hosts, but the homepage does not currently contain an AdSense ad script or publisher ID.
-- No `ads.txt` file is present in the repository.
+- A comment-only `ads.txt` template is present in the candidate branch; it contains no seller authorization record because no real publisher ID has been supplied.
 - No GA4 Measurement ID or Google Analytics tag is present.
 - The connected OpenSEO project currently has no Google Analytics account/property connected.
 
