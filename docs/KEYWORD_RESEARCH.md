@@ -4,7 +4,9 @@
 - **Updated:** 2026-12-15
 - **Status:** 220 tool pages now receive tool-specific titles and descriptions; the existing search-demand evidence remains finance-focused and does not validate global demand for all 220 tools.
 
-## Scope note (2026-11-19)\n\nThe production portfolio now contains 220 tools across finance, mathematics/statistics, dates/time, unit conversion, developer utilities, education, home/construction, lifestyle and health/activity. The keyword figures below remain a finance-focused directional sample from November 2026; they do not validate demand or traffic potential for every one of the 220 tools. The current technical SEO release gives every tool a unique title and description based on its exact tool name and purpose, but full search-volume, difficulty, country and SERP validation is still required across all 220 pages before making traffic forecasts.\n\n## 1. Target market assumption
+## Scope note (2026-12-15)
+
+The production portfolio now contains 220 tools across finance, mathematics/statistics, dates/time, unit conversion, developer utilities, education, home/construction, lifestyle and health/activity. The keyword figures below remain a finance-focused directional sample from November 2026; they do not validate demand or traffic potential for every one of the 220 tools. The current technical SEO release gives every tool a unique title and description based on its exact tool name and purpose, but full search-volume, difficulty, country and SERP validation is still required across all 220 pages before making traffic forecasts.\n\n## 1. Target market assumption
 
 Until a market decision is made, research is based on **global English search demand**, with country-specific validation planned for the United States, United Kingdom, Canada, Australia, India and Bangladesh. Search intent and tax/payroll conventions are not interchangeable across these markets.
 
