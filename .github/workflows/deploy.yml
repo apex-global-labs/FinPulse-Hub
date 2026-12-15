@@ -37,7 +37,7 @@ jobs:
           touch _site/.nojekyll
       - name: Configure canonical origin across all public pages
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'https://finpulsehub.net/' }}
+          SITE_URL: https://finpulsehub.net/
         run: node scripts/configure-site-origin.cjs _site
       - name: Generate and verify 220 static SEO landing pages
         env:
