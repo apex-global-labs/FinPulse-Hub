@@ -27,7 +27,7 @@ async function main() {
   assert.ok(robots.includes("Sitemap: " + new URL("sitemap.xml", base).href), "robots.txt sitemap declaration missing");
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   assert.equal(locs.length, new Set(locs).size, "Duplicate sitemap URLs");
-  assert.equal(locs.length, 240, "Sitemap must contain homepage, four information pages, 220 calculator pages, 10 category pages and five guides");
+  assert.equal(locs.length, 241, "Sitemap must contain homepage, four information pages, 220 calculator pages, 10 category pages, the guide index and five guides");
   assert.ok(!locs.some(url => url.includes("?tool=")), "Sitemap must not contain legacy query-string calculator URLs");
   const routes = tools.map(t => new URL("tools/" + t.id + "/", base).href);
   const categorySlugs = ["finance-money","math-statistics","date-time","unit-data-conversion","developer-text-tools","education-study","home-construction","everyday-life","health-wellness","health-activity"];
