@@ -12,14 +12,14 @@
 - About, Contact, Privacy and Terms pages exist.
 - The OpenSEO Search Console connection is still attached to the previous GitHub Pages property. A new domain property and sitemap submission are required for the custom domain.
 - The OpenSEO crawler received HTTP 526 when it tried to audit the apex host. This is an external-crawler result, not proof that Googlebot is blocked; Google Search Console URL Inspection must confirm Google access after the domain cutover.
-- Candidate Lighthouse audit on the SEO branch passed its CLS budget. Mobile homepage: performance 93, accessibility 96, SEO 100, CLS 0, LCP 2.42 s. Mobile tool route: performance 95, accessibility 100, SEO 100, CLS 0.028, LCP 2.76 s. Desktop homepage/tool: performance 100, accessibility 100, SEO 100; CLS 0 / 0.009. These are local candidate measurements, not field Core Web Vitals.
+- Candidate Lighthouse audit on the SEO branch passed its CLS budget. Mobile homepage: performance 82, accessibility 96, SEO 100, CLS 0, LCP 2.43 s. Mobile tool route: performance 93, accessibility 100, SEO 100, CLS 0.028, LCP 2.81 s. Desktop homepage/tool: performance 100, accessibility 100, SEO 100; CLS 0 / 0.009. These are local candidate measurements, not field Core Web Vitals.
 
 ## Phase 1 — Technical foundation and crawlability
 
 - [x] 220-tool registry and static landing-page generation already merged to main.
 - [ ] Align homepage, all informational pages, calculator canonicals, Open Graph URLs and JSON-LD to one canonical host (implemented in PR #91; exact-head verification pending).
 - [ ] Link all 220 calculators from the homepage using crawlable static `/tools/<id>/` links (implemented in PR #91; exact-head verification pending).
-- [ ] Publish a sitemap containing only canonical URLs: homepage, four information/legal pages and 220 calculator pages.
+- [ ] Publish a sitemap containing only canonical URLs: homepage, four information/legal pages, 220 calculator pages, 10 category hubs, guide index and five supporting guides (241 URLs total).
 - [ ] Keep `robots.txt` open to public crawling and point it to the canonical sitemap (implemented in PR #91; exact-head verification pending).
 - [ ] Verify all 220 tool pages, four information pages, canonical URLs, metadata, schema, internal links and legacy query routes in CI and after deployment.
 - [ ] Confirm apex HTTPS/DNS and Googlebot access before merging the apex canonical cutover; retain `www` only as a secondary alias if it redirects cleanly.
@@ -31,7 +31,7 @@
 ## Phase 2 — Keyword mapping and useful page content
 
 - [ ] Build a keyword-to-page map for all 220 tools. One primary intent per landing page; group close variants naturally.
-- [ ] Review titles, descriptions and H1s for search intent and avoid keyword stuffing.
+- [x] Generate tool-specific, unique title and meta description values from each calculator's exact name and purpose; the exact-head browser/SEO test is pending.\n- [ ] Complete evidence-based primary/secondary keyword mapping and review H1s for all 220 pages; avoid keyword stuffing.
 - [ ] Audit each tool page for a clear purpose, formula/method, assumptions, worked example, input/output explanation, steps, FAQs and related tools.
 - [x] Implement 10 category hub pages with category-specific introductions, subcategory grouping, crawlable links to all 220 tools, FAQs, canonical metadata and structured data. Pending exact-head CI and production verification in PR #91.
 - [x] Draft five supporting guides: loan amortization, compound interest, percentage change, international transfer costs and mean/median/mode. Each links to its matching calculator and explains assumptions. Pending editorial QA, exact-head CI and production verification in PR #91.
@@ -55,7 +55,7 @@
 
 ## Phase 5 — AdSense readiness
 
-- [x] About, Contact, Privacy and Terms pages exist.
+- [x] About, Contact, Privacy and Terms pages exist and link to the apex domain.\n- [x] Advertising/cookie disclosures are covered by Privacy and Terms, with About/Contact directing users to the relevant information.\n- [x] A comment-only `ads.txt` template is included; no seller authorization or publisher ID is fabricated.
 - [ ] Review the full 220-page content set for original, useful material and avoid pages that are mostly a tool template with little explanation.
 - [ ] Confirm the privacy policy matches the actual data flows and advertising setup.
 - [ ] Before serving ads to users in regions requiring consent, configure an eligible Google-certified consent management platform as required by Google's policies.
