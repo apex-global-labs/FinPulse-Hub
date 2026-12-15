@@ -2,7 +2,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const assert = require("node:assert/strict");
-const base = new URL((process.argv[2] || "https://www.finpulsehub.net/").replace(/\/?$/, "/"));
+const base = new URL((process.argv[2] || "https://finpulsehub.net/").replace(/\/?$/, "/"));
 const tools = JSON.parse(fs.readFileSync(path.join(process.cwd(), "tool-category-mapping.json"), "utf8")).tools;
 assert.equal(tools.length, 220, "Expected exactly 220 registered tools");
 assert.equal(new Set(tools.map(t => t.id)).size, 220, "Tool IDs must be unique");
