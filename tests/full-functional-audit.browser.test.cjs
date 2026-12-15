@@ -12,7 +12,7 @@ let browser;
 test("all 220 registered tools execute with valid representative inputs in desktop and mobile Chromium", { timeout: 360000 }, async t => {
   server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
-    const path = pathname.replace(/^\/+/, "") || "index.html";
+    const toolRoute = pathname.match(/^\\/tools\\/([a-z0-9-]+)\\/?$/);\n    if (toolRoute) { res.writeHead(302, { location: "/?tool=" + encodeURIComponent(toolRoute[1]) }); res.end(); return; }\n    const path = pathname.replace(/^\/+/, "") || "index.html";
     try {
       const data = await readFile(join(process.cwd(), path));
       const type = path.endsWith(".css") ? "text/css"
@@ -48,7 +48,7 @@ test("all 220 registered tools execute with valid representative inputs in deskt
       await page.goto(base, { waitUntil: "networkidle" });
       const tools = await page.locator("#tool-links a").evaluateAll(links =>
         links.map(a => ({
-          id: new URL(a.href).searchParams.get("tool"),
+          id: new URL(a.href).searchParams.get("tool") || new URL(a.href).pathname.match(/\\/tools\\/([^/]+)\\/?$/)?.[1] || null,
           name: a.querySelector(".tool-card strong")?.textContent.trim() || a.textContent.trim()
         }))
       );
