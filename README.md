@@ -9,7 +9,7 @@ FinPulse Hub is a free-first, browser-based library with **220 calculators and t
 - **Inventory:** 45 Finance + 25 Basic Math + 20 Advanced Math & Statistics + 25 Date & Time + 20 Unit & Data Converters + 20 Developer/Text + 5 Developer wrap-up + 12 Education/Study + 3 Home/Construction + 15 Lifestyle/Construction + 15 Health & Wellness Part 1 + 15 Health & Wellness Part 2
 - **Production branch:** `main`
 - **Latest verified production commit:** `63822f8f43e0e1eb21ca85d0969b7ecb05e52313` (Batch 11 deployed)
-- **Website:** https://apex-global-labs.github.io/FinPulse-Hub/
+- **Website:** https://finpulsehub.net/
 - **Hosting:** GitHub Pages (free static hosting)
 - **Stack:** semantic HTML, CSS, vanilla JavaScript, Node.js built-in tests, GitHub Actions
 - **Policy:** no required paid backend, database, hosting or API
