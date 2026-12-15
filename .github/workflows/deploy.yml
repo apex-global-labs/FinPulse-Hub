@@ -52,5 +52,5 @@ jobs:
         uses: actions/deploy-pages@v4
       - name: Verify all live SEO routes, metadata, internal links, sitemap and robots.txt
         env:
-          PAGES_URL: ${{ vars.SITE_URL || steps.deployment.outputs.page_url }}
+          PAGES_URL: ${{ vars.SITE_URL || 'https://www.finpulsehub.net/' }}
         run: node scripts/verify-deployed-pages.cjs "$PAGES_URL"
