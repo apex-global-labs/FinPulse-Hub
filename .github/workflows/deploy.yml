@@ -42,7 +42,9 @@ jobs:
       - name: Generate and verify 220 static SEO landing pages
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://www.finpulsehub.net/' }}
-        run: node scripts/prerender-tool-pages.cjs
+        run: |
+          node scripts/prerender-tool-pages.cjs
+          node scripts/prerender-category-guides.cjs
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
