@@ -37,9 +37,9 @@ async function main() {
   const titles = new Set(), descriptions = new Set(), links = new Set();
   await mapLimit(infoPages, 4, async url => {
     const response = await get(url), html = await response.text();
-    assert.equal(attr(html, /<link\\s+rel="canonical"\\s+href="([^"]+)"/i), url.href, "Information-page canonical mismatch: " + url.href);
-    assert.match(html, /<h1\\b[\\s\\S]*?<\\/h1>/i, "Information page missing H1: " + url.href);
-    assert.ok(attr(html, /<meta\\s+name="description"\\s+content="([^"]+)"/i), "Information page missing description: " + url.href);
+    assert.equal(attr(html, /<link\s+rel="canonical"\s+href="([^"]+)"/i), url.href, "Information-page canonical mismatch: " + url.href);
+    assert.match(html, /<h1\b[\s\S]*?<\/h1>/i, "Information page missing H1: " + url.href);
+    assert.ok(attr(html, /<meta\s+name="description"\s+content="([^"]+)"/i), "Information page missing description: " + url.href);
   });
   await mapLimit(tools, 8, async tool => {
     const url = new URL("tools/" + tool.id + "/", base), response = await get(url), html = await response.text();
@@ -65,7 +65,7 @@ async function main() {
     const legacy = new URL(base.href); legacy.searchParams.set("tool", tool.id); await get(legacy);
   });
   const home = await get(base), homeHtml = await home.text(); assert.ok(homeHtml.includes("FinPulse"), "Homepage content missing");
-  const homeToolLinks = [...homeHtml.matchAll(/href="\\/tools\\/([^/]+)\\//g)].map(m => m[1]);
+  const homeToolLinks = [...homeHtml.matchAll(/href="\/tools\/([^/]+)\//g)].map(m => m[1]);
   assert.equal(homeToolLinks.length, 220, "Homepage must link directly to all 220 static calculator pages");
   assert.equal(new Set(homeToolLinks).size, 220, "Homepage static calculator links must be unique");
   for (const tool of tools) assert.ok(homeToolLinks.includes(tool.id), "Homepage is missing static link for " + tool.id);
