@@ -8,10 +8,10 @@
 
 - The repository contains 220 registered calculators/tools.
 - The existing main branch already contains a build-time generator for 220 individual `/tools/<tool-id>/` HTML landing pages, each with a unique title and description, canonical URL, social metadata, SoftwareApplication/FAQ structured data, formula content and FAQs.
-- The custom-domain CNAME is `www.finpulsehub.net`. The owner reports that HTTPS on `www` opens, while the apex `finpulsehub.net` does not yet open.
+- The custom-domain candidate in PR #91 now sets the GitHub Pages CNAME and canonical origin to `finpulsehub.net`; the production cutover remains gated on successful apex DNS/HTTPS and live-route verification.
 - About, Contact, Privacy and Terms pages exist.
 - The OpenSEO Search Console connection is still attached to the previous GitHub Pages property. A new domain property and sitemap submission are required for the custom domain.
-- The OpenSEO crawler received HTTP 526 when it tried to audit the www host. This is an external-crawler result, not proof that Googlebot is blocked; Google Search Console URL Inspection must confirm Google access after the domain cutover.
+- The OpenSEO crawler received HTTP 526 when it tried to audit the apex host. This is an external-crawler result, not proof that Googlebot is blocked; Google Search Console URL Inspection must confirm Google access after the domain cutover.
 - Candidate Lighthouse audit on the SEO branch passed its CLS budget. Mobile homepage: performance 93, accessibility 96, SEO 100, CLS 0, LCP 2.42 s. Mobile tool route: performance 95, accessibility 100, SEO 100, CLS 0.028, LCP 2.76 s. Desktop homepage/tool: performance 100, accessibility 100, SEO 100; CLS 0 / 0.009. These are local candidate measurements, not field Core Web Vitals.
 
 ## Phase 1 — Technical foundation and crawlability
@@ -22,11 +22,11 @@
 - [ ] Publish a sitemap containing only canonical URLs: homepage, four information/legal pages and 220 calculator pages.
 - [ ] Keep `robots.txt` open to public crawling and point it to the canonical sitemap (implemented in PR #91; exact-head verification pending).
 - [ ] Verify all 220 tool pages, four information pages, canonical URLs, metadata, schema, internal links and legacy query routes in CI and after deployment.
-- [ ] Confirm HTTPS, DNS and Googlebot access for the www host; repair apex DNS separately before considering an apex canonical.
+- [ ] Confirm apex HTTPS/DNS and Googlebot access before merging the apex canonical cutover; retain `www` only as a secondary alias if it redirects cleanly.
 - [ ] Add a Domain property for `finpulsehub.net` in Search Console and verify with Google's DNS TXT record. Current connected account only exposes the legacy GitHub Pages property; the new domain property is not yet visible.
-- [ ] Submit `https://www.finpulsehub.net/sitemap.xml` and inspect representative URLs.
+- [ ] Submit `https://finpulsehub.net/sitemap.xml` and inspect representative URLs.
 
-**Current implementation:** Pull request #91 contains the www canonical cutover, static internal links, a 241-URL sitemap, 10 category hubs, a guide index, five supporting guides, stronger live verification, and CI coverage for the 220 calculator pages plus category/guide routes. The latest exact-head CI is being repaired after the route format changed from legacy query links to canonical static paths. Do not release unless all CI and live verification pass.
+**Current implementation:** Pull request #91 contains the apex canonical cutover, static internal links, a 241-URL sitemap, 10 category hubs, a guide index, five supporting guides, stronger live verification, and CI coverage for the 220 calculator pages plus category/guide routes. The latest exact-head CI is being repaired after the route format changed from legacy query links to canonical static paths. Do not release unless all CI and live verification pass.
 
 ## Phase 2 — Keyword mapping and useful page content
 
