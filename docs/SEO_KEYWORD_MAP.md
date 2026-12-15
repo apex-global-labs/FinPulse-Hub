@@ -63,3 +63,13 @@ Map generic transfer-cost queries to `/tools/transfer-compare/` and exchange mar
 3. Use live SERP research before writing new guides or changing page intent. Search Console query rows are evidence of existing impressions, not a complete keyword universe.
 4. Do not create separate pages for near-identical keyword variants. Keep one strong page per distinct calculation intent.
 5. Do not buy links or use keyword stuffing. Prioritize accurate formulas, useful examples, clear assumptions and crawlable internal links.
+
+## Free SERP observations (15 December 2026)
+
+These are qualitative observations from public search results, not a complete competitor audit or search-volume study.
+
+- Percentage-change calculator results commonly explain the formula, give old/new-value examples, distinguish increase from decrease, and answer FAQs about zero starting values and browser privacy. FinPulse should match this useful baseline and add a clear explanation that percentage change is not the same as percentage-point change.
+- International transfer comparison sites often advertise live provider rates, destination corridors and provider rankings. FinPulse's current calculator compares two user-entered scenarios; it must not imply live provider quotes, real-time rates, or affiliation with a bank or remittance company. Its differentiator should be a transparent breakdown of fixed fee, percentage fee, exchange-rate markup and estimated recipient amount.
+- Loan calculator results commonly show the amortization formula, principal/interest split and worked examples. FinPulse should explain its fixed-rate assumptions and state clearly whether taxes, insurance, lender fees or other costs are excluded.
+
+Examples reviewed: public pages from Jellykit, CalculatorSprint, ToolsFYI, FX Skipper, RateDoo and the U.S. Consumer Financial Protection Bureau. Their wording and page layouts must not be copied; use them only to identify user questions and content gaps.
