@@ -35,6 +35,7 @@ jobs:
           touch _site/.nojekyll
           node scripts/configure-site-origin.cjs _site
           node scripts/prerender-tool-pages.cjs
+          node scripts/prerender-category-guides.cjs
       - name: Upload 220-tool functional audit registry
         if: always()
         uses: actions/upload-artifact@v4
