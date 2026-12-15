@@ -1,7 +1,8 @@
 "use strict";
 const fs=require("node:fs/promises"),path=require("node:path"),http=require("node:http"),assert=require("node:assert/strict");
 const {chromium}=require("playwright");
-const ROOT=path.resolve(__dirname,".."),OUT=path.join(ROOT,"_site"),SITE="https://finpulsehub.net/";
+const ROOT=path.resolve(__dirname,".."),OUT=path.join(ROOT,"_site"),SITE_URL=(process.env.SITE_URL||"https://www.finpulsehub.net/").replace(/\/?$/, "/"),SITE=new URL(SITE_URL).href;
+assert.ok(SITE.startsWith("https://"),"SITE_URL must use HTTPS");
 const MIME={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".json":"application/json; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".webp":"image/webp"};
 const inside=(a,b)=>{const r=path.relative(a,b);return !r.startsWith("..")&&!path.isAbsolute(r)};
 async function handler(req,res){try{const u=new URL(req.url,"http://localhost"),pathname=decodeURIComponent(u.pathname),base=pathname.startsWith("/tools/")?OUT:ROOT,file=path.resolve(base,"."+pathname);if(!inside(base,file))throw Error();let f=file;try{if((await fs.stat(f)).isDirectory())f=path.join(f,"index.html")}catch{}const data=await fs.readFile(f);res.writeHead(200,{"content-type":MIME[path.extname(f)]||"application/octet-stream"});res.end(data)}catch{res.writeHead(404);res.end("Not found")}}
@@ -37,7 +38,7 @@ async function main(){
    const title=(html.match(/<title>([\s\S]*?)<\/title>/i)||[])[1];
    const description=(html.match(/<meta name="description" content="([^"]+)"/i)||[])[1];
    assert.ok(title&&description,"Missing unique title/description: "+id);
-   const ogImage="https://finpulsehub.net/assets/finpulse-social.svg";
+   const ogImage=SITE+"assets/finpulse-social.svg";
    const socialMeta=[["property","og:type","website"],["property","og:site_name","FinPulse Hub"],["property","og:title",title],["property","og:description",description],["property","og:url",canonical],["property","og:image",ogImage],["property","og:image:width","1200"],["property","og:image:height","630"],["property","og:image:alt","FinPulse Hub — "+name+" online calculator"],["name","twitter:card","summary_large_image"],["name","twitter:title",title],["name","twitter:description",description],["name","twitter:image",ogImage]];
    html=html.replace(/<meta\s+property="og:[^"]+"[^>]*>/gi,"").replace(/<meta\s+name="twitter:[^"]+"[^>]*>/gi,"");
    const socialTags=socialMeta.map(([kind,key,value])=>"<meta "+kind+"=\""+key+"\" content=\""+escapeHtml(value)+"\">").join("");
@@ -54,8 +55,9 @@ async function main(){
    const out=path.join(OUT,"tools",id,"index.html");await fs.mkdir(path.dirname(out),{recursive:true});await fs.writeFile(out,html);
    assert.equal(errors.length,0,"Browser errors for "+id+": "+errors.join("; "));routes.push({id,name,canonical,bytes:Buffer.byteLength(html)});await page.close();
   }
-  const existing=await fs.readFile(path.join(ROOT,"sitemap.xml"),"utf8"),info=[...existing.matchAll(/<loc>(https:\/\/apex-global-labs\.github\.io\/FinPulse-Hub\/(?:about|contact|privacy|terms)\.html)<\/loc>/g)].map(m=>m[1]);
-  const urls=[SITE,...info,...routes.map(x=>x.canonical)];assert.equal(new Set(urls).size,urls.length,"Duplicate sitemap URLs");
+  const existing=await fs.readFile(path.join(ROOT,"sitemap.xml"),"utf8"),infoPaths=[...existing.matchAll(/<loc>(https?:\/\/[^<]+)<\/loc>/g)].map(m=>new URL(m[1])).map(u=>u.pathname.split("/").pop()).filter(name=>["about.html","contact.html","privacy.html","terms.html"].includes(name));
+  assert.equal(new Set(infoPaths).size,4,"Expected four unique info/legal pages in source sitemap");
+  const urls=[SITE,...infoPaths.map(name=>SITE+name),...routes.map(x=>x.canonical)];assert.equal(new Set(urls).size,urls.length,"Duplicate sitemap URLs");
   const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>"  <url><loc>"+escapeHtml(u)+"</loc></url>").join("\n")+"\n</urlset>\n";
   await fs.writeFile(path.join(OUT,"sitemap.xml"),sitemap);await fs.writeFile(path.join(OUT,"seo-landing-pages-manifest.json"),JSON.stringify({count:routes.length,generatedAt:new Date().toISOString(),routes},null,2));
   for(const sample of [routes[0],routes[54],routes[109],routes[164],routes[219]]){
