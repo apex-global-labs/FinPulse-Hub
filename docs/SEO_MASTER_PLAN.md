@@ -1,0 +1,72 @@
+# FinPulse Hub — SEO Master Plan
+
+**Plan date:** 15 December 2026  
+**Primary goal:** Grow qualified organic Google Search traffic across the 220 calculators and prepare the site for a compliant AdSense review.  
+**Execution constraint:** Use the existing GitHub Pages setup and free tools. No paid SEO credits, ads, backlink packages or services are authorized unless the owner separately approves spending.
+
+## Verified baseline
+
+- The repository contains 220 registered calculators/tools.
+- The existing main branch already contains a build-time generator for 220 individual `/tools/<tool-id>/` HTML landing pages, each with a unique title and description, canonical URL, social metadata, SoftwareApplication/FAQ structured data, formula content and FAQs.
+- The custom-domain CNAME is `www.finpulsehub.net`. The owner reports that HTTPS on `www` opens, while the apex `finpulsehub.net` does not yet open.
+- About, Contact, Privacy and Terms pages exist.
+- The OpenSEO Search Console connection is still attached to the previous GitHub Pages property. A new domain property and sitemap submission are required for the custom domain.
+- The OpenSEO crawler received HTTP 526 when it tried to audit the www host. This is an external-crawler result, not proof that Googlebot is blocked; Google Search Console URL Inspection must confirm Google access after the domain cutover.
+- Candidate Lighthouse audit on the SEO branch passed its CLS budget. Mobile homepage: performance 93, accessibility 96, SEO 100, CLS 0, LCP 2.42 s. Mobile tool route: performance 95, accessibility 100, SEO 100, CLS 0.028, LCP 2.76 s. Desktop homepage/tool: performance 100, accessibility 100, SEO 100; CLS 0 / 0.009. These are local candidate measurements, not field Core Web Vitals.
+
+## Phase 1 — Technical foundation and crawlability
+
+- [x] 220-tool registry and static landing-page generation already merged to main.
+- [ ] Align homepage, all informational pages, calculator canonicals, Open Graph URLs and JSON-LD to one canonical host.
+- [ ] Link all 220 calculators from the homepage using crawlable static `/tools/<id>/` links.
+- [ ] Publish a sitemap containing only canonical URLs: homepage, four information/legal pages and 220 calculator pages.
+- [ ] Keep `robots.txt` open to public crawling and point it to the canonical sitemap.
+- [ ] Verify all 220 tool pages, four information pages, canonical URLs, metadata, schema, internal links and legacy query routes in CI and after deployment.
+- [ ] Confirm HTTPS, DNS and Googlebot access for the www host; repair apex DNS separately before considering an apex canonical.
+- [ ] Add a Domain property for `finpulsehub.net` in Search Console and verify with Google's DNS TXT record.
+- [ ] Submit `https://www.finpulsehub.net/sitemap.xml` and inspect representative URLs.
+
+**Current implementation:** Pull request #91 contains the www canonical cutover, static internal links, a 225-URL sitemap, stronger live verification, and CI coverage for the 220-page SEO build. Do not release unless CI and live verification pass.
+
+## Phase 2 — Keyword mapping and useful page content
+
+- [ ] Build a keyword-to-page map for all 220 tools. One primary intent per landing page; group close variants naturally.
+- [ ] Review titles, descriptions and H1s for search intent and avoid keyword stuffing.
+- [ ] Audit each tool page for a clear purpose, formula/method, assumptions, worked example, input/output explanation, steps, FAQs and related tools.
+- [ ] Create category hub pages for the major tool groups, with original explanatory content and crawlable links.
+- [ ] Create a small set of authoritative guides where they add real value (for example, loan amortization, compound interest, statistics, unit conversion and time-zone calculations).
+- [ ] Cite primary sources for jurisdiction-specific tax, financial, health or other changing claims. Do not invent rates or present estimates as professional advice.
+- [ ] Avoid publishing thin, near-duplicate pages just to increase URL count.
+
+## Phase 3 — Authority and ethical promotion
+
+- [ ] Identify relevant education, finance-literacy, developer and calculator-resource sites for genuine outreach.
+- [ ] Publish useful guides and reference material that others may naturally cite.
+- [ ] Seek relevant editorial mentions and partnerships; do not buy bulk links, use link farms or exchange links at scale.
+- [ ] Track referring domains and broken/lost links only when free evidence or an approved tool budget is available.
+
+## Phase 4 — Measurement and iteration
+
+- [ ] Connect the new Search Console Domain property to the SEO reporting project.
+- [ ] Connect GA4 only if the owner creates/provides the correct property and measurement ID.
+- [ ] Monitor indexed pages, sitemap status, queries, clicks, impressions, CTR and average position by landing page.
+- [ ] Review mobile Core Web Vitals and fix field issues using real CrUX/Search Console data.
+- [ ] Revisit low-impression pages and improve the content based on actual queries, not guesses.
+
+## Phase 5 — AdSense readiness
+
+- [x] About, Contact, Privacy and Terms pages exist.
+- [ ] Review the full 220-page content set for original, useful material and avoid pages that are mostly a tool template with little explanation.
+- [ ] Confirm the privacy policy matches the actual data flows and advertising setup.
+- [ ] Before serving ads to users in regions requiring consent, configure an eligible Google-certified consent management platform as required by Google's policies.
+- [ ] Apply only when the site is fully live, navigable and has sufficient original content. Google may still decline approval.
+- [ ] Add the real publisher ID to `ads.txt` only after AdSense supplies it; never invent a publisher ID.
+- [ ] Place ads so they do not obstruct calculator controls, results or content, and do not encourage accidental clicks.
+
+## Release and reporting rules
+
+- A green CI result is not proof that Google indexed a page.
+- A submitted sitemap is not a guarantee of crawling or indexing.
+- Lighthouse lab scores are not field Core Web Vitals.
+- Search ranking, traffic growth and AdSense approval cannot be guaranteed.
+- Report only completed work backed by a merged commit, passing workflow, live check or Search Console evidence.
