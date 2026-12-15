@@ -28,6 +28,9 @@ async function main() {
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   assert.equal(locs.length, new Set(locs).size, "Duplicate sitemap URLs");
   const routes = tools.map(t => new URL("tools/" + t.id + "/", base).href);
+  const infoPages = ["about.html", "contact.html", "privacy.html", "terms.html"].map(p => new URL(p, base).href);
+  assert.ok(locs.includes(base.href), "Sitemap missing homepage");
+  for (const url of infoPages) assert.ok(locs.includes(url), "Sitemap missing information page " + url);
   for (const url of routes) assert.ok(locs.includes(url), "Sitemap missing " + url);
   const titles = new Set(), descriptions = new Set(), links = new Set();
   await mapLimit(tools, 8, async tool => {
@@ -54,6 +57,6 @@ async function main() {
     const legacy = new URL(base.href); legacy.searchParams.set("tool", tool.id); await get(legacy);
   });
   const home = await get(base); assert.ok((await home.text()).includes("FinPulse"), "Homepage content missing");
-  console.log("LIVE_PAGES_VERIFICATION_PASS", JSON.stringify({ staticRoutes: routes.length, uniqueTitles: titles.size, uniqueDescriptions: descriptions.size, sitemapCalculatorRoutes: routes.length, internalLinks: links.size, legacyQueryRoutes: tools.length, robotsTxt: true }));
+  console.log("LIVE_PAGES_VERIFICATION_PASS", JSON.stringify({ staticRoutes: routes.length, uniqueTitles: titles.size, uniqueDescriptions: descriptions.size, sitemapCalculatorRoutes: routes.length, sitemapInformationPages: infoPages.length, sitemapTotal: locs.length, internalLinks: links.size, legacyQueryRoutes: tools.length, robotsTxt: true }));
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });
