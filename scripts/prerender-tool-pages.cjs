@@ -14,7 +14,7 @@ async function main(){
  const ids=tools.map(t=>slug(t.id));assert.equal(new Set(ids).size,220,"Tool IDs must be unique");
  await fs.mkdir(path.join(OUT,"tools"),{recursive:true});
  const server=http.createServer(handler);await new Promise(r=>server.listen(0,"127.0.0.1",r));
- const origin="http://127.0.0.1:"+server.address().port,browser=await chromium.launch({headless:true}),routes=[];
+ const origin="http://127.0.0.1:"+server.address().port,browser=await chromium.launch({headless:true}),routes=[],titles=new Set(),descriptions=new Set();
  try{
   for(const tool of tools){
    const id=tool.id,name=tool.name,canonical=SITE+"tools/"+id+"/",page=await browser.newPage({viewport:{width:1365,height:950}}),errors=[];
@@ -37,7 +37,7 @@ async function main(){
    assert.match(html,/<title>[^<]+<\/title>/i);assert.match(html,/<meta name="description" content="[^"]+"/i);
    const title=(html.match(/<title>([\s\S]*?)<\/title>/i)||[])[1];
    const description=(html.match(/<meta name="description" content="([^"]+)"/i)||[])[1];
-   assert.ok(title&&description,"Missing unique title/description: "+id);
+   assert.ok(title&&description,"Missing title/description: "+id);\n   assert.ok(!titles.has(title),"Duplicate tool title: "+title);titles.add(title);\n   assert.ok(!descriptions.has(description),"Duplicate tool description: "+id);descriptions.add(description);
    const ogImage=SITE+"assets/finpulse-social.svg";
    const socialMeta=[["property","og:type","website"],["property","og:site_name","FinPulse Hub"],["property","og:title",title],["property","og:description",description],["property","og:url",canonical],["property","og:image",ogImage],["property","og:image:width","1200"],["property","og:image:height","630"],["property","og:image:alt","FinPulse Hub — "+name+" online calculator"],["name","twitter:card","summary_large_image"],["name","twitter:title",title],["name","twitter:description",description],["name","twitter:image",ogImage]];
    html=html.replace(/<meta\s+property="og:[^"]+"[^>]*>/gi,"").replace(/<meta\s+name="twitter:[^"]+"[^>]*>/gi,"");
@@ -66,7 +66,7 @@ async function main(){
    assert.equal(await p.locator("h1").first().innerText(),sample.name);assert.ok(await p.locator("#formula-panel").count());assert.ok(await p.locator(".seo-content").count());assert.ok(await p.locator("#tool-structured-data").count());
    assert.equal(await p.locator('link[rel="canonical"]').getAttribute("href"),sample.canonical);await p.close();
   }
-  console.log("STATIC_SEO_BUILD_OK",JSON.stringify({generated:routes.length,sitemapUrls:urls.length,representativeNoJsChecks:5,output:"_site/tools"}));
+  console.log("STATIC_SEO_BUILD_OK",JSON.stringify({generated:routes.length,uniqueTitles:titles.size,uniqueDescriptions:descriptions.size,sitemapUrls:urls.length,representativeNoJsChecks:5,output:"_site/tools"}));
  }finally{await browser.close();await new Promise(r=>server.close(r))}
 }
 main().catch(e=>{console.error(e);process.exitCode=1});
