@@ -1,7 +1,7 @@
 "use strict";
 const fs = require("node:fs");
 const path = require("node:path");
-const siteUrl = new URL((process.env.SITE_URL || "https://www.finpulsehub.net/").replace(/\/?$/, "/"));
+const siteUrl = new URL((process.env.SITE_URL || "https://finpulsehub.net/").replace(/\/?$/, "/"));
 if (siteUrl.protocol !== "https:" || siteUrl.search || siteUrl.hash) throw new Error("SITE_URL must be a clean HTTPS origin with a trailing slash");
 const root = process.argv[2] || path.resolve(__dirname, "../_site");
 const oldOrigins = [
