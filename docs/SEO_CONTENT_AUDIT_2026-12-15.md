@@ -11,7 +11,7 @@
 - The scorecard completion note records 220/220 stable IDs reviewed and zero editorial IDs pending as of 1 December 2026.
 - The note records the earlier Finance CI, rendered SEO checks, functional audit and Lighthouse evidence. These are historical evidence and must not be represented as a fresh pass for the current custom-domain release.
 
-This means the 220-page editorial review is an existing completed workstream; it should not be restarted blindly. The current release still needs a fresh exact-head CI run and live verification on the www custom domain.
+This means the 220-page editorial review is an existing completed workstream; it should not be restarted blindly. The current apex-domain candidate still needs a fresh exact-head CI run and live verification on `https://finpulsehub.net/`.
 
 ## Required exact-head release revalidation
 
