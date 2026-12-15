@@ -27,12 +27,20 @@ async function main() {
   assert.ok(robots.includes("Sitemap: " + new URL("sitemap.xml", base).href), "robots.txt sitemap declaration missing");
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   assert.equal(locs.length, new Set(locs).size, "Duplicate sitemap URLs");
+  assert.equal(locs.length, 225, "Sitemap must contain homepage, four information pages and 220 calculator pages");
+  assert.ok(!locs.some(url => url.includes("?tool=")), "Sitemap must not contain legacy query-string calculator URLs");
   const routes = tools.map(t => new URL("tools/" + t.id + "/", base).href);
   const infoPages = ["about.html", "contact.html", "privacy.html", "terms.html"].map(p => new URL(p, base).href);
   assert.ok(locs.includes(base.href), "Sitemap missing homepage");
   for (const url of infoPages) assert.ok(locs.includes(url), "Sitemap missing information page " + url);
   for (const url of routes) assert.ok(locs.includes(url), "Sitemap missing " + url);
   const titles = new Set(), descriptions = new Set(), links = new Set();
+  await mapLimit(infoPages, 4, async url => {
+    const response = await get(url), html = await response.text();
+    assert.equal(attr(html, /<link\\s+rel="canonical"\\s+href="([^"]+)"/i), url.href, "Information-page canonical mismatch: " + url.href);
+    assert.match(html, /<h1\\b[\\s\\S]*?<\\/h1>/i, "Information page missing H1: " + url.href);
+    assert.ok(attr(html, /<meta\\s+name="description"\\s+content="([^"]+)"/i), "Information page missing description: " + url.href);
+  });
   await mapLimit(tools, 8, async tool => {
     const url = new URL("tools/" + tool.id + "/", base), response = await get(url), html = await response.text();
     const title = attr(html, /<title>([\s\S]*?)<\/title>/i).trim();
