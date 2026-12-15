@@ -74,7 +74,7 @@ async function main() {
     assert.equal(attr(html, /<link\s+rel="canonical"\s+href="([^"]+)"/i), url.href, "Category/guide canonical mismatch: " + url.href);
     assert.match(html, /<h1\b[\s\S]*?<\/h1>/i, "Category/guide page missing H1: " + url.href);
     assert.ok(attr(html, /<meta\s+name="description"\s+content="([^"]+)"/i), "Category/guide description missing: " + url.href);
-    assert.match(html, /application\/ld\\+json/, "Category/guide structured data missing: " + url.href);
+    assert.match(html, /application\/ld\+json/, "Category/guide structured data missing: " + url.href);
   });
   const home = await get(base), homeHtml = await home.text(); assert.ok(homeHtml.includes("FinPulse"), "Homepage content missing");
   for (const slug of categorySlugs) assert.ok(homeHtml.includes("/categories/" + slug + "/"), "Homepage missing category link " + slug);
