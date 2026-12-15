@@ -41,7 +41,7 @@ jobs:
         run: node scripts/configure-site-origin.cjs _site
       - name: Generate and verify 220 static SEO landing pages
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'https://www.finpulsehub.net/' }}
+          SITE_URL: https://finpulsehub.net/
         run: |
           node scripts/prerender-tool-pages.cjs
           node scripts/prerender-category-guides.cjs
@@ -54,5 +54,5 @@ jobs:
         uses: actions/deploy-pages@v4
       - name: Verify all live SEO routes, metadata, internal links, sitemap and robots.txt
         env:
-          PAGES_URL: ${{ vars.SITE_URL || 'https://www.finpulsehub.net/' }}
+          PAGES_URL: https://finpulsehub.net/
         run: node scripts/verify-deployed-pages.cjs "$PAGES_URL"
