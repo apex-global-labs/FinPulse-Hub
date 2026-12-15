@@ -10,14 +10,14 @@ The GitHub Pages deployment accepts an optional repository Actions variable name
 
 - Homepage, About, Contact, Privacy and Terms pages receive the same selected origin for canonical URLs, Open Graph URLs, JSON-LD URLs and absolute internal brand links.
 - All 220 calculator pages are generated at `/tools/<tool-id>/` with unique title, description, canonical, social metadata, SoftwareApplication schema and FAQ schema.
-- The generated sitemap contains exactly 225 URLs: homepage, four information/legal pages and 220 calculator pages. Legacy `?tool=` URLs remain supported by the application but are not listed in the sitemap.
+- The generated sitemap contains exactly 241 URLs: homepage, four information/legal pages, 220 calculator pages, 10 category pages, the guide index and five supporting guides. Legacy `?tool=` URLs remain supported by the application but are not listed in the sitemap.
 - `robots.txt` allows public crawling and points to the selected-origin sitemap.
 - The live verifier checks all 220 calculator pages, four information pages, canonical URLs, unique metadata, schema, internal links, sitemap and legacy routes.
 - Calculator formulas, tool IDs and calculation behavior are unchanged.
 
 ## Google Search Console cutover
 
-After the www host and HTTPS are stable:
+After the apex host and HTTPS are stable:
 
 1. Add a Domain property for `finpulsehub.net` in Google Search Console.
 2. Verify it with the DNS TXT record Google supplies. Add the TXT record at the registrar/DNS provider; do not replace existing NS or other records.
