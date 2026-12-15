@@ -31,7 +31,8 @@
 ## Phase 2 — Keyword mapping and useful page content
 
 - [ ] Build a keyword-to-page map for all 220 tools. One primary intent per landing page; group close variants naturally.
-- [x] Generate tool-specific, unique title and meta description values from each calculator's exact name and purpose; the exact-head browser/SEO test is pending.\n- [ ] Complete evidence-based primary/secondary keyword mapping and review H1s for all 220 pages; avoid keyword stuffing.
+- [x] Generate tool-specific, unique title and meta description values from each calculator's exact name and purpose; the exact-head browser/SEO test is pending.
+- [ ] Complete evidence-based primary/secondary keyword mapping and review H1s for all 220 pages; avoid keyword stuffing.
 - [ ] Audit each tool page for a clear purpose, formula/method, assumptions, worked example, input/output explanation, steps, FAQs and related tools.
 - [x] Implement 10 category hub pages with category-specific introductions, subcategory grouping, crawlable links to all 220 tools, FAQs, canonical metadata and structured data. Pending exact-head CI and production verification in PR #91.
 - [x] Draft five supporting guides: loan amortization, compound interest, percentage change, international transfer costs and mean/median/mode. Each links to its matching calculator and explains assumptions. Pending editorial QA, exact-head CI and production verification in PR #91.
@@ -55,7 +56,9 @@
 
 ## Phase 5 — AdSense readiness
 
-- [x] About, Contact, Privacy and Terms pages exist and link to the apex domain.\n- [x] Advertising/cookie disclosures are covered by Privacy and Terms, with About/Contact directing users to the relevant information.\n- [x] A comment-only `ads.txt` template is included; no seller authorization or publisher ID is fabricated.
+- [x] About, Contact, Privacy and Terms pages exist and link to the apex domain.
+- [x] Advertising/cookie disclosures are covered by Privacy and Terms, with About/Contact directing users to the relevant information.
+- [x] A comment-only `ads.txt` template is included; no seller authorization or publisher ID is fabricated.
 - [ ] Review the full 220-page content set for original, useful material and avoid pages that are mostly a tool template with little explanation.
 - [ ] Confirm the privacy policy matches the actual data flows and advertising setup.
 - [ ] Before serving ads to users in regions requiring consent, configure an eligible Google-certified consent management platform as required by Google's policies.
