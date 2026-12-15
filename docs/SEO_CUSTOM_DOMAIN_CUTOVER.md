@@ -4,7 +4,7 @@
 
 Use `https://finpulsehub.net/` as the canonical origin for the current release. The repository CNAME names the apex domain. Keep `www.finpulsehub.net` as a secondary alias only if its DNS and HTTPS redirect are configured.
 
-The GitHub Pages deployment accepts an optional repository Actions variable named `SITE_URL`. It defaults to `https://finpulsehub.net/`. Keep DNS nameservers and existing TXT/MX records unchanged; the apex A/AAAA records and HTTPS must already point to GitHub Pages before production release.
+The GitHub Pages production workflow explicitly builds and verifies against `https://finpulsehub.net/`; it does not rely on an optional repository variable that could silently select another host. Keep DNS nameservers and existing TXT/MX records unchanged; the apex A/AAAA records and HTTPS must already point to GitHub Pages before production release.
 
 ## Build guarantees
 
