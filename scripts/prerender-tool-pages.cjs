@@ -37,7 +37,9 @@ async function main(){
    assert.match(html,/<title>[^<]+<\/title>/i);assert.match(html,/<meta name="description" content="[^"]+"/i);
    const title=(html.match(/<title>([\s\S]*?)<\/title>/i)||[])[1];
    const description=(html.match(/<meta name="description" content="([^"]+)"/i)||[])[1];
-   assert.ok(title&&description,"Missing title/description: "+id);\n   assert.ok(!titles.has(title),"Duplicate tool title: "+title);titles.add(title);\n   assert.ok(!descriptions.has(description),"Duplicate tool description: "+id);descriptions.add(description);
+   assert.ok(title&&description,"Missing title/description: "+id);
+   assert.ok(!titles.has(title),"Duplicate tool title: "+title);titles.add(title);
+   assert.ok(!descriptions.has(description),"Duplicate tool description: "+id);descriptions.add(description);
    const ogImage=SITE+"assets/finpulse-social.svg";
    const socialMeta=[["property","og:type","website"],["property","og:site_name","FinPulse Hub"],["property","og:title",title],["property","og:description",description],["property","og:url",canonical],["property","og:image",ogImage],["property","og:image:width","1200"],["property","og:image:height","630"],["property","og:image:alt","FinPulse Hub — "+name+" online calculator"],["name","twitter:card","summary_large_image"],["name","twitter:title",title],["name","twitter:description",description],["name","twitter:image",ogImage]];
    html=html.replace(/<meta\s+property="og:[^"]+"[^>]*>/gi,"").replace(/<meta\s+name="twitter:[^"]+"[^>]*>/gi,"");
