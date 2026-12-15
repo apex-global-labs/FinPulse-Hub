@@ -1,7 +1,7 @@
 "use strict";
 const fs=require("node:fs/promises"),path=require("node:path"),http=require("node:http"),assert=require("node:assert/strict");
 const {chromium}=require("playwright");
-const ROOT=path.resolve(__dirname,".."),OUT=path.join(ROOT,"_site"),SITE_URL=(process.env.SITE_URL||"https://www.finpulsehub.net/").replace(/\/?$/, "/"),SITE=new URL(SITE_URL).href;
+const ROOT=path.resolve(__dirname,".."),OUT=path.join(ROOT,"_site"),SITE_URL=(process.env.SITE_URL||"https://finpulsehub.net/").replace(/\/?$/, "/"),SITE=new URL(SITE_URL).href;
 assert.ok(SITE.startsWith("https://"),"SITE_URL must use HTTPS");
 const MIME={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".json":"application/json; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".webp":"image/webp"};
 const inside=(a,b)=>{const r=path.relative(a,b);return !r.startsWith("..")&&!path.isAbsolute(r)};
