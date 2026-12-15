@@ -64,7 +64,11 @@ async function main() {
   await mapLimit(tools, 8, async tool => {
     const legacy = new URL(base.href); legacy.searchParams.set("tool", tool.id); await get(legacy);
   });
-  const home = await get(base); assert.ok((await home.text()).includes("FinPulse"), "Homepage content missing");
+  const home = await get(base), homeHtml = await home.text(); assert.ok(homeHtml.includes("FinPulse"), "Homepage content missing");
+  const homeToolLinks = [...homeHtml.matchAll(/href="\\/tools\\/([^/]+)\\//g)].map(m => m[1]);
+  assert.equal(homeToolLinks.length, 220, "Homepage must link directly to all 220 static calculator pages");
+  assert.equal(new Set(homeToolLinks).size, 220, "Homepage static calculator links must be unique");
+  for (const tool of tools) assert.ok(homeToolLinks.includes(tool.id), "Homepage is missing static link for " + tool.id);
   console.log("LIVE_PAGES_VERIFICATION_PASS", JSON.stringify({ staticRoutes: routes.length, uniqueTitles: titles.size, uniqueDescriptions: descriptions.size, sitemapCalculatorRoutes: routes.length, sitemapInformationPages: infoPages.length, sitemapTotal: locs.length, internalLinks: links.size, legacyQueryRoutes: tools.length, robotsTxt: true }));
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });
