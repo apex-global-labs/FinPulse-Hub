@@ -23,7 +23,7 @@
 - [ ] Keep `robots.txt` open to public crawling and point it to the canonical sitemap.
 - [ ] Verify all 220 tool pages, four information pages, canonical URLs, metadata, schema, internal links and legacy query routes in CI and after deployment.
 - [ ] Confirm HTTPS, DNS and Googlebot access for the www host; repair apex DNS separately before considering an apex canonical.
-- [ ] Add a Domain property for `finpulsehub.net` in Search Console and verify with Google's DNS TXT record.
+- [ ] Add a Domain property for `finpulsehub.net` in Search Console and verify with Google's DNS TXT record. Current connected account only exposes the legacy GitHub Pages property; the new domain property is not yet visible.
 - [ ] Submit `https://www.finpulsehub.net/sitemap.xml` and inspect representative URLs.
 
 **Current implementation:** Pull request #91 contains the www canonical cutover, static internal links, a 225-URL sitemap, stronger live verification, and CI coverage for the 220-page SEO build. Do not release unless CI and live verification pass.
@@ -33,14 +33,14 @@
 - [ ] Build a keyword-to-page map for all 220 tools. One primary intent per landing page; group close variants naturally.
 - [ ] Review titles, descriptions and H1s for search intent and avoid keyword stuffing.
 - [ ] Audit each tool page for a clear purpose, formula/method, assumptions, worked example, input/output explanation, steps, FAQs and related tools.
-- [ ] Create category hub pages for the major tool groups, with original explanatory content and crawlable links.
-- [ ] Create a small set of authoritative guides where they add real value (for example, loan amortization, compound interest, statistics, unit conversion and time-zone calculations).
+- [x] Implement 10 category hub pages with category-specific introductions, subcategory grouping, crawlable links to all 220 tools, FAQs, canonical metadata and structured data. Pending exact-head CI and production verification in PR #91.
+- [x] Draft five supporting guides: loan amortization, compound interest, percentage change, international transfer costs and mean/median/mode. Each links to its matching calculator and explains assumptions. Pending editorial QA, exact-head CI and production verification in PR #91.
 - [ ] Cite primary sources for jurisdiction-specific tax, financial, health or other changing claims. Do not invent rates or present estimates as professional advice.
 - [ ] Avoid publishing thin, near-duplicate pages just to increase URL count.
 
 ## Phase 3 — Authority and ethical promotion
 
-- [ ] Identify relevant education, finance-literacy, developer and calculator-resource sites for genuine outreach.
+- [ ] Identify relevant education, finance-literacy, developer and calculator-resource sites for genuine outreach. Use editorial value and relevance; do not buy links or use mass directory submissions.
 - [ ] Publish useful guides and reference material that others may naturally cite.
 - [ ] Seek relevant editorial mentions and partnerships; do not buy bulk links, use link farms or exchange links at scale.
 - [ ] Track referring domains and broken/lost links only when free evidence or an approved tool budget is available.
@@ -48,7 +48,7 @@
 ## Phase 4 — Measurement and iteration
 
 - [ ] Connect the new Search Console Domain property to the SEO reporting project.
-- [ ] Connect GA4 only if the owner creates/provides the correct property and measurement ID.
+- [ ] Create or select a GA4 property, connect the Google account in OpenSEO, and provide the Measurement ID for site tagging. Current OpenSEO connection has no GA4 account/property.
 - [ ] Monitor indexed pages, sitemap status, queries, clicks, impressions, CTR and average position by landing page.
 - [ ] Review mobile Core Web Vitals and fix field issues using real CrUX/Search Console data.
 - [ ] Revisit low-impression pages and improve the content based on actual queries, not guesses.
@@ -70,3 +70,12 @@
 - Lighthouse lab scores are not field Core Web Vitals.
 - Search ranking, traffic growth and AdSense approval cannot be guaranteed.
 - Report only completed work backed by a merged commit, passing workflow, live check or Search Console evidence.
+
+## Current execution update — 15 December 2026
+
+- PR #91 branch now includes a build-time generator for 10 category hubs, a guide index and five supporting guides. The generated sitemap target is 241 canonical URLs: homepage + four information/legal pages + 220 calculators + 10 categories + guide index + five guides.
+- CI and Pages deployment workflows now run the category/guide generator after the 220 calculator-page generator. The live verifier checks category and guide canonical URLs, H1s, descriptions, structured data, sitemap inclusion and homepage discovery links.
+- The 220-tool scorecard records 220/220 editorial reviews complete as of 1 December; exact-head release revalidation remains required.
+- OpenSEO Search Console connection currently exposes only `https://apex-global-labs.github.io/FinPulse-Hub/`; the custom-domain property `sc-domain:finpulsehub.net` is not yet visible. The owner must add/verify the domain property in Search Console using the DNS TXT value Google provides, then it can be selected here.
+- OpenSEO currently lists no connected Google Analytics accounts. GA4 property creation/selection and its Measurement ID are required before analytics can be configured.
+- No paid credits, ads, backlink packages or services have been used or authorized.
