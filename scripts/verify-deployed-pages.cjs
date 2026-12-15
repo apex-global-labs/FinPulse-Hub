@@ -21,8 +21,9 @@ async function mapLimit(items, limit, fn) {
 }
 const attr = (html, regex) => (html.match(regex) || [])[1] || "";
 async function main() {
-  const [sm, rb] = await Promise.all([get(new URL("sitemap.xml", base)), get(new URL("robots.txt", base))]);
-  const sitemap = await sm.text(), robots = await rb.text();
+  const [sm, rb, ads] = await Promise.all([get(new URL("sitemap.xml", base)), get(new URL("robots.txt", base)), get(new URL("ads.txt", base))]);
+  const sitemap = await sm.text(), robots = await rb.text(), adsTxt = await ads.text();
+  assert.ok(adsTxt.startsWith("# FinPulse Hub ads.txt"), "ads.txt is missing or not the expected publisher template");
   assert.match(robots, /^User-agent:\s*\*\s*\nAllow:\s*\/\s*$/m, "robots.txt must allow crawling");
   assert.ok(robots.includes("Sitemap: " + new URL("sitemap.xml", base).href), "robots.txt sitemap declaration missing");
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
