@@ -96,5 +96,5 @@ test("syntax and GitHub Pages packaging include the global context module",()=>{
  const deploy=fs.readFileSync(".github/workflows/deploy.yml","utf8");
  assert.match(pkg.scripts.check,/node --check global-context\.js/);
  assert.match(pkg.scripts.test,/tests\/global-context\.test\.cjs/);
- assert.match(deploy,/smart-ui\.js global-context\.js country-data-runtime\.js tax-data\.js/);
+ assert.match(deploy,/smart-ui\.js global-context\.js country-data-runtime\.js holiday-calendar-runtime\.js tax-data\.js/);
 });
