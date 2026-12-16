@@ -10,7 +10,7 @@ function getCurrencies(){if(currenciesCache)return currenciesCache;const Display
 function defaults(){return{countryCode:null,currencyCode:"USD",currencyMode:"manual",measurementSystem:"metric",financialJurisdiction:null,version:1}}
 function normalize(value){const d=defaults(),v=value&&typeof value==="object"?value:{};return{...d,countryCode:COUNTRY_CODES.has(v.countryCode)?v.countryCode:null,currencyCode:CURRENCY_CODE_SET.has(v.currencyCode)?v.currencyCode:"USD",currencyMode:v.currencyMode==="suggested"?"suggested":"manual",measurementSystem:["metric","us","uk"].includes(v.measurementSystem)?v.measurementSystem:"metric",financialJurisdiction:typeof v.financialJurisdiction==="string"&&/^[A-Z]{2}(-[A-Z0-9]{1,3})?$/.test(v.financialJurisdiction)?v.financialJurisdiction:null,version:1}}
 let state=defaults();
-try{const saved=root.localStorage&&root.localStorage.getItem(STORAGE_KEY);if(saved)state=normalize(JSON.parse(saved))}catch{}
+try{const saved=root.localStorage&&root.localStorage.getItem(STORAGE_KEY);if(saved){state=normalize(JSON.parse(saved));if(root.localStorage&&typeof root.localStorage.setItem==="function")root.localStorage.setItem(STORAGE_KEY,JSON.stringify(state))}}catch{}
 function get(){return{...state}}
 function persist(){try{root.localStorage&&root.localStorage.setItem(STORAGE_KEY,JSON.stringify(state))}catch{}}
 function publish(){if(root.document){root.document.documentElement.lang="en";root.document.documentElement.dir="ltr";}if(typeof root.dispatchEvent==="function"&&typeof root.CustomEvent==="function")root.dispatchEvent(new root.CustomEvent("finpulse:global-context-change",{detail:get()}))}
