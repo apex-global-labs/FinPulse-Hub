@@ -1,6 +1,5 @@
 (()=>{"use strict";
-const params=new URLSearchParams(location.search);
-if(document.documentElement.dataset.staticPrerender==="true"||params.get("tool")!=="exchange-fees")return;
+if(document.documentElement.dataset.staticPrerender==="true")return;
 const $=s=>document.querySelector(s),runtime=()=>window.FinPulseCountryData,context=()=>window.FinPulseGlobalContext?.get()||{},store={from:"finpulse:country-pilot:exchange-fees:from:",rate:"finpulse:country-pilot:exchange-fees:rate:"};
 let form=null,fromState=null,rateState=null,controller=null,applying=false,busy=false,requestVersion=0;
 function country(){return context().countryCode||null}
@@ -12,6 +11,7 @@ function abort(){requestVersion++;if(controller){controller.abort();controller=n
 function setNoteForState(){if(!fromState||!rateState)return;const c=country();if(fromState.mode==="manual")note("Manual source-currency override is active. It remains selected until country change or reset.");else if(!c)note("Choose a country to suggest the source currency, or enter a currency and rate manually. Frankfurter rates are reference data.");else if(rateState.mode==="manual")note("Manual exchange-rate override is active for "+pairKey($("#f-from").value,$("#f-to").value)+". It will not be replaced automatically.");else note("Country "+c+" suggests "+$("#f-from").value+". Submit to fetch a published Frankfurter reference rate; unsupported pairs remain editable.");}
 function rateStorageKey(){return store.rate+(country()||"manual")+":"+pairKey($("#f-from")?.value,$("#f-to")?.value)}
 function init(){
+ if(new URLSearchParams(location.search).get("tool")!=="exchange-fees")return;
  if(form||!$("#form")||!$("#f-from")||!$("#f-to")||!$("#f-rate"))return;
  form=$("#form");const r=runtime();if(!r)return;
  const c=country(),resolved=c?r.resolve(c,"exchange-fees"):null,suggested=resolved?.currency?.value||null;
@@ -32,7 +32,7 @@ function init(){
  refresh.addEventListener("click",()=>loadRate(false,true));
  reset.addEventListener("click",()=>{abort();const c2=country(),s=r.resolve(c2,"exchange-fees").currency?.value||null;try{localStorage.removeItem(store.from+(c2||"manual"));localStorage.removeItem(rateStorageKey())}catch{}fromState=r.createFieldState("from",c2,s||null);rateState=r.resetToAuto(r.createFieldState("rate",c2));applying=true;if(s)$("#f-from").value=s;$("#f-rate").value="";applying=false;persist();setNoteForState();loadRate(false,false)});
  form.addEventListener("submit",event=>{if(busy){event.preventDefault();event.stopImmediatePropagation();return}if(rateState?.mode==="manual")return;event.preventDefault();event.stopImmediatePropagation();loadRate(true,false)},true);
- window.addEventListener("finpulse:global-context-change",event=>{const next=event.detail?.countryCode||null;if(next===(fromState?.countryCode||null))return;abort();const s=r.resolve(next,"exchange-fees").currency?.value||null;fromState=r.createFieldState("from",next,s||null);rateState=r.resetToAuto(r.createFieldState("rate",next));applying=true;if(s)$("#f-from").value=s;$("#f-rate").value="";applying=false;persist();setNoteForState();if(s)loadRate(false,false)});
+ window.addEventListener("finpulse:global-context-change",event=>{if(!form?.isConnected)return;const next=event.detail?.countryCode||null;if(next===(fromState?.countryCode||null))return;abort();const s=r.resolve(next,"exchange-fees").currency?.value||null;fromState=r.createFieldState("from",next,s||null);rateState=r.resetToAuto(r.createFieldState("rate",next));applying=true;if(s)$("#f-from").value=s;$("#f-rate").value="";applying=false;persist();setNoteForState();if(s)loadRate(false,false)});
  if(c&&suggested&&rateState.mode!=="manual")loadRate(false,false);
 }
 async function loadRate(submitAfter,force){
@@ -53,5 +53,6 @@ async function loadRate(submitAfter,force){
  }catch(error){if(version===requestVersion){rateState=r.applyAutoFailure(rateState,id,c,error.message||"Reference rate unavailable");persist();note("Automatic rate unavailable. Enter a rate manually; your existing calculation inputs remain usable. "+(error.name==="AbortError"?"Request timed out.":error.message||""))}}
  finally{if(version===requestVersion){busy=false;controller=null;if(button)button.disabled=false;if(submitAfter)originalSubmit()}}
 }
+window.addEventListener("finpulse:tool-rendered",event=>{if(event.detail?.toolId==="exchange-fees"){form=null;fromState=null;rateState=null;init()}else if(form){abort();form=null;fromState=null;rateState=null}});
 const observer=new MutationObserver(()=>{if(!form)init()});observer.observe(document.documentElement,{childList:true,subtree:true});init();
 })();
