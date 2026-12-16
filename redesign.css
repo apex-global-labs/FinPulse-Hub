@@ -1,6 +1,6 @@
 /* FinPulse Hub — Calculator.net-inspired information architecture.
    Presentation-only layer: calculation engines and their contracts remain unchanged. */
-:root{--fp-accent:#176b50;--fp-accent-soft:#eaf5ee;--fp-card-shadow:0 2px 10px rgba(20,45,32,.045)}
+:root{--fp-accent:var(--green);--fp-accent-soft:var(--accent-soft);--fp-card-shadow:0 2px 10px rgba(20,45,32,.045)}
 html{scroll-behavior:smooth}
 body{background:var(--paper);color:var(--ink)}
 header{height:64px;padding-inline:max(20px,calc((100vw - 1180px)/2));position:sticky;top:0;z-index:20;box-shadow:0 1px 0 var(--line)}
