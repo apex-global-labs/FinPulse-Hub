@@ -530,3 +530,21 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  .tool-route .schedule-scroll,.tool-route .calendar-view{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
  .tool-route .schedule-scroll table{min-width:620px}
 }
+
+/* Keep off-screen directory groups and lower calculator sections out of the first mobile layout pass. */
+@media(max-width:760px){
+ .home-route #tool-directory .tool-category-group{
+  content-visibility:auto;
+  contain-intrinsic-size:auto 420px;
+ }
+ .tool-route .tool-primary-column>.panel.chart,
+ .tool-route .tool-primary-column>.panel.schedule-panel,
+ .tool-route .tool-primary-column>.panel.formula-panel,
+ .tool-route .tool-primary-column>.panel.related-panel,
+ .tool-route .tool-primary-column>.panel.embed-panel,
+ .tool-route .tool-primary-column>.panel.seo-content,
+ .tool-route .tool-primary-column>.panel.tool-utilities{
+  content-visibility:auto;
+  contain-intrinsic-size:auto 360px;
+ }
+}
