@@ -79,6 +79,53 @@ test("mobile search stays directly below the sticky header with Global Settings 
         "search bar must remain pinned immediately below the header while scrolling");
       await page.close();
     }
+
+    // A 1280px desktop viewport at 125%, 150%, 175% and 200% zoom
+    // exposes approximately these CSS viewport widths.
+    for (const width of [1024, 853, 731, 640]) {
+      const page = await browser.newPage({ viewport: { width, height: 900 } });
+      await page.goto("http://127.0.0.1:" + server.address().port + "?tool=amortization");
+      await page.getByRole("heading", { name: "Loan Amortization Calculator", exact: true }).waitFor();
+      await page.locator("#form button[type=submit]").click();
+      await page.locator(".schedule-scroll table").waitFor();
+
+      const layout = await page.evaluate(() => {
+        const bounds = selector => {
+          const element = document.querySelector(selector);
+          if (!element) return null;
+          const rect = element.getBoundingClientRect();
+          return { left: rect.left, right: rect.right, width: rect.width, clientWidth: element.clientWidth, scrollWidth: element.scrollWidth, overflowX: getComputedStyle(element).overflowX };
+        };
+        return {
+          viewport: document.documentElement.clientWidth,
+          pageWidth: document.documentElement.scrollWidth,
+          header: bounds("header"),
+          search: bounds("#tool-search-bar"),
+          form: bounds("#form"),
+          primary: bounds(".tool-primary-column"),
+          related: bounds(".tool-related-sidebar"),
+          schedule: bounds(".schedule-scroll"),
+          footer: bounds("footer"),
+          controls: [...document.querySelectorAll("#form input, #form select")].every(element => {
+            const rect = element.getBoundingClientRect();
+            return rect.left >= -1 && rect.right <= document.documentElement.clientWidth + 1;
+          })
+        };
+      });
+      assert.ok(layout.pageWidth <= layout.viewport + 1, "no document-level horizontal overflow at zoom-equivalent width " + width + ": " + JSON.stringify(layout));
+      for (const name of ["header", "search", "form", "primary", "footer"]) {
+        assert.ok(layout[name] && layout[name].left >= -1 && layout[name].right <= layout.viewport + 1,
+          name + " must remain inside the viewport at zoom-equivalent width " + width + ": " + JSON.stringify(layout[name]));
+      }
+      assert.equal(layout.controls, true, "calculator inputs must remain inside the viewport at zoom-equivalent width " + width);
+      assert.ok(layout.schedule && layout.schedule.overflowX === "auto" && layout.schedule.scrollWidth >= layout.schedule.clientWidth,
+        "wide amortization data must scroll inside its own container at zoom-equivalent width " + width);
+      if (layout.related) {
+        assert.ok(layout.related.left >= -1 && layout.related.right <= layout.viewport + 1,
+          "related sidebar must remain visible and unclipped at zoom-equivalent width " + width);
+      }
+      await page.close();
+    }
   } finally {
     await browser.close();
     await new Promise(resolve => server.close(resolve));
