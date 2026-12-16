@@ -54,5 +54,5 @@ async function loadRate(submitAfter,force){
  finally{if(version===requestVersion){busy=false;controller=null;if(button)button.disabled=false;if(submitAfter)originalSubmit()}}
 }
 window.addEventListener("finpulse:tool-rendered",event=>{if(event.detail?.toolId==="exchange-fees"){form=null;fromState=null;rateState=null;init()}else if(form){abort();form=null;fromState=null;rateState=null}});
-const observer=new MutationObserver(()=>{if(!form)init()});observer.observe(document.documentElement,{childList:true,subtree:true});init();
+init();
 })();
