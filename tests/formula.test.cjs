@@ -128,3 +128,15 @@ test("Finance edge cases cover zero principal, decimal rates and large finite am
  near(F.currencyConvert(1e12,1.25,0).received,1.25e12,1);
  near(F.percentage("of",1e12,12.5).value,1.25e11,1);
 });
+
+test("Currency conversion rejects overflow instead of returning non-finite results",()=>{
+ assert.throws(()=>F.currencyConvert(1e308,10,0),/finite|overflow/i);
+ assert.throws(()=>F.currencyConvert(1e308,2,50),/finite|overflow/i);
+});
+
+test("Loan horizon rejects terms beyond 1,200 months instead of silently clamping",()=>{
+ assert.throws(()=>F.loan(1000,5,1201),/1,200|1200|100 years/i);
+ assert.throws(()=>F.loan(1000,5,101*12),/1,200|1200|100 years/i);
+ const max=F.loan(1000,5,1200);
+ assert.equal(max.monthlySchedule.length,1200);
+});
