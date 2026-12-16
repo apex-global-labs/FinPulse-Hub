@@ -1,6 +1,6 @@
 (()=>{"use strict";
 const params=new URLSearchParams(location.search);
-if(params.get("tool")!=="exchange-fees")return;
+if(document.documentElement.dataset.staticPrerender==="true"||params.get("tool")!=="exchange-fees")return;
 const $=s=>document.querySelector(s),runtime=()=>window.FinPulseCountryData,context=()=>window.FinPulseGlobalContext?.get()||{},store={from:"finpulse:country-pilot:exchange-fees:from:",rate:"finpulse:country-pilot:exchange-fees:rate:"};
 let form=null,fromState=null,rateState=null,controller=null,applying=false,busy=false,requestVersion=0;
 function country(){return context().countryCode||null}
