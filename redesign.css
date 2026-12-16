@@ -479,3 +479,4 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 
 /* Keep focus treatment consistent on the redesigned directory and sticky controls. */
 :where(.home-route a,.tool-card,.tool-search-bar button,.tool-search-bar input,header button,header a,.tool-related-sidebar a):focus-visible{outline:3px solid var(--focus-ring);outline-offset:3px;box-shadow:0 0 0 2px var(--surface);}
+#tool-links .tool-card:focus-visible,#tool-search-bar input:focus-visible,.tool-search-submit:focus-visible,.global-context>summary:focus-visible,.global-context select:focus-visible,.global-context button:focus-visible,.calc-key:focus-visible,.calc-mode button:focus-visible,.calc-copy:focus-visible,.calc-history button:focus-visible{outline:3px solid var(--focus-ring);outline-offset:3px;box-shadow:0 0 0 2px var(--surface);}
