@@ -58,5 +58,5 @@ async function loadRate(submitAfter,force){
 }
 function originalSubmit(){if(typeof form?.onsubmit==="function")form.onsubmit.call(form,{preventDefault(){}})}
 window.addEventListener("finpulse:tool-rendered",event=>{if(event.detail?.toolId==="transfer-compare"){form=null;fromState=null;rateState=null;init()}else if(form){abort();form=null;fromState=null;rateState=null}});
-const observer=new MutationObserver(()=>{if(!form)init()});observer.observe(document.documentElement,{childList:true,subtree:true});init();
+init();
 })();
