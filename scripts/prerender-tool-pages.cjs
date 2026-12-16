@@ -1,7 +1,8 @@
 "use strict";
 const fs=require("node:fs/promises"),path=require("node:path"),http=require("node:http"),assert=require("node:assert/strict");
 const {chromium}=require("playwright");
-const ROOT=path.resolve(__dirname,".."),OUT=path.join(ROOT,"_site"),SITE="https://finpulsehub.net/";
+const ROOT=path.resolve(__dirname,".."),OUT=path.join(ROOT,"_site"),SITE_URL=(process.env.SITE_URL||"https://finpulsehub.net/").replace(/\/?$/, "/"),SITE=new URL(SITE_URL).href;
+assert.ok(SITE.startsWith("https://"),"SITE_URL must use HTTPS");
 const MIME={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".json":"application/json; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".webp":"image/webp"};
 const inside=(a,b)=>{const r=path.relative(a,b);return !r.startsWith("..")&&!path.isAbsolute(r)};
 async function handler(req,res){try{const u=new URL(req.url,"http://localhost"),pathname=decodeURIComponent(u.pathname),base=pathname.startsWith("/tools/")?OUT:ROOT,file=path.resolve(base,"."+pathname);if(!inside(base,file))throw Error();let f=file;try{if((await fs.stat(f)).isDirectory())f=path.join(f,"index.html")}catch{}const data=await fs.readFile(f);res.writeHead(200,{"content-type":MIME[path.extname(f)]||"application/octet-stream"});res.end(data)}catch{res.writeHead(404);res.end("Not found")}}
@@ -13,7 +14,7 @@ async function main(){
  const ids=tools.map(t=>slug(t.id));assert.equal(new Set(ids).size,220,"Tool IDs must be unique");
  await fs.mkdir(path.join(OUT,"tools"),{recursive:true});
  const server=http.createServer(handler);await new Promise(r=>server.listen(0,"127.0.0.1",r));
- const origin="http://127.0.0.1:"+server.address().port,browser=await chromium.launch({headless:true}),routes=[];
+ const origin="http://127.0.0.1:"+server.address().port,browser=await chromium.launch({headless:true}),routes=[],titles=new Set(),descriptions=new Set();
  try{
   for(const tool of tools){
    const id=tool.id,name=tool.name,canonical=SITE+"tools/"+id+"/",page=await browser.newPage({viewport:{width:1365,height:950}}),errors=[];
@@ -36,8 +37,10 @@ async function main(){
    assert.match(html,/<title>[^<]+<\/title>/i);assert.match(html,/<meta name="description" content="[^"]+"/i);
    const title=(html.match(/<title>([\s\S]*?)<\/title>/i)||[])[1];
    const description=(html.match(/<meta name="description" content="([^"]+)"/i)||[])[1];
-   assert.ok(title&&description,"Missing unique title/description: "+id);
-   const ogImage="https://finpulsehub.net/assets/finpulse-social.svg";
+   assert.ok(title&&description,"Missing title/description: "+id);
+   assert.ok(!titles.has(title),"Duplicate tool title: "+title);titles.add(title);
+   assert.ok(!descriptions.has(description),"Duplicate tool description: "+id);descriptions.add(description);
+   const ogImage=SITE+"assets/finpulse-social.svg";
    const socialMeta=[["property","og:type","website"],["property","og:site_name","FinPulse Hub"],["property","og:title",title],["property","og:description",description],["property","og:url",canonical],["property","og:image",ogImage],["property","og:image:width","1200"],["property","og:image:height","630"],["property","og:image:alt","FinPulse Hub — "+name+" online calculator"],["name","twitter:card","summary_large_image"],["name","twitter:title",title],["name","twitter:description",description],["name","twitter:image",ogImage]];
    html=html.replace(/<meta\s+property="og:[^"]+"[^>]*>/gi,"").replace(/<meta\s+name="twitter:[^"]+"[^>]*>/gi,"");
    const socialTags=socialMeta.map(([kind,key,value])=>"<meta "+kind+"=\""+key+"\" content=\""+escapeHtml(value)+"\">").join("");
@@ -49,13 +52,15 @@ async function main(){
    await normalized.setContent(html,{waitUntil:"domcontentloaded"});
    await normalized.evaluate(()=>{const headings=[...document.querySelectorAll("h1")];for(const h of headings.slice(1)){const replacement=document.createElement("h2");for(const attr of [...h.attributes])replacement.setAttribute(attr.name,attr.value);replacement.innerHTML=h.innerHTML;h.replaceWith(replacement);}});
    html=await normalized.content();await normalized.close();
+   let keptPrimaryH1=false;html=html.replace(/<h1(\b[^>]*)>([\s\S]*?)<\/h1>/gi,(match,attrs,inner)=>{if(!keptPrimaryH1){keptPrimaryH1=true;return match;}return "<h2"+attrs+">"+inner+"</h2>";});
    assert.match(html,/<h1\b[^>]*>[\s\S]*?<\/h1>/i);assert.match(html,/id="formula-panel"/);assert.match(html,/class="[^"]*seo-content/);
    assert.equal((html.match(/<h1\b/gi)||[]).length,1,"Exactly one H1 required: "+id);
    const out=path.join(OUT,"tools",id,"index.html");await fs.mkdir(path.dirname(out),{recursive:true});await fs.writeFile(out,html);
    assert.equal(errors.length,0,"Browser errors for "+id+": "+errors.join("; "));routes.push({id,name,canonical,bytes:Buffer.byteLength(html)});await page.close();
   }
-  const existing=await fs.readFile(path.join(ROOT,"sitemap.xml"),"utf8"),info=[...existing.matchAll(/<loc>(https:\/\/apex-global-labs\.github\.io\/FinPulse-Hub\/(?:about|contact|privacy|terms)\.html)<\/loc>/g)].map(m=>m[1]);
-  const urls=[SITE,...info,...routes.map(x=>x.canonical)];assert.equal(new Set(urls).size,urls.length,"Duplicate sitemap URLs");
+  const existing=await fs.readFile(path.join(ROOT,"sitemap.xml"),"utf8"),infoPaths=[...existing.matchAll(/<loc>(https?:\/\/[^<]+)<\/loc>/g)].map(m=>new URL(m[1])).map(u=>u.pathname.split("/").pop()).filter(name=>["about.html","contact.html","privacy.html","terms.html"].includes(name));
+  assert.equal(new Set(infoPaths).size,4,"Expected four unique info/legal pages in source sitemap");
+  const urls=[SITE,...infoPaths.map(name=>SITE+name),...routes.map(x=>x.canonical)];assert.equal(new Set(urls).size,urls.length,"Duplicate sitemap URLs");
   const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>"  <url><loc>"+escapeHtml(u)+"</loc></url>").join("\n")+"\n</urlset>\n";
   await fs.writeFile(path.join(OUT,"sitemap.xml"),sitemap);await fs.writeFile(path.join(OUT,"seo-landing-pages-manifest.json"),JSON.stringify({count:routes.length,generatedAt:new Date().toISOString(),routes},null,2));
   for(const sample of [routes[0],routes[54],routes[109],routes[164],routes[219]]){
@@ -63,7 +68,7 @@ async function main(){
    assert.equal(await p.locator("h1").first().innerText(),sample.name);assert.ok(await p.locator("#formula-panel").count());assert.ok(await p.locator(".seo-content").count());assert.ok(await p.locator("#tool-structured-data").count());
    assert.equal(await p.locator('link[rel="canonical"]').getAttribute("href"),sample.canonical);await p.close();
   }
-  console.log("STATIC_SEO_BUILD_OK",JSON.stringify({generated:routes.length,sitemapUrls:urls.length,representativeNoJsChecks:5,output:"_site/tools"}));
+  console.log("STATIC_SEO_BUILD_OK",JSON.stringify({generated:routes.length,uniqueTitles:titles.size,uniqueDescriptions:descriptions.size,sitemapUrls:urls.length,representativeNoJsChecks:5,output:"_site/tools"}));
  }finally{await browser.close();await new Promise(r=>server.close(r))}
 }
 main().catch(e=>{console.error(e);process.exitCode=1});

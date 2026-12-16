@@ -3,7 +3,6 @@ const fs = require("node:fs");
 const path = require("node:path");
 const assert = require("node:assert/strict");
 const base = new URL((process.argv[2] || "https://finpulsehub.net/").replace(/\/?$/, "/"));
-if (!["localhost", "127.0.0.1"].includes(base.hostname)) base.protocol = "https:";
 const tools = JSON.parse(fs.readFileSync(path.join(process.cwd(), "tool-category-mapping.json"), "utf8")).tools;
 assert.equal(tools.length, 220, "Expected exactly 220 registered tools");
 assert.equal(new Set(tools.map(t => t.id)).size, 220, "Tool IDs must be unique");
@@ -22,15 +21,32 @@ async function mapLimit(items, limit, fn) {
 }
 const attr = (html, regex) => (html.match(regex) || [])[1] || "";
 async function main() {
-  const [sm, rb] = await Promise.all([get(new URL("sitemap.xml", base)), get(new URL("robots.txt", base))]);
-  const sitemap = await sm.text(), robots = await rb.text();
+  const [sm, rb, ads] = await Promise.all([get(new URL("sitemap.xml", base)), get(new URL("robots.txt", base)), get(new URL("ads.txt", base))]);
+  const sitemap = await sm.text(), robots = await rb.text(), adsTxt = await ads.text();
+  assert.ok(adsTxt.startsWith("# FinPulse Hub ads.txt"), "ads.txt is missing or not the expected publisher template");
   assert.match(robots, /^User-agent:\s*\*\s*\nAllow:\s*\/\s*$/m, "robots.txt must allow crawling");
   assert.ok(robots.includes("Sitemap: " + new URL("sitemap.xml", base).href), "robots.txt sitemap declaration missing");
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   assert.equal(locs.length, new Set(locs).size, "Duplicate sitemap URLs");
+  assert.equal(locs.length, 241, "Sitemap must contain homepage, four information pages, 220 calculator pages, 10 category pages, the guide index and five guides");
+  assert.ok(!locs.some(url => url.includes("?tool=")), "Sitemap must not contain legacy query-string calculator URLs");
   const routes = tools.map(t => new URL("tools/" + t.id + "/", base).href);
+  const categorySlugs = ["finance-money","math-statistics","date-time","unit-data-conversion","developer-text-tools","education-study","home-construction","everyday-life","health-wellness","health-activity"];
+  const guideSlugs = ["loan-amortization-explained","compound-interest-guide","percentage-change-formula","international-transfer-costs","mean-median-mode-guide"];
+  const categoryRoutes = categorySlugs.map(s => new URL("categories/" + s + "/", base).href);
+  const guideRoutes = [new URL("guides/", base).href, ...guideSlugs.map(s => new URL("guides/" + s + "/", base).href)];
+  const infoPages = ["about.html", "contact.html", "privacy.html", "terms.html"].map(p => new URL(p, base).href);
+  assert.ok(locs.includes(base.href), "Sitemap missing homepage");
+  for (const url of infoPages) assert.ok(locs.includes(url), "Sitemap missing information page " + url);
   for (const url of routes) assert.ok(locs.includes(url), "Sitemap missing " + url);
+  for (const url of categoryRoutes.concat(guideRoutes)) assert.ok(locs.includes(url), "Sitemap missing category/guide " + url);
   const titles = new Set(), descriptions = new Set(), links = new Set();
+  await mapLimit(infoPages, 4, async url => {
+    const response = await get(url), html = await response.text();
+    assert.equal(attr(html, /<link\s+rel="canonical"\s+href="([^"]+)"/i), url.href, "Information-page canonical mismatch: " + url.href);
+    assert.match(html, /<h1\b[\s\S]*?<\/h1>/i, "Information page missing H1: " + url.href);
+    assert.ok(attr(html, /<meta\s+name="description"\s+content="([^"]+)"/i), "Information page missing description: " + url.href);
+  });
   await mapLimit(tools, 8, async tool => {
     const url = new URL("tools/" + tool.id + "/", base), response = await get(url), html = await response.text();
     const title = attr(html, /<title>([\s\S]*?)<\/title>/i).trim();
@@ -54,7 +70,20 @@ async function main() {
   await mapLimit(tools, 8, async tool => {
     const legacy = new URL(base.href); legacy.searchParams.set("tool", tool.id); await get(legacy);
   });
-  const home = await get(base); assert.ok((await home.text()).includes("FinPulse"), "Homepage content missing");
-  console.log("LIVE_PAGES_VERIFICATION_PASS", JSON.stringify({ staticRoutes: routes.length, uniqueTitles: titles.size, uniqueDescriptions: descriptions.size, sitemapCalculatorRoutes: routes.length, internalLinks: links.size, legacyQueryRoutes: tools.length, robotsTxt: true }));
+  await mapLimit(categoryRoutes.concat(guideRoutes), 8, async url => {
+    const response = await get(url), html = await response.text();
+    assert.equal(attr(html, /<link\s+rel="canonical"\s+href="([^"]+)"/i), url.href, "Category/guide canonical mismatch: " + url.href);
+    assert.match(html, /<h1\b[\s\S]*?<\/h1>/i, "Category/guide page missing H1: " + url.href);
+    assert.ok(attr(html, /<meta\s+name="description"\s+content="([^"]+)"/i), "Category/guide description missing: " + url.href);
+    assert.match(html, /application\/ld\+json/, "Category/guide structured data missing: " + url.href);
+  });
+  const home = await get(base), homeHtml = await home.text(); assert.ok(homeHtml.includes("FinPulse"), "Homepage content missing");
+  for (const slug of categorySlugs) assert.ok(homeHtml.includes("/categories/" + slug + "/"), "Homepage missing category link " + slug);
+  for (const slug of guideSlugs) assert.ok(homeHtml.includes("/guides/" + slug + "/"), "Homepage missing guide link " + slug);
+  const homeToolLinks = [...homeHtml.matchAll(/href="\/tools\/([^/]+)\//g)].map(m => m[1]);
+  assert.equal(homeToolLinks.length, 220, "Homepage must link directly to all 220 static calculator pages");
+  assert.equal(new Set(homeToolLinks).size, 220, "Homepage static calculator links must be unique");
+  for (const tool of tools) assert.ok(homeToolLinks.includes(tool.id), "Homepage is missing static link for " + tool.id);
+  console.log("LIVE_PAGES_VERIFICATION_PASS", JSON.stringify({ staticRoutes: routes.length, uniqueTitles: titles.size, uniqueDescriptions: descriptions.size, sitemapCalculatorRoutes: routes.length, sitemapInformationPages: infoPages.length, sitemapTotal: locs.length, internalLinks: links.size, legacyQueryRoutes: tools.length, robotsTxt: true }));
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

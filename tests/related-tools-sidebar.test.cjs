@@ -12,7 +12,7 @@ test("related tools are selected from the active canonical subcategory", () => {
   assert.match(app, /item\.toolIds\.includes\(d\.id\)/);
   assert.match(app, /sub\.toolIds\.map\(id=>D\.find\(tool=>tool\.id===id\)\)/);
   assert.match(app, /tool\.id!==d\.id/);
-  assert.match(app, /\?tool=/);
+  assert.match(app, /href='\\/tools\\//);
 });
 
 test("related tools render in an accessible sibling sidebar", () => {
