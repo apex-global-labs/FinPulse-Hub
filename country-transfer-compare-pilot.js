@@ -1,6 +1,6 @@
 (()=>{"use strict";
 const params=new URLSearchParams(location.search);
-if(params.get("tool")!=="transfer-compare")return;
+if(document.documentElement.dataset.staticPrerender==="true"||params.get("tool")!=="transfer-compare")return;
 const $=s=>document.querySelector(s),runtime=()=>window.FinPulseCountryData,context=()=>window.FinPulseGlobalContext?.get()||{};
 const keys={from:"finpulse:country-pilot:transfer-compare:from:",rate:"finpulse:country-pilot:transfer-compare:rate:"};
 let form=null,fromState=null,rateState=null,controller=null,applying=false,busy=false,version=0;
