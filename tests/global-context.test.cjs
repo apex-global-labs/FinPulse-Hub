@@ -31,6 +31,17 @@ test("country and currency display names are generated lazily",()=>{
  assert.equal(displayNameConstructions,1);
 });
 
+test("legacy locale storage is stripped while country and currency preferences survive",()=>{
+ const key="finpulse-global-context-v1",saved=new Map([[key,JSON.stringify({countryCode:"IN",locale:"hi",currencyCode:"INR",currencyMode:"manual",measurementSystem:"metric",financialJurisdiction:null,version:1})]]);
+ const context={Intl,localStorage:{getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v)}};
+ vm.runInNewContext(fs.readFileSync("global-context.js","utf8"),context);
+ const restored=context.FinPulseGlobalContext.get(),persisted=JSON.parse(saved.get(key));
+ assert.equal(restored.countryCode,"IN");
+ assert.equal(restored.currencyCode,"INR");
+ assert.equal(Object.hasOwn(restored,"locale"),false);
+ assert.equal(Object.hasOwn(persisted,"locale"),false);
+});
+
 test("country selection automatically applies its mapped currency",()=>{
  Global.update({countryCode:null,currencyCode:"USD",currencyMode:"manual",measurementSystem:"metric",financialJurisdiction:null});
  Global.setCountry("BD");
