@@ -1,4 +1,6 @@
-(()=>{"use strict";
+(()=>{
+const initializeFinPulseApp=()=>{
+"use strict";
 const Core=window.FinPulseCore,Smart=window.FinPulseSmartUI;
 const $=s=>document.querySelector(s),displayCurrencyCode=()=>active==="401k"||active==="ira"?"USD":activeCurrency,fmt=(n,c)=>{const code=c||displayCurrencyCode(),gc=window.FinPulseGlobalContext,locale=gc?.get().locale,formatLocale=locale==="ar"?"ar-u-nu-arab":locale==="ur"?"ur-u-nu-arabext":locale||undefined,parts=new Intl.NumberFormat(formatLocale,{style:"currency",currency:code,maximumFractionDigits:2}).formatToParts(Number.isFinite(n)?n:0);return parts.map(p=>p.type==="currency"?Smart.currencySymbol(code):p.value).join("")},num=(n,d=2)=>{const gc=window.FinPulseGlobalContext;return gc?gc.formatNumber(Number.isFinite(n)?n:0,{maximumFractionDigits:d}):new Intl.NumberFormat(undefined,{maximumFractionDigits:d}).format(Number.isFinite(n)?n:0)};
 function formatLoan(x,label){return{main:fmt(x.payment),label,metrics:[["Base monthly payment",fmt(x.basePayment)],["Total interest",fmt(x.totalInterest)],["Total paid",fmt(x.totalPaid)],["Estimated payoff period",x.months+" months"]],series:x.balances,note:"Fixed-rate estimate with monthly compounding and end-of-month payments. Excludes lender fees unless entered."}}
@@ -380,4 +382,6 @@ if(new URLSearchParams(location.search).get("embed")==="1")document.body.classLi
 function applyTheme(theme){const next=theme==="dark"?"dark":"light";document.documentElement.dataset.theme=next;const button=$("#theme-toggle");if(button){button.textContent=next==="dark"?"Light mode":"Dark mode";button.setAttribute("aria-pressed",String(next==="dark"))}try{localStorage.setItem("finpulse-theme-v1",next)}catch{}}
 const savedTheme=(()=>{try{return localStorage.getItem("finpulse-theme-v1")}catch{return null}})();applyTheme(savedTheme==="dark"?"dark":"light");$("#theme-toggle")?.addEventListener("click",()=>applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
 $("#search").addEventListener("input",list);$("#tool-search-bar").addEventListener("submit",event=>{event.preventDefault();list()});$("#year").textContent=new Date().getFullYear();categories();loadDirectoryMapping().then(()=>list()).catch(error=>{console.error(error);list()});
+};
+if(document.documentElement.classList.contains("home-route")){window.setTimeout(initializeFinPulseApp,2400)}else{initializeFinPulseApp()}
 })();
