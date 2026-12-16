@@ -9,7 +9,7 @@ test("Frankfurter v2 publishes a valid USD/EUR reference rate",async t=>{
    const data=await response.json();
    assert.equal(data.base,"USD");assert.equal(data.quote,"EUR");
    assert.ok(Number.isFinite(data.rate)&&data.rate>0);
-   assert.match(data.date,/^\\d{4}-\\d{2}-\\d{2}$/);
+   assert.match(data.date,/^\d{4}-\d{2}-\d{2}$/);
    return;
   }catch(error){
    if(error?.code==="ERR_ASSERTION"||error instanceof SyntaxError)throw error;
