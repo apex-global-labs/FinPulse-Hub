@@ -119,3 +119,8 @@ GitHub Actions runs these checks on pull requests and pushes to `main`. A succes
 - GitHub Pages deployment [#44511324424](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/44511324424) succeeded. Published artifact `github-pages` (artifact ID `14522372777`) was inspected: it contains 220 sitemap tool URLs, a homepage with the 220-tool counter, and `health-wellness-tools.js`.
 - Production Lighthouse [#44511405172](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/44511405172) succeeded. Mobile: Performance 95, Accessibility 100, Best Practices 96, SEO 100, CLS 0.000, LCP 1,539.8 ms, TBT 253 ms. Desktop: Performance 100, Accessibility 100, Best Practices 96, SEO 100, CLS 0.0094, LCP 384.3 ms, TBT 0 ms.
 - Verified portfolio: 220/220 unique tools; homepage counter, registry and canonical sitemap all align. Latest verified production commit: `63822f8f43e0e1eb21ca85d0969b7ecb05e52313`.
+
+
+## Language policy
+
+FinPulse Hub is an English-only product. The runtime has no language switcher, translation dictionaries, locale preference storage, translated routes or alternate-language SEO pages. Country/region, currency and tax-jurisdiction settings remain available because they support currency selection and data automation; they do not change the interface language. Number, currency and date labels use English formatting. Calculator formulas, tool behavior, the 220-tool registry, SEO metadata and country-aware data automation remain independent of this policy.
