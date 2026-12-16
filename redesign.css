@@ -480,3 +480,26 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 /* Keep focus treatment consistent on the redesigned directory and sticky controls. */
 :where(.home-route a,.tool-card,.tool-search-bar button,.tool-search-bar input,header button,header a,.tool-related-sidebar a):focus-visible{outline:3px solid var(--focus-ring);outline-offset:3px;box-shadow:0 0 0 2px var(--surface);}
 #tool-links .tool-card:focus-visible,#tool-search-bar input:focus-visible,.tool-search-submit:focus-visible,.global-context>summary:focus-visible,.global-context select:focus-visible,.global-context button:focus-visible,.calc-key:focus-visible,.calc-mode button:focus-visible,.calc-copy:focus-visible,.calc-history button:focus-visible{outline:3px solid var(--focus-ring);outline-offset:3px;box-shadow:0 0 0 2px var(--surface);}
+
+
+/* Homepage calculator height guard: preserve 12px+ text and usable keys while fitting the first screen. */
+.home-route #home-calculator{height:auto;min-height:0;padding-block:4px}
+.home-route #home-calculator .calc-heading{margin-bottom:3px;gap:6px}
+.home-route #home-calculator .calc-heading h1{line-height:1.05}
+.home-route #home-calculator .calc-heading p{font-size:12px;line-height:1.2}
+.home-route #quick-calculator .calc-main,.home-route #quick-calculator .calc-history{padding:5px}
+.home-route #quick-calculator .calc-display{min-height:0;padding:3px 7px;margin-bottom:3px}
+.home-route #quick-calculator .calc-expression{min-height:12px;line-height:1.2}
+.home-route #quick-calculator .calc-result-row{min-height:27px}
+.home-route #quick-calculator .calc-status{min-height:0;margin:0;line-height:1.2}
+.home-route #quick-calculator .calc-keys{gap:3px}
+.home-route #quick-calculator .calc-key{min-height:29px}
+.home-route #quick-calculator .calc-hint{font-size:12px;line-height:1.2;margin-top:2px}
+@media(max-width:650px){
+ .home-route #home-calculator{padding-block:4px}
+ .home-route #home-calculator .calc-heading{margin-bottom:3px;gap:4px}
+ .home-route #quick-calculator .calc-main{padding:5px}
+ .home-route #quick-calculator .calc-display{padding:3px 6px;margin-bottom:3px}
+ .home-route #quick-calculator .calc-key{min-height:30px}
+ .home-route #quick-calculator .calc-hint{font-size:12px;line-height:1.2;margin-top:2px}
+}
