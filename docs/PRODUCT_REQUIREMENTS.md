@@ -168,3 +168,8 @@ The first public release is acceptable only when:
 ## 14. Success measures
 
 Track useful outcomes rather than promising a traffic number: indexed eligible pages, organic clicks/impressions, calculator completion, returning visitors, page performance, formula defect rate, accessibility defects and user-reported issues. Analytics must not collect calculator input values.
+
+
+## Single-language product policy (current)
+
+FinPulse Hub is maintained exclusively in English. Multi-language/i18n support is out of scope and must not be reintroduced: no language switcher, translation dictionaries, locale preference, translated content, language-specific routes or alternate-language SEO markup. Country, currency and tax-jurisdiction selection remain supported as regional data inputs, not as language controls. All existing calculator formulas, tool functionality, UI/UX, SEO architecture and data automation are preserved when removing language infrastructure.
