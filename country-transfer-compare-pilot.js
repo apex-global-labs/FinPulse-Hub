@@ -1,6 +1,5 @@
 (()=>{"use strict";
-const params=new URLSearchParams(location.search);
-if(document.documentElement.dataset.staticPrerender==="true"||params.get("tool")!=="transfer-compare")return;
+if(document.documentElement.dataset.staticPrerender==="true")return;
 const $=s=>document.querySelector(s),runtime=()=>window.FinPulseCountryData,context=()=>window.FinPulseGlobalContext?.get()||{};
 const keys={from:"finpulse:country-pilot:transfer-compare:from:",rate:"finpulse:country-pilot:transfer-compare:rate:"};
 let form=null,fromState=null,rateState=null,controller=null,applying=false,busy=false,version=0;
@@ -16,6 +15,7 @@ function sourceFor(c){return runtime().resolve(c,"transfer-compare").currency?.v
 function stateNote(){if(!fromState||!rateState)return;const p=pair();if(fromState.mode==="manual")note("Manual source-currency override is active. Country changes or Reset return to the country suggestion.");else if(!country())note("Choose a country to suggest the source currency. The recipient currency and rate remain editable; rates are reference data.");else if(rateState.mode==="manual")note("Manual reference-rate override is active for "+pairId(p)+". It is retained until the currency pair, country or reset changes.");else note("Country "+country()+" suggests "+p.from+". Submit to fetch the selected "+pairId(p)+" Frankfurter reference rate.");}
 function restorePairRate(c,p){const r=runtime();rateState=r.restoreFieldState(localStorage,rateKey(c,p),"rate",c);if(rateState.mode==="manual")$("#f-rate").value=String(rateState.value);else $("#f-rate").value=""}
 function init(){
+ if(new URLSearchParams(location.search).get("tool")!=="transfer-compare")return;
  if(form||!$("#form")||!$("#f-from")||!$("#f-to")||!$("#f-rate"))return;
  form=$("#form");const r=runtime();if(!r)return;
  const c=country(),suggested=sourceFor(c);
@@ -35,7 +35,7 @@ function init(){
  reset.addEventListener("click",()=>{abort();const c2=country(),suggested2=sourceFor(c2);try{localStorage.removeItem(fromKey(c2));localStorage.removeItem(rateKey(c2,pair()))}catch{}fromState=r.createFieldState("from",c2,suggested2);applying=true;if(suggested2)$("#f-from").value=suggested2;$("#f-rate").value="";applying=false;restorePairRate(c2,pair());rateState=r.resetToAuto(rateState||r.createFieldState("rate",c2));persist();stateNote();loadRate(false,false)});
  form.addEventListener("submit",event=>{if(busy){event.preventDefault();event.stopImmediatePropagation();return}if(rateState?.mode==="manual")return;event.preventDefault();event.stopImmediatePropagation();loadRate(true,false)},true);
  form.addEventListener("reset",()=>{abort();setTimeout(()=>{const c2=country(),suggested2=sourceFor(c2);fromState=r.createFieldState("from",c2,suggested2);rateState=r.resetToAuto(r.createFieldState("rate",c2));applying=true;if(suggested2)$("#f-from").value=suggested2;$("#f-rate").value="";applying=false;persist();stateNote()},0)});
- window.addEventListener("finpulse:global-context-change",event=>{const next=event.detail?.countryCode||null;if(next===(fromState?.countryCode||null))return;abort();const suggested2=sourceFor(next);fromState=r.createFieldState("from",next,suggested2);rateState=r.resetToAuto(r.createFieldState("rate",next));applying=true;if(suggested2)$("#f-from").value=suggested2;$("#f-rate").value="";applying=false;persist();stateNote();if(suggested2)loadRate(false,false)});
+ window.addEventListener("finpulse:global-context-change",event=>{if(!form?.isConnected)return;const next=event.detail?.countryCode||null;if(next===(fromState?.countryCode||null))return;abort();const suggested2=sourceFor(next);fromState=r.createFieldState("from",next,suggested2);rateState=r.resetToAuto(r.createFieldState("rate",next));applying=true;if(suggested2)$("#f-from").value=suggested2;$("#f-rate").value="";applying=false;persist();stateNote();if(suggested2)loadRate(false,false)});
  if(c&&suggested&&rateState.mode!=="manual")loadRate(false,false);
 }
 async function loadRate(submitAfter,force){
@@ -57,5 +57,6 @@ async function loadRate(submitAfter,force){
  finally{if(requestVersion===version){busy=false;controller=null;if(button)button.disabled=false;if(submitAfter)originalSubmit()}}
 }
 function originalSubmit(){if(typeof form?.onsubmit==="function")form.onsubmit.call(form,{preventDefault(){}})}
+window.addEventListener("finpulse:tool-rendered",event=>{if(event.detail?.toolId==="transfer-compare"){form=null;fromState=null;rateState=null;init()}else if(form){abort();form=null;fromState=null;rateState=null}});
 const observer=new MutationObserver(()=>{if(!form)init()});observer.observe(document.documentElement,{childList:true,subtree:true});init();
 })();
