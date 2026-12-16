@@ -44,7 +44,7 @@ async function main() {
   const titles = new Set(), descriptions = new Set(), links = new Set();
   await mapLimit(infoPages, 4, async url => {
     const response = await get(url), html = await response.text();
-    assert.equal(attr(html, /<link\s+rel="canonical"\s+href="([^"]+)"/i), url.href, "Information-page canonical mismatch: " + url.href);
+    assert.equal(attr(html, /<link\s+rel="canonical"\s+href="([^"]+)"/i), url, "Information-page canonical mismatch: " + url);
     assert.match(html, /<h1\b[\s\S]*?<\/h1>/i, "Information page missing H1: " + url.href);
     assert.ok(attr(html, /<meta\s+name="description"\s+content="([^"]+)"/i), "Information page missing description: " + url.href);
   });
