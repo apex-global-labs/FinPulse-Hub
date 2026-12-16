@@ -150,14 +150,117 @@ function assetSelectorMarkup(d){
  const classOptions=registry.assetClasses.map(a=>'<option value="class:'+a.id+'" '+(a.id==="diversified"?"selected":"")+'">'+a.label+'</option>').join("");
  return '<div class="field"><label for="asset-selector">Asset / scenario selector</label><select id="asset-selector"><optgroup label="Crypto assets">'+tokenOptions+'</optgroup><optgroup label="Traditional / custom scenarios">'+classOptions+'</optgroup></select></div><div class="field" id="asset-baseline-wrap" hidden><label for="asset-baseline-price">Hypothetical baseline price (in selected display currency)</label><input id="asset-baseline-price" type="number" min="0" step="any" inputmode="decimal" placeholder="Enter a baseline price" aria-describedby="asset-baseline-help"><small id="asset-baseline-help" class="preset-hint">User-entered baseline only. No exchange quote is fetched or implied.</small></div><p class="preset-hint asset-disclaimer">Hypothetical / Baseline Input — Not Live Exchange Data. Asset selection is for educational unit-equivalent scenarios only; it does not predict returns or recommend an asset.</p>';
 }
+const HOLIDAY_API_BASE="https://nagerholidays.com/api/v4/Holidays/";
+function holidayCalendarMarkup(d){if(!["business-days","working-days"].includes(d.id))return "";return '<section class="field full" id="holiday-calendar-panel" aria-live="polite"><p class="preset-hint">Public holiday suggestions are reference data, not a complete legal or employer calendar. Review them and add or remove dates as needed.</p><label for="holiday-subdivision">Holiday region / subdivision</label><select id="holiday-subdivision"><option value="">National holidays only</option></select><p id="holiday-calendar-status" class="preset-hint">Choose a country in Global settings to look up public holidays, or enter dates manually.</p><button type="button" class="btn secondary" id="holiday-reset-auto">Use automatic holiday dates</button></section>'}
+function holidayCountry(){return window.FinPulseGlobalContext?.get().countryCode||null}
+function holidayJurisdiction(){const v=window.FinPulseGlobalContext?.get().financialJurisdiction||null;return v}
+function holidayField(){return $("#f-holidays")}
+function holidayStatus(message){const n=$("#holiday-calendar-status");if(n)n.textContent=message}
+function holidaySetSubdivisionOptions(rows,country){const select=$("#holiday-subdivision");if(!select)return;const current=holidayJurisdiction();const codes=[...new Set(rows.flatMap(row=>Array.isArray(row.subdivisionCodes)?row.subdivisionCodes:[]).filter(code=>typeof code==="string"&&code.startsWith(country+"-")&&/^[A-Z]{2}-[A-Z0-9]{1,3}$/.test(code)))].sort();select.replaceChildren(new Option("National holidays only",""),...codes.map(code=>new Option(code,code)));select.value=codes.includes(current)?current:"";select.disabled=!country;}
+function holidayPersist(){const h=window.FinPulseHolidayCalendar;if(h&&holidayCalendarState)h.persist(localStorage,holidayCalendarState)}
+function holidaySetField(){const f=holidayField(),h=window.FinPulseHolidayCalendar;if(f&&h&&holidayCalendarState)f.value=h.visibleDates(holidayCalendarState).join(", ")}
+async function loadHolidayCalendar(d,force=false){
+ const h=window.FinPulseHolidayCalendar;if(!h)return;
+ const country=holidayCountry(),jurisdiction=holidayJurisdiction(),f=holidayField();
+ const subdivisionSelect=$("#holiday-subdivision");if(subdivisionSelect)subdivisionSelect.disabled=!country;
+ if(!country){holidayCalendarController?.abort();holidayCalendarState=h.createState(null,null);holidayStatus("No country selected. Manual holiday dates only.");return}
+ if(holidayCalendarState?.mode==="manual"&&!force){holidayStatus("Manual holiday dates are active. Use the automatic button to replace these edits.");return}
+ if(force&&holidayCalendarState)holidayCalendarState=h.useAutomatic(holidayCalendarState);
+ const start=$("#f-start")?.value,end=$("#f-end")?.value;
+ let years;try{years=h.yearsForRange(start,end)}catch(e){holidayStatus(e.message+" Manual dates remain available.");return}
+ holidayCalendarState=h.beginRequest(holidayCalendarState||h.createState(country,jurisdiction),country,jurisdiction,years);
+ const requestId=holidayCalendarState.requestId;holidayPersist();holidayCalendarController?.abort();holidayCalendarController=new AbortController();holidayStatus("Loading public holiday reference dates for "+country+" ("+years.join(", ")+")…");
+ try{
+  const payloads=await Promise.all(years.map(async year=>{const cacheKey=country+":"+year,cached=holidayCalendarCache.get(cacheKey);if(cached&&Date.now()-cached.savedAt<86400000)return cached.rows;const response=await fetch(HOLIDAY_API_BASE+encodeURIComponent(country)+"/"+year,{signal:holidayCalendarController.signal,headers:{Accept:"application/json"}});if(!response.ok)throw new Error("Holiday provider returned HTTP "+response.status);const json=await response.json();if(!Array.isArray(json))throw new Error("Holiday provider returned an unexpected response");holidayCalendarCache.set(cacheKey,{rows:json,savedAt:Date.now()});return json}));
+  const rows=payloads.flat();holidaySetSubdivisionOptions(rows,country);const dates=rows.filter(row=>row&&typeof row.date==="string"&&h.validDate(row.date)).filter(row=>{const types=Array.isArray(row.holidayTypes)?row.holidayTypes:[];const publicType=types.length===0||types.includes("Public")||types.includes("Bank")||types.includes("Authorities");if(!publicType)return false;const subs=Array.isArray(row.subdivisionCodes)?row.subdivisionCodes:[];return row.nationalHoliday===true||subs.length===0||(!!jurisdiction&&subs.includes(jurisdiction))}).map(row=>row.date);
+  const next=h.applyProvider(holidayCalendarState,requestId,country,jurisdiction,dates,years);if(next===holidayCalendarState)return;holidayCalendarState=next;holidayPersist();holidaySetField();holidayStatus("Loaded "+h.visibleDates(holidayCalendarState).length+" public holiday reference dates. Review coverage and add/remove dates for your workplace.");
+ }catch(error){if(error.name==="AbortError")return;holidayCalendarState=h.applyFailure(holidayCalendarState,requestId,country,jurisdiction,error.message);holidayPersist();holidayStatus("Automatic holiday data unavailable ("+error.message+"). Manual holiday dates are still supported.");}
+}
+function initHolidayCalendarPilot(d){
+ const h=window.FinPulseHolidayCalendar;if(!h)return;
+ const country=holidayCountry(),jurisdiction=holidayJurisdiction();holidayCalendarState=h.restore(localStorage,country,jurisdiction);
+ const f=holidayField();if(f){holidaySetField();f.addEventListener("input",()=>{if(!holidayCalendarState)return;const current=[...new Set(f.value.split(",").map(x=>x.trim()).filter(Boolean))];const provider=new Set(holidayCalendarState.providerDates);let next={...holidayCalendarState,manualAdded:current.filter(x=>!provider.has(x)),manualRemoved:holidayCalendarState.providerDates.filter(x=>!current.includes(x)),mode:"manual",status:"manual",requestId:holidayCalendarState.requestId+1};holidayCalendarState=next;holidayPersist();holidayStatus("Manual holiday date edits retained for "+(country||"this session")+". Automatic refresh will not overwrite them.");});}
+ const reset=$("#holiday-reset-auto");if(reset)reset.onclick=()=>{holidayCalendarState=h.useAutomatic(holidayCalendarState||h.createState(country,jurisdiction));holidayPersist();loadHolidayCalendar(d,true)};
+ const subdivision=$("#holiday-subdivision");if(subdivision)subdivision.onchange=()=>{if(window.FinPulseGlobalContext)window.FinPulseGlobalContext.setFinancialJurisdiction(subdivision.value||null)};
+ for(const id of ["#f-start","#f-end"]){const dateInput=$(id);if(dateInput)dateInput.addEventListener("change",()=>{if(holidayCalendarState?.mode==="auto")loadHolidayCalendar(d,true)})}
+ loadHolidayCalendar(d,false);
+}
+
+const VAT_GST_CANADA_PRESETS=Object.freeze({"CA-AB":"CA-AB","CA-BC":"CA-BC","CA-MB":"CA-MB","CA-NB":"CA-NB","CA-NL":"CA-NL","CA-NS":"CA-NS","CA-ON":"CA-ON","CA-QC":"CA-QC","CA-PE":"CA-PE","CA-SK":"CA-SK","CA-NT":"CA-TERR","CA-NU":"CA-TERR","CA-YT":"CA-TERR"});
+function vatGstContextScope(context){
+ const country=context?.countryCode||null,jurisdiction=context?.financialJurisdiction||null;
+ if(country==="BD"||country==="GB"||country==="US")return{key:country,preset:country};
+ if(country==="CA"&&jurisdiction&&jurisdiction.startsWith("CA-")&&VAT_GST_CANADA_PRESETS[jurisdiction])return{key:jurisdiction,preset:VAT_GST_CANADA_PRESETS[jurisdiction]};
+ if(country==="CA")return{key:"CA",preset:"custom"};
+ return{key:country||"manual",preset:"custom"};
+}
+function vatGstRateInput(value){
+ const rate=$("#f-rate");if(!rate)return;
+ rate.value=value===null||value===undefined?"":String(value);
+ const slider=$("#f-rate-range");if(slider){if(value!==null&&value!==undefined&&Number(value)>Number(slider.max))slider.max=String(Math.ceil(Number(value)*1.5));slider.value=rate.value||"0";}
+}
+function vatGstStatus(message){const node=$("#vat-gst-country-status");if(node)node.textContent=message}
+function vatGstStorageKey(scope){return"finpulse:country-pilot:vat-gst:rate:"+scope}
+function persistVatGstRateState(){const runtime=window.FinPulseCountryData;if(runtime&&vatGstRateState&&vatGstScopeKey)runtime.persistFieldState(localStorage,vatGstStorageKey(vatGstScopeKey),vatGstRateState)}
+function initVatGstCountryPilot(d,reset=false){
+ if(d.id!=="vat-gst")return;
+ countryPresetNote="";const context=window.FinPulseGlobalContext?.get()||{},scope=vatGstContextScope(context),runtime=window.FinPulseCountryData;
+ const regionWrap=$("#vat-gst-jurisdiction-wrap"),regionSelect=$("#vat-gst-jurisdiction");
+ if(regionWrap)regionWrap.hidden=context.countryCode!=="CA";
+ if(regionSelect)regionSelect.value=context.countryCode==="CA"&&context.financialJurisdiction?.startsWith("CA-")?context.financialJurisdiction:"";
+ const previousScope=vatGstScopeKey;vatGstScopeKey=scope.key;
+ if(reset){try{localStorage.removeItem(vatGstStorageKey(scope.key))}catch{}}
+ const restored=!reset&&runtime?runtime.restoreFieldState(localStorage,vatGstStorageKey(scope.key),"rate",scope.key):runtime?.createFieldState("rate",scope.key);
+ vatGstRateState=restored||null;
+ const preset=Smart.getCountryPreset("vat-gst",scope.preset);
+ if(vatGstRateState?.mode==="manual"&&vatGstRateState.value!==undefined&&vatGstRateState.value!==null){
+  vatGstRateInput(vatGstRateState.value);
+  const select=$("#country-preset");if(select)select.value="custom";
+  countryPresetNote="Manual VAT/GST rate override retained for "+scope.key+".";vatGstStatus("Your manual rate override is retained for "+scope.key+". Change country/region or choose Reset to use the suggested preset.");
+ }else if(scope.preset!=="custom"&&scope.preset!=="US"&&preset&&preset.rate!==null){
+  vatGstRateInput(preset.rate);
+  vatGstRateState=runtime?.createFieldState("rate",scope.key,String(preset.rate))||null;
+  const select=$("#country-preset");if(select)select.value=scope.preset;
+  countryPresetNote=preset.note+" Source: "+preset.source+" (checked "+preset.checkedOn+").";
+  vatGstStatus(preset.note+" This is a standard-rate starting point; verify the treatment for your supply.");
+ }else{
+  vatGstRateInput("");
+  vatGstRateState=runtime?.createFieldState("rate",scope.key)||null;
+  const select=$("#country-preset");if(select)select.value=scope.preset==="US"?"US":"custom";
+  if(scope.preset==="US")vatGstStatus("United States has no single nationwide general sales-tax rate. Enter the applicable state/local rate manually.");
+  else if(context.countryCode==="CA")vatGstStatus("Select your Canadian province or territory to see a supported starting preset. Country-only selection does not choose a rate.");
+  else vatGstStatus("No supported country preset is available. Enter the applicable local or product-specific rate manually.");
+ }
+ if(previousScope!==scope.key&&vatGstRateState?.mode!=="manual")persistVatGstRateState();
+ calculate(d);
+}
+const SALES_TAX_CANADA_PRESETS=VAT_GST_CANADA_PRESETS;
+function salesTaxContextScope(c){const country=c?.countryCode||null,j=c?.financialJurisdiction||null;if(country==="BD"||country==="GB"||country==="US")return{key:country,preset:country};if(country==="CA"&&j&&SALES_TAX_CANADA_PRESETS[j])return{key:j,preset:SALES_TAX_CANADA_PRESETS[j]};if(country==="CA")return{key:"CA",preset:"custom"};return{key:country||"manual",preset:"custom"}}
+function salesTaxRateInput(v){const r=$("#f-rate");if(!r)return;r.value=v===null||v===undefined?"":String(v);const s=$("#f-rate-range");if(s){if(v!==null&&v!==undefined&&Number(v)>Number(s.max))s.max=String(Math.ceil(Number(v)*1.5));s.value=r.value||"0"}}
+function salesTaxStatus(m){const n=$("#sales-tax-country-status");if(n)n.textContent=m}
+function salesTaxStorageKey(k){return"finpulse:country-pilot:sales-tax:rate:"+k}
+function persistSalesTaxRateState(){const r=window.FinPulseCountryData;if(r&&salesTaxRateState&&salesTaxScopeKey)r.persistFieldState(localStorage,salesTaxStorageKey(salesTaxScopeKey),salesTaxRateState)}
+function initSalesTaxCountryPilot(d,reset=false){if(d.id!=="sales-tax")return;countryPresetNote="";const c=window.FinPulseGlobalContext?.get()||{},s=salesTaxContextScope(c),r=window.FinPulseCountryData,w=$("#sales-tax-jurisdiction-wrap"),j=$("#sales-tax-jurisdiction");if(w)w.hidden=c.countryCode!=="CA";if(j)j.value=c.countryCode==="CA"&&c.financialJurisdiction?.startsWith("CA-")?c.financialJurisdiction:"";salesTaxScopeKey=s.key;if(reset){try{localStorage.removeItem(salesTaxStorageKey(s.key))}catch{}}salesTaxRateState=!reset&&r?r.restoreFieldState(localStorage,salesTaxStorageKey(s.key),"rate",s.key):r?.createFieldState("rate",s.key);const p=Smart.getCountryPreset("sales-tax",s.preset);if(salesTaxRateState?.mode==="manual"&&salesTaxRateState.value!==undefined&&salesTaxRateState.value!==null){salesTaxRateInput(salesTaxRateState.value);const q=$("#country-preset");if(q)q.value="custom";countryPresetNote="Manual sales-tax rate override retained for "+s.key+".";salesTaxStatus("Manual rate override retained for "+s.key+". Change country/region or Reset to use the suggested preset.")}else if(s.preset!=="custom"&&s.preset!=="US"&&p&&p.rate!==null){salesTaxRateInput(p.rate);salesTaxRateState=r?.createFieldState("rate",s.key,String(p.rate))||null;const q=$("#country-preset");if(q)q.value=s.preset;countryPresetNote=p.note+" Source: "+p.source+" (checked "+p.checkedOn+").";salesTaxStatus(p.note+" Indicative starting point only; confirm local, product-specific and place-of-supply rules.")}else{salesTaxRateInput("");salesTaxRateState=r?.createFieldState("rate",s.key)||null;const q=$("#country-preset");if(q)q.value=s.preset==="US"?"US":"custom";salesTaxStatus(s.preset==="US"?"The United States has no single nationwide general sales-tax rate. Enter the applicable state/local rate manually.":c.countryCode==="CA"?"Select your Canadian province or territory. Country-only selection does not choose a rate.":"No supported country preset. Enter the applicable local rate manually.")}calculate(d)}
 function countryPresetMarkup(d){
  const presets=Smart.countryPresets[d.id];
  if(!presets)return "";
- return '<div class="field"><label for="country-preset">Country / region preset</label><select id="country-preset">'+presets.map(p=>'<option value="'+p.id+'">'+p.label+'</option>').join("")+'</select><p class="preset-hint">Choose a standard-rate starting point, then override the rate if your product or region differs.</p></div>';
+ const presetField='<div class="field"><label for="country-preset">Country / region preset</label><select id="country-preset">'+presets.map(p=>'<option value="'+p.id+'">'+p.label+'</option>').join("")+'</select><p class="preset-hint">Choose a standard-rate starting point, then override the rate if your product or region differs.</p></div>';
+ if(d.id==="sales-tax"){const regions=[["CA-AB","Alberta"],["CA-BC","British Columbia"],["CA-MB","Manitoba"],["CA-NB","New Brunswick"],["CA-NL","Newfoundland and Labrador"],["CA-NS","Nova Scotia"],["CA-ON","Ontario"],["CA-PE","Prince Edward Island"],["CA-QC","Quebec"],["CA-SK","Saskatchewan"],["CA-NT","Northwest Territories"],["CA-NU","Nunavut"],["CA-YT","Yukon"]];return presetField+'<div class="field" id="sales-tax-jurisdiction-wrap" hidden><label for="sales-tax-jurisdiction">Canadian province / territory</label><select id="sales-tax-jurisdiction"><option value="">Choose province / territory</option>'+regions.map(x=>'<option value="'+x[0]+'">'+x[1]+'</option>').join("")+'</select></div><p id="sales-tax-country-status" class="preset-hint" aria-live="polite">Country presets are indicative starting points only.</p>'}
+ if(d.id!=="vat-gst")return presetField;
+ const regions=[["CA-AB","Alberta"],["CA-BC","British Columbia"],["CA-MB","Manitoba"],["CA-NB","New Brunswick"],["CA-NL","Newfoundland and Labrador"],["CA-NS","Nova Scotia"],["CA-ON","Ontario"],["CA-PE","Prince Edward Island"],["CA-QC","Quebec"],["CA-SK","Saskatchewan"],["CA-NT","Northwest Territories"],["CA-NU","Nunavut"],["CA-YT","Yukon"]];
+ return presetField+'<div class="field" id="vat-gst-jurisdiction-wrap" hidden><label for="vat-gst-jurisdiction">Canadian province / territory</label><select id="vat-gst-jurisdiction"><option value="">Choose province / territory</option>'+regions.map(r=>'<option value="'+r[0]+'">'+r[1]+'</option>').join("")+'</select></div><p id="vat-gst-country-status" class="preset-hint" aria-live="polite">Country presets are starting points only. Confirm the applicable local and product-specific treatment.</p>';
 }
 function applyCountryPreset(d,id){
  const p=Smart.getCountryPreset(d.id,id);if(!p)return;
- const rate=$("#f-rate");if(rate&&p.rate!==null&&Number.isFinite(Number(p.rate))){rate.value=String(p.rate);const slider=$("#f-rate-range");if(slider){if(Number(p.rate)>Number(slider.max))slider.max=String(Math.ceil(Number(p.rate)*1.5));slider.value=String(p.rate);}}
+ const rate=$("#f-rate");
+ if(d.id==="sales-tax"){
+  if(id==="US"||id==="custom"){salesTaxRateInput("");try{localStorage.removeItem(salesTaxStorageKey(salesTaxScopeKey))}catch{}salesTaxRateState=window.FinPulseCountryData?.createFieldState("rate",salesTaxScopeKey)||null;salesTaxStatus(id==="US"?"The United States has no single nationwide general sales-tax rate. Enter the applicable state/local rate manually.":"Enter the applicable local rate manually.");}
+  else if(rate&&p.rate!==null&&Number.isFinite(Number(p.rate))){salesTaxRateInput(p.rate);salesTaxRateState=window.FinPulseCountryData?.applyManualOverride(salesTaxRateState||window.FinPulseCountryData.createFieldState("rate",salesTaxScopeKey),String(p.rate))||null;persistSalesTaxRateState();salesTaxStatus("Selected existing preset for "+salesTaxScopeKey+". Verify that it applies to this sale.");}
+ }else if(d.id==="vat-gst"){
+  if(id==="US"){vatGstRateInput("");try{localStorage.removeItem(vatGstStorageKey(vatGstScopeKey))}catch{}vatGstRateState=window.FinPulseCountryData?.createFieldState("rate",vatGstScopeKey)||null;vatGstStatus("United States has no single nationwide general sales-tax rate. Enter the applicable state/local rate manually.");}
+  else if(id==="custom"){vatGstRateInput("");try{localStorage.removeItem(vatGstStorageKey(vatGstScopeKey))}catch{}vatGstRateState=window.FinPulseCountryData?.createFieldState("rate",vatGstScopeKey)||null;vatGstStatus("Enter the applicable local or product-specific rate manually.");}
+  else if(rate&&p.rate!==null&&Number.isFinite(Number(p.rate))){vatGstRateInput(p.rate);vatGstRateState=window.FinPulseCountryData?.applyManualOverride(vatGstRateState||window.FinPulseCountryData.createFieldState("rate",vatGstScopeKey),String(p.rate))||null;persistVatGstRateState();vatGstStatus("Manual preset selection retained for "+vatGstScopeKey+". Verify that this rate applies to your supply.");}
+ }else if(rate&&p.rate!==null&&Number.isFinite(Number(p.rate))){rate.value=String(p.rate);const slider=$("#f-rate-range");if(slider){if(Number(p.rate)>Number(slider.max))slider.max=String(Math.ceil(Number(p.rate)*1.5));slider.value=String(p.rate);}}
  countryPresetNote=p.note+" Source: "+p.source+" (checked "+p.checkedOn+").";
  calculate(d);
 }
