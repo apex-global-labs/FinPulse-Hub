@@ -1,0 +1,5 @@
+# FinPulse Hub ads.txt
+# No advertising seller is authorized yet.
+# After an ad network approves the site, add only the exact seller record it provides.
+# Google AdSense format example (do not publish placeholders):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
