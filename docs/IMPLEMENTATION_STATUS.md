@@ -169,3 +169,12 @@ These are roadmap items, not active production tools. Each must pass implementat
 - GitHub Pages deployment [#44511324424](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/44511324424) succeeded. Published artifact `github-pages` (artifact ID `14522372777`) was inspected: it contains 220 sitemap tool URLs, a homepage with the 220-tool counter, and `health-wellness-tools.js`.
 - Production Lighthouse [#44511405172](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/44511405172) succeeded. Mobile: Performance 95, Accessibility 100, Best Practices 96, SEO 100, CLS 0.000, LCP 1,539.8 ms, TBT 253 ms. Desktop: Performance 100, Accessibility 100, Best Practices 96, SEO 100, CLS 0.0094, LCP 384.3 ms, TBT 0 ms.
 - Verified portfolio: 220/220 unique tools; homepage counter, registry and canonical sitemap all align. Latest verified production commit: `63822f8f43e0e1eb21ca85d0969b7ecb05e52313`.
+
+
+## Product language decision — 2026-12-16
+
+- Product language: English only.
+- Multi-language/i18n plans and runtime are retired; no language switcher, translation dictionary, locale preference or translated route is supported.
+- Country/region, currency and tax-jurisdiction settings remain because data automation and regional financial tools depend on them.
+- Calculator formulas, the 220-tool inventory, existing UI/UX, SEO landing pages and data automation are not part of this change.
+- Removal is delivered through a dedicated pull request and is not considered production-complete until CI, browser tests and Pages deployment pass.

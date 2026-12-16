@@ -168,3 +168,8 @@ Main CI #44504320519 passed 261/261 tests, API 1/1 and Browser 11/11. Pages depl
 - GitHub Pages deployment [#44511324424](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/44511324424) succeeded. Published artifact `github-pages` (artifact ID `14522372777`) was inspected: it contains 220 sitemap tool URLs, a homepage with the 220-tool counter, and `health-wellness-tools.js`.
 - Production Lighthouse [#44511405172](https://github.com/apex-global-labs/FinPulse-Hub/actions/runs/44511405172) succeeded. Mobile: Performance 95, Accessibility 100, Best Practices 96, SEO 100, CLS 0.000, LCP 1,539.8 ms, TBT 253 ms. Desktop: Performance 100, Accessibility 100, Best Practices 96, SEO 100, CLS 0.0094, LCP 384.3 ms, TBT 0 ms.
 - Verified portfolio: 220/220 unique tools; homepage counter, registry and canonical sitemap all align. Latest verified production commit: `63822f8f43e0e1eb21ca85d0969b7ecb05e52313`.
+
+
+## 8. Language and regional settings
+
+The product interface and calculator content are English-only. There is no i18n runtime, language selector, translation dictionary, persisted language preference, locale route or alternate-language SEO metadata. Number and date presentation use English formatting. The global context retains country/region, currency and financial-jurisdiction state because these drive currency defaults, tax-profile selection and country-aware data automation. Country selection must never alter the interface language. The existing calculator engines, registry, shared renderer, SEO page generator and data automation remain separate from presentation language.
