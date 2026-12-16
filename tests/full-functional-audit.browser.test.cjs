@@ -48,7 +48,7 @@ test("all 220 registered tools execute with valid representative inputs in deskt
       await page.goto(base, { waitUntil: "networkidle" });
       const tools = await page.locator("#tool-links a").evaluateAll(links =>
         links.map(a => ({
-          id: (() => { const url = new URL(a.href); return url.pathname.match(/^\\/tools\\/([^/]+)\\/$/)?.[1] || url.searchParams.get("tool"); })(),
+          id: (() => { const url = new URL(a.href); const parts = url.pathname.split("/").filter(Boolean); return parts[0] === "tools" ? parts[1] : url.searchParams.get("tool"); })(),
           name: a.querySelector(".tool-card strong")?.textContent.trim() || a.textContent.trim()
         }))
       );
