@@ -20,22 +20,3 @@ $("#calc-copy").addEventListener("click",async()=>{if(lastValue===null){status.t
 document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.target.matches("input,textarea,select,[contenteditable=true]"))return;if(/^[0-9.]$/.test(e.key)){append(e.key);e.preventDefault()}else if(["+","-","*","/","(",")","%"].includes(e.key)){append(e.key);e.preventDefault()}else if(e.key==="Enter"||e.key==="="){action("equals");e.preventDefault()}else if(e.key==="Backspace"){action("backspace");e.preventDefault()}else if(e.key==="Escape"){action("clear");e.preventDefault()}});
 setMode("basic");preview();
 })();
-
-/* Load the large calculator-directory runtime after the first home-screen paint.
-   Tool routes still load it immediately; the homepage calculator remains independent. */
-(function loadDirectoryRuntimeAfterPaint(){
-  if (window.__finPulseDirectoryRuntimeRequested) return;
-  const load = () => {
-    if (window.__finPulseDirectoryRuntimeRequested) return;
-    window.__finPulseDirectoryRuntimeRequested = true;
-    const script = document.createElement("script");
-    script.src = "app.js";
-    script.async = true;
-    document.body.appendChild(script);
-  };
-  if (document.documentElement.classList.contains("tool-route")) {
-    load();
-  } else {
-    window.setTimeout(load, 2600);
-  }
-})();
