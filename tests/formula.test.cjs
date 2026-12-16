@@ -114,3 +114,29 @@ test("Batch 2 cash-flow monthly and yearly projections reconcile inflows outflow
 
 test("Batch 2 car loan, mortgage affordability and personal loan schedules reconcile",()=>{const car=F.carLoan(32000,5000,0,7,60,500,100),carBase=F.carLoan(32000,5000,0,7,60,500,0);assert.equal(car.monthlySchedule.length,car.months);assert.ok(car.totalInterest<carBase.totalInterest);const home=F.mortgageAffordability(8000,650,60000,6.25,30,300,120,0,36,28);assert.equal(home.monthlySchedule.length,360);assert.equal(home.yearlySchedule.length,30);near(home.monthlySchedule.at(-1).closingBalance,0,.02);const personal=F.personalLoan(15000,11.5,4,3,100),plain=F.personalLoan(15000,11.5,4,3,0);assert.equal(personal.monthlySchedule.length,personal.months);assert.ok(personal.totalInterest<plain.totalInterest);assert.ok(personal.effectiveAnnualCost>11.5);});
 test("Batch 2 loan and EMI tool schedules reconcile principal interest and payments",()=>{const loan=F.loan(15000,8,60,100),emi=F.emi(500000,10,60);assert.equal(loan.monthlySchedule.length,loan.months);assert.equal(emi.monthlySchedule.length,60);near(loan.monthlySchedule[0].payment,loan.basePayment+100);near(emi.monthlySchedule.reduce((a,r)=>a+r.principal,0),500000,.02);near(emi.totalPaid,emi.monthlySchedule.reduce((a,r)=>a+r.payment,0),.02);});
+
+test("Finance edge cases cover zero principal, decimal rates and large finite amounts",()=>{
+ const zero=F.loan(0,0,12);
+ near(zero.basePayment,0);
+ near(zero.totalPaid,0);
+ const fractional=F.loan(0.01,0.25,12);
+ assert.ok(Number.isFinite(fractional.basePayment));
+ assert.ok(Number.isFinite(fractional.totalPaid));
+ const large=F.loan(1e12,0,1200);
+ near(large.basePayment,1e12/1200,0.01);
+ assert.ok(Number.isFinite(large.totalPaid));
+ near(F.currencyConvert(1e12,1.25,0).received,1.25e12,1);
+ near(F.percentage("of",1e12,12.5).value,1.25e11,1);
+});
+
+test("Currency conversion rejects overflow instead of returning non-finite results",()=>{
+ assert.throws(()=>F.currencyConvert(1e308,10,0),/finite|overflow/i);
+ assert.throws(()=>F.currencyConvert(1e308,2,50),/finite|overflow/i);
+});
+
+test("Loan horizon rejects terms beyond 1,200 months instead of silently clamping",()=>{
+ assert.throws(()=>F.loan(1000,5,1201),/1,200|1200|100 years/i);
+ assert.throws(()=>F.loan(1000,5,101*12),/1,200|1200|100 years/i);
+ const max=F.loan(1000,5,1200);
+ assert.equal(max.monthlySchedule.length,1200);
+});

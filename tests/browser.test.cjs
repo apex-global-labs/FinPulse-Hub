@@ -136,4 +136,38 @@ test("Batch 11 all 15 tools expose five-step guides, four FAQs, three presets an
 
 test("Final release audit: all 220 unique tool routes render and pass WCAG 2.1 A/AA",async()=>{const page=await browser.newPage({viewport:{width:1365,height:900},bypassCSP:true}),base="http://127.0.0.1:"+server.address().port;await page.goto(base);const links=await page.locator("#tool-links a").evaluateAll(as=>as.map(a=>a.getAttribute("href")));assert.equal(links.length,220);assert.equal(new Set(links).size,220);const titles=new Set(),descriptions=new Set(),canonicals=new Set();for(const href of links){await page.goto(base+href);await page.addScriptTag({content:axeSource});await page.locator("#app .heading h2").waitFor();await page.locator("#tool-structured-data").waitFor({state:"attached"});const heading=await page.locator("#app .heading h2").innerText();const meta=await page.evaluate(()=>({title:document.title,description:document.querySelector('meta[name="description"]')?.content||"",canonical:document.querySelector('link[rel="canonical"]')?.href||"",schema:JSON.parse(document.querySelector("#tool-structured-data")?.textContent||"null")}));assert.ok(meta.title.startsWith("Free ")&&meta.title.includes(heading),href+" CTR title");assert.ok(meta.description.length>80&&meta.description.length<=160,href+" meta description");assert.ok(!descriptions.has(meta.description),href+" unique meta description");descriptions.add(meta.description);assert.ok(!titles.has(meta.title),href+" unique title");titles.add(meta.title);const graph=meta.schema?.["@graph"]||[];assert.ok(graph.some(x=>x["@type"]==="SoftwareApplication"),href+" SoftwareApplication schema");const faq=graph.find(x=>x["@type"]==="FAQPage")?.mainEntity||[];assert.ok(faq.length>=1,href+" FAQPage schema");assert.equal(faq.length,await page.locator(".seo-content details").count(),href+" FAQ content parity");assert.equal(graph[0].url,meta.canonical,href+" schema canonical URL");assert.ok(!canonicals.has(meta.canonical),href+" unique canonical URL");canonicals.add(meta.canonical);const audit=await page.evaluate(async()=>await axe.run(document,{runOnly:{type:"tag",values:["wcag2a","wcag2aa","wcag21a","wcag21aa"]}}));assert.deepEqual(audit.violations.map(v=>({id:v.id,impact:v.impact,description:v.help})),[],href+" accessibility");}await page.close();});
 
+
+test("Reset restores default inputs across representative tool families",async()=>{
+ const page=await browser.newPage({viewport:{width:1280,height:800},bypassCSP:true});
+ const base="http://127.0.0.1:"+server.address().port;
+ const routes=["loan","basic-arithmetic","age-calculator","temperature-converter","word-counter","gpa-calculator","paint-quantity-calculator","fuel-cost-calculator","sleep-duration-calculator","hydration-log-tracker"];
+ for(const id of routes){
+  await page.goto(base+"?tool="+id);
+  await page.locator("#form").waitFor();
+  const field=page.locator("#form input:not([type=hidden]):not([type=range]):not([type=checkbox]):not([type=radio]),#form textarea,#form select").first();
+  await field.waitFor();
+  const tag=await field.evaluate(el=>el.tagName);
+  const type=await field.getAttribute("type");
+  const defaults=await field.evaluate(el=>el.tagName==="SELECT"?(el.querySelector("option:checked")?.value??""):el.value);
+  if(tag==="SELECT"){
+   const options=await field.locator("option").evaluateAll(xs=>xs.map(x=>x.value).filter(Boolean));
+   const alternative=options.find(x=>x!==defaults);
+   if(!alternative)continue;
+   await field.selectOption(alternative);
+  }else if(type==="number"){
+   const current=await field.inputValue();
+   await field.fill(String((Number(current)||0)+1));
+  }else if(type==="date")await field.fill("2020-01-02");
+  else if(type==="time")await field.fill("10:15");
+  else if(type==="datetime-local")await field.fill("2020-01-02T10:15");
+  else await field.fill("sector-one-edge");
+  await page.locator("#reset").click();
+  const selector=await field.evaluate(el=>el.id?"#"+el.id:null);
+  assert.ok(selector,id+" reset field must have an ID");
+  await page.waitForFunction(({selector,expected})=>document.querySelector(selector)?.value===expected,{selector,expected:defaults});
+  assert.equal(await field.inputValue(),defaults,id+" reset should restore the default input");
+ }
+ await page.close();
+});
+
 test.after(async()=>{if(browser)await browser.close();if(server)await new Promise(r=>server.close(r))});
