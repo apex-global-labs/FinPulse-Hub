@@ -530,3 +530,14 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  .tool-route .schedule-scroll,.tool-route .calendar-view{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
  .tool-route .schedule-scroll table{min-width:620px}
 }
+
+
+/* Avoid eagerly laying out the full 220-tool directory before it enters the viewport. */
+.home-route #tool-directory .tool-category-group{
+  content-visibility:auto;
+  contain-intrinsic-size:auto 440px;
+}
+.home-route #tool-directory .tool-subcategory-group{
+  content-visibility:auto;
+  contain-intrinsic-size:auto 220px;
+}
