@@ -25,11 +25,17 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
  try{
   for(const width of [360,375,390]){
    const page=await browser.newPage({viewport:{width,height:844},isMobile:true,hasTouch:true,bypassCSP:true});
-   const errors=[];page.on("pageerror",error=>errors.push(error.message));
+   const errors=[],consoleErrors=[];page.on("pageerror",error=>errors.push(error.message));page.on("console",message=>{if(message.type()==="error")consoleErrors.push(message.text())});
    await page.goto(base+"/?tool=basic-arithmetic#tools",{waitUntil:"domcontentloaded"});
    await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
    await page.getByRole("heading",{name:"Basic Arithmetic Calculator",exact:true}).waitFor();
-   await page.waitForFunction(()=>location.pathname==="/tools/basic-arithmetic/"&&location.search===""&&location.hash==="");
+   try{
+    await page.waitForFunction(()=>location.pathname==="/tools/basic-arithmetic/"&&location.search===""&&location.hash==="",{timeout:30000});
+   }catch(error){
+    const locationState=await page.evaluate(()=>({href:location.href,pathname:location.pathname,search:location.search,hash:location.hash,readyState:document.readyState,appReady:document.documentElement.getAttribute("data-app-ready")}));
+    console.error("[clean-route-mobile-diagnostic]",JSON.stringify({width,location:locationState,pageErrors:errors,consoleErrors},null,2));
+    throw new Error("Legacy clean URL normalization timed out; diagnostic="+JSON.stringify({width,location:locationState,pageErrors:errors,consoleErrors})+"; cause="+error.message);
+   }
    await page.goto(base+"/tools/basic-arithmetic/?embed=1",{waitUntil:"domcontentloaded"});
    await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
    await page.waitForFunction(()=>location.pathname==="/tools/basic-arithmetic/"&&location.search==="?embed=1"&&document.body.classList.contains("embed-mode"));
