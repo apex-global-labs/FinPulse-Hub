@@ -40,7 +40,7 @@ jobs:
         run: |
           mkdir -p lighthouse-reports
           CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
-          npx lighthouse "http://127.0.0.1:4173/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=./lighthouse-reports/mobile-home.report.json
+          npx lighthouse "http://127.0.0.1:4173/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --save-assets --output-path=./lighthouse-reports/mobile-home.report.json
           npx lighthouse "http://127.0.0.1:4173/tools/vat-gst/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=./lighthouse-reports/mobile-tool.report.json
       - name: Audit desktop homepage and final tool route
         run: |
@@ -65,6 +65,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: finpulse-country-data-pilot-lighthouse-reports
-          path: lighthouse-reports/*.report.json
+          path: lighthouse-reports/*
           if-no-files-found: error
           retention-days: 30
