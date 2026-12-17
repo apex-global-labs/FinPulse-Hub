@@ -560,9 +560,7 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  .home-route #tool-links{grid-template-columns:minmax(0,1fr);align-items:start;gap:12px}
  .home-route .tool-category-group{content-visibility:auto;contain-intrinsic-size:auto 320px}
  .home-route .tool-subcategory-group{content-visibility:auto;contain-intrinsic-size:auto 180px}
- .site-marquee-track{animation:none;transform:none;width:100%;min-width:0;gap:0;justify-content:center}
- .site-marquee-track span[aria-hidden="true"]{display:none}
- .site-marquee-track span:first-child{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ /* Preserve the scrolling marquee on mobile; the 24s duration is set above. */
 }
 
 @media(max-width:650px){
