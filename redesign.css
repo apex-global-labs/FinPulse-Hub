@@ -564,3 +564,8 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  .site-marquee-track span[aria-hidden="true"]{display:none}
  .site-marquee-track span:first-child{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
+
+@media(max-width:650px){
+ /* Keep the first directory links directly actionable; defer the rest below the fold. */
+ .home-route #tool-links .tool-category-group:first-child .tool-subcategory-group:first-of-type{content-visibility:visible;contain-intrinsic-size:none}
+}
