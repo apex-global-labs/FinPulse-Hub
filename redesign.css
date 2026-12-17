@@ -581,3 +581,6 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 
 /* WCAG 2.2 target-size: make directory links comfortably tappable. */
 .home-route .tool-category-group li a,.home-route .tool-subcategory-group li a{display:flex;align-items:center;min-height:32px;padding-block:6px}
+
+/* Keep off-screen calculator categories out of the initial mobile layout pass. */
+.home-route .tool-category-group{content-visibility:auto;contain-intrinsic-size:auto 900px}
