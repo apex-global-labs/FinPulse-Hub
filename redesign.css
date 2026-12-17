@@ -593,4 +593,4 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 
 
 /* Reserve the desktop tool sidebar category list before its client-side population. */
-.tool-route #categories{height:520px;min-height:520px;overflow-y:auto}
+@media(min-width:761px){.tool-route #categories{height:520px;min-height:520px;overflow-y:auto}}
