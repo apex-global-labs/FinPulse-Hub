@@ -578,3 +578,12 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 /* Keep the route-specific selector at equal-or-higher specificity after class activation. */
 html.home-route #quick-calculator[open]{height:368px;}
 @media(max-width:650px){html.home-route #quick-calculator[open]{height:425px;}}
+
+
+/* Native details-content slot must have a stable box before its child route styles apply. */
+#quick-calculator[open]::details-content{height:330px;}
+@media(max-width:650px){#quick-calculator[open]::details-content{height:391px;}}
+@media(max-width:650px){
+ .home-route #tool-links .tool-category-group:first-child{content-visibility:visible;contain-intrinsic-size:none}
+ .home-route #tool-links .tool-category-group:first-child .tool-subcategory-group{content-visibility:visible;contain-intrinsic-size:none}
+}
