@@ -65,7 +65,7 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
    assert.ok(toolFooterLayout.scroll<=toolFooterLayout.viewport+1,"tool page horizontal overflow at footer at "+width+"px: "+JSON.stringify(toolFooterLayout));
    assert.ok(toolFooterLayout.footer.top>=Math.max(toolFooterLayout.main.bottom,toolFooterLayout.app.bottom)-1,"tool page footer overlaps preceding main/app content at "+width+"px: "+JSON.stringify(toolFooterLayout));
    await page.goto(base+"/",{waitUntil:"domcontentloaded"});
-   await page.locator("#tool-links[data-search-ready=\"true\"]").waitFor();
+   await page.locator("#tool-links[data-search-ready=\"true\"]").waitFor({state:"attached"});
    await page.locator("#about").scrollIntoViewIfNeeded();
    const layout=await page.evaluate(()=>{
     const rect=e=>{const r=e.getBoundingClientRect();return {top:r.top,bottom:r.bottom,left:r.left,right:r.right,width:r.width,height:r.height}};

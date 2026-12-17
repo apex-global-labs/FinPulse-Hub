@@ -24,10 +24,10 @@ test("mobile search stays directly below the sticky header with Global Settings 
     for (const width of [320, 375]) {
       const page = await browser.newPage({ viewport: { width, height: 812 }, isMobile: true, hasTouch: true });
       await page.goto("http://127.0.0.1:" + server.address().port);
-      await page.locator("#tool-links[data-search-ready=\"true\"]").waitFor();
+      await page.locator("#tool-links[data-search-ready=\"true\"]").waitFor({state:"attached"});
       await page.locator("#tool-search-bar").waitFor();
       await page.locator("#global-context-panel > summary").waitFor();
-      await page.locator("#tool-links a").nth(219).waitFor();
+      await page.locator("#tool-links a").nth(219).waitFor({state:"attached"});
 
       const initial = await page.evaluate(() => {
         const header = document.querySelector("header").getBoundingClientRect();
