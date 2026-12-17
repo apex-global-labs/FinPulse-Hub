@@ -5,6 +5,14 @@
   const directory=document.getElementById("tool-links");
   const count=document.getElementById("tool-count");
   if(!form||!input||!directory)return;
+  const emptyState=document.createElement("p");
+  emptyState.id="tool-search-empty-state";
+  emptyState.className="tool-search-empty-state";
+  emptyState.setAttribute("role","status");
+  emptyState.setAttribute("aria-live","polite");
+  emptyState.textContent="No calculators match your search.";
+  emptyState.hidden=true;
+  directory.before(emptyState);
   const normalize=value=>String(value||"").trim().toLocaleLowerCase();
   const filter=()=>{
     const query=normalize(input.value);
@@ -25,6 +33,7 @@
       category.hidden=!categoryVisible;
     });
     if(count)count.textContent=String(visibleCount);
+    emptyState.hidden=!query||visibleCount>0;
     directory.setAttribute("aria-live","polite");
   };
   input.addEventListener("input",filter);

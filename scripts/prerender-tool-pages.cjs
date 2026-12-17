@@ -23,6 +23,7 @@ async function main(){
    await page.locator("#app .heading h2").waitFor({timeout:30000});await page.locator("#formula-panel").waitFor();await page.locator(".seo-content").waitFor();
    await page.waitForFunction(()=>{const n=document.querySelector("#tool-structured-data");try{return !!n&&JSON.parse(n.textContent)["@graph"]?.length>=2}catch{return false}},{timeout:15000});
    assert.equal(await page.locator("#app .heading h2").innerText(),name,"Registry/mapping name mismatch: "+id);
+   await page.evaluate(()=>document.querySelectorAll('script[data-route-loaded="true"]').forEach(script=>script.remove()));
    let html=await page.content();html=html.replace('data-app-ready="true"','data-app-ready="false"');
    html=html.replace(/<html([^>]*)>/i,'<html$1 data-static-prerender="true" data-static-canonical="'+canonical+'" data-tool-id="'+id+'">');
    html=html.replace("<head>",'<head><base href="../../"><script src="../../seo-prerender-bootstrap.js"></script>');

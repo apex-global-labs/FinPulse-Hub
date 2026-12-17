@@ -25,7 +25,7 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
  try{
   for(const width of [360,375,390]){
    const page=await browser.newPage({viewport:{width,height:844},isMobile:true,hasTouch:true,bypassCSP:true});
-   const errors=[],consoleErrors=[];page.on("pageerror",error=>errors.push(error.message));page.on("console",message=>{if(message.type()==="error")consoleErrors.push(message.text())});
+   const errors=[],consoleErrors=[],scriptRequests=[];page.on("pageerror",error=>errors.push(error.message));page.on("console",message=>{if(message.type()==="error")consoleErrors.push(message.text())});page.on("request",request=>{if(request.resourceType()==="script")scriptRequests.push(new URL(request.url()).pathname)});
    await page.goto(base+"/?tool=basic-arithmetic#tools",{waitUntil:"domcontentloaded"});
    await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
    await page.getByRole("heading",{name:"Basic Arithmetic Calculator",exact:true}).waitFor();
@@ -36,18 +36,26 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
     console.error("[clean-route-mobile-diagnostic]",JSON.stringify({width,location:locationState,pageErrors:errors,consoleErrors},null,2));
     throw new Error("Legacy clean URL normalization timed out; diagnostic="+JSON.stringify({width,location:locationState,pageErrors:errors,consoleErrors})+"; cause="+error.message);
    }
+   scriptRequests.length=0;
    await page.goto(base+"/tools/basic-arithmetic/?embed=1",{waitUntil:"domcontentloaded"});
+   await page.waitForLoadState("load");
+   assert.equal(scriptRequests.some(path=>path.endsWith("/app.js")),false,"static calculator route should defer calculator bundles until interaction");
+   await page.locator("#f-a").fill("19");
    await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
+   assert.ok(scriptRequests.some(path=>path.endsWith("/app.js")),"first calculator interaction should load the calculator app");
+   assert.equal(await page.locator("#f-a").inputValue(),"19","first interaction value should survive lazy hydration");
+   await page.waitForFunction(()=>document.querySelector("#app .result .value")?.textContent.trim()==="23");
    await page.waitForFunction(()=>{const params=new URLSearchParams(location.search);return location.pathname==="/tools/basic-arithmetic/"&&location.hash===""&&!params.has("tool")&&params.get("embed")==="1"&&document.body.classList.contains("embed-mode")});
    assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://finpulsehub.net/tools/basic-arithmetic/");
    assert.equal(await page.locator(".tool-route").count(),1);
    await page.goto(base+"/tools/basic-arithmetic/?tool=basic-arithmetic#tools",{waitUntil:"domcontentloaded"});
+   await page.waitForFunction(()=>location.pathname==="/tools/basic-arithmetic/"&&!new URLSearchParams(location.search).has("tool")&&location.hash==="");
+   await page.evaluate(()=>window.FinPulseHydrate());
    await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
    await page.waitForFunction(()=>{const params=new URLSearchParams(location.search);return location.pathname==="/tools/basic-arithmetic/"&&location.hash===""&&!params.has("tool")&&params.get("v_a")==="12"&&params.get("v_op")==="+"&&params.get("v_b")==="4"});
    const toolOverflow=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
    assert.ok(toolOverflow.scroll<=toolOverflow.width+1,"tool page horizontal overflow at "+width+"px: "+JSON.stringify(toolOverflow));
    await page.goto(base+"/tools/basic-arithmetic/",{waitUntil:"domcontentloaded"});
-   await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
    await page.getByRole("heading",{name:"Basic Arithmetic Calculator",exact:true}).waitFor();
    await page.locator("footer").scrollIntoViewIfNeeded();
    const toolFooterLayout=await page.evaluate(()=>{
@@ -94,7 +102,7 @@ test("directory search supports live typing, Search button and clear on desktop 
  try{
   for(const viewport of [{width:1440,height:900,mobile:false},{width:360,height:844,mobile:true},{width:375,height:844,mobile:true},{width:390,height:844,mobile:true}]){
    const page=await browser.newPage({viewport:{width:viewport.width,height:viewport.height},isMobile:viewport.mobile,hasTouch:viewport.mobile,bypassCSP:true});
-   const errors=[];page.on("pageerror",error=>errors.push(error.message));
+   const errors=[],consoleErrors=[];page.on("pageerror",error=>errors.push(error.message));page.on("console",message=>{if(message.type()==="error")consoleErrors.push(message.text())});
    await page.goto(base+"/",{waitUntil:"domcontentloaded"});
    await page.locator('#tool-links[data-search-ready="true"]').waitFor({timeout:30000});
    const input=page.locator("#search"),button=page.locator(".tool-search-submit"),links=page.locator("#tool-links a");
@@ -108,10 +116,38 @@ test("directory search supports live typing, Search button and clear on desktop 
    await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).waitFor({state:"visible"});
    assert.equal(await page.evaluate(()=>window.__directorySearchSubmitCount),1,"Search button must trigger the search form submit event at "+viewport.width+"px");
    assert.equal(await input.inputValue(),"Mortgage Calculator","Search button should submit the current query at "+viewport.width+"px");
+   await input.fill("MORTGAGE CALCUL");
+   await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).waitFor({state:"visible"});
+   assert.ok(await page.locator("#tool-links li:not([hidden]) a").count()>0,"uppercase partial English search should retain matching tools at "+viewport.width+"px");
+   await input.fill("বাংলা");
+   await page.locator("#tool-search-empty-state").waitFor({state:"visible"});
+   assert.equal(await page.locator("#tool-search-empty-state").textContent(),"No calculators match your search.","Bengali Unicode input should show the English-only no-results message at "+viewport.width+"px");
+   assert.equal(await page.locator("#tool-links li:not([hidden]) a").count(),0,"Bengali input should not match English-only tool names at "+viewport.width+"px");
+   await input.fill("no-such-calculator-9e18");
+   await page.locator("#tool-search-empty-state").waitFor({state:"visible"});
+   assert.equal(await page.locator("#tool-links li:not([hidden]) a").count(),0,"unmatched English input should show no results at "+viewport.width+"px");
    await input.fill("");
    await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length===220);
    assert.equal(await links.count(),220,"clearing search should restore all 220 tools at "+viewport.width+"px");
+   assert.equal(await page.locator("#tool-search-empty-state").isHidden(),true,"clearing search should hide the no-results message at "+viewport.width+"px");
+   if(viewport.width===1440){
+    await input.fill("Mortgage Calculator");
+    const result=page.getByRole("link",{name:"Mortgage Calculator",exact:true});
+    const href=await result.getAttribute("href");
+    await result.click();
+    await page.waitForURL(url=>url.pathname==="/tools/mortgage/"&&!url.searchParams.has("tool")&&url.hash==="");
+    assert.ok(href.includes("tools/mortgage/"),"search result should link to the matching tool route");
+    await page.getByRole("heading",{name:"Mortgage Calculator",exact:true}).waitFor();
+    await page.goBack();
+    await page.waitForURL(url=>url.pathname==="/");
+    assert.equal(await page.locator("#search").inputValue(),"","search query should not alter the homepage URL or history state");
+    await page.goForward();
+    await page.waitForURL(url=>url.pathname==="/tools/mortgage/"&&!url.searchParams.has("tool")&&url.hash==="");
+    await page.reload();
+    await page.getByRole("heading",{name:"Mortgage Calculator",exact:true}).waitFor();
+   }
    assert.deepEqual(errors,[],"search interaction should not cause runtime errors at "+viewport.width+"px");
+   assert.deepEqual(consoleErrors,[],"search interaction should not cause console errors at "+viewport.width+"px");
    await page.close();
   }
  }finally{await browser.close();await new Promise(resolveClose=>server.close(resolveClose));}

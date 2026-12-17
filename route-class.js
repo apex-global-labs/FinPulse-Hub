@@ -1,15 +1,358 @@
 "use strict";
-const routeParams=new URLSearchParams(window.location.search);
-const isToolRoute=routeParams.has("tool")||document.documentElement.dataset.staticPrerender==="true"||Boolean(document.documentElement.dataset.toolId)||document.documentElement.classList.contains("tool-route");
-let theme="light";try{theme=localStorage.getItem("finpulse-theme-v1")==="dark"?"dark":"light"}catch{}
-document.documentElement.dataset.theme=theme;
-const toggle=document.getElementById("theme-toggle");
-if(toggle){const syncTheme=()=>{theme=document.documentElement.dataset.theme==="dark"?"dark":"light";toggle.textContent=theme==="dark"?"Light mode":"Dark mode";toggle.setAttribute("aria-pressed",String(theme==="dark"))};syncTheme();toggle.addEventListener("click",()=>{theme=theme==="dark"?"light":"dark";document.documentElement.dataset.theme=theme;syncTheme();try{localStorage.setItem("finpulse-theme-v1",theme)}catch{}})}
-const year=document.getElementById("year");if(year)year.textContent=String(new Date().getFullYear());
-const declarations=[...document.querySelectorAll('script[type="application/finpulse-route"][src]')];
-const homeOnly=new Set(["global-context.js","home-calculator-core.js","home-calculator.js"]);
-const deferredHome=[];
-if(!isToolRoute){const searchInput=document.getElementById("search");const directory=document.getElementById("tool-links");directory?.setAttribute("data-search-ready","true");let searchLoaded=false,searchLoading=false;searchInput?.addEventListener("input",event=>{if(searchLoaded)return;event.stopImmediatePropagation();if(searchLoading)return;searchLoading=true;const script=document.createElement("script");script.src="home-directory-search.js";script.onload=()=>{searchLoaded=true;searchInput.dispatchEvent(new Event("input",{bubbles:true}))};script.onerror=()=>{searchLoading=false};document.body.appendChild(script)},true)}
-function loadDeferredHome(){if(!deferredHome.length)return;const files=deferredHome.splice(0);for(const file of files){const script=document.createElement("script");script.src=file;script.async=false;script.dataset.routeLoaded="true";document.body.appendChild(script)}}
-declarations.forEach(declaration=>{const src=declaration.getAttribute("src");const file=src.split("/").pop();if(file==="home-directory-search.js")return;if(!isToolRoute&&!homeOnly.has(file))return;if(isToolRoute&&homeOnly.has(file)&&file!=="global-context.js")return;if(!isToolRoute&&(file==="home-calculator-core.js"||file==="home-calculator.js")){deferredHome.push(src);return}const script=declaration.cloneNode(false);script.type="text/javascript";script.async=false;script.removeAttribute("defer");script.dataset.routeLoaded="true";document.body.appendChild(script)});
-if(!isToolRoute&&deferredHome.length){const calculator=document.getElementById("home-calculator");const activate=()=>{loadDeferredHome();calculator?.removeEventListener("pointerover",activate);calculator?.removeEventListener("focusin",activate);calculator?.removeEventListener("touchstart",activate)};calculator?.addEventListener("pointerover",activate,{once:true,passive:true});calculator?.addEventListener("focusin",activate,{once:true});calculator?.addEventListener("touchstart",activate,{once:true,passive:true});const deferStarted=performance.now();const idleActivate=()=>{const remaining=8000-(performance.now()-deferStarted);if(remaining>0){window.setTimeout(idleActivate,remaining);return}activate()};if("requestIdleCallback" in window)window.requestIdleCallback(idleActivate,{timeout:8000});else window.setTimeout(activate,8000)}
+const routeParams = new URLSearchParams(location.search);
+const root = document.documentElement;
+window.FinPulseInitialToolId = routeParams.get("tool") || root.dataset.toolId || null;
+const isToolRoute =
+  routeParams.has("tool") ||
+  root.dataset.staticPrerender === "true" ||
+  Boolean(root.dataset.toolId) ||
+  root.classList.contains("tool-route");
+const isStaticToolRoute =
+  isToolRoute && root.dataset.staticPrerender === "true";
+if (isStaticToolRoute && routeParams.has("tool")) {
+  const searchParams = new URLSearchParams(location.search);
+  const requestedToolId = searchParams.get("tool");
+  searchParams.delete("tool");
+  const pathname =
+    requestedToolId && requestedToolId !== root.dataset.toolId
+      ? `/tools/${encodeURIComponent(requestedToolId)}/`
+      : location.pathname;
+  const search = searchParams.toString();
+  history.replaceState(
+    history.state,
+    "",
+    `${pathname}${search ? `?${search}` : ""}`,
+  );
+}
+let theme = "light";
+try {
+  theme = localStorage.getItem("finpulse-theme-v1") === "dark" ? "dark" : "light";
+} catch {}
+root.dataset.theme = theme;
+const toggle = document.getElementById("theme-toggle");
+if (toggle) {
+  const syncTheme = () => {
+    theme = root.dataset.theme === "dark" ? "dark" : "light";
+    toggle.textContent = theme === "dark" ? "Light mode" : "Dark mode";
+    toggle.setAttribute("aria-pressed", String(theme === "dark"));
+  };
+  syncTheme();
+  toggle.addEventListener("click", () => {
+    theme = theme === "dark" ? "light" : "dark";
+    root.dataset.theme = theme;
+    syncTheme();
+    try {
+      localStorage.setItem("finpulse-theme-v1", theme);
+    } catch {}
+  });
+}
+const year = document.getElementById("year");
+if (year) year.textContent = String(new Date().getFullYear());
+
+const declarations = [
+  ...document.querySelectorAll('script[type="application/finpulse-route"][src]'),
+];
+const loadedScripts = new Map();
+const pendingValues = new Map();
+const homeOnly = new Set([
+  "global-context.js",
+  "home-calculator-core.js",
+  "home-calculator.js",
+]);
+const deferredHome = [];
+let pendingAction = null;
+let pendingSubmit = null;
+let hydrationPromise = null;
+
+function loadScript(declaration) {
+  const src = declaration.getAttribute("src");
+  if (loadedScripts.has(src)) return loadedScripts.get(src);
+  const script = declaration.cloneNode(false);
+  script.type = "text/javascript";
+  script.async = false;
+  script.removeAttribute("defer");
+  script.dataset.routeLoaded = "true";
+  const promise = new Promise((resolve, reject) => {
+    script.addEventListener("load", resolve, { once: true });
+    script.addEventListener(
+      "error",
+      () => reject(new Error(`Failed to load route script: ${src}`)),
+      { once: true },
+    );
+    document.body.appendChild(script);
+  });
+  loadedScripts.set(src, promise);
+  promise.catch(() => loadedScripts.delete(src));
+  return promise;
+}
+
+function waitForAppReady() {
+  if (root.dataset.appReady === "true") return Promise.resolve();
+  return new Promise((resolve, reject) => {
+    const observer = new MutationObserver(() => {
+      if (root.dataset.appReady === "true") {
+        clearTimeout(timeout);
+        observer.disconnect();
+        resolve();
+      }
+    });
+    const timeout = setTimeout(() => {
+      observer.disconnect();
+      reject(new Error("Calculator app did not become ready after loading"));
+    }, 30000);
+    observer.observe(root, {
+      attributes: true,
+      attributeFilter: ["data-app-ready"],
+    });
+  });
+}
+
+function startToolHydration() {
+  if (hydrationPromise) return hydrationPromise;
+  root.dataset.appLoading = "true";
+  document.getElementById("app")?.setAttribute("aria-busy", "true");
+  hydrationPromise = Promise.all(declarations.map(loadScript))
+    .then(waitForAppReady)
+    .then(() => {
+      for (const [id, value] of pendingValues) {
+        const control = document.getElementById(id);
+        if (!control) continue;
+        control.value = value;
+        control.dispatchEvent(new Event("input", { bubbles: true }));
+        control.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+      pendingValues.clear();
+      delete root.dataset.appLoading;
+      document.getElementById("app")?.removeAttribute("aria-busy");
+      if (pendingSubmit) {
+        document.getElementById(pendingSubmit)?.requestSubmit();
+        pendingSubmit = null;
+      } else if (pendingAction) {
+        const action = pendingAction;
+        pendingAction = null;
+        const button = action.id
+          ? document.getElementById(action.id)
+          : action.preset !== undefined
+            ? document.querySelector(
+                `#app [data-preset="${CSS.escape(action.preset)}"]`,
+              )
+            : action.category !== undefined
+              ? document.querySelector(
+                  `#categories [data-cat="${CSS.escape(action.category)}"]`,
+                )
+              : null;
+        if (button) button.click();
+        else if (action.formId) {
+          document.getElementById(action.formId)?.requestSubmit();
+        }
+      }
+      return true;
+    })
+    .catch((error) => {
+      delete root.dataset.appLoading;
+      document.getElementById("app")?.removeAttribute("aria-busy");
+      hydrationPromise = null;
+      throw error;
+    });
+  return hydrationPromise;
+}
+
+function relevantTarget(target) {
+  return (
+    target instanceof Element &&
+    target.closest("#app, #categories, #tool-search-bar, #global-context-panel")
+  );
+}
+function rememberControl(target) {
+  if (
+    target instanceof HTMLInputElement ||
+    target instanceof HTMLSelectElement ||
+    target instanceof HTMLTextAreaElement
+  ) {
+    if (target.id) pendingValues.set(target.id, target.value);
+  }
+}
+function hydrateOnInteraction(event) {
+  if (
+    !isStaticToolRoute ||
+    root.dataset.appReady === "true" ||
+    !relevantTarget(event.target)
+  ) {
+    return;
+  }
+  rememberControl(event.target);
+  startToolHydration().catch((error) => console.error(error));
+}
+
+function hasSavedCountryState() {
+  try {
+    const savedContext = JSON.parse(
+      localStorage.getItem("finpulse-global-context-v1") || "null",
+    );
+    if (savedContext?.countryCode || savedContext?.financialJurisdiction) {
+      return true;
+    }
+    const prefix = "finpulse:country-pilot:";
+    for (let index = 0; index < localStorage.length; index += 1) {
+      const key = localStorage.key(index);
+      if (key?.startsWith(prefix) && key.includes(`:${root.dataset.toolId}:`)) {
+        return true;
+      }
+    }
+  } catch {}
+  return false;
+}
+
+if (isStaticToolRoute) {
+  window.FinPulseHydrate = startToolHydration;
+  document.addEventListener("focusin", hydrateOnInteraction, true);
+  document.addEventListener("input", hydrateOnInteraction, true);
+  document.addEventListener("change", hydrateOnInteraction, true);
+  document.addEventListener(
+    "click",
+    (event) => {
+      if (
+        root.dataset.appReady === "true" ||
+        !relevantTarget(event.target)
+      ) {
+        return;
+      }
+      const button = event.target.closest("button");
+      if (button) {
+        if (button.id) pendingAction = { id: button.id };
+        else if (button.dataset.preset !== undefined) {
+          pendingAction = { preset: button.dataset.preset };
+        } else if (button.dataset.cat !== undefined) {
+          pendingAction = { category: button.dataset.cat };
+        } else if (button.type === "submit" && button.form?.id) {
+          pendingAction = { formId: button.form.id };
+        }
+        if (pendingAction) event.preventDefault();
+      }
+      startToolHydration().catch((error) => console.error(error));
+    },
+    true,
+  );
+  document.addEventListener(
+    "submit",
+    (event) => {
+      if (
+        root.dataset.appReady === "true" ||
+        !relevantTarget(event.target)
+      ) {
+        return;
+      }
+      pendingSubmit = event.target.id;
+      event.preventDefault();
+      startToolHydration().catch((error) => console.error(error));
+    },
+    true,
+  );
+} else {
+  if (!isToolRoute) {
+    const searchInput = document.getElementById("search");
+    const directory = document.getElementById("tool-links");
+    directory?.setAttribute("data-search-ready", "true");
+    let searchLoaded = false;
+    let searchLoading = false;
+    searchInput?.addEventListener(
+      "input",
+      (event) => {
+        if (searchLoaded) return;
+        event.stopImmediatePropagation();
+        if (searchLoading) return;
+        searchLoading = true;
+        const script = document.createElement("script");
+        script.src = "home-directory-search.js";
+        script.addEventListener(
+          "load",
+          () => {
+            searchLoaded = true;
+            searchInput.dispatchEvent(new Event("input", { bubbles: true }));
+          },
+          { once: true },
+        );
+        script.addEventListener(
+          "error",
+          () => {
+            searchLoading = false;
+            console.error(new Error("Failed to load home-directory-search.js"));
+          },
+          { once: true },
+        );
+        document.body.appendChild(script);
+      },
+      true,
+    );
+  }
+  declarations.forEach((declaration) => {
+    const src = declaration.getAttribute("src");
+    const file = src.split("/").pop();
+    if (file === "home-directory-search.js") return;
+    if (!isToolRoute && !homeOnly.has(file)) return;
+    if (isToolRoute && homeOnly.has(file) && file !== "global-context.js") return;
+    if (!isToolRoute && file === "global-context.js") return;
+    if (
+      !isToolRoute &&
+      (file === "home-calculator-core.js" || file === "home-calculator.js")
+    ) {
+      deferredHome.push(src);
+      return;
+    }
+    loadScript(declaration).catch((error) => console.error(error));
+  });
+  if (!isToolRoute) {
+    document
+      .getElementById("global-context-panel")
+      ?.addEventListener("toggle", (event) => {
+        if (!event.currentTarget.open) return;
+        const declaration = declarations.find((script) =>
+          script.getAttribute("src")?.endsWith("global-context.js"),
+        );
+        if (declaration) {
+          loadScript(declaration).catch((error) => console.error(error));
+        }
+      });
+    const activateHomeCalculator = () => {
+      const files = deferredHome.splice(0);
+      files.forEach((src) => {
+        const declaration = declarations.find(
+          (script) => script.getAttribute("src") === src,
+        );
+        if (declaration) {
+          loadScript(declaration).catch((error) => console.error(error));
+        }
+      });
+    };
+    const calculator = document.getElementById("home-calculator");
+    calculator?.addEventListener("pointerover", activateHomeCalculator, {
+      once: true,
+      passive: true,
+    });
+    calculator?.addEventListener("focusin", activateHomeCalculator, {
+      once: true,
+    });
+    calculator?.addEventListener("touchstart", activateHomeCalculator, {
+      once: true,
+      passive: true,
+    });
+    if (deferredHome.length) {
+      const deferStarted = performance.now();
+      const idleActivate = () => {
+        const remaining = 8000 - (performance.now() - deferStarted);
+        if (remaining > 0) window.setTimeout(idleActivate, remaining);
+        else activateHomeCalculator();
+      };
+      if ("requestIdleCallback" in window) {
+        window.requestIdleCallback(idleActivate, { timeout: 8000 });
+      } else {
+        window.setTimeout(activateHomeCalculator, 8000);
+      }
+    }
+
+  }
+}
+
+if (isStaticToolRoute && hasSavedCountryState()) {
+  startToolHydration().catch((error) => console.error(error));
+}

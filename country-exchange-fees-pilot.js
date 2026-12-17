@@ -1,5 +1,5 @@
 (()=>{"use strict";
-if(document.documentElement.dataset.staticPrerender==="true")return;
+if(document.documentElement.dataset.staticPrerender==="true"&&document.documentElement.dataset.toolId!=="exchange-fees")return;
 const $=s=>document.querySelector(s),runtime=()=>window.FinPulseCountryData,context=()=>window.FinPulseGlobalContext?.get()||{},store={from:"finpulse:country-pilot:exchange-fees:from:",rate:"finpulse:country-pilot:exchange-fees:rate:"};
 let form=null,fromState=null,rateState=null,controller=null,applying=false,busy=false,requestVersion=0;
 function country(){return context().countryCode||null}
@@ -11,7 +11,7 @@ function abort(){requestVersion++;if(controller){controller.abort();controller=n
 function setNoteForState(){if(!fromState||!rateState)return;const c=country();if(fromState.mode==="manual")note("Manual source-currency override is active. It remains selected until country change or reset.");else if(!c)note("Choose a country to suggest the source currency, or enter a currency and rate manually. Frankfurter rates are reference data.");else if(rateState.mode==="manual")note("Manual exchange-rate override is active for "+pairKey($("#f-from").value,$("#f-to").value)+". It will not be replaced automatically.");else note("Country "+c+" suggests "+$("#f-from").value+". Submit to fetch a published Frankfurter reference rate; unsupported pairs remain editable.");}
 function rateStorageKey(){return store.rate+(country()||"manual")+":"+pairKey($("#f-from")?.value,$("#f-to")?.value)}
 function init(){
- if(new URLSearchParams(location.search).get("tool")!=="exchange-fees")return;
+ if(window.FinPulseInitialToolId!=="exchange-fees"&&document.documentElement.dataset.toolId!=="exchange-fees"&&new URLSearchParams(location.search).get("tool")!=="exchange-fees")return;
  if(form||!$("#form")||!$("#f-from")||!$("#f-to")||!$("#f-rate"))return;
  form=$("#form");const r=runtime();if(!r)return;
  const c=country(),resolved=c?r.resolve(c,"exchange-fees"):null,suggested=resolved?.currency?.value||null;
@@ -21,10 +21,10 @@ function init(){
  else fromState=r.createFieldState("from",c);
  rateState=r.restoreFieldState(localStorage,store.rate+(c||"manual")+":"+pairKey($("#f-from").value,$("#f-to").value),"rate",c);
  if(rateState.mode==="manual")$("#f-rate").value=String(rateState.value);
- const status=document.createElement("p");status.id="exchange-fees-country-status";status.className="preset-hint";status.setAttribute("aria-live","polite");
- const refresh=document.createElement("button");refresh.type="button";refresh.id="exchange-fees-fetch-rate";refresh.className="btn secondary";refresh.textContent="Get latest reference rate";
- const reset=document.createElement("button");reset.type="button";reset.id="exchange-fees-reset-auto";reset.className="btn secondary";reset.textContent="Reset to automatic country data";
- const anchor=$("#f-to")?.closest(".field")||form;anchor.after(status);status.after(refresh,reset);
+ const status=document.getElementById("exchange-fees-country-status")||document.createElement("p");status.id="exchange-fees-country-status";status.className="preset-hint";status.setAttribute("aria-live","polite");
+ const refresh=document.getElementById("exchange-fees-fetch-rate")||document.createElement("button");refresh.type="button";refresh.id="exchange-fees-fetch-rate";refresh.className="btn secondary";refresh.textContent="Get latest reference rate";
+ const reset=document.getElementById("exchange-fees-reset-auto")||document.createElement("button");reset.type="button";reset.id="exchange-fees-reset-auto";reset.className="btn secondary";reset.textContent="Reset to automatic country data";
+ const anchor=$("#f-to")?.closest(".field")||form;if(!status.isConnected)anchor.after(status);if(!refresh.isConnected)status.after(refresh);if(!reset.isConnected)refresh.after(reset);
  setNoteForState();
  $("#f-from").addEventListener("change",()=>{if(applying)return;abort();fromState=r.applyManualOverride(fromState||r.createFieldState("from",country()),$("#f-from").value);rateState=r.resetToAuto(rateState||r.createFieldState("rate",country()));persist();setNoteForState()});
  $("#f-to").addEventListener("change",()=>{if(applying)return;abort();rateState=r.resetToAuto(r.createFieldState("rate",country()));persist();setNoteForState()});

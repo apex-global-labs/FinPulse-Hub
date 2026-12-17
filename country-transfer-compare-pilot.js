@@ -1,5 +1,5 @@
 (()=>{"use strict";
-if(document.documentElement.dataset.staticPrerender==="true")return;
+if(document.documentElement.dataset.staticPrerender==="true"&&document.documentElement.dataset.toolId!=="transfer-compare")return;
 const $=s=>document.querySelector(s),runtime=()=>window.FinPulseCountryData,context=()=>window.FinPulseGlobalContext?.get()||{};
 const keys={from:"finpulse:country-pilot:transfer-compare:from:",rate:"finpulse:country-pilot:transfer-compare:rate:"};
 let form=null,fromState=null,rateState=null,controller=null,applying=false,busy=false,version=0;
@@ -15,7 +15,7 @@ function sourceFor(c){return runtime().resolve(c,"transfer-compare").currency?.v
 function stateNote(){if(!fromState||!rateState)return;const p=pair();if(fromState.mode==="manual")note("Manual source-currency override is active. Country changes or Reset return to the country suggestion.");else if(!country())note("Choose a country to suggest the source currency. The recipient currency and rate remain editable; rates are reference data.");else if(rateState.mode==="manual")note("Manual reference-rate override is active for "+pairId(p)+". It is retained until the currency pair, country or reset changes.");else note("Country "+country()+" suggests "+p.from+". Submit to fetch the selected "+pairId(p)+" Frankfurter reference rate.");}
 function restorePairRate(c,p){const r=runtime();rateState=r.restoreFieldState(localStorage,rateKey(c,p),"rate",c);if(rateState.mode==="manual")$("#f-rate").value=String(rateState.value);else $("#f-rate").value=""}
 function init(){
- if(new URLSearchParams(location.search).get("tool")!=="transfer-compare")return;
+ if(window.FinPulseInitialToolId!=="transfer-compare"&&document.documentElement.dataset.toolId!=="transfer-compare"&&new URLSearchParams(location.search).get("tool")!=="transfer-compare")return;
  if(form||!$("#form")||!$("#f-from")||!$("#f-to")||!$("#f-rate"))return;
  form=$("#form");const r=runtime();if(!r)return;
  const c=country(),suggested=sourceFor(c);
@@ -24,10 +24,10 @@ function init(){
  else if(suggested){fromState=r.createFieldState("from",c,suggested);$("#f-from").value=suggested}
  else fromState=r.createFieldState("from",c);
  restorePairRate(c,pair());
- const status=document.createElement("p");status.id="transfer-compare-country-status";status.className="preset-hint";status.setAttribute("aria-live","polite");
- const refresh=document.createElement("button");refresh.type="button";refresh.id="transfer-compare-fetch-rate";refresh.className="btn secondary";refresh.textContent="Get latest reference rate";
- const reset=document.createElement("button");reset.type="button";reset.id="transfer-compare-reset-auto";reset.className="btn secondary";reset.textContent="Reset to automatic country data";
- const anchor=$("#f-to").closest(".field")||form;anchor.after(status);status.after(refresh,reset);stateNote();
+ const status=document.getElementById("transfer-compare-country-status")||document.createElement("p");status.id="transfer-compare-country-status";status.className="preset-hint";status.setAttribute("aria-live","polite");
+ const refresh=document.getElementById("transfer-compare-fetch-rate")||document.createElement("button");refresh.type="button";refresh.id="transfer-compare-fetch-rate";refresh.className="btn secondary";refresh.textContent="Get latest reference rate";
+ const reset=document.getElementById("transfer-compare-reset-auto")||document.createElement("button");reset.type="button";reset.id="transfer-compare-reset-auto";reset.className="btn secondary";reset.textContent="Reset to automatic country data";
+ const anchor=$("#f-to").closest(".field")||form;if(!status.isConnected)anchor.after(status);if(!refresh.isConnected)status.after(refresh);if(!reset.isConnected)refresh.after(reset);stateNote();
  $("#f-from").addEventListener("change",()=>{if(applying)return;abort();fromState=r.applyManualOverride(fromState||r.createFieldState("from",country()),$("#f-from").value);const p=pair();restorePairRate(country(),p);persist();stateNote();loadRate(false,false)});
  $("#f-to").addEventListener("change",()=>{if(applying)return;abort();restorePairRate(country(),pair());persist();stateNote();loadRate(false,false)});
  $("#f-rate").addEventListener("input",()=>{if(applying)return;const value=$("#f-rate").value;if(value.trim()&&Number.isFinite(Number(value))&&Number(value)>0){abort();rateState=r.applyManualOverride(rateState||r.createFieldState("rate",country()),value);persist();stateNote()}});
