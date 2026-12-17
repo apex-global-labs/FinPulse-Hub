@@ -3,6 +3,7 @@
   const form=document.getElementById("tool-search-bar");
   const input=document.getElementById("search");
   const directory=document.getElementById("tool-links");
+  const disclosure=directory?.closest("details");
   const count=document.getElementById("tool-count");
   if(!form||!input||!directory)return;
   const emptyState=document.createElement("p");
@@ -16,6 +17,7 @@
   const normalize=value=>String(value||"").trim().toLocaleLowerCase();
   const filter=()=>{
     const query=normalize(input.value);
+    if(disclosure)disclosure.open=true;
     let visibleCount=0;
     directory.querySelectorAll(".tool-category-group").forEach(category=>{
       let categoryVisible=false;

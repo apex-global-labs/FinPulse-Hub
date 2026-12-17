@@ -34,7 +34,7 @@ header nav a{font-size:13px;color:var(--muted)}
 .home-route #app{display:none}
 .home-route #tool-directory{max-width:1180px;margin:0 auto 28px;padding:12px 22px 28px;border:0;background:transparent}
 .home-route #tool-directory h2{font-size:22px;letter-spacing:-.45px;margin:0}
-.home-route #tool-directory>p{font-size:13px;margin:5px 0 15px}
+.home-route #tool-directory-details>p{font-size:13px;margin:5px 0 15px}
 #tool-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 #tool-links .tool-card{display:flex;min-width:0;flex-direction:column;gap:8px;padding:15px;height:146px;border:1px solid var(--line);border-radius:11px;background:var(--surface);box-shadow:var(--fp-card-shadow);transition:border-color .15s,transform .15s}
 #tool-links .tool-card-skeleton{display:block;min-width:0;height:146px;border:1px solid var(--line);border-radius:11px;background:linear-gradient(110deg,var(--surface) 25%,var(--surface-soft) 38%,var(--surface) 52%);box-shadow:var(--fp-card-shadow)}
@@ -122,7 +122,7 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
 .home-route #app{display:none!important}
 .home-route #tool-directory{max-width:1180px;margin:0 auto 30px;padding:10px 22px 28px;border:0;background:transparent}
 .home-route #tool-directory h2{font-size:23px;margin:0 0 5px}
-.home-route #tool-directory>p{font-size:13px;margin:0 0 18px}
+.home-route #tool-directory-details>p{font-size:13px;margin:0 0 18px}
 .home-route #tool-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 26px;margin-top:12px}
 .home-route .tool-category-group{min-width:0}
 .home-route .tool-category-group h3{font-size:16px;font-weight:650;color:var(--green);margin:0 0 9px;padding-bottom:7px;border-bottom:1px solid var(--line)}
@@ -209,7 +209,7 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
 .home-route #quick-calculator .calc-history-empty{font-size:12px;padding:5px 2px}
 .home-route #tool-directory{padding-top:7px}
 .home-route #tool-directory h2{font-size:21px}
-.home-route #tool-directory>p{font-size:12px;margin:3px 0 10px}
+.home-route #tool-directory-details>p{font-size:12px;margin:3px 0 10px}
 @media(max-width:650px){
  .home-route #quick-calculator{margin-top:4px;margin-bottom:6px}
  .home-route #home-calculator{padding:9px}
