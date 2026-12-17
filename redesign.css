@@ -574,3 +574,7 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 /* Reserve the complete native-details shell before route styles initialize. */
 #quick-calculator[open]{height:368px;}
 @media(max-width:650px){#quick-calculator[open]{height:425px;}}
+
+/* Keep the route-specific selector at equal-or-higher specificity after class activation. */
+html.home-route #quick-calculator[open]{height:368px;}
+@media(max-width:650px){html.home-route #quick-calculator[open]{height:425px;}}
