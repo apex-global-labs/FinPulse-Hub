@@ -584,6 +584,6 @@ html.home-route #quick-calculator[open]{height:368px;}
 #quick-calculator[open]::details-content{height:330px;}
 @media(max-width:650px){#quick-calculator[open]::details-content{height:391px;}}
 @media(max-width:650px){
- .home-route #tool-links .tool-category-group:first-child{content-visibility:visible;contain-intrinsic-size:none}
- .home-route #tool-links .tool-category-group:first-child .tool-subcategory-group{content-visibility:visible;contain-intrinsic-size:none}
+ #tool-links .tool-category-group:first-child{content-visibility:visible;contain-intrinsic-size:none}
+ #tool-links .tool-category-group:first-child .tool-subcategory-group:first-of-type{content-visibility:visible;contain-intrinsic-size:none}
 }
