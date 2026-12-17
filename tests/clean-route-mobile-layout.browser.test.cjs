@@ -30,7 +30,7 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
    await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
    await page.getByRole("heading",{name:"Basic Arithmetic Calculator",exact:true}).waitFor();
    try{
-    await page.waitForFunction(()=>location.pathname==="/tools/basic-arithmetic/"&&location.search===""&&location.hash==="",{timeout:30000});
+    await page.waitForFunction(()=>{const params=new URLSearchParams(location.search);return location.pathname==="/tools/basic-arithmetic/"&&location.hash===""&&!params.has("tool")&&params.get("v_a")==="12"&&params.get("v_op")==="+"&&params.get("v_b")==="4"},{timeout:30000});
    }catch(error){
     const locationState=await page.evaluate(()=>({href:location.href,pathname:location.pathname,search:location.search,hash:location.hash,readyState:document.readyState,appReady:document.documentElement.getAttribute("data-app-ready")}));
     console.error("[clean-route-mobile-diagnostic]",JSON.stringify({width,location:locationState,pageErrors:errors,consoleErrors},null,2));
@@ -43,7 +43,7 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
    assert.equal(await page.locator(".tool-route").count(),1);
    await page.goto(base+"/tools/basic-arithmetic/?tool=basic-arithmetic#tools",{waitUntil:"domcontentloaded"});
    await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
-   await page.waitForFunction(()=>location.pathname==="/tools/basic-arithmetic/"&&location.search===""&&location.hash==="");
+   await page.waitForFunction(()=>{const params=new URLSearchParams(location.search);return location.pathname==="/tools/basic-arithmetic/"&&location.hash===""&&!params.has("tool")&&params.get("v_a")==="12"&&params.get("v_op")==="+"&&params.get("v_b")==="4"});
    const toolOverflow=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
    assert.ok(toolOverflow.scroll<=toolOverflow.width+1,"tool page horizontal overflow at "+width+"px: "+JSON.stringify(toolOverflow));
    await page.goto(base+"/",{waitUntil:"domcontentloaded"});
