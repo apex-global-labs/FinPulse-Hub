@@ -32,6 +32,9 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
    await page.waitForFunction(()=>location.pathname==="/tools/basic-arithmetic/"&&location.search===""&&location.hash==="");
    assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://finpulsehub.net/tools/basic-arithmetic/");
    assert.equal(await page.locator(".tool-route").count(),1);
+   await page.goto(base+"/tools/basic-arithmetic/?tool=basic-arithmetic#tools",{waitUntil:"domcontentloaded"});
+   await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
+   await page.waitForFunction(()=>location.pathname==="/tools/basic-arithmetic/"&&location.search===""&&location.hash==="");
    const toolOverflow=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
    assert.ok(toolOverflow.scroll<=toolOverflow.width+1,"tool page horizontal overflow at "+width+"px: "+JSON.stringify(toolOverflow));
    await page.goto(base+"/",{waitUntil:"domcontentloaded"});
