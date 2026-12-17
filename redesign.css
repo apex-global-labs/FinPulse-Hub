@@ -550,9 +550,9 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 }
 
 
-/* Reserve the calculator's measured open-state height without imposing min-height. */
-.home-route #quick-calculator[open] #home-calculator{height:330px;min-height:0;}
-@media(max-width:650px){.home-route #quick-calculator[open] #home-calculator{height:391px;min-height:0;}}
+/* Reserve the calculator's measured stable footprint while keeping it compact. */
+.home-route #quick-calculator[open] #home-calculator{height:auto;min-height:330px;}
+@media(max-width:650px){.home-route #quick-calculator[open] #home-calculator{height:auto;min-height:391px;}}
 
 
 /* Reduce mobile first-screen layout work: one directory column keeps below-fold groups skippable. */
@@ -569,20 +569,6 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  /* Keep the first directory links directly actionable; defer the rest below the fold. */
  .home-route #tool-links .tool-category-group:first-child .tool-subcategory-group:first-of-type{content-visibility:visible;contain-intrinsic-size:none}
 }
-
-
-/* Reserve the complete native-details shell before route styles initialize. */
-#quick-calculator[open]{height:368px;}
-@media(max-width:650px){#quick-calculator[open]{height:425px;}}
-
-/* Keep the route-specific selector at equal-or-higher specificity after class activation. */
-html.home-route #quick-calculator[open]{height:368px;}
-@media(max-width:650px){html.home-route #quick-calculator[open]{height:425px;}}
-
-
-/* Native details-content slot must have a stable box before its child route styles apply. */
-#quick-calculator[open]::details-content{height:330px;}
-@media(max-width:650px){#quick-calculator[open]::details-content{height:391px;}}
 @media(max-width:650px){
  #tool-links .tool-category-group:first-child{content-visibility:visible;contain-intrinsic-size:none}
  #tool-links .tool-category-group:first-child .tool-subcategory-group:first-of-type{content-visibility:visible;contain-intrinsic-size:none}
