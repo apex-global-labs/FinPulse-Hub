@@ -569,3 +569,8 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  /* Keep the first directory links directly actionable; defer the rest below the fold. */
  .home-route #tool-links .tool-category-group:first-child .tool-subcategory-group:first-of-type{content-visibility:visible;contain-intrinsic-size:none}
 }
+
+
+/* Reserve the complete native-details shell before route styles initialize. */
+#quick-calculator[open]{height:368px;}
+@media(max-width:650px){#quick-calculator[open]{height:425px;}}
