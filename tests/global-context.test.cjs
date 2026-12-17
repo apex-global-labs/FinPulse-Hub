@@ -70,6 +70,7 @@ test("English-only context ignores and drops legacy saved locale preferences",()
  vm.runInNewContext(fs.readFileSync("global-context.js","utf8"),context);
  const english=context.FinPulseGlobalContext;
  assert.equal(english.get().locale,undefined);
+ assert.equal(JSON.parse(values.get("finpulse-global-context-v1")).locale,undefined);
  assert.equal(document.documentElement.lang,"en");
  assert.equal(document.documentElement.dir,"ltr");
  assert.equal(document.documentElement.dataset.locale,undefined);
