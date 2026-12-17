@@ -84,11 +84,11 @@ test("homepage exposes accessible independent global settings and loads the modu
  const html=fs.readFileSync("index.html","utf8");
  assert.match(html,/id="global-context-panel"/);
  assert.match(html,/id="global-country"/);
- assert.match(html,/id="global-locale"/);
+ assert.doesNotMatch(html,/id="global-locale"/);
  assert.match(html,/id="global-currency"/);
  assert.match(html,/id="global-use-suggested"/);
  assert.ok(html.indexOf('src="global-context.js"')<html.indexOf('src="app.js"'));
- assert.match(html,/Selecting a country automatically applies its mapped primary currency/);assert.match(html,/Tax-profile and US-specific retirement tools retain their required currencies/);
+ assert.match(html,/Selecting a country automatically applies its mapped primary currency/);assert.match(html,/Tax-profile and US-specific retirement tools retain their required currencies/);\n  assert.match(html,/class="category-icon"/);\n  assert.match(html,/💰/);
 });
 
 test("syntax and GitHub Pages packaging include the global context module",()=>{
