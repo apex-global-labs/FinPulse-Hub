@@ -18,9 +18,19 @@ jobs:
         run: |
           npm install --no-save lighthouse@12.8.2 playwright@1.56.1
           npx playwright install --with-deps chromium
-      - name: Serve candidate static site
+      - name: Build candidate GitHub Pages output
         run: |
-          node scripts/serve-static-gzip.cjs > /tmp/finpulse-http.log 2>&1 &
+          mkdir -p _site
+          cp index.html route-class-early.js route-class.js styles.css redesign.css home-calculator-core.js home-calculator.js home-directory-search.js tool-category-mapping.json app.js country-exchange-fees-pilot.js country-transfer-compare-pilot.js finance-core.js smart-ui.js global-context.js country-data-runtime.js holiday-calendar-runtime.js tax-data.js tax-state-data.js tax-engine.js asset-data.js math-core.js math-tools.js advanced-math-core.js advanced-math-tools.js date-time-core.js date-time-tools.js unit-converter-core.js unit-converter-tools.js developer-tools.js education-lifestyle-tools.js qrcode.js lifestyle-tools.js health-activity-tools.js health-wellness-tools.js i18n-strings.json seo-prerender-bootstrap.js sitemap.xml robots.txt about.html contact.html privacy.html terms.html CNAME ads.txt _site/
+          if [ -d assets ]; then cp -R assets _site/assets; fi
+          touch _site/.nojekyll
+          node scripts/configure-site-origin.cjs _site
+          node scripts/prerender-tool-pages.cjs
+          node scripts/prerender-category-guides.cjs
+      - name: Serve built candidate static site
+        run: |
+          cd _site
+          node ../scripts/serve-static-gzip.cjs > /tmp/finpulse-http.log 2>&1 &
           for attempt in $(seq 1 30); do
             if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then break; fi
             sleep 1
@@ -31,7 +41,7 @@ jobs:
           mkdir -p lighthouse-reports
           CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
           npx lighthouse "http://127.0.0.1:4173/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=./lighthouse-reports/mobile-home.report.json
-          npx lighthouse "http://127.0.0.1:4173/?tool=vat-gst" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=./lighthouse-reports/mobile-tool.report.json
+          npx lighthouse "http://127.0.0.1:4173/tools/vat-gst/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=./lighthouse-reports/mobile-tool.report.json
       - name: Audit desktop homepage and final tool route
         run: |
           CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
