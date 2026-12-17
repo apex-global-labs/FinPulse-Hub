@@ -189,3 +189,7 @@ main,#app,.tool-page-layout,.tool-primary-column,.tool-route main,.tool-route ma
  #tool-search-bar input{width:100%;min-width:0}
  .tool-search-submit{width:100%}
 }
+
+
+/* Skip off-screen tool-directory rendering until it approaches the viewport. */
+#tool-links > .tool-category-group{content-visibility:auto;contain-intrinsic-size:auto 1200px}
