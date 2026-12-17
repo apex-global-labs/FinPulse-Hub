@@ -578,3 +578,6 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 /* Apply the measured calculator footprint before the deferred route-class script runs. */
 #home-calculator{height:auto;min-height:330px;}
 @media(max-width:650px){#home-calculator{min-height:391px;}}
+
+/* WCAG 2.2 target-size: make directory links comfortably tappable. */
+.home-route .tool-category-group li a,.home-route .tool-subcategory-group li a{display:flex;align-items:center;min-height:32px;padding-block:6px}
