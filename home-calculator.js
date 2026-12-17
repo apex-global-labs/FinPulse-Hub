@@ -18,5 +18,5 @@ $("#calc-mode-basic").addEventListener("click",()=>setMode("basic"));
 $("#calc-mode-scientific").addEventListener("click",()=>setMode("scientific"));
 $("#calc-copy").addEventListener("click",async()=>{if(lastValue===null){status.textContent="Calculate a valid result first";return}try{await navigator.clipboard.writeText(String(lastValue));status.textContent="Result copied"}catch{const area=document.createElement("textarea");area.value=String(lastValue);root.appendChild(area);area.select();try{document.execCommand("copy");status.textContent="Result copied"}catch{status.textContent="Copy is unavailable in this browser"}area.remove()}});
 document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.target.matches("input,textarea,select,[contenteditable=true]"))return;if(/^[0-9.]$/.test(e.key)){append(e.key);e.preventDefault()}else if(["+","-","*","/","(",")","%"].includes(e.key)){append(e.key);e.preventDefault()}else if(e.key==="Enter"||e.key==="="){action("equals");e.preventDefault()}else if(e.key==="Backspace"){action("backspace");e.preventDefault()}else if(e.key==="Escape"){action("clear");e.preventDefault()}});
-setMode("basic");preview();
+setMode("basic");preview();root.dataset.ready="true";
 })();
