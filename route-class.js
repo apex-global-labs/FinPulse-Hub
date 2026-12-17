@@ -28,7 +28,7 @@ let theme = "light";
 try {
   theme = localStorage.getItem("finpulse-theme-v1") === "dark" ? "dark" : "light";
 } catch {}
-root.dataset.theme = theme;
+if (theme === "dark") root.dataset.theme = theme;
 const toggle = document.getElementById("theme-toggle");
 if (toggle) {
   const syncTheme = () => {
@@ -39,7 +39,8 @@ if (toggle) {
   syncTheme();
   toggle.addEventListener("click", () => {
     theme = theme === "dark" ? "light" : "dark";
-    root.dataset.theme = theme;
+    if (theme === "dark") root.dataset.theme = theme;
+    else delete root.dataset.theme;
     syncTheme();
     try {
       localStorage.setItem("finpulse-theme-v1", theme);
