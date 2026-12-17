@@ -27,4 +27,5 @@
   };
   input.addEventListener("input",filter);
   form.addEventListener("submit",event=>{event.preventDefault();filter()});
+  directory.dataset.searchReady="true";
 })();
