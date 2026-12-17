@@ -46,6 +46,16 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
    await page.waitForFunction(()=>{const params=new URLSearchParams(location.search);return location.pathname==="/tools/basic-arithmetic/"&&location.hash===""&&!params.has("tool")&&params.get("v_a")==="12"&&params.get("v_op")==="+"&&params.get("v_b")==="4"});
    const toolOverflow=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
    assert.ok(toolOverflow.scroll<=toolOverflow.width+1,"tool page horizontal overflow at "+width+"px: "+JSON.stringify(toolOverflow));
+   await page.goto(base+"/tools/basic-arithmetic/",{waitUntil:"domcontentloaded"});
+   await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
+   await page.getByRole("heading",{name:"Basic Arithmetic Calculator",exact:true}).waitFor();
+   await page.locator("footer").scrollIntoViewIfNeeded();
+   const toolFooterLayout=await page.evaluate(()=>{
+    const rect=element=>{const r=element.getBoundingClientRect();return {top:r.top,bottom:r.bottom,left:r.left,right:r.right}};
+    return {viewport:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,main:rect(document.querySelector("main")),app:rect(document.querySelector("#app")),footer:rect(document.querySelector("footer"))};
+   });
+   assert.ok(toolFooterLayout.scroll<=toolFooterLayout.viewport+1,"tool page horizontal overflow at footer at "+width+"px: "+JSON.stringify(toolFooterLayout));
+   assert.ok(toolFooterLayout.footer.top>=Math.max(toolFooterLayout.main.bottom,toolFooterLayout.app.bottom)-1,"tool page footer overlaps preceding main/app content at "+width+"px: "+JSON.stringify(toolFooterLayout));
    await page.goto(base+"/",{waitUntil:"domcontentloaded"});
    await page.locator("#tool-links[data-search-ready=\"true\"]").waitFor();
    await page.locator("#about").scrollIntoViewIfNeeded();
@@ -64,6 +74,42 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
    assert.ok(layout.copy.left>=-1&&layout.copy.right<=layout.viewport+1,"disclaimer outside viewport: "+JSON.stringify(layout.copy));
    assert.ok(layout.footer.top>=layout.copy.bottom-1,"footer overlaps disclaimer: "+JSON.stringify(layout));
    assert.deepEqual(errors,[],"browser runtime errors at "+width+"px");
+   await page.close();
+  }
+ }finally{await browser.close();await new Promise(resolveClose=>server.close(resolveClose));}
+});
+
+
+test("directory search supports live typing, Search button and clear on desktop and mobile",async()=>{
+ const root=resolve(process.cwd(),"_site");
+ const server=createServer(async(req,res)=>{
+  const url=new URL(req.url||"/","http://127.0.0.1");
+  const pathname=decodeURIComponent(url.pathname);
+  const file=pathname.startsWith("/tools/")?join(root,pathname,"index.html"):join(root,pathname==="/"?"index.html":pathname);
+  try{const data=await readFile(file);const ext=file.split(".").pop();const types={html:"text/html; charset=utf-8",css:"text/css; charset=utf-8",js:"text/javascript; charset=utf-8",json:"application/json",svg:"image/svg+xml",png:"image/png"};res.writeHead(200,{"content-type":types[ext]||"application/octet-stream"});res.end(data);}catch{res.writeHead(404);res.end("not found");}
+ });
+ await new Promise(resolveListen=>server.listen(0,"127.0.0.1",resolveListen));
+ const browser=await chromium.launch({headless:true});
+ const base="http://127.0.0.1:"+server.address().port;
+ try{
+  for(const viewport of [{width:1440,height:900,mobile:false},{width:360,height:844,mobile:true},{width:375,height:844,mobile:true},{width:390,height:844,mobile:true}]){
+   const page=await browser.newPage({viewport:{width:viewport.width,height:viewport.height},isMobile:viewport.mobile,hasTouch:viewport.mobile,bypassCSP:true});
+   const errors=[];page.on("pageerror",error=>errors.push(error.message));
+   await page.goto(base+"/",{waitUntil:"domcontentloaded"});
+   await page.locator('#tool-links[data-search-ready="true"]').waitFor({timeout:30000});
+   const input=page.locator("#search"),button=page.locator(".tool-search-submit"),links=page.locator("#tool-links a");
+   assert.equal(await links.count(),220,"full directory should be visible initially at "+viewport.width+"px");
+   await input.fill("Mortgage Calculator");
+   await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).waitFor({state:"visible"});
+   await page.waitForFunction(()=>document.querySelectorAll("#tool-links a").length<220);
+   assert.ok(await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).count()===1,"live typing should filter the directory at "+viewport.width+"px");
+   await button.click();
+   await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).waitFor({state:"visible"});
+   assert.equal(await input.inputValue(),"Mortgage Calculator","Search button should submit the current query at "+viewport.width+"px");
+   await input.fill("");
+   await page.waitForFunction(()=>document.querySelectorAll("#tool-links a").length===220);
+   assert.equal(await links.count(),220,"clearing search should restore all 220 tools at "+viewport.width+"px");
+   assert.deepEqual(errors,[],"search interaction should not cause runtime errors at "+viewport.width+"px");
    await page.close();
   }
  }finally{await browser.close();await new Promise(resolveClose=>server.close(resolveClose));}
