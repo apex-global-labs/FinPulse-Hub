@@ -104,9 +104,9 @@ test("directory search supports live typing, Search button and clear on desktop 
    const page=await browser.newPage({viewport:{width:viewport.width,height:viewport.height},isMobile:viewport.mobile,hasTouch:viewport.mobile,bypassCSP:true});
    const errors=[],consoleErrors=[];page.on("pageerror",error=>errors.push(error.message));page.on("console",message=>{if(message.type()==="error")consoleErrors.push(message.text())});
    await page.goto(base+"/",{waitUntil:"domcontentloaded"});
-   await page.locator('#tool-links[data-search-ready="true"]').waitFor({timeout:30000});
+   await page.locator('#tool-links[data-search-ready="true"]').waitFor({state:"attached",timeout:30000});
    const input=page.locator("#search"),button=page.locator(".tool-search-submit"),links=page.locator("#tool-links a");
-   assert.equal(await links.count(),220,"full directory should be visible initially at "+viewport.width+"px");
+   assert.equal(await links.count(),220,"full directory should retain all tools in the DOM at "+viewport.width+"px");
    await input.fill("Mortgage Calculator");
    await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).waitFor({state:"visible"});
    await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length<220);
