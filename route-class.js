@@ -1,3 +1,10 @@
 "use strict";
-const routeParams = new URLSearchParams(window.location.search);
-document.documentElement.classList.add(routeParams.has("tool") ? "tool-route" : "home-route");
+const routeParams=new URLSearchParams(window.location.search);
+const isToolRoute=routeParams.has("tool");
+document.documentElement.classList.add(isToolRoute?"tool-route":"home-route");
+const applyTheme=()=>{let theme="light";try{theme=localStorage.getItem("finpulse-theme-v1")==="dark"?"dark":"light"}catch{}document.documentElement.dataset.theme=theme;const toggle=document.getElementById("theme-toggle");if(toggle){toggle.textContent=theme==="dark"?"Light mode":"Dark mode";toggle.setAttribute("aria-pressed",String(theme==="dark"));toggle.addEventListener("click",()=>{theme=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=theme;toggle.textContent=theme==="dark"?"Light mode":"Dark mode";toggle.setAttribute("aria-pressed",String(theme==="dark"));try{localStorage.setItem("finpulse-theme-v1",theme)}catch{}})}};
+applyTheme();const year=document.getElementById("year");if(year)year.textContent=String(new Date().getFullYear());
+const toolScripts=["finance-core.js","math-core.js","math-tools.js","advanced-math-core.js","advanced-math-tools.js","date-time-core.js","date-time-tools.js","unit-converter-core.js","unit-converter-tools.js","developer-tools.js","education-lifestyle-tools.js","qrcode.js","lifestyle-tools.js","health-activity-tools.js","health-wellness-tools.js","smart-ui.js","global-context.js","country-data-runtime.js","holiday-calendar-runtime.js","tax-data.js","tax-state-data.js","tax-engine.js","asset-data.js","app.js","country-exchange-fees-pilot.js","country-transfer-compare-pilot.js"];
+const homeScripts=["global-context.js","home-calculator-core.js","home-calculator.js","home-directory-search.js"];
+const scripts=isToolRoute?toolScripts:homeScripts;
+scripts.forEach(src=>{const script=document.createElement("script");script.src=src;script.async=false;script.dataset.routeLoaded="true";document.body.appendChild(script)});
