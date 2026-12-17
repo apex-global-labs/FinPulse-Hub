@@ -553,3 +553,14 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 /* Reserve a stable open-calculator footprint before its keypad initializes. */
 .home-route #quick-calculator[open] #home-calculator{min-height:330px;}
 @media(max-width:650px){.home-route #quick-calculator[open] #home-calculator{min-height:391px;}}
+
+
+/* Reduce mobile first-screen layout work: one directory column keeps below-fold groups skippable. */
+@media(max-width:650px){
+ .home-route #tool-links{grid-template-columns:minmax(0,1fr);align-items:start;gap:12px}
+ .home-route .tool-category-group{content-visibility:auto;contain-intrinsic-size:auto 320px}
+ .home-route .tool-subcategory-group{content-visibility:auto;contain-intrinsic-size:auto 180px}
+ .site-marquee-track{animation:none;transform:none;width:100%;min-width:0;gap:0;justify-content:center}
+ .site-marquee-track span[aria-hidden="true"]{display:none}
+ .site-marquee-track span:first-child{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
