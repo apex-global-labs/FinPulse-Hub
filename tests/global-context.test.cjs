@@ -4,14 +4,13 @@ const fs=require("node:fs");
 const vm=require("node:vm");
 const Global=require("../global-context.js");
 
-test("global registries contain all ISO country/region entries and valid independent locale/currency choices",()=>{
+test("global registries contain all ISO country/region entries and valid currency choices",()=>{
  assert.equal(Global.countries.length,249);
  assert.equal(Global.metadata.countryStandard,"ISO 3166-1 alpha-2");
  assert.equal(Global.metadata.currencyStandard,"ISO 4217");
  assert.equal(new Set(Global.countries.map(x=>x.code)).size,249);
  assert.equal(Global.currencies.length,154);
  assert.equal(new Set(Global.currencies.map(x=>x.code)).size,154);
- assert.deepEqual(Global.locales.map(x=>x.code),["en","hi","ar","ur","zh-CN","ja","ru"]);
  assert.ok(Global.countries.every(x=>/^[A-Z]{2}$/.test(x.code)));
  assert.ok(Global.currencies.every(x=>/^[A-Z]{3}$/.test(x.code)));
 });
@@ -32,7 +31,7 @@ test("global country and currency labels are generated only when settings are op
 });
 
 test("country selection automatically applies the country currency when available",()=>{
- Global.update({countryCode:null,locale:"en",currencyCode:"USD",currencyMode:"manual",measurementSystem:"metric",financialJurisdiction:null});
+ Global.update({countryCode:null,currencyCode:"USD",currencyMode:"manual",measurementSystem:"metric",financialJurisdiction:null});
  Global.setCountry("BD");
  assert.equal(Global.suggestedCurrency("BD"),"BDT");
  assert.equal(Global.get().currencyCode,"BDT");
@@ -63,32 +62,42 @@ test("territories with multiple legal tender currencies preserve alternatives",(
  assert.equal(Global.suggestedCurrency("AQ"),null);
 });
 
-test("locale metadata preserves RTL languages without coupling locale to country or currency",()=>{
- const ar=Global.locales.find(x=>x.code==="ar"),ur=Global.locales.find(x=>x.code==="ur");
- assert.equal(ar.direction,"rtl");
- assert.equal(ur.direction,"rtl");
- Global.setLocale("ar");
- assert.equal(Global.get().locale,"ar");
- assert.equal(Global.get().countryCode,"IN");
- assert.equal(Global.get().currencyCode,"INR");
- assert.match(Global.formatNumber(12345.67),/١٢/);
+test("English-only context ignores and drops legacy saved locale preferences",()=>{
+ const values=new Map([["finpulse-global-context-v1",JSON.stringify({countryCode:"BD",locale:"ar",currencyCode:"BDT",currencyMode:"manual",measurementSystem:"metric"})]]);
+ const localStorage={getItem:key=>values.get(key)||null,setItem:(key,value)=>values.set(key,value)};
+ const document={readyState:"complete",documentElement:{lang:"ar",dir:"rtl",dataset:{locale:"ar"}},getElementById:()=>null};
+ const context={localStorage,document,Intl,CustomEvent:class{constructor(type,options){this.type=type;this.detail=options.detail}},dispatchEvent:()=>{}};
+ vm.runInNewContext(fs.readFileSync("global-context.js","utf8"),context);
+ const english=context.FinPulseGlobalContext;
+ assert.equal(english.get().locale,undefined);
+ assert.equal(JSON.parse(values.get("finpulse-global-context-v1")).locale,undefined);
+ assert.equal(document.documentElement.lang,"en");
+ assert.equal(document.documentElement.dir,"ltr");
+ assert.equal(document.documentElement.dataset.locale,undefined);
+ assert.equal(english.formatNumber(12345.67),"12,345.67");
+ english.setCurrency("EUR");
+ assert.equal(JSON.parse(values.get("finpulse-global-context-v1")).locale,undefined);
+ assert.equal(JSON.parse(values.get("finpulse-global-context-v1")).currencyCode,"EUR");
 });
 
-test("currency formatting validates codes and uses locale independently",()=>{
+test("currency formatting validates codes and uses English formatting",()=>{
  assert.match(Global.formatMoney(1234.5,"BDT"),/৳|BDT/);
  assert.throws(()=>Global.formatMoney(1,"ZZZ"),/Unsupported ISO currency code/);
- Global.update({countryCode:null,locale:"en",currencyCode:"USD",currencyMode:"manual",measurementSystem:"metric",financialJurisdiction:null});
+ Global.update({countryCode:null,currencyCode:"USD",currencyMode:"manual",measurementSystem:"metric",financialJurisdiction:null});
 });
 
 test("homepage exposes accessible independent global settings and loads the module before app.js",()=>{
  const html=fs.readFileSync("index.html","utf8");
  assert.match(html,/id="global-context-panel"/);
  assert.match(html,/id="global-country"/);
- assert.match(html,/id="global-locale"/);
+ assert.doesNotMatch(html,/id="global-locale"/);
  assert.match(html,/id="global-currency"/);
  assert.match(html,/id="global-use-suggested"/);
  assert.ok(html.indexOf('src="global-context.js"')<html.indexOf('src="app.js"'));
  assert.match(html,/Selecting a country automatically applies its mapped primary currency/);assert.match(html,/Tax-profile and US-specific retirement tools retain their required currencies/);
+  assert.match(html,/class="category-icon"/);
+  assert.match(html,/💰/);
+ assert.doesNotMatch(fs.readFileSync("global-context.js","utf8"),/setLocale|LOCALES|state\\.locale|global-locale/);
 });
 
 test("syntax and GitHub Pages packaging include the global context module",()=>{
