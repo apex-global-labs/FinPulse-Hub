@@ -1,6 +1,6 @@
 "use strict";
 const routeParams=new URLSearchParams(window.location.search);
-const isToolRoute=routeParams.has("tool");
+const isToolRoute=routeParams.has("tool")||document.documentElement.dataset.staticPrerender==="true"||Boolean(document.documentElement.dataset.toolId)||document.documentElement.classList.contains("tool-route");
 let theme="light";try{theme=localStorage.getItem("finpulse-theme-v1")==="dark"?"dark":"light"}catch{}
 document.documentElement.dataset.theme=theme;
 const toggle=document.getElementById("theme-toggle");
