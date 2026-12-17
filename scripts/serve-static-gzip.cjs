@@ -5,7 +5,7 @@ const mime={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",
 http.createServer((req,res)=>{
  let pathname;
  try{pathname=decodeURIComponent(new URL(req.url,"http://127.0.0.1").pathname)}catch{res.writeHead(400);res.end("Bad request");return}
- if(pathname==="/")pathname="/index.html";
+ if(pathname==="/")pathname="/index.html";else if(pathname.endsWith("/"))pathname+="index.html";
  const target=path.resolve(root,"."+pathname);
  if(target!==root&&!target.startsWith(root+path.sep)){res.writeHead(403);res.end("Forbidden");return}
  fs.readFile(target,(err,data)=>{
