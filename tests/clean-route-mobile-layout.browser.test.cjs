@@ -101,7 +101,7 @@ test("directory search supports live typing, Search button and clear on desktop 
    assert.equal(await links.count(),220,"full directory should be visible initially at "+viewport.width+"px");
    await input.fill("Mortgage Calculator");
    await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).waitFor({state:"visible"});
-   await page.waitForFunction(()=>document.querySelectorAll("#tool-links a").length<220);
+   await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length<220);
    assert.ok(await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).count()===1,"live typing should filter the directory at "+viewport.width+"px");
    await page.evaluate(()=>{window.__directorySearchSubmitCount=0;document.querySelector("#tool-search-bar").addEventListener("submit",()=>window.__directorySearchSubmitCount++);});
    await button.click();
@@ -109,7 +109,7 @@ test("directory search supports live typing, Search button and clear on desktop 
    assert.equal(await page.evaluate(()=>window.__directorySearchSubmitCount),1,"Search button must trigger the search form submit event at "+viewport.width+"px");
    assert.equal(await input.inputValue(),"Mortgage Calculator","Search button should submit the current query at "+viewport.width+"px");
    await input.fill("");
-   await page.waitForFunction(()=>document.querySelectorAll("#tool-links a").length===220);
+   await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length===220);
    assert.equal(await links.count(),220,"clearing search should restore all 220 tools at "+viewport.width+"px");
    assert.deepEqual(errors,[],"search interaction should not cause runtime errors at "+viewport.width+"px");
    await page.close();
