@@ -584,3 +584,9 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 
 /* Keep off-screen calculator categories out of the initial mobile layout pass. */
 .home-route .tool-category-group{content-visibility:auto;contain-intrinsic-size:auto 900px}
+
+
+/* Defer the below-fold mobile tool directory as one contained rendering region. */
+@media(max-width:650px){
+ .home-route #tool-directory{content-visibility:auto;contain-intrinsic-size:auto 8000px}
+}
