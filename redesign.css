@@ -590,3 +590,7 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 @media(max-width:650px){
  .home-route #tool-directory{content-visibility:auto;contain-intrinsic-size:auto 8000px}
 }
+
+
+/* Reserve the desktop tool sidebar category list before its client-side population. */
+.tool-route #categories{min-height:446px}
