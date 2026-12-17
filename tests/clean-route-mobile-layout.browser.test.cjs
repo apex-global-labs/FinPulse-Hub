@@ -38,7 +38,7 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
    }
    await page.goto(base+"/tools/basic-arithmetic/?embed=1",{waitUntil:"domcontentloaded"});
    await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
-   await page.waitForFunction(()=>location.pathname==="/tools/basic-arithmetic/"&&location.search==="?embed=1"&&document.body.classList.contains("embed-mode"));
+   await page.waitForFunction(()=>{const params=new URLSearchParams(location.search);return location.pathname==="/tools/basic-arithmetic/"&&location.hash===""&&!params.has("tool")&&params.get("embed")==="1"&&document.body.classList.contains("embed-mode")});
    assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://finpulsehub.net/tools/basic-arithmetic/");
    assert.equal(await page.locator(".tool-route").count(),1);
    await page.goto(base+"/tools/basic-arithmetic/?tool=basic-arithmetic#tools",{waitUntil:"domcontentloaded"});
