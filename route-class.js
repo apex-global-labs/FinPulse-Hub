@@ -25,29 +25,6 @@ if (isStaticToolRoute && routeParams.has("tool")) {
     `${pathname}${search ? `?${search}` : ""}`,
   );
 }
-let theme = "light";
-try {
-  theme = localStorage.getItem("finpulse-theme-v1") === "dark" ? "dark" : "light";
-} catch {}
-if (theme === "dark") root.dataset.theme = theme;
-const toggle = document.getElementById("theme-toggle");
-if (toggle) {
-  const syncTheme = () => {
-    theme = root.dataset.theme === "dark" ? "dark" : "light";
-    toggle.textContent = theme === "dark" ? "Light mode" : "Dark mode";
-    toggle.setAttribute("aria-pressed", String(theme === "dark"));
-  };
-  syncTheme();
-  toggle.addEventListener("click", () => {
-    theme = theme === "dark" ? "light" : "dark";
-    if (theme === "dark") root.dataset.theme = theme;
-    else delete root.dataset.theme;
-    syncTheme();
-    try {
-      localStorage.setItem("finpulse-theme-v1", theme);
-    } catch {}
-  });
-}
 const year = document.getElementById("year");
 if (year) year.textContent = String(new Date().getFullYear());
 
