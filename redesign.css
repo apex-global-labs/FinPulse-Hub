@@ -708,3 +708,30 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  .home-route #quick-calculator .calc-keys{gap:4px}
  .home-route #home-calculator .calc-hint{display:none}
 }
+
+
+/* Final mobile homepage compactness: retain a 42px touch target and make scientific functions a two-row strip. */
+@media(max-width:640px){
+ .home-route #quick-calculator{margin:2px auto 4px;padding-inline:10px}
+ .home-route #quick-calculator>summary{padding:6px 9px}
+ .home-route #home-calculator{min-height:391px;padding:2px 8px}
+ .home-route #home-calculator .calc-heading{margin-bottom:3px;gap:4px}
+ .home-route #home-calculator .calc-heading h1{font-size:17px;line-height:1.12;margin:1px 0}
+ .home-route #home-calculator .calc-heading p{font-size:11px;line-height:1.2}
+ .home-route #quick-calculator .calc-main{padding:4px}
+ .home-route #quick-calculator .calc-display{min-height:46px;padding:3px 6px;margin-bottom:3px}
+ .home-route #quick-calculator .calc-keys{gap:3px}
+ .home-route #home-calculator .calc-key,
+ .home-route #home-calculator .calc-key.calc-equals,
+ .home-route #home-calculator .calc-key.calc-utility,
+ .home-route #home-calculator .calc-key.calc-operator{height:42px;min-height:42px}
+ .home-route #home-calculator .calc-scientific-keys{
+  grid-template-columns:repeat(6,minmax(42px,1fr));
+  grid-template-rows:repeat(2,42px);
+  grid-auto-flow:row;
+  gap:4px;
+  overflow-x:auto;
+  overscroll-behavior-inline:contain;
+ }
+ .home-route #home-calculator .calc-scientific-keys .calc-key{height:42px;min-height:42px}
+}
