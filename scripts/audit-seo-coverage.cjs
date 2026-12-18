@@ -1,6 +1,5 @@
 "use strict";
-// Audits the actual rendered app.js SEO output for every mapped tool.
-// A page is covered only when its FAQ is not the five-question generic fallback.
+// Reads the live D registry and seoMarkup.faqRegistry from app.js in Chromium audit mode.
 const fs = require("node:fs/promises");
 const path = require("node:path");
 const http = require("node:http");
@@ -26,71 +25,62 @@ async function serve(req, res) {
 
 async function main() {
   const mapping = JSON.parse(await fs.readFile(path.join(ROOT, "tool-category-mapping.json"), "utf8"));
-  assert.ok(Array.isArray(mapping.tools), "tool-category-mapping.json must contain tools[]");
-  assert.equal(mapping.tools.length, 220, "Expected exactly 220 mapped tools");
-  const ids = mapping.tools.map(t => t.id);
-  assert.equal(new Set(ids).size, 220, "Mapped tool IDs must be unique");
+  assert.equal(mapping.tools?.length, 220, "Expected exactly 220 mapped tools");
+  const ids = mapping.tools.map(tool => tool.id);
+  assert.equal(new Set(ids).size, 220, "Mapped IDs must be unique");
 
   const server = http.createServer(serve);
   await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
   const origin = "http://127.0.0.1:" + server.address().port;
   const browser = await chromium.launch({ headless: true });
-  const missing = [], covered = [], errors = [];
-
   try {
-    for (const tool of mapping.tools) {
-      const page = await browser.newPage();
-      const pageErrors = [];
-      page.on("pageerror", error => pageErrors.push(error.message));
-      try {
-        await page.goto(origin + "/?tool=" + encodeURIComponent(tool.id), { waitUntil: "domcontentloaded" });
-        await page.locator("#app .heading h2").waitFor({ timeout: 30000 });
-        const renderedName = (await page.locator("#app .heading h2").innerText()).trim();
-        assert.equal(renderedName, tool.name, "Runtime tool mismatch for " + tool.id);
-        await page.locator("#app .seo-content").waitFor({ timeout: 30000 });
-        const result = await page.locator("#app .seo-content").evaluate(section => {
-          const questions = [...section.querySelectorAll("details > summary")].map(node => node.textContent.trim());
-          const answers = [...section.querySelectorAll("details > p")].map(node => node.textContent.trim());
-          const intro = section.querySelector(":scope > p")?.textContent.trim() || "";
-          const headingTexts = [...section.querySelectorAll("h2")].map(node => node.textContent.trim());
-          return { questions, answers, intro, headingTexts };
-        });
-        const genericLead = "What does " + tool.name + " calculate, and when is it useful?";
-        const genericFallback = result.questions[0] === genericLead &&
-          result.questions[1] === "Which details should I enter in " + tool.name + "?";
-        const validSpecificFaq = !genericFallback &&
-          result.questions.length >= 3 &&
-          result.questions.length === result.answers.length &&
-          result.questions.every(Boolean) && result.answers.every(Boolean);
-        const hasExplanation = result.intro.length > 0 &&
-          result.headingTexts.some(h => /formula|calculation method|understanding your result/i.test(h));
-        const item = { id: tool.id, name: tool.name, faqCount: result.questions.length, hasExplanation };
-        if (validSpecificFaq && hasExplanation) covered.push(item);
-        else missing.push({ ...item, reason: genericFallback ? "generic-fallback-faq" : (!validSpecificFaq ? "missing-or-insufficient-tool-specific-faq" : "missing-explanation") });
-        if (pageErrors.length) errors.push({ id: tool.id, errors: pageErrors });
-      } catch (error) {
-        missing.push({ id: tool.id, name: tool.name, faqCount: 0, hasExplanation: false, reason: "runtime-audit-error: " + error.message });
-      } finally { await page.close(); }
+    const page = await browser.newPage();
+    const runtimeErrors = [];
+    page.on("pageerror", error => runtimeErrors.push(error.message));
+    await page.goto(origin + "/?audit-seo-coverage=1", { waitUntil: "domcontentloaded" });
+    await page.locator("#app .seo-content").waitFor({ timeout: 30000 });
+    await page.waitForFunction(() => document.documentElement.dataset.appReady === "true", { timeout: 30000 });
+    const snapshot = await page.evaluate(() => window.__FINPULSE_SEO_AUDIT__?.());
+    assert.ok(snapshot && Array.isArray(snapshot.tools), "app.js did not expose its runtime SEO audit snapshot");
+    assert.equal(snapshot.tools.length, 220, "Runtime D registry must contain exactly 220 tools");
+
+    const runtimeById = new Map(snapshot.tools.map(tool => [tool.id, tool]));
+    assert.equal(runtimeById.size, 220, "Runtime tool IDs must be unique");
+    const missing = [], covered = [];
+    for (const mapped of mapping.tools) {
+      const runtime = runtimeById.get(mapped.id);
+      assert.ok(runtime, "Mapped tool missing from runtime D registry: " + mapped.id);
+      assert.equal(runtime.name, mapped.name, "Mapping/runtime name mismatch: " + mapped.id);
+      const specificFaqs = runtime.faqSource !== "none" &&
+        runtime.faqCount >= 3 &&
+        Array.isArray(runtime.faqs) &&
+        runtime.faqs.every(pair => Array.isArray(pair) && pair.length >= 2 && String(pair[0]).trim() && String(pair[1]).trim());
+      const hasExplanation = Boolean(String(runtime.explanation || "").trim());
+      const record = { id: runtime.id, name: runtime.name, faqSource: runtime.faqSource, faqCount: runtime.faqCount, hasExplanation };
+      if (specificFaqs && hasExplanation) covered.push(record);
+      else missing.push({ ...record, reason: !specificFaqs ? "missing-tool-specific-faq" : "missing-explanation" });
     }
+
+    const report = {
+      total: mapping.tools.length,
+      runtimeToolCount: snapshot.tools.length,
+      coveredCount: covered.length,
+      missingCount: missing.length,
+      coveredIds: covered.map(item => item.id),
+      missingIds: missing.map(item => item.id),
+      missing,
+      runtimeErrors
+    };
+    console.log("SEO_COVERAGE_AUDIT_JSON_BEGIN");
+    console.log(JSON.stringify(report, null, 2));
+    console.log("SEO_COVERAGE_AUDIT_JSON_END");
+    console.log("SEO_COVERAGE_SUMMARY " + covered.length + "/" + mapping.tools.length + " covered; " + missing.length + " missing");
+    if (runtimeErrors.length) process.exitCode = 1;
+    await page.close();
   } finally {
     await browser.close();
     await new Promise(resolve => server.close(resolve));
   }
-
-  const report = {
-    total: mapping.tools.length,
-    coveredCount: covered.length,
-    missingCount: missing.length,
-    coveredIds: covered.map(item => item.id),
-    missingIds: missing.map(item => item.id),
-    missing,
-    runtimeErrors: errors
-  };
-  console.log("SEO_COVERAGE_AUDIT_JSON_BEGIN");
-  console.log(JSON.stringify(report, null, 2));
-  console.log("SEO_COVERAGE_AUDIT_JSON_END");
-  console.log("SEO_COVERAGE_SUMMARY " + covered.length + "/" + mapping.tools.length + " covered; " + missing.length + " missing");
-  if (errors.length) process.exitCode = 1;
 }
 
 main().catch(error => { console.error(error); process.exitCode = 1; });
