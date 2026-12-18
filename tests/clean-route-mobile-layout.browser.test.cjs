@@ -75,6 +75,16 @@ test("clean tool routing, lazy hydration and mobile layout at 360–412px",async
    assert.ok(toolFooterLayout.footer.top>=Math.max(toolFooterLayout.main.bottom,toolFooterLayout.app.bottom)-1,"tool page footer overlaps preceding main/app content at "+width+"px: "+JSON.stringify(toolFooterLayout));
    await page.goto(base+"/",{waitUntil:"domcontentloaded"});
    await page.locator("#tool-links[data-search-ready=\"true\"]").waitFor({state:"attached"});
+   const searchInput=page.locator("#search"),searchButton=page.locator(".tool-search-submit");
+   await searchButton.waitFor({state:"visible"});
+   assert.equal(await searchButton.isVisible(),true,"Search CTA must be visible at "+width+"px");
+   await searchInput.fill("Mortgage Calculator");
+   await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).waitFor({state:"visible"});
+   await searchButton.click();
+   assert.equal(await searchInput.inputValue(),"Mortgage Calculator","Search CTA must submit the current query at "+width+"px");
+   assert.equal(await page.locator("#tool-links li:not([hidden]) a").count(),1,"Search CTA must filter the directory at "+width+"px");
+   await searchInput.fill("");
+   await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length===220);
     const keyboardInput=page.locator("#search");
     await keyboardInput.focus();
     await page.setViewportSize({width,height:520});
@@ -190,15 +200,17 @@ test("unknown clean tool routes return 404 and never render another calculator",
  await new Promise(resolveListen=>server.listen(0,"127.0.0.1",resolveListen));
  const browser=await chromium.launch({headless:true});
  try{
-  const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true}),errors=[];
-  page.on("pageerror",error=>errors.push(error.message));
-  const response=await page.goto("http://127.0.0.1:"+server.address().port+"/tools/not-a-real-calculator-9e18/",{waitUntil:"domcontentloaded"});
-  assert.equal(response.status(),404,"unknown clean tool route must return HTTP 404");
-  assert.match(await page.locator("body").innerText(),/not found/i);
-  assert.equal(await page.locator("#app .heading").count(),0,"unknown tool route must not silently render a different calculator");
-  assert.equal(await page.locator('html[data-app-ready="true"]').count(),0,"unknown tool route must not initialize the calculator app");
-  assert.deepEqual(errors,[],"unknown route should not create runtime errors");
-  await page.close();
+  for(const width of [360,375,390,412]){
+   const page=await browser.newPage({viewport:{width,height:844},isMobile:true,hasTouch:true}),errors=[];
+   page.on("pageerror",error=>errors.push(error.message));
+   const response=await page.goto("http://127.0.0.1:"+server.address().port+"/tools/not-a-real-calculator-9e18/",{waitUntil:"domcontentloaded"});
+   assert.equal(response.status(),404,"unknown clean tool route must return HTTP 404 at "+width+"px");
+   assert.match(await page.locator("body").innerText(),/not found/i);
+   assert.equal(await page.locator("#app .heading").count(),0,"unknown tool route must not silently render a different calculator at "+width+"px");
+   assert.equal(await page.locator('html[data-app-ready="true"]').count(),0,"unknown tool route must not initialize the calculator app at "+width+"px");
+   assert.deepEqual(errors,[],"unknown route should not create runtime errors at "+width+"px");
+   await page.close();
+  }
  }finally{await browser.close();await new Promise(resolveClose=>server.close(resolveClose));}
 });
 
