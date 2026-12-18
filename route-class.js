@@ -274,7 +274,7 @@ if (isStaticToolRoute) {
       if (searchLoading) return;
       searchLoading = true;
       const script = document.createElement("script");
-      script.src = "home-directory-search.js";
+      script.src = "/home-directory-search.js";
       script.addEventListener(
         "load",
         () => {
