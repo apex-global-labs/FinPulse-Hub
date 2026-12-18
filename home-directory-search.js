@@ -14,7 +14,7 @@
   emptyState.textContent="No calculators match your search.";
   emptyState.hidden=true;
   directory.before(emptyState);
-  const normalize=value=>String(value||"").trim().toLocaleLowerCase();
+  const normalize=value=>String(value||"").normalize("NFKC").replace(/\s+/gu," ").trim().toLocaleLowerCase();
   const matchesPhrase=(text,query)=>{
     const value=normalize(text);
     const index=value.indexOf(query);

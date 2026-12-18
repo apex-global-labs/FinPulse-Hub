@@ -263,9 +263,80 @@ if (isStaticToolRoute) {
   if (!isToolRoute) {
     const searchInput = document.getElementById("search");
     const directory = document.getElementById("tool-links");
+    const searchCount = document.getElementById("tool-count");
     directory?.setAttribute("data-search-ready", "true");
     let searchLoaded = false;
     let searchLoading = false;
+    const normalizeSearchText = (value) =>
+      String(value || "")
+        .normalize("NFKC")
+        .replace(/\s+/gu, " ")
+        .trim()
+        .toLocaleLowerCase();
+    const matchesSearchPhrase = (text, query) => {
+      const value = normalizeSearchText(text);
+      const index = value.indexOf(query);
+      if (index < 0) return false;
+      const isWord = (character) =>
+        character !== "" && /[\p{L}\p{N}]/u.test(character);
+      return (
+        !isWord(value[index - 1] || "") &&
+        !isWord(value[index + query.length] || "")
+      );
+    };
+    // Keep result visibility synchronous while the optional search bundle loads.
+    const filterDirectoryImmediately = () => {
+      if (!directory || !searchInput) return;
+      const query = normalizeSearchText(searchInput.value);
+      const disclosure = directory.closest("details");
+      if (query && disclosure) disclosure.open = true;
+      let visibleCount = 0;
+      directory.querySelectorAll(".tool-category-group").forEach((category) => {
+        let categoryVisible = false;
+        if (query) {
+          category.style.contentVisibility = "visible";
+          category.style.containIntrinsicSize = "none";
+        } else {
+          category.style.removeProperty("content-visibility");
+          category.style.removeProperty("contain-intrinsic-size");
+        }
+        category
+          .querySelectorAll(".tool-subcategory-group")
+          .forEach((subcategory) => {
+            let subcategoryVisible = false;
+            if (query) {
+              subcategory.style.contentVisibility = "visible";
+              subcategory.style.containIntrinsicSize = "none";
+            } else {
+              subcategory.style.removeProperty("content-visibility");
+              subcategory.style.removeProperty("contain-intrinsic-size");
+            }
+            subcategory.querySelectorAll("li").forEach((item) => {
+              const match =
+                !query ||
+                normalizeSearchText(item.textContent).includes(query) ||
+                matchesSearchPhrase(
+                  subcategory.querySelector("h4")?.textContent,
+                  query,
+                ) ||
+                matchesSearchPhrase(
+                  category.querySelector(".category-title")?.textContent,
+                  query,
+                );
+              item.hidden = !match;
+              item.style.display = match ? "" : "none";
+              if (match) {
+                subcategoryVisible = true;
+                categoryVisible = true;
+                visibleCount += 1;
+              }
+            });
+            subcategory.hidden = !subcategoryVisible;
+          });
+        category.hidden = !categoryVisible;
+      });
+      if (searchCount) searchCount.textContent = String(visibleCount);
+    };
     const loadDirectorySearch = () => {
       if (searchLoaded) {
         searchInput?.dispatchEvent(new Event("input", { bubbles: true }));
@@ -297,6 +368,7 @@ if (isStaticToolRoute) {
     searchInput?.addEventListener(
       "input",
       (event) => {
+        filterDirectoryImmediately();
         if (searchLoaded) return;
         event.stopImmediatePropagation();
         loadDirectorySearch();
@@ -309,6 +381,7 @@ if (isStaticToolRoute) {
       "submit",
       (event) => {
         event.preventDefault();
+        filterDirectoryImmediately();
         loadDirectorySearch();
       },
       true,
