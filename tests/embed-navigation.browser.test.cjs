@@ -50,6 +50,7 @@ test("static tool pages expose embed code and preserve first-click navigation an
     assert.ok(snippet.includes("https://finpulsehub.net/tools/mortgage/?embed=1"), "The embed textarea must be populated on first render");
     await page.locator("#copy-embed").click();
     assert.equal(await page.evaluate(() => navigator.clipboard.readText()), snippet, "Copy must work before calculator hydration");
+    await page.waitForFunction(() => document.querySelector("#copy-embed")?.textContent === "Copied");
 
     const presets = page.locator("#app [data-preset]");
     assert.ok(await presets.count() >= 3, "Mortgage presets must be available in prerendered HTML");
@@ -63,6 +64,26 @@ test("static tool pages expose embed code and preserve first-click navigation an
     await noJs.goto(base + "/tools/mortgage/");
     assert.ok((await noJs.locator("#embed-code").inputValue()).includes("https://finpulsehub.net/tools/mortgage/?embed=1"), "Generated static HTML must contain the snippet without JavaScript");
     await noJs.close();
+
+    const fallbackPage = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    await fallbackPage.addInitScript(() => {
+      Object.defineProperty(navigator, "clipboard", { configurable: true, value: undefined });
+      document.addEventListener("DOMContentLoaded", () => {
+        document.execCommand = command => {
+          if (command !== "copy") return false;
+          window.__finPulseFallbackCopied = document.activeElement?.value || "";
+          return true;
+        };
+      }, { once: true });
+    });
+    await fallbackPage.goto(base + "/tools/mortgage/");
+    await fallbackPage.waitForFunction(() => typeof window.FinPulseHydrate === "function");
+    const fallbackSnippet = await fallbackPage.locator("#embed-code").inputValue();
+    await fallbackPage.locator("#copy-embed").click();
+    await fallbackPage.waitForFunction(() => window.__finPulseFallbackCopied);
+    assert.equal(await fallbackPage.evaluate(() => window.__finPulseFallbackCopied), fallbackSnippet, "execCommand fallback must copy the already-rendered snippet");
+    await fallbackPage.waitForFunction(() => document.querySelector("#copy-embed")?.textContent === "Copied");
+    await fallbackPage.close();
   } finally {
     await browser.close();
     await new Promise(resolve => server.close(resolve));
