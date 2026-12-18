@@ -34,7 +34,7 @@ header nav a{font-size:13px;color:var(--muted)}
 .home-route #app{display:none}
 .home-route #tool-directory{max-width:1180px;margin:0 auto 28px;padding:12px 22px 28px;border:0;background:transparent}
 .home-route #tool-directory h2{font-size:22px;letter-spacing:-.45px;margin:0}
-.home-route #tool-directory>p{font-size:13px;margin:5px 0 15px}
+.home-route #tool-directory-details>p{font-size:13px;margin:5px 0 15px}
 #tool-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 #tool-links .tool-card{display:flex;min-width:0;flex-direction:column;gap:8px;padding:15px;height:146px;border:1px solid var(--line);border-radius:11px;background:var(--surface);box-shadow:var(--fp-card-shadow);transition:border-color .15s,transform .15s}
 #tool-links .tool-card-skeleton{display:block;min-width:0;height:146px;border:1px solid var(--line);border-radius:11px;background:linear-gradient(110deg,var(--surface) 25%,var(--surface-soft) 38%,var(--surface) 52%);box-shadow:var(--fp-card-shadow)}
@@ -122,7 +122,7 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
 .home-route #app{display:none!important}
 .home-route #tool-directory{max-width:1180px;margin:0 auto 30px;padding:10px 22px 28px;border:0;background:transparent}
 .home-route #tool-directory h2{font-size:23px;margin:0 0 5px}
-.home-route #tool-directory>p{font-size:13px;margin:0 0 18px}
+.home-route #tool-directory-details>p{font-size:13px;margin:0 0 18px}
 .home-route #tool-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 26px;margin-top:12px}
 .home-route .tool-category-group{min-width:0}
 .home-route .tool-category-group h3{font-size:16px;font-weight:650;color:var(--green);margin:0 0 9px;padding-bottom:7px;border-bottom:1px solid var(--line)}
@@ -209,7 +209,7 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
 .home-route #quick-calculator .calc-history-empty{font-size:12px;padding:5px 2px}
 .home-route #tool-directory{padding-top:7px}
 .home-route #tool-directory h2{font-size:21px}
-.home-route #tool-directory>p{font-size:12px;margin:3px 0 10px}
+.home-route #tool-directory-details>p{font-size:12px;margin:3px 0 10px}
 @media(max-width:650px){
  .home-route #quick-calculator{margin-top:4px;margin-bottom:6px}
  .home-route #home-calculator{padding:9px}
@@ -584,11 +584,54 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 .home-route .tool-category-group{content-visibility:auto;contain-intrinsic-size:auto 900px}
 
 
-/* Defer the below-fold mobile tool directory as one contained rendering region. */
-@media(max-width:650px){
- .home-route #tool-directory{content-visibility:auto;contain-intrinsic-size:auto 8000px}
-}
-
-
 /* Reserve the desktop tool sidebar category list before its client-side population. */
 @media(min-width:761px){.tool-route #categories{height:520px;min-height:520px;overflow-y:auto}}
+
+
+/* Mobile About/disclaimer layout: separate the three stat cards from the legal copy. */
+@media(max-width:650px){
+ .home-route .about{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:start;
+  gap:12px 10px;
+  min-width:0;
+  max-width:100%;
+  padding:18px 14px;
+ }
+ .home-route .about>div{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  min-width:0;
+  max-width:100%;
+  gap:4px;
+ }
+ .home-route .about>div>b,
+ .home-route .about>div>span,
+ .home-route .about>p{
+  min-width:0;
+  max-width:100%;
+  overflow-wrap:anywhere;
+  word-break:normal;
+ }
+ .home-route .about>div>b{font-size:clamp(17px,5vw,20px);line-height:1.2}
+ .home-route .about>div>span{font-size:11px;line-height:1.4}
+ .home-route .about>p{
+  grid-column:1/-1;
+  width:100%;
+  margin:0;
+  padding-top:10px;
+  border-top:1px solid var(--line);
+  line-height:1.6;
+ }
+ .home-route footer{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;min-width:0}
+ .home-route footer>*{min-width:0;max-width:100%}
+ .home-route footer>.brand{flex:0 1 auto}
+ .home-route footer>.footer-links{flex:1 1 100%;flex-wrap:wrap;min-width:0}
+ .home-route footer>span{flex:1 1 100%;overflow-wrap:anywhere}
+}
+@media(max-width:390px){
+ .home-route .about{gap:10px 8px;padding-inline:12px}
+ .home-route .about>div>span{font-size:10.5px}
+}

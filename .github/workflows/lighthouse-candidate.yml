@@ -57,7 +57,13 @@ jobs:
             const cls = a['cumulative-layout-shift']?.numericValue;
             const scores = Object.fromEntries(Object.entries(report.categories).map(([key, value]) => [key, value.score === null ? 'n/a' : Math.round(value.score * 100)]));
             console.log(name.toUpperCase(), JSON.stringify({scores,CLS:cls,LCP_ms:a['largest-contentful-paint']?.numericValue,TBT_ms:a['total-blocking-time']?.numericValue}, null, 2));
-            if (!Number.isFinite(cls) || cls > 0.1) throw new Error(name + ' CLS exceeds 0.10 budget: ' + cls);
+            const performance = report.categories.performance?.score;
+            const accessibility = report.categories.accessibility?.score;
+            const seo = report.categories.seo?.score;
+            if (!Number.isFinite(performance) || performance < 0.94) throw new Error(name + ' Performance must be >= 94: ' + performance);
+            if (accessibility !== 1) throw new Error(name + ' Accessibility must be 100: ' + accessibility);
+            if (seo !== 1) throw new Error(name + ' SEO must be 100: ' + seo);
+            if (!Number.isFinite(cls) || cls !== 0) throw new Error(name + ' CLS must be exactly 0.000: ' + cls);
           }
           NODE
       - name: Upload candidate Lighthouse reports
