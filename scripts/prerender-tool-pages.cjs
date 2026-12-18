@@ -5,9 +5,10 @@ const ROOT=path.resolve(__dirname,".."),OUT=path.join(ROOT,"_site"),SITE_URL=(pr
 assert.ok(SITE.startsWith("https://"),"SITE_URL must use HTTPS");
 const MIME={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".json":"application/json; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".webp":"image/webp"};
 const inside=(a,b)=>{const r=path.relative(a,b);return !r.startsWith("..")&&!path.isAbsolute(r)};
-async function handler(req,res){try{const u=new URL(req.url,"http://localhost"),pathname=decodeURIComponent(u.pathname),base=pathname.startsWith("/tools/")?OUT:ROOT,file=path.resolve(base,"."+pathname);if(!inside(base,file))throw Error();let f=file;try{if((await fs.stat(f)).isDirectory())f=path.join(f,"index.html")}catch{}const data=await fs.readFile(f);res.writeHead(200,{"content-type":MIME[path.extname(f)]||"application/octet-stream"});res.end(data)}catch{res.writeHead(404);res.end("Not found")}}
+async function handler(req,res){try{const u=new URL(req.url,"http://localhost"),pathname=decodeURIComponent(u.pathname),base=(pathname.startsWith("/tools/")||pathname.startsWith("/categories/"))?OUT:ROOT,file=path.resolve(base,"."+pathname);if(!inside(base,file))throw Error();let f=file;try{if((await fs.stat(f)).isDirectory())f=path.join(f,"index.html")}catch{}const data=await fs.readFile(f);res.writeHead(200,{"content-type":MIME[path.extname(f)]||"application/octet-stream"});res.end(data)}catch{res.writeHead(404);res.end("Not found")}}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function slug(id){if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id))throw Error("Unsafe tool id: "+id);return id}
+function slug(id){if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id))throw Error("Unsafe route id: "+id);return id}
+function categorySlug(name){return String(name).normalize("NFKD").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
 async function main(){
  const mapping=JSON.parse(await fs.readFile(path.join(ROOT,"tool-category-mapping.json"),"utf8")),tools=mapping.tools;
  assert.ok(Array.isArray(tools)&&tools.length===220,"Expected exactly 220 mapped tools");
@@ -51,7 +52,7 @@ async function main(){
    const normalized=await browser.newPage();
    await normalized.goto(origin+"/",{waitUntil:"domcontentloaded"});
    await normalized.setContent(html,{waitUntil:"domcontentloaded"});const serializedEmbedCode=await normalized.locator("#embed-code").inputValue();assert.ok(serializedEmbedCode.includes(SITE+"tools/"+id+"/?embed=1"),"Serialized prerender HTML lost textarea content: "+id);
-   await normalized.evaluate(({tool,site})=>{const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));const nav=document.createElement("nav");nav.className="tool-breadcrumbs";nav.setAttribute("aria-label","Breadcrumb");nav.innerHTML='<ol><li><a href="/">Home</a></li><li><a href="/#tool-links">'+esc(tool.category)+'</a></li><li aria-current="page">'+esc(tool.name)+'</li></ol>';const heading=document.querySelector("#app .heading");if(heading)heading.before(nav);const script=document.getElementById("tool-structured-data");if(!script)throw new Error("Missing structured data for breadcrumb");const data=JSON.parse(script.textContent);data["@graph"].push({"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":site},{"@type":"ListItem","position":2,"name":tool.category,"item":new URL("/#tool-links",site).href},{"@type":"ListItem","position":3,"name":tool.name,"item":new URL("tools/"+tool.id+"/",site).href}]});script.textContent=JSON.stringify(data);},{tool,site:SITE});
+   await normalized.evaluate(({tool,site})=>{const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));const nav=document.createElement("nav");nav.className="tool-breadcrumbs";nav.setAttribute("aria-label","Breadcrumb");nav.innerHTML='<ol><li><a href="/">Home</a></li><li><a href="/#tool-links">'+esc(tool.category)+'</a></li><li aria-current="page">'+esc(tool.name)+'</li></ol>';const heading=document.querySelector("#app .heading");if(heading)heading.before(nav);const script=document.getElementById("tool-structured-data");if(!script)throw new Error("Missing structured data for breadcrumb");const data=JSON.parse(script.textContent);data["@graph"].push({"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":site},{"@type":"ListItem","position":2,"name":tool.category,"item":new URL("categories/"+categorySlug(tool.category)+"/",site).href},{"@type":"ListItem","position":3,"name":tool.name,"item":new URL("tools/"+tool.id+"/",site).href}]});script.textContent=JSON.stringify(data);},{tool,site:SITE});
    await normalized.evaluate(()=>{const headings=[...document.querySelectorAll("h1")];for(const h of headings.slice(1)){const replacement=document.createElement("h2");for(const attr of [...h.attributes])replacement.setAttribute(attr.name,attr.value);replacement.innerHTML=h.innerHTML;h.replaceWith(replacement);}});
    html=await normalized.content();await normalized.close();
    let keptPrimaryH1=false;html=html.replace(/<h1(\b[^>]*)>([\s\S]*?)<\/h1>/gi,(match,attrs,inner)=>{if(!keptPrimaryH1){keptPrimaryH1=true;return match;}return "<h2"+attrs+">"+inner+"</h2>";});
@@ -62,7 +63,20 @@ async function main(){
   }
   const existing=await fs.readFile(path.join(ROOT,"sitemap.xml"),"utf8"),infoPaths=[...existing.matchAll(/<loc>(https?:\/\/[^<]+)<\/loc>/g)].map(m=>new URL(m[1])).map(u=>u.pathname.split("/").pop()).filter(name=>["about.html","contact.html","privacy.html","terms.html"].includes(name));
   assert.equal(new Set(infoPaths).size,4,"Expected four unique info/legal pages in source sitemap");
-  const urls=[SITE,...infoPaths.map(name=>SITE+name),...routes.map(x=>x.canonical)];assert.equal(new Set(urls).size,urls.length,"Duplicate sitemap URLs");
+  const categories=[...new Set(tools.map(t=>t.category))].sort((a,b)=>a.localeCompare(b));
+  const categoryRoutes=[];
+  for(const category of categories){
+   const categoryId=categorySlug(category);slug(categoryId);
+   const members=tools.filter(t=>t.category===category);
+   const categoryUrl=SITE+"categories/"+categoryId+"/";
+   const items=members.map(t=>'<li><a href="'+SITE+'tools/'+slug(t.id)+'/">'+escapeHtml(t.name)+'</a></li>').join("");
+   const description="Browse "+members.length+" calculators in "+category+". Compare related tools and open a calculator to review its method and inputs.";
+   const title=category+" Calculators | FinPulse Hub";
+   const body='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escapeHtml(title)+'</title><meta name="description" content="'+escapeHtml(description)+'"><link rel="canonical" href="'+categoryUrl+'"><link rel="stylesheet" href="../../styles.css"></head><body><header><a class="brand" href="../../">FinPulse <strong>Hub</strong></a><nav><a href="../../">Home</a><a href="../../#tool-links">All tools</a></nav></header><main class="container"><nav class="tool-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li aria-current="page">'+escapeHtml(category)+'</li></ol></nav><section class="heading"><h1>'+escapeHtml(category)+' Calculators</h1><p>'+escapeHtml(description)+'</p></section><section class="seo-content"><h2>Choose a '+escapeHtml(category)+' calculator</h2><ul>'+items+'</ul></section></main><footer><a class="brand" href="../../">FinPulse <strong>Hub</strong></a></footer></body></html>';
+   const out=path.join(OUT,"categories",categoryId,"index.html");await fs.mkdir(path.dirname(out),{recursive:true});await fs.writeFile(out,body);
+   categoryRoutes.push({category,id:categoryId,url:categoryUrl,count:members.length});
+  }
+  const urls=[SITE,...infoPaths.map(name=>SITE+name),...categoryRoutes.map(x=>x.url),...routes.map(x=>x.canonical)];assert.equal(new Set(urls).size,urls.length,"Duplicate sitemap URLs");
   const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>"  <url><loc>"+escapeHtml(u)+"</loc></url>").join("\n")+"\n</urlset>\n";
   await fs.writeFile(path.join(OUT,"sitemap.xml"),sitemap);await fs.writeFile(path.join(OUT,"seo-landing-pages-manifest.json"),JSON.stringify({count:routes.length,generatedAt:new Date().toISOString(),routes},null,2));
   for(const sample of [routes[0],routes[54],routes[109],routes[164],routes[219]]){
@@ -70,7 +84,7 @@ async function main(){
    assert.equal(await p.locator("h1").first().innerText(),sample.name);assert.ok(await p.locator("#formula-panel").count());assert.ok(await p.locator(".seo-content").count());assert.ok(await p.locator("#tool-structured-data").count());const noJsEmbedCode=await p.locator("#embed-code").inputValue();assert.ok(noJsEmbedCode.includes(SITE+"tools/"+sample.id+"/?embed=1"),"No-JS generated page must contain the embed snippet: "+sample.id);
    assert.equal(await p.locator('link[rel="canonical"]').getAttribute("href"),sample.canonical);await p.close();
   }
-  console.log("STATIC_SEO_BUILD_OK",JSON.stringify({generated:routes.length,uniqueTitles:titles.size,uniqueDescriptions:descriptions.size,sitemapUrls:urls.length,representativeNoJsChecks:5,output:"_site/tools"}));
+  console.log("STATIC_SEO_BUILD_OK",JSON.stringify({generated:routes.length,uniqueTitles:titles.size,uniqueDescriptions:descriptions.size,sitemapUrls:urls.length,categories:categoryRoutes.length,representativeNoJsChecks:5,output:"_site/tools"}));
  }finally{await browser.close();await new Promise(r=>server.close(r))}
 }
 main().catch(e=>{console.error(e);process.exitCode=1});
