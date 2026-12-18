@@ -9,17 +9,18 @@
   const applyTheme = (theme) => {
     const next = theme === "dark" ? "dark" : "light";
     root.dataset.theme = next;
-    const button = document.getElementById("theme-toggle");
-    if (button) {
+    document.querySelectorAll("#theme-toggle").forEach((button) => {
       button.textContent = next === "dark" ? "Light mode" : "Dark mode";
       button.setAttribute("aria-pressed", String(next === "dark"));
-    }
+    });
   };
   // Loaded synchronously in <head>, before stylesheets can paint.
   applyTheme(readTheme());
   document.addEventListener("DOMContentLoaded", () => {
     if (document.body?.classList.contains("embed-mode")) {
-      let button = document.getElementById("theme-toggle");
+      const existingButtons = [...document.querySelectorAll("#theme-toggle")];
+      let button = existingButtons.shift();
+      existingButtons.forEach((duplicate) => duplicate.remove());
       if (!button) {
         button = document.createElement("button");
         button.type = "button";
