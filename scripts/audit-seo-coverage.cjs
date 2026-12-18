@@ -23,8 +23,8 @@ async function serve(req, res) {
     // so the runtime registry is available without user interaction or homepage selectors.
     if (pathname === "/" && new URL(req.url, "http://localhost").searchParams.has("audit-seo-coverage")) {
       let html = body.toString("utf8");
-      html = html.replace(/<script src="route-class\\.js" defer><\\/script>/, "");
-      html = html.replace(/type="application\\/finpulse-route"/g, "defer");
+      html = html.replace('<script src="route-class.js" defer></script>', "");
+      html = html.replaceAll('type="application/finpulse-route"', "defer");
       body = Buffer.from(html);
     }
     res.writeHead(200, { "content-type": MIME[path.extname(target)] || "application/octet-stream" });
