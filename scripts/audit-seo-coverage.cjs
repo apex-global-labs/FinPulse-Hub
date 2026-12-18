@@ -44,6 +44,9 @@ async function main() {
       page.on("pageerror", error => pageErrors.push(error.message));
       try {
         await page.goto(origin + "/?tool=" + encodeURIComponent(tool.id), { waitUntil: "domcontentloaded" });
+        await page.locator("#app .heading h2").waitFor({ timeout: 30000 });
+        const renderedName = (await page.locator("#app .heading h2").innerText()).trim();
+        assert.equal(renderedName, tool.name, "Runtime tool mismatch for " + tool.id);
         await page.locator("#app .seo-content").waitFor({ timeout: 30000 });
         const result = await page.locator("#app .seo-content").evaluate(section => {
           const questions = [...section.querySelectorAll("details > summary")].map(node => node.textContent.trim());
