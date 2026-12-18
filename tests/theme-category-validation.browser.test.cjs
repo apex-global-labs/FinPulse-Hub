@@ -36,10 +36,17 @@ test("theme persists across home, category, tool, privacy and about routes", asy
     for (const route of ["/categories/math-statistics/", "/tools/age-calculator/", "/privacy.html", "/about.html", "/tools/age-calculator/?embed=1"]) {
       await page.goto(base + route);
       await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
-      const toggle = page.locator("#theme-toggle").first();
-      await toggle.waitFor({ state: "visible" });
-      assert.ok((await page.locator("#theme-toggle").evaluateAll(nodes => nodes.every(node => node.getAttribute("aria-pressed") === "true"))), route + " every theme toggle should reflect dark mode");
+      const toggles = page.locator("#theme-toggle");
+      await toggles.first().waitFor({ state: "visible" });
+      assert.equal(await toggles.count(), 1, route + " should render exactly one theme toggle");
+      assert.equal(await toggles.getAttribute("aria-pressed"), "true");
       assert.equal(await page.evaluate(() => localStorage.getItem("finpulse-theme-v1")), "dark");
+      await toggles.click();
+      await page.waitForFunction(() => document.documentElement.dataset.theme === "light");
+      assert.equal(await toggles.getAttribute("aria-pressed"), "false", route + " shared theme handler should toggle once");
+      await toggles.click();
+      await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
+      assert.equal(await toggles.getAttribute("aria-pressed"), "true");
     }
     await page.reload();
     assert.equal(await page.locator("#theme-toggle").getAttribute("aria-pressed"), "true");
