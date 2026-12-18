@@ -635,3 +635,61 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  .home-route .about{gap:10px 8px;padding-inline:12px}
  .home-route .about>div>span{font-size:10.5px}
 }
+
+
+/* Instant Math calculator: mobile-only keypad layout correction. Desktop rules remain untouched. */
+@media(max-width:640px){
+ .home-route #quick-calculator,
+ .home-route #quick-calculator[open],
+ .home-route #home-calculator,
+ .home-route #home-calculator .home-calculator-inner,
+ .home-route #home-calculator .calc-layout,
+ .home-route #home-calculator .calc-main,
+ .home-route #home-calculator #calc-keys{
+  min-width:0;
+  grid-template-columns:minmax(0,1fr);
+  overflow-x:clip;
+ }
+ .home-route #home-calculator .calc-keys{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  align-items:stretch;
+  gap:6px;
+ }
+ .home-route #home-calculator .calc-scientific-keys,
+ .home-route #home-calculator .calc-basic-keys{
+  min-width:0;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:6px;
+ }
+ .home-route #home-calculator .calc-scientific-keys{grid-column:1/-1;}
+ .home-route #home-calculator .calc-basic-keys{grid-column:1/-1;}
+ .home-route #home-calculator .calc-key,
+ .home-route #home-calculator .calc-key.calc-equals,
+ .home-route #home-calculator .calc-key.calc-utility,
+ .home-route #home-calculator .calc-key.calc-operator{
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  min-height:46px;
+  height:46px;
+  align-self:stretch;
+  justify-self:stretch;
+  padding:0 4px;
+  border-radius:8px;
+  font-size:14px;
+  line-height:1.1;
+ }
+ .home-route #home-calculator .calc-scientific-keys .calc-key{font-size:12px;}
+ .home-route #home-calculator .calc-key.calc-equals{height:46px;min-height:46px;}
+ .home-route #tool-search-bar,
+ .home-route #tool-search-bar input,
+ .home-route #tool-search-bar label,
+ .home-route #tool-search-bar button{
+  min-width:0;
+  max-width:100%;
+  box-sizing:border-box;
+ }
+ .home-route #tool-search-bar input{width:100%;}
+}
