@@ -19,7 +19,7 @@
     const value=normalize(text);
     const index=value.indexOf(query);
     if(index<0)return false;
-    const isWord=character=>character!==""&&/[\\p{L}\\p{N}]/u.test(character);
+    const isWord=character=>character!==""&&/[\p{L}\p{N}]/u.test(character);
     return !isWord(value[index-1]||"")&&!isWord(value[index+query.length]||"");
   };
   const filter=()=>{
