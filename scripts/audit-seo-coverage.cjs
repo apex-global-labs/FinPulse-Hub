@@ -17,7 +17,16 @@ async function serve(req, res) {
     if (!inside(ROOT, file)) throw new Error("Path traversal");
     let target = file;
     try { if ((await fs.stat(target)).isDirectory()) target = path.join(target, "index.html"); } catch {}
-    const body = await fs.readFile(target);
+    let body = await fs.readFile(target);
+    // The production homepage intentionally lazy-loads route bundles through route-class.js.
+    // For this isolated audit, execute the same declared bundles as ordered deferred scripts
+    // so the runtime registry is available without user interaction or homepage selectors.
+    if (pathname === "/" && new URL(req.url, "http://localhost").searchParams.has("audit-seo-coverage")) {
+      let html = body.toString("utf8");
+      html = html.replace(/<script src="route-class\\.js" defer><\\/script>/, "");
+      html = html.replace(/type="application\\/finpulse-route"/g, "defer");
+      body = Buffer.from(html);
+    }
     res.writeHead(200, { "content-type": MIME[path.extname(target)] || "application/octet-stream" });
     res.end(body);
   } catch { res.writeHead(404); res.end("Not found"); }
@@ -37,8 +46,18 @@ async function main() {
     const page = await browser.newPage();
     const runtimeErrors = [];
     page.on("pageerror", error => runtimeErrors.push(error.message));
-    await page.goto(origin + "/?audit-seo-coverage=1", { waitUntil: "domcontentloaded" });
-    await page.waitForFunction(() => typeof window.__FINPULSE_SEO_AUDIT__ === "function", { timeout: 30000 });
+    page.on("console", message => { if (message.type() === "error") runtimeErrors.push("console: " + message.text()); });
+    await page.goto(origin + "/?audit-seo-coverage=1", { waitUntil: "load", timeout: 60000 });
+    try {
+      await page.waitForFunction(() => typeof window.__FINPULSE_SEO_AUDIT__ === "function", { timeout: 30000 });
+    } catch (error) {
+      const diagnostics = await page.evaluate(() => ({
+        readyState: document.readyState,
+        scripts: [...document.scripts].map(script => ({src: script.src, type: script.type, loaded: script.dataset.routeLoaded || null})),
+        appReady: document.documentElement.dataset.appReady || null
+      }));
+      throw new Error("Runtime SEO audit hook unavailable: " + JSON.stringify({diagnostics, runtimeErrors, waitError:error.message}));
+    }
     const snapshot = await page.evaluate(() => window.__FINPULSE_SEO_AUDIT__?.());
     assert.ok(snapshot && Array.isArray(snapshot.tools), "app.js did not expose its runtime SEO audit snapshot");
     assert.equal(snapshot.tools.length, 220, "Runtime D registry must contain exactly 220 tools");
