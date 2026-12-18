@@ -35,7 +35,7 @@ test("the default theme avoids a late root style-mode mutation", async () => {
     const page = await browser.newPage();
     await page.goto(`http://127.0.0.1:${server.address().port}`);
     await page.locator('#tool-links[data-search-ready="true"]').waitFor({ state: "attached" });
-    assert.equal(await page.locator("html").getAttribute("data-theme"), null);
+    assert.equal(await page.locator("html").getAttribute("data-theme"), "light");
 
     await page.locator("#theme-toggle").click();
     await page.waitForFunction(
@@ -48,7 +48,7 @@ test("the default theme avoids a late root style-mode mutation", async () => {
 
     await page.locator("#theme-toggle").click();
     await page.waitForFunction(
-      () => !document.documentElement.hasAttribute("data-theme"),
+      () => document.documentElement.dataset.theme === "light",
     );
     assert.equal(
       await page.evaluate(() => localStorage.getItem("finpulse-theme-v1")),
