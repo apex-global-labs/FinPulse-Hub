@@ -112,7 +112,17 @@ function startToolHydration() {
   if (hydrationPromise) return hydrationPromise;
   root.dataset.appLoading = "true";
   document.getElementById("app")?.setAttribute("aria-busy", "true");
-  hydrationPromise = Promise.all(declarations.map(loadScript))
+  // Static tool pages need shared calculator/runtime bundles, but never homepage-only bundles.
+  const toolRouteExcludedScripts = new Set([
+    "home-directory-search.js",
+    "home-calculator-core.js",
+    "home-calculator.js",
+  ]);
+  const toolRouteDeclarations = declarations.filter((declaration) => {
+    const file = declaration.getAttribute("src")?.split("/").pop();
+    return !toolRouteExcludedScripts.has(file);
+  });
+  hydrationPromise = Promise.all(toolRouteDeclarations.map(loadScript))
     .then(waitForAppReady)
     .then(() => {
       for (const [id, value] of pendingValues) {

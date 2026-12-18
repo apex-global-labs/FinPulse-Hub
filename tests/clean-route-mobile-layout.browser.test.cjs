@@ -6,7 +6,7 @@ const {createServer}=require("node:http");
 const {readFile}=require("node:fs/promises");
 const {join,resolve}=require("node:path");
 
-test("clean tool routing and mobile About/disclaimer layout at 360–390px",async()=>{
+test("clean tool routing, lazy hydration and mobile layout at 360–412px",async()=>{
  const root=resolve(process.cwd(),"_site");
  const server=createServer(async(req,res)=>{
   const url=new URL(req.url||"/","http://127.0.0.1");
@@ -23,7 +23,7 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
  const browser=await chromium.launch({headless:true});
  const base="http://127.0.0.1:"+server.address().port;
  try{
-  for(const width of [360,375,390]){
+  for(const width of [360,375,390,412]){
    const page=await browser.newPage({viewport:{width,height:844},isMobile:true,hasTouch:true,bypassCSP:true});
    const errors=[],consoleErrors=[],scriptRequests=[];page.on("pageerror",error=>errors.push(error.message));page.on("console",message=>{if(message.type()==="error")consoleErrors.push(message.text())});page.on("request",request=>{if(request.resourceType()==="script")scriptRequests.push(new URL(request.url()).pathname)});
    await page.goto(base+"/?tool=basic-arithmetic#tools",{waitUntil:"domcontentloaded"});
@@ -40,9 +40,16 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
    await page.goto(base+"/tools/basic-arithmetic/?embed=1",{waitUntil:"domcontentloaded"});
    await page.waitForLoadState("load");
    assert.equal(scriptRequests.some(path=>path.endsWith("/app.js")),false,"static calculator route should defer calculator bundles until interaction");
+    for(const homeOnly of ["/home-directory-search.js","/home-calculator-core.js","/home-calculator.js"]){
+     assert.equal(scriptRequests.some(path=>path.endsWith(homeOnly)),false,"static tool route must not load homepage-only script "+homeOnly);
+    }
    await page.locator("#f-a").fill("19");
    await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
-   assert.ok(scriptRequests.some(path=>path.endsWith("/app.js")),"first calculator interaction should load the calculator app");
+   assert.equal(scriptRequests.filter(path=>path.endsWith("/app.js")).length,1,"hydration must load app.js exactly once");
+    for(const homeOnly of ["/home-directory-search.js","/home-calculator-core.js","/home-calculator.js"]){
+     assert.equal(scriptRequests.some(path=>path.endsWith(homeOnly)),false,"hydrated tool route must not load homepage-only script "+homeOnly);
+    }
+    assert.equal(await page.evaluate(()=>{const first=window.FinPulseHydrate();const second=window.FinPulseHydrate();return first===second}),true,"repeated hydration calls must share the same promise");
    assert.equal(await page.locator("#f-a").inputValue(),"19","first interaction value should survive lazy hydration");
    await page.waitForFunction(()=>document.querySelector("#app .result .value")?.textContent.trim()==="23");
    await page.waitForFunction(()=>{const params=new URLSearchParams(location.search);return location.pathname==="/tools/basic-arithmetic/"&&location.hash===""&&!params.has("tool")&&params.get("embed")==="1"&&document.body.classList.contains("embed-mode")});
@@ -66,6 +73,21 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
    assert.ok(toolFooterLayout.footer.top>=Math.max(toolFooterLayout.main.bottom,toolFooterLayout.app.bottom)-1,"tool page footer overlaps preceding main/app content at "+width+"px: "+JSON.stringify(toolFooterLayout));
    await page.goto(base+"/",{waitUntil:"domcontentloaded"});
    await page.locator("#tool-links[data-search-ready=\"true\"]").waitFor({state:"attached"});
+    const keyboardInput=page.locator("#search");
+    await keyboardInput.focus();
+    await page.setViewportSize({width,height:520});
+    await page.evaluate(()=>window.scrollTo(0,420));
+    const keyboardLayout=await page.evaluate(()=>{
+     const rect=element=>{const r=element.getBoundingClientRect();return {top:r.top,bottom:r.bottom,left:r.left,right:r.right}};
+     const header=rect(document.querySelector("header")),search=rect(document.querySelector("#tool-search-bar")),input=rect(document.querySelector("#search"));
+     return {viewportWidth:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,visualHeight:window.visualViewport?.height||window.innerHeight,header,search,input,focused:document.activeElement?.id==="search"};
+    });
+    assert.equal(keyboardLayout.focused,true,"search input must remain focused in mobile keyboard-open viewport simulation at "+width+"px");
+    assert.ok(keyboardLayout.input.top>=0&&keyboardLayout.input.bottom<=keyboardLayout.visualHeight,"focused search input must remain visible above simulated keyboard at "+width+"px: "+JSON.stringify(keyboardLayout));
+    assert.ok(keyboardLayout.header.bottom<=keyboardLayout.search.top+1,"sticky search must not overlap sticky header at "+width+"px: "+JSON.stringify(keyboardLayout));
+    assert.ok(keyboardLayout.search.bottom<=keyboardLayout.visualHeight,"sticky search must remain inside visible viewport at "+width+"px: "+JSON.stringify(keyboardLayout));
+    assert.ok(keyboardLayout.scrollWidth<=keyboardLayout.viewportWidth+1,"keyboard-open viewport must not horizontally overflow at "+width+"px: "+JSON.stringify(keyboardLayout));
+    await page.setViewportSize({width,height:844});
    await page.locator("#about").scrollIntoViewIfNeeded();
    const layout=await page.evaluate(()=>{
     const rect=e=>{const r=e.getBoundingClientRect();return {top:r.top,bottom:r.bottom,left:r.left,right:r.right,width:r.width,height:r.height}};
@@ -81,6 +103,8 @@ test("clean tool routing and mobile About/disclaimer layout at 360–390px",asyn
    assert.ok(layout.copy.top>=Math.max(...layout.cards.map(card=>card.bottom))-1,"disclaimer overlaps the 220/Free/Private stat cards: "+JSON.stringify(layout));
    assert.ok(layout.copy.left>=-1&&layout.copy.right<=layout.viewport+1,"disclaimer outside viewport: "+JSON.stringify(layout.copy));
    assert.ok(layout.footer.top>=layout.copy.bottom-1,"footer overlaps disclaimer: "+JSON.stringify(layout));
+   const footerPosition=await page.locator("footer").evaluate(element=>getComputedStyle(element).position);
+   assert.ok(!["sticky","fixed"].includes(footerPosition),"footer must remain in normal document flow at "+width+"px");
    assert.deepEqual(errors,[],"browser runtime errors at "+width+"px");
    await page.close();
   }
@@ -130,7 +154,7 @@ test("directory search supports live typing, Search button and clear on desktop 
    await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length===220);
    assert.equal(await links.count(),220,"clearing search should restore all 220 tools at "+viewport.width+"px");
    assert.equal(await page.locator("#tool-search-empty-state").isHidden(),true,"clearing search should hide the no-results message at "+viewport.width+"px");
-   if(viewport.width===1440){
+   {
     await input.fill("Mortgage Calculator");
     const result=page.getByRole("link",{name:"Mortgage Calculator",exact:true});
     const href=await result.getAttribute("href");
@@ -150,5 +174,50 @@ test("directory search supports live typing, Search button and clear on desktop 
    assert.deepEqual(consoleErrors,[],"search interaction should not cause console errors at "+viewport.width+"px");
    await page.close();
   }
+ }finally{await browser.close();await new Promise(resolveClose=>server.close(resolveClose));}
+});
+
+test("unknown clean tool routes return 404 and never render another calculator",async()=>{
+ const root=resolve(process.cwd(),"_site");
+ const server=createServer(async(req,res)=>{
+  const url=new URL(req.url||"/","http://127.0.0.1"),pathname=decodeURIComponent(url.pathname);
+  const file=pathname.startsWith("/tools/")?join(root,pathname,"index.html"):join(root,pathname==="/"?"index.html":pathname);
+  try{const data=await readFile(file);res.writeHead(200,{"content-type":"text/html; charset=utf-8"});res.end(data);}
+  catch{res.writeHead(404,{"content-type":"text/plain; charset=utf-8"});res.end("not found");}
+ });
+ await new Promise(resolveListen=>server.listen(0,"127.0.0.1",resolveListen));
+ const browser=await chromium.launch({headless:true});
+ try{
+  const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true}),errors=[];
+  page.on("pageerror",error=>errors.push(error.message));
+  const response=await page.goto("http://127.0.0.1:"+server.address().port+"/tools/not-a-real-calculator-9e18/",{waitUntil:"domcontentloaded"});
+  assert.equal(response.status(),404,"unknown clean tool route must return HTTP 404");
+  assert.match(await page.locator("body").innerText(),/not found/i);
+  assert.equal(await page.locator("#app .heading").count(),0,"unknown tool route must not silently render a different calculator");
+  assert.equal(await page.locator('html[data-app-ready="true"]').count(),0,"unknown tool route must not initialize the calculator app");
+  assert.deepEqual(errors,[],"unknown route should not create runtime errors");
+  await page.close();
+ }finally{await browser.close();await new Promise(resolveClose=>server.close(resolveClose));}
+});
+
+test("static tool route preserves a submit requested before lazy hydration",async()=>{
+ const root=resolve(process.cwd(),"_site");
+ const server=createServer(async(req,res)=>{
+  const url=new URL(req.url||"/","http://127.0.0.1"),pathname=decodeURIComponent(url.pathname);
+  const file=pathname.startsWith("/tools/")?join(root,pathname,"index.html"):join(root,pathname==="/"?"index.html":pathname);
+  try{const data=await readFile(file);const ext=file.split(".").pop(),types={html:"text/html; charset=utf-8",css:"text/css; charset=utf-8",js:"text/javascript; charset=utf-8",json:"application/json",svg:"image/svg+xml",png:"image/png"};res.writeHead(200,{"content-type":types[ext]||"application/octet-stream"});res.end(data);}
+  catch{res.writeHead(404);res.end("not found");}
+ });
+ await new Promise(resolveListen=>server.listen(0,"127.0.0.1",resolveListen));
+ const browser=await chromium.launch({headless:true});
+ try{
+  const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true}),errors=[];
+  page.on("pageerror",error=>errors.push(error.message));
+  await page.goto("http://127.0.0.1:"+server.address().port+"/tools/basic-arithmetic/",{waitUntil:"domcontentloaded"});
+  await page.evaluate(()=>document.querySelector("#form").requestSubmit());
+  await page.locator('html[data-app-ready="true"]').waitFor({timeout:30000});
+  await page.waitForFunction(()=>document.querySelector("#app .result .value")?.textContent.trim()!=="—");
+  assert.deepEqual(errors,[],"queued pre-hydration submit should complete without runtime errors");
+  await page.close();
  }finally{await browser.close();await new Promise(resolveClose=>server.close(resolveClose));}
 });
