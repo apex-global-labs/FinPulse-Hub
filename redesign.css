@@ -693,3 +693,18 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  }
  .home-route #tool-search-bar input{width:100%;}
 }
+
+
+/* Compact the mobile calculator's non-key chrome while retaining 46px touch targets. */
+@media(max-width:640px){
+ .home-route #home-calculator .calc-heading{margin-bottom:5px;gap:5px}
+ .home-route #home-calculator .calc-heading h1{font-size:18px;line-height:1.15;margin:2px 0}
+ .home-route #home-calculator .calc-heading p{font-size:11px;line-height:1.25}
+ .home-route #quick-calculator .calc-main{padding:5px}
+ .home-route #quick-calculator .calc-display{min-height:50px;padding:4px 7px;margin-bottom:4px}
+ .home-route #quick-calculator .calc-expression{min-height:13px;font-size:11px}
+ .home-route #quick-calculator #calc-result{font-size:18px}
+ .home-route #quick-calculator .calc-status{font-size:11px;min-height:10px;margin-top:1px}
+ .home-route #quick-calculator .calc-keys{gap:4px}
+ .home-route #home-calculator .calc-hint{display:none}
+}
