@@ -266,32 +266,50 @@ if (isStaticToolRoute) {
     directory?.setAttribute("data-search-ready", "true");
     let searchLoaded = false;
     let searchLoading = false;
+    const loadDirectorySearch = () => {
+      if (searchLoaded) {
+        searchInput?.dispatchEvent(new Event("input", { bubbles: true }));
+        return;
+      }
+      if (searchLoading) return;
+      searchLoading = true;
+      const script = document.createElement("script");
+      script.src = "home-directory-search.js";
+      script.addEventListener(
+        "load",
+        () => {
+          searchLoaded = true;
+          searchLoading = false;
+          searchInput?.dispatchEvent(new Event("input", { bubbles: true }));
+        },
+        { once: true },
+      );
+      script.addEventListener(
+        "error",
+        () => {
+          searchLoading = false;
+          console.error(new Error("Failed to load home-directory-search.js"));
+        },
+        { once: true },
+      );
+      document.body.appendChild(script);
+    };
     searchInput?.addEventListener(
       "input",
       (event) => {
         if (searchLoaded) return;
         event.stopImmediatePropagation();
-        if (searchLoading) return;
-        searchLoading = true;
-        const script = document.createElement("script");
-        script.src = "home-directory-search.js";
-        script.addEventListener(
-          "load",
-          () => {
-            searchLoaded = true;
-            searchInput.dispatchEvent(new Event("input", { bubbles: true }));
-          },
-          { once: true },
-        );
-        script.addEventListener(
-          "error",
-          () => {
-            searchLoading = false;
-            console.error(new Error("Failed to load home-directory-search.js"));
-          },
-          { once: true },
-        );
-        document.body.appendChild(script);
+        loadDirectorySearch();
+      },
+      true,
+    );
+    // Guard the native GET submit synchronously, including while the lazy search
+    // bundle is still loading; the bundle's input handler performs the filtering.
+    document.getElementById("tool-search-bar")?.addEventListener(
+      "submit",
+      (event) => {
+        event.preventDefault();
+        loadDirectorySearch();
       },
       true,
     );
