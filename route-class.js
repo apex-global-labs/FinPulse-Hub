@@ -9,6 +9,7 @@ const isToolRoute =
   root.classList.contains("tool-route");
 const isStaticToolRoute =
   isToolRoute && root.dataset.staticPrerender === "true";
+if (routeParams.get("embed") === "1") document.body?.classList.add("embed-mode");
 if (isStaticToolRoute && routeParams.has("tool")) {
   const searchParams = new URLSearchParams(location.search);
   const requestedToolId = searchParams.get("tool");
@@ -61,8 +62,7 @@ const homeOnly = new Set([
   "home-calculator.js",
 ]);
 const deferredHome = [];
-let pendingAction = null;
-let pendingSubmit = null;
+const pendingInteractions = [];
 let hydrationPromise = null;
 
 function loadScript(declaration) {
@@ -135,33 +135,22 @@ function startToolHydration() {
       pendingValues.clear();
       delete root.dataset.appLoading;
       document.getElementById("app")?.removeAttribute("aria-busy");
-      if (pendingSubmit) {
-        document.getElementById(pendingSubmit)?.requestSubmit();
-        pendingSubmit = null;
-      } else if (pendingAction) {
-        const action = pendingAction;
-        pendingAction = null;
-        const button = action.id
-          ? document.getElementById(action.id)
-          : action.preset !== undefined
-            ? document.querySelector(
-                `#app [data-preset="${CSS.escape(action.preset)}"]`,
-              )
-            : action.category !== undefined
-              ? document.querySelector(
-                  `#categories [data-cat="${CSS.escape(action.category)}"]`,
-                )
-              : null;
-        if (button) button.click();
-        else if (action.formId) {
-          document.getElementById(action.formId)?.requestSubmit();
+      const interactions = pendingInteractions.splice(0);
+      for (const action of interactions) {
+        if (action.type === "submit") {
+          if (action.target?.isConnected) action.target.requestSubmit();
+          continue;
         }
+        // Keep the original static DOM node: it survives hydration on prerendered tool pages.
+        if (action.target?.isConnected) action.target.click();
       }
       return true;
     })
     .catch((error) => {
       delete root.dataset.appLoading;
       document.getElementById("app")?.removeAttribute("aria-busy");
+      pendingInteractions.length = 0;
+      pendingValues.clear();
       hydrationPromise = null;
       throw error;
     });
@@ -222,23 +211,67 @@ if (isStaticToolRoute) {
   document.addEventListener(
     "click",
     (event) => {
-      if (
-        root.dataset.appReady === "true" ||
-        !relevantTarget(event.target)
-      ) {
-        return;
-      }
-      const button = event.target.closest("button");
-      if (button) {
-        if (button.id) pendingAction = { id: button.id };
-        else if (button.dataset.preset !== undefined) {
-          pendingAction = { preset: button.dataset.preset };
-        } else if (button.dataset.cat !== undefined) {
-          pendingAction = { category: button.dataset.cat };
-        } else if (button.type === "submit" && button.form?.id) {
-          pendingAction = { formId: button.form.id };
+      const target = event.target instanceof Element ? event.target : null;
+      if (!target || !relevantTarget(target)) return;
+      if (root.dataset.appReady !== "true") {
+        const copyButton = target.closest("#copy-embed");
+        if (copyButton) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          const field = document.getElementById("embed-code");
+          const text = field?.value || field?.textContent || "";
+          const showFeedback = copied => {
+            const label = "Copy embed code";
+            const oldTimer = copyButton._finPulseCopyTimer;
+            if (oldTimer) clearTimeout(oldTimer);
+            copyButton.textContent = copied ? "Copied" : "Copy failed";
+            copyButton.dataset.copyState = copied ? "success" : "error";
+            copyButton.setAttribute("aria-label", copied ? "Embed code copied" : "Copy failed; select the embed code manually");
+            copyButton._finPulseCopyTimer = setTimeout(() => {
+              copyButton.textContent = label;
+              delete copyButton.dataset.copyState;
+              copyButton.removeAttribute("aria-label");
+              delete copyButton._finPulseCopyTimer;
+            }, 1800);
+          };
+          const fallbackCopy = value => {
+            if (!value) return false;
+            const temporary = document.createElement("textarea");
+            temporary.value = value;
+            temporary.setAttribute("readonly", "");
+            temporary.style.position = "fixed";
+            temporary.style.left = "-9999px";
+            temporary.style.opacity = "0";
+            document.body.appendChild(temporary);
+            temporary.select();
+            temporary.setSelectionRange(0, temporary.value.length);
+            let copied = false;
+            try { copied = document.execCommand("copy") === true; } catch {}
+            temporary.remove();
+            return copied;
+          };
+          (async () => {
+            let copied = false;
+            try {
+              if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+                await navigator.clipboard.writeText(text);
+                copied = true;
+              }
+            } catch {}
+            if (!copied) copied = fallbackCopy(text);
+            showFeedback(copied);
+          })();
+          return;
         }
-        if (pendingAction) event.preventDefault();
+      }
+      if (root.dataset.appReady === "true") return;
+      // Native anchors must navigate immediately; hydration must not race their default action.
+      if (target.closest("a[href]")) return;
+      const button = target.closest("button");
+      if (button) {
+        // Queue the exact button node so even controls without IDs/data attributes replay once.
+        pendingInteractions.push({ type: "click", target: button });
+        event.preventDefault();
       }
       startToolHydration().catch((error) => console.error(error));
     },
@@ -253,7 +286,7 @@ if (isStaticToolRoute) {
       ) {
         return;
       }
-      pendingSubmit = event.target.id;
+      pendingInteractions.push({ type: "submit", target: event.target });
       event.preventDefault();
       startToolHydration().catch((error) => console.error(error));
     },

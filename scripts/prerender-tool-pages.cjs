@@ -20,7 +20,7 @@ async function main(){
    const id=tool.id,name=tool.name,canonical=SITE+"tools/"+id+"/",page=await browser.newPage({viewport:{width:1365,height:950}}),errors=[];
    page.on("pageerror",e=>errors.push(e.message));
    await page.goto(origin+"/?tool="+encodeURIComponent(id),{waitUntil:"domcontentloaded"});
-   await page.locator("#app .heading h2").waitFor({timeout:30000});await page.locator("#formula-panel").waitFor();await page.locator(".seo-content").waitFor();
+   await page.locator("#app .heading h2").waitFor({timeout:30000});await page.locator("#formula-panel").waitFor();await page.locator(".seo-content").waitFor();await page.locator("#embed-code").waitFor();const initialEmbedCode=await page.locator("#embed-code").inputValue();assert.ok(initialEmbedCode.includes(SITE+"tools/"+id+"/?embed=1"),"Embed snippet must be populated before prerender capture: "+id);
    await page.waitForFunction(()=>{const n=document.querySelector("#tool-structured-data");try{return !!n&&JSON.parse(n.textContent)["@graph"]?.length>=2}catch{return false}},{timeout:15000});
    assert.equal(await page.locator("#app .heading h2").innerText(),name,"Registry/mapping name mismatch: "+id);
    await page.evaluate(()=>document.querySelectorAll('script[data-route-loaded="true"]').forEach(script=>script.remove()));
@@ -50,7 +50,7 @@ async function main(){
    
    const normalized=await browser.newPage();
    await normalized.goto(origin+"/",{waitUntil:"domcontentloaded"});
-   await normalized.setContent(html,{waitUntil:"domcontentloaded"});
+   await normalized.setContent(html,{waitUntil:"domcontentloaded"});const serializedEmbedCode=await normalized.locator("#embed-code").inputValue();assert.ok(serializedEmbedCode.includes(SITE+"tools/"+id+"/?embed=1"),"Serialized prerender HTML lost textarea content: "+id);
    await normalized.evaluate(()=>{const headings=[...document.querySelectorAll("h1")];for(const h of headings.slice(1)){const replacement=document.createElement("h2");for(const attr of [...h.attributes])replacement.setAttribute(attr.name,attr.value);replacement.innerHTML=h.innerHTML;h.replaceWith(replacement);}});
    html=await normalized.content();await normalized.close();
    let keptPrimaryH1=false;html=html.replace(/<h1(\b[^>]*)>([\s\S]*?)<\/h1>/gi,(match,attrs,inner)=>{if(!keptPrimaryH1){keptPrimaryH1=true;return match;}return "<h2"+attrs+">"+inner+"</h2>";});
@@ -66,7 +66,7 @@ async function main(){
   await fs.writeFile(path.join(OUT,"sitemap.xml"),sitemap);await fs.writeFile(path.join(OUT,"seo-landing-pages-manifest.json"),JSON.stringify({count:routes.length,generatedAt:new Date().toISOString(),routes},null,2));
   for(const sample of [routes[0],routes[54],routes[109],routes[164],routes[219]]){
    const p=await browser.newPage({javaScriptEnabled:false});await p.goto(origin+"/tools/"+sample.id+"/",{waitUntil:"domcontentloaded"});
-   assert.equal(await p.locator("h1").first().innerText(),sample.name);assert.ok(await p.locator("#formula-panel").count());assert.ok(await p.locator(".seo-content").count());assert.ok(await p.locator("#tool-structured-data").count());
+   assert.equal(await p.locator("h1").first().innerText(),sample.name);assert.ok(await p.locator("#formula-panel").count());assert.ok(await p.locator(".seo-content").count());assert.ok(await p.locator("#tool-structured-data").count());const noJsEmbedCode=await p.locator("#embed-code").inputValue();assert.ok(noJsEmbedCode.includes(SITE+"tools/"+sample.id+"/?embed=1"),"No-JS generated page must contain the embed snippet: "+sample.id);
    assert.equal(await p.locator('link[rel="canonical"]').getAttribute("href"),sample.canonical);await p.close();
   }
   console.log("STATIC_SEO_BUILD_OK",JSON.stringify({generated:routes.length,uniqueTitles:titles.size,uniqueDescriptions:descriptions.size,sitemapUrls:urls.length,representativeNoJsChecks:5,output:"_site/tools"}));
