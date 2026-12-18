@@ -138,21 +138,11 @@ function startToolHydration() {
       const interactions = pendingInteractions.splice(0);
       for (const action of interactions) {
         if (action.type === "submit") {
-          document.getElementById(action.formId)?.requestSubmit();
+          if (action.target?.isConnected) action.target.requestSubmit();
           continue;
         }
-        const button = action.id
-          ? document.getElementById(action.id)
-          : action.preset !== undefined
-            ? document.querySelector(
-                `#app [data-preset="${CSS.escape(action.preset)}"]`,
-              )
-            : action.category !== undefined
-              ? document.querySelector(
-                  `#categories [data-cat="${CSS.escape(action.category)}"]`,
-                )
-              : null;
-        button?.click();
+        // Keep the original static DOM node: it survives hydration on prerendered tool pages.
+        if (action.target?.isConnected) action.target.click();
       }
       return true;
     })
@@ -279,20 +269,9 @@ if (isStaticToolRoute) {
       if (target.closest("a[href]")) return;
       const button = target.closest("button");
       if (button) {
-        let action = null;
-        if (button.type === "submit" && button.form?.id) {
-          action = { type: "submit", formId: button.form.id };
-        } else if (button.id) {
-          action = { type: "click", id: button.id };
-        } else if (button.dataset.preset !== undefined) {
-          action = { type: "click", preset: button.dataset.preset };
-        } else if (button.dataset.cat !== undefined) {
-          action = { type: "click", category: button.dataset.cat };
-        }
-        if (action) {
-          pendingInteractions.push(action);
-          event.preventDefault();
-        }
+        // Queue the exact button node so even controls without IDs/data attributes replay once.
+        pendingInteractions.push({ type: "click", target: button });
+        event.preventDefault();
       }
       startToolHydration().catch((error) => console.error(error));
     },
@@ -307,7 +286,7 @@ if (isStaticToolRoute) {
       ) {
         return;
       }
-      pendingInteractions.push({ type: "submit", formId: event.target.id });
+      pendingInteractions.push({ type: "submit", target: event.target });
       event.preventDefault();
       startToolHydration().catch((error) => console.error(error));
     },
