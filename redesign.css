@@ -745,3 +745,17 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
   grid-auto-rows:42px;
  }
 }
+
+
+/* Stable search sizing: never let the CTA consume the input track on narrow screens. */
+@media(max-width:650px){
+ .tool-search-bar{display:flex;flex-wrap:wrap;align-items:center;gap:7px;padding-inline:12px}
+ .tool-search-bar>label{flex:0 0 100%;width:100%;grid-column:auto}
+ .tool-search-bar>input{flex:1 1 auto;min-width:0;width:auto}
+ .tool-search-submit{flex:0 0 auto;width:auto;white-space:nowrap;padding-inline:14px}
+}
+@media(max-width:420px){
+ .tool-search-bar{gap:6px;padding-inline:10px}
+ .tool-search-bar>input{min-width:0;flex:1 1 auto}
+ .tool-search-submit{flex:0 0 auto;width:auto;padding-inline:12px}
+}
