@@ -18,13 +18,17 @@
   // Loaded synchronously in <head>, before stylesheets can paint.
   applyTheme(readTheme());
   document.addEventListener("DOMContentLoaded", () => {
-    if (document.body?.classList.contains("embed-mode") && !document.getElementById("theme-toggle")) {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.id = "theme-toggle";
-      button.className = "theme-toggle embed-theme-toggle";
-      button.textContent = "Dark mode";
-      button.setAttribute("aria-pressed", "false");
+    if (document.body?.classList.contains("embed-mode")) {
+      let button = document.getElementById("theme-toggle");
+      if (!button) {
+        button = document.createElement("button");
+        button.type = "button";
+        button.id = "theme-toggle";
+        button.className = "theme-toggle";
+        button.textContent = "Dark mode";
+        button.setAttribute("aria-pressed", "false");
+      }
+      button.classList.add("embed-theme-toggle");
       button.setAttribute("aria-label", "Toggle color theme");
       document.body.appendChild(button);
     }
