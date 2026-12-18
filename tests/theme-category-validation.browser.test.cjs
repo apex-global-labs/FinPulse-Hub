@@ -1,0 +1,112 @@
+"use strict";
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const { createServer } = require("node:http");
+const { readFile } = require("node:fs/promises");
+const { join, resolve } = require("node:path");
+const { chromium } = require("playwright");
+
+function serveSite() {
+  const root = resolve(process.cwd(), "_site");
+  return createServer(async (request, response) => {
+    const pathname = new URL(request.url || "/", "http://127.0.0.1").pathname;
+    const file = pathname.startsWith("/tools/") || pathname.startsWith("/categories/")
+      ? join(root, pathname, "index.html")
+      : join(root, pathname === "/" ? "index.html" : pathname);
+    try {
+      const body = await readFile(file);
+      const ext = file.split(".").pop();
+      response.writeHead(200, { "content-type": ext === "css" ? "text/css" : ext === "js" ? "text/javascript" : "text/html" });
+      response.end(body);
+    } catch { response.writeHead(404); response.end("not found"); }
+  });
+}
+async function listen(server) {
+  await new Promise(resolveListen => server.listen(0, "127.0.0.1", resolveListen));
+  return "http://127.0.0.1:" + server.address().port;
+}
+
+test("theme persists across home, category, tool, privacy and about routes", async () => {
+  const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    await page.goto(base + "/");
+    await page.locator("#theme-toggle").click();
+    await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
+    for (const route of ["/categories/math-statistics/", "/tools/age-calculator/", "/privacy.html", "/about.html"]) {
+      await page.goto(base + route);
+      await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
+      const toggle = page.locator("#theme-toggle");
+      await toggle.waitFor({ state: "visible" });
+      assert.equal(await toggle.getAttribute("aria-pressed"), "true", route + " toggle should reflect dark mode");
+      assert.equal(await page.evaluate(() => localStorage.getItem("finpulse-theme-v1")), "dark");
+    }
+    await page.reload();
+    assert.equal(await page.locator("#theme-toggle").getAttribute("aria-pressed"), "true");
+    await page.locator("#theme-toggle").click();
+    await page.waitForFunction(() => document.documentElement.dataset.theme === "light");
+    await page.close();
+  } finally { await browser.close(); await new Promise(resolveClose => server.close(resolveClose)); }
+});
+
+test("category click survives static tool-page hydration and refreshes the selected tool group", async () => {
+  const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
+    await page.goto(base + "/tools/age-calculator/", { waitUntil: "domcontentloaded" });
+    await page.getByRole("heading", { name: "Age Calculator", exact: true }).waitFor();
+    const chip = page.locator('#categories .cat[data-cat="Math & Statistics"]');
+    await chip.waitFor({ state: "visible" });
+    await chip.click();
+    await page.locator('html[data-app-ready="true"]').waitFor({ timeout: 30000 });
+    await page.waitForFunction(() => location.pathname !== "/tools/age-calculator/");
+    assert.equal(await page.locator('#categories .cat[data-cat="Math & Statistics"]').getAttribute("aria-pressed"), "true");
+    assert.notEqual((await page.locator("#app .heading h1").textContent()).trim(), "Age Calculator");
+    const related = await page.locator("#related-tools a").first().getAttribute("href");
+    assert.ok(related && related.startsWith("/tools/"), "related group should be rebuilt for the selected category");
+    await page.goBack();
+    await page.waitForURL(url => url.pathname === "/tools/age-calculator/");
+    await page.close();
+  } finally { await browser.close(); await new Promise(resolveClose => server.close(resolveClose)); }
+});
+
+test("390px search keeps the input usable and Search CTA intrinsic-width", async () => {
+  const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    await page.goto(base + "/");
+    const input = page.locator("#search");
+    const sizes = await page.evaluate(() => {
+      const input = document.querySelector("#search").getBoundingClientRect();
+      const button = document.querySelector(".tool-search-submit").getBoundingClientRect();
+      return { input: input.width, button: button.width, viewport: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth };
+    });
+    assert.ok(sizes.input >= 170, "search input should retain at least 170px at 390px: " + JSON.stringify(sizes));
+    assert.ok(sizes.button >= 55 && sizes.button <= 100, "Search CTA should use intrinsic width: " + JSON.stringify(sizes));
+    assert.ok(sizes.scroll <= sizes.viewport + 1, "search layout must not overflow horizontally");
+    await input.fill("Find a calculator");
+    assert.equal(await input.inputValue(), "Find a calculator");
+    await page.close();
+  } finally { await browser.close(); await new Promise(resolveClose => server.close(resolveClose)); }
+});
+
+test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale formula explanation", async () => {
+  const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
+    await page.goto(base + "/tools/mortgage/");
+    await page.getByRole("heading", { name: "Mortgage Calculator", exact: true }).waitFor();
+    await page.locator("#f-principal").fill("100000");
+    await page.locator("#f-down").fill("150000");
+    await page.waitForFunction(() => document.querySelector("#app .result .sub")?.textContent.includes("Down payment cannot exceed"));
+    assert.equal(await page.locator("#app .result .value").textContent(), "—");
+    assert.equal(await page.locator("#metrics").textContent(), "");
+    assert.equal(await page.locator("#schedule-table").textContent(), "");
+    assert.equal(await page.locator("#breakdown-panel").isVisible(), false);
+    assert.equal(await page.locator("#graph svg, #graph canvas").count(), 0);
+    const formula = await page.locator("#formula-panel").textContent();
+    assert.match(formula, /hidden until all inputs pass validation/i);
+    assert.doesNotMatch(formula, /1,264\.14|100,000|150,000/);
+    await page.close();
+  } finally { await browser.close(); await new Promise(resolveClose => server.close(resolveClose)); }
+});
