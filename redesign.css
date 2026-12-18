@@ -584,12 +584,6 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 .home-route .tool-category-group{content-visibility:auto;contain-intrinsic-size:auto 900px}
 
 
-/* Defer the below-fold mobile tool directory as one contained rendering region. */
-@media(max-width:650px){
- .home-route #tool-directory{content-visibility:auto;contain-intrinsic-size:auto 8000px}
-}
-
-
 /* Reserve the desktop tool sidebar category list before its client-side population. */
 @media(min-width:761px){.tool-route #categories{height:520px;min-height:520px;overflow-y:auto}}
 
