@@ -735,3 +735,13 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  }
  .home-route #home-calculator .calc-scientific-keys .calc-key{height:42px;min-height:42px}
 }
+
+
+/* Override the higher-specificity mobile #calc-keys wrapper rule: basic mode needs four columns, not one tall column. */
+@media(max-width:640px){
+ .home-route #home-calculator #calc-keys{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-rows:repeat(5,42px);
+  grid-auto-rows:42px;
+ }
+}
