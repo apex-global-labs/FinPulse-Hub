@@ -759,3 +759,8 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  .tool-search-bar>input{min-width:0;flex:1 1 auto}
  .tool-search-submit{flex:0 0 auto;width:auto;padding-inline:12px}
 }
+
+
+/* Embedded calculators hide the full site header; retain a compact theme control. */
+.embed-mode .embed-theme-toggle{position:fixed;top:8px;right:8px;z-index:1000;min-height:32px;padding:5px 9px;font-size:11px}
+.embed-mode main{padding-top:46px}
