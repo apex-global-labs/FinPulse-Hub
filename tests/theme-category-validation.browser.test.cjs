@@ -46,6 +46,17 @@ test("theme persists across home, category, tool, privacy and about routes", asy
     await page.locator("#theme-toggle").click();
     await page.waitForFunction(() => document.documentElement.dataset.theme === "light");
     await page.close();
+
+    const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    await mobile.goto(base + "/categories/math-statistics/");
+    await mobile.evaluate(() => localStorage.setItem("finpulse-theme-v1", "dark"));
+    await mobile.reload();
+    await mobile.waitForFunction(() => document.documentElement.dataset.theme === "dark");
+    assert.equal(await mobile.locator("#theme-toggle").getAttribute("aria-pressed"), "true");
+    await mobile.goto(base + "/tools/age-calculator/");
+    await mobile.waitForFunction(() => document.documentElement.dataset.theme === "dark");
+    assert.equal(await mobile.locator("#theme-toggle").getAttribute("aria-pressed"), "true");
+    await mobile.close();
   } finally { await browser.close(); await new Promise(resolveClose => server.close(resolveClose)); }
 });
 
