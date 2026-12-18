@@ -119,3 +119,21 @@ test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale
     await page.close();
   } finally { await browser.close(); await new Promise(resolveClose => server.close(resolveClose)); }
 });
+
+test("other calculator invalid or empty numeric input cannot retain stale values or NaN charts", async () => {
+  const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
+    await page.goto(base + "/tools/basic-arithmetic/");
+    await page.getByRole("heading", { name: "Basic Arithmetic Calculator", exact: true }).waitFor();
+    await page.locator("#f-a").fill("");
+    await page.waitForFunction(() => document.querySelector("#app .result .sub")?.textContent.includes("finite value"));
+    assert.equal(await page.locator("#app .result .value").textContent(), "—");
+    assert.equal(await page.locator("#metrics").textContent(), "");
+    assert.equal(await page.locator("#schedule-table").textContent(), "");
+    assert.equal(await page.locator("#graph svg, #graph canvas").count(), 0);
+    assert.match(await page.locator("#formula-panel").textContent(), /hidden until all inputs pass validation/i);
+    assert.doesNotMatch(await page.locator("#graph").textContent(), /NaN|Infinity/i);
+    await page.close();
+  } finally { await browser.close(); await new Promise(resolveClose => server.close(resolveClose)); }
+});
