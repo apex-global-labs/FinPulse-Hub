@@ -49,24 +49,33 @@ test("theme persists across home, category, tool, privacy and about routes", asy
   } finally { await browser.close(); await new Promise(resolveClose => server.close(resolveClose)); }
 });
 
-test("category click survives static tool-page hydration and refreshes the selected tool group", async () => {
+test("category click survives static tool-page hydration and keeps Back/Forward state in sync", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
   try {
-    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
-    await page.goto(base + "/tools/age-calculator/", { waitUntil: "domcontentloaded" });
-    await page.getByRole("heading", { name: "Age Calculator", exact: true }).waitFor();
-    const chip = page.locator('#categories .cat[data-cat="Math & Statistics"]');
-    await chip.waitFor({ state: "visible" });
-    await chip.click();
-    await page.locator('html[data-app-ready="true"]').waitFor({ timeout: 30000 });
-    await page.waitForFunction(() => location.pathname !== "/tools/age-calculator/");
-    assert.equal(await page.locator('#categories .cat[data-cat="Math & Statistics"]').getAttribute("aria-pressed"), "true");
-    assert.notEqual((await page.locator("#app .heading h1").textContent()).trim(), "Age Calculator");
-    const related = await page.locator("#related-tools a").first().getAttribute("href");
-    assert.ok(related && related.startsWith("/tools/"), "related group should be rebuilt for the selected category");
-    await page.goBack();
-    await page.waitForURL(url => url.pathname === "/tools/age-calculator/");
-    await page.close();
+    for (const viewport of [
+      { width: 1440, height: 900, isMobile: false, hasTouch: false },
+      { width: 390, height: 844, isMobile: true, hasTouch: true }
+    ]) {
+      const page = await browser.newPage({ viewport, isMobile: viewport.isMobile, hasTouch: viewport.hasTouch, bypassCSP: true });
+      await page.goto(base + "/tools/age-calculator/", { waitUntil: "domcontentloaded" });
+      await page.getByRole("heading", { name: "Age Calculator", exact: true }).waitFor();
+      const chip = page.locator('#categories .cat[data-cat="Math & Statistics"]');
+      await chip.waitFor({ state: "visible" });
+      await chip.click();
+      await page.locator('html[data-app-ready="true"]').waitFor({ timeout: 30000 });
+      await page.waitForFunction(() => location.pathname !== "/tools/age-calculator/");
+      assert.equal(await page.locator('#categories .cat[data-cat="Math & Statistics"]').getAttribute("aria-pressed"), "true");
+      assert.notEqual((await page.locator("#app .heading h1").textContent()).trim(), "Age Calculator");
+      const related = await page.locator("#related-tools a").first().getAttribute("href");
+      assert.ok(related && related.startsWith("/tools/"), "related group should be rebuilt for the selected category");
+      await page.goBack();
+      await page.waitForURL(url => url.pathname === "/tools/age-calculator/");
+      await page.getByRole("heading", { name: "Age Calculator", exact: true }).waitFor();
+      await page.goForward();
+      await page.waitForFunction(() => location.pathname !== "/tools/age-calculator/");
+      assert.equal(await page.locator('#categories .cat[data-cat="Math & Statistics"]').getAttribute("aria-pressed"), "true");
+      await page.close();
+    }
   } finally { await browser.close(); await new Promise(resolveClose => server.close(resolveClose)); }
 });
 
