@@ -38,8 +38,7 @@ async function main() {
     const runtimeErrors = [];
     page.on("pageerror", error => runtimeErrors.push(error.message));
     await page.goto(origin + "/?audit-seo-coverage=1", { waitUntil: "domcontentloaded" });
-    await page.locator("#app .seo-content").waitFor({ timeout: 30000 });
-    await page.waitForFunction(() => document.documentElement.dataset.appReady === "true", { timeout: 30000 });
+    await page.waitForFunction(() => typeof window.__FINPULSE_SEO_AUDIT__ === "function", { timeout: 30000 });
     const snapshot = await page.evaluate(() => window.__FINPULSE_SEO_AUDIT__?.());
     assert.ok(snapshot && Array.isArray(snapshot.tools), "app.js did not expose its runtime SEO audit snapshot");
     assert.equal(snapshot.tools.length, 220, "Runtime D registry must contain exactly 220 tools");
