@@ -328,7 +328,7 @@ function formulaMarkup(d,v,r){const specs={
 };const spec=specs[d.id]||(d.formula&&Array.isArray(d.steps)?[d.formula,d.steps]:null);if(!spec)return "<p class='note'>A verified symbolic formula has not yet been documented for this calculator.</p>";return "<p><strong>Formula:</strong> "+escapeHtml(spec[0])+"</p><p><strong>Inputs:</strong> "+Object.entries(v||{}).map(([k,x])=>escapeHtml(k)+" = "+escapeHtml(x)).join("; ")+"</p><ol>"+spec[1].map(x=>"<li>"+escapeHtml(x)+"</li>").join("")+"</ol>"+(r?"<p><strong>Calculated result:</strong> "+escapeHtml(r.main)+"</p>":"")}
 function renderBreakdown(rows){
  const panel=$("#breakdown-panel"),el=$("#breakdown-table");if(!panel||!el)return;
- if(!Array.isArray(rows)||!rows.length){panel.hidden=true;return}
+ if(!Array.isArray(rows)||!rows.length){panel.hidden=true;el.innerHTML="";return}
  panel.hidden=false;
  const keys=Object.keys(rows[0]),labels={component:"Tax component",portion:"Taxable band amount",taxableIncome:"Taxable income",rate:"Tax rate",marginalRate:"Marginal rate",credit:"Credit",tax:"Tax due",item:"Breakdown item",value:"Amount"};
  const html="<div class='schedule-scroll' tabindex='0' role='region' aria-label='Scrollable calculation breakdown'><table><thead><tr>"+keys.map(k=>"<th>"+escapeHtml(labels[k]||k)+"</th>").join("")+"</tr></thead><tbody>"+rows.map(row=>"<tr>"+keys.map(k=>{const v=row[k];return "<td>"+(typeof v==="number"?(["rate","marginalRate"].includes(k)?num(v)+"%":fmt(v)):escapeHtml(v??"—"))+"</td>"}).join("")+"</tr>").join("")+"</tbody></table></div>";
@@ -336,7 +336,7 @@ function renderBreakdown(rows){
 }
 function renderSchedule(schedule){
  const panel=$("#schedule-panel"),el=$("#schedule-table");if(!panel||!el)return;
- if(!schedule||!schedule.monthly||!schedule.monthly.length){panel.hidden=true;return}
+ if(!schedule||!schedule.monthly||!schedule.monthly.length){panel.hidden=true;el.innerHTML="";return}
  panel.hidden=false;let mode="monthly",which="primary";
  const draw=()=>{const chosen=which==="comparison"&&schedule.comparison?schedule.comparison:schedule,rows=mode==="yearly"?chosen.yearly:chosen.monthly.slice(0,12);
  const columns=chosen.columns||schedule.columns||[{key:mode==="yearly"?"year":"month",label:mode==="yearly"?"Year":"Month"},{key:"openingBalance",label:"Opening balance"},{key:"payment",label:"Payments"},{key:"principal",label:"Principal"},{key:"interest",label:"Interest"},{key:"closingBalance",label:"Closing balance"}];
