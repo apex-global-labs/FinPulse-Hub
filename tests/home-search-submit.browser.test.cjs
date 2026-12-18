@@ -49,8 +49,11 @@ test("homepage search filters after a delayed lazy bundle loads", async () => {
       if (frame === page.mainFrame()) mainFrameNavigations += 1;
     });
 
+    const searchRequest = page.waitForRequest((request) =>
+      request.url().includes("/home-directory-search.js"),
+    );
     await page.locator("#search").fill("Mortgage Calculator");
-    await page.waitForRequest(request => request.url().includes("/home-directory-search.js"));
+    await searchRequest;
     const immediateResults = await page.locator("#tool-links li").evaluateAll(items =>
       items.filter(item => {
         const style = getComputedStyle(item);
