@@ -33,7 +33,7 @@ test("theme persists across home, category, tool, privacy and about routes", asy
     await page.goto(base + "/");
     await page.locator("#theme-toggle").click();
     await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
-    for (const route of ["/categories/math-statistics/", "/tools/age-calculator/", "/privacy.html", "/about.html"]) {
+    for (const route of ["/categories/math-statistics/", "/tools/age-calculator/", "/privacy.html", "/about.html", "/tools/age-calculator/?embed=1"]) {
       await page.goto(base + route);
       await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
       const toggle = page.locator("#theme-toggle");
