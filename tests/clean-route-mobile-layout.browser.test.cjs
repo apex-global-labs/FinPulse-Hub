@@ -124,7 +124,7 @@ test("directory search supports live typing, Search button and clear on desktop 
  const browser=await chromium.launch({headless:true});
  const base="http://127.0.0.1:"+server.address().port;
  try{
-  for(const viewport of [{width:1440,height:900,mobile:false},{width:360,height:844,mobile:true},{width:375,height:844,mobile:true},{width:390,height:844,mobile:true}]){
+  for(const viewport of [{width:1440,height:900,mobile:false},{width:360,height:844,mobile:true},{width:375,height:844,mobile:true},{width:390,height:844,mobile:true},{width:412,height:844,mobile:true}]){
    const page=await browser.newPage({viewport:{width:viewport.width,height:viewport.height},isMobile:viewport.mobile,hasTouch:viewport.mobile,bypassCSP:true});
    const errors=[],consoleErrors=[];page.on("pageerror",error=>errors.push(error.message));page.on("console",message=>{if(message.type()==="error")consoleErrors.push(message.text())});
    await page.goto(base+"/",{waitUntil:"domcontentloaded"});
