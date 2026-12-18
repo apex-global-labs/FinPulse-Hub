@@ -54,6 +54,8 @@ test("clean tool routing, lazy hydration and mobile layout at 360–412px",async
    await page.waitForFunction(()=>document.querySelector("#app .result .value")?.textContent.trim()==="23");
    await page.waitForFunction(()=>{const params=new URLSearchParams(location.search);return location.pathname==="/tools/basic-arithmetic/"&&location.hash===""&&!params.has("tool")&&params.get("embed")==="1"&&document.body.classList.contains("embed-mode")});
    assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://finpulsehub.net/tools/basic-arithmetic/");
+   const iconPaths=await page.locator('link[rel="icon"],link[rel="alternate icon"],link[rel="apple-touch-icon"]').evaluateAll(nodes=>nodes.map(node=>new URL(node.href).pathname));
+   assert.ok(iconPaths.length>=2&&iconPaths.every(path=>path.startsWith("/assets/")),"tool-route favicon/touch icon URLs must resolve from site root: "+JSON.stringify(iconPaths));
    assert.equal(await page.locator(".tool-route").count(),1);
    await page.goto(base+"/tools/basic-arithmetic/?tool=basic-arithmetic#tools",{waitUntil:"domcontentloaded"});
    await page.waitForFunction(()=>location.pathname==="/tools/basic-arithmetic/"&&!new URLSearchParams(location.search).has("tool")&&location.hash==="");
