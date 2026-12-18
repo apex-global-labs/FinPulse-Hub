@@ -34,7 +34,7 @@
         if(query){subcategory.style.contentVisibility="visible";subcategory.style.containIntrinsicSize="none"}else{subcategory.style.removeProperty("content-visibility");subcategory.style.removeProperty("contain-intrinsic-size")}
         subcategory.querySelectorAll("li").forEach(item=>{
           const match=!query||normalize(item.textContent).includes(query)||matchesPhrase(subcategory.querySelector("h4")?.textContent,query)||matchesPhrase(category.querySelector(".category-title")?.textContent,query);
-          item.hidden=!match;
+          item.hidden=!match;item.style.display=match?"":"none";
           if(match){subcategoryVisible=true;categoryVisible=true;visibleCount++}
         });
         subcategory.hidden=!subcategoryVisible;
