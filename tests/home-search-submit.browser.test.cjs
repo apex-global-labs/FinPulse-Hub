@@ -57,7 +57,7 @@ test("homepage search filters after a delayed lazy bundle loads", async () => {
       const visibleItems = [...(directory?.querySelectorAll("li") || [])]
         .filter(item => getComputedStyle(item).display !== "none");
       return directory?.dataset.searchReady === "true" && visibleItems.length === 1;
-    }, { timeout: 10000 });
+    }, null, { timeout: 10000 });
 
     const visibleItems = await page.locator("#tool-links li").evaluateAll(items =>
       items.filter(item => getComputedStyle(item).display !== "none").map(item => item.textContent.trim())
