@@ -36,9 +36,9 @@ test("theme persists across home, category, tool, privacy and about routes", asy
     for (const route of ["/categories/math-statistics/", "/tools/age-calculator/", "/privacy.html", "/about.html", "/tools/age-calculator/?embed=1"]) {
       await page.goto(base + route);
       await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
-      const toggle = page.locator("#theme-toggle");
+      const toggle = page.locator("#theme-toggle").first();
       await toggle.waitFor({ state: "visible" });
-      assert.equal(await toggle.getAttribute("aria-pressed"), "true", route + " toggle should reflect dark mode");
+      assert.ok((await page.locator("#theme-toggle").evaluateAll(nodes => nodes.every(node => node.getAttribute("aria-pressed") === "true"))), route + " every theme toggle should reflect dark mode");
       assert.equal(await page.evaluate(() => localStorage.getItem("finpulse-theme-v1")), "dark");
     }
     await page.reload();
