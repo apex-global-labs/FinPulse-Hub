@@ -16,6 +16,7 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
+    const isEmbedPage = url.searchParams.get("embed") === "1";
     const isVersionedAsset = /\.(?:css|js)$/i.test(url.pathname) && url.searchParams.has("v");
     const isHtml = /\.html?$/i.test(url.pathname) || url.pathname.endsWith("/");
     const response = await fetch(request, {
@@ -33,7 +34,8 @@ export default {
 
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
     headers.set("X-Content-Type-Options", "nosniff");
-    headers.set("X-Frame-Options", "SAMEORIGIN");
+    if (isEmbedPage) headers.delete("X-Frame-Options");
+    else headers.set("X-Frame-Options", "SAMEORIGIN");
     headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
     headers.set("Cross-Origin-Opener-Policy", "same-origin");
     headers.set("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
@@ -43,7 +45,7 @@ export default {
         "default-src 'self'",
         "base-uri 'self'",
         "object-src 'none'",
-        "frame-ancestors 'self'",
+        "frame-ancestors " + (isEmbedPage ? "*" : 'self'),
         "form-action 'self'",
         "upgrade-insecure-requests",
         "script-src 'self' https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://www.googletagservices.com https://partner.googleadservices.com",
