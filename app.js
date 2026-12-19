@@ -417,6 +417,8 @@ if(window.FinPulseGlobalContext){let lastPilotCountry=window.FinPulseGlobalConte
 if(new URLSearchParams(location.search).get("embed")==="1")document.body.classList.add("embed-mode");
 window.addEventListener("popstate",()=>{const segments=location.pathname.split("/").filter(Boolean),id=segments[0]==="tools"&&segments.length===2?decodeURIComponent(segments[1]):null,tool=D.find(item=>item.id===id);if(!tool)return;pendingHistoryPush=false;category=tool.c;categories();render(tool)});const updateDirectory=()=>directoryReady.then(()=>list());$("#search").addEventListener("input",updateDirectory);$("#tool-search-bar").addEventListener("submit",event=>{event.preventDefault();updateDirectory()});$("#year").textContent=new Date().getFullYear();categories();directoryReady=loadDirectoryMapping().catch(error=>{console.error(error);return null});updateDirectory().then(()=>{document.documentElement.dataset.appReady="true"});
 if(new URLSearchParams(location.search).has("audit-seo-coverage")){
+ // Initialize the FAQ registry before exposing the audit hook; seoMarkup owns the canonical registry.
+ if(D.length)seoMarkup(D[0]);
  window.__FINPULSE_SEO_AUDIT__=()=>({
   tools:D.map(tool=>{
    const inline=Array.isArray(tool.seo?.faqs)&&tool.seo.faqs.length?tool.seo.faqs:null;
