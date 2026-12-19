@@ -3,7 +3,11 @@
   const root = document.documentElement;
   const routeParams = new URLSearchParams(window.location.search);
   const isToolRouteEarly = routeParams.has("tool") || Boolean(root.dataset.toolId);
-  root.classList.add(isToolRouteEarly ? "tool-route" : "home-route");
+  const isHomeRouteEarly =
+    window.location.pathname === "/" ||
+    window.location.pathname.endsWith("/index.html");
+  if (isToolRouteEarly) root.classList.add("tool-route");
+  else if (isHomeRouteEarly) root.classList.add("home-route");
   const storageKey = "finpulse-theme-v1";
   const readTheme = () => {
     try { return localStorage.getItem(storageKey) === "dark" ? "dark" : "light"; }
