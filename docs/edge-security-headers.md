@@ -15,7 +15,7 @@ GitHub Pages does not read a Netlify-style `_headers` file and does not let this
 
 - Versioned local `.css` and `.js` files (a `?v=<12-character SHA-256 prefix>` is generated during both CI and deployment) receive `Cache-Control: public, max-age=31536000, immutable`.
 - HTML receives `Cache-Control: public, max-age=0, must-revalidate`.
-- HSTS, nosniff, same-origin framing protection, Referrer-Policy, COOP, a restrictive Permissions-Policy and a response-header CSP are applied.
+- HSTS, nosniff, Referrer-Policy, COOP, a restrictive Permissions-Policy and a response-header CSP are applied. Normal pages use `frame-ancestors 'self'` plus `X-Frame-Options: SAMEORIGIN`; only the explicit `?embed=1` calculator route opts into `frame-ancestors *` and omits X-Frame-Options so third-party blog embeds keep working.
 - HTTP and www requests redirect directly to `https://finpulsehub.net/` while preserving path and query.
 
 ## CSP hardening notes
