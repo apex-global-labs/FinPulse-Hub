@@ -113,7 +113,7 @@ function startToolHydration() {
     "home-calculator.js",
   ]);
   const toolRouteDeclarations = declarations.filter((declaration) => {
-    const file = declaration.getAttribute("src")?.split("/").pop();
+    const file = new URL(declaration.getAttribute("src"), document.baseURI).pathname.split("/").pop();
     return !toolRouteExcludedScripts.has(file);
   });
   hydrationPromise = Promise.all(toolRouteDeclarations.map(loadScript))
