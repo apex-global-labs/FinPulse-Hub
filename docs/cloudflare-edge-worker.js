@@ -45,7 +45,7 @@ export default {
         "frame-ancestors " + (isEmbedPage ? "*" : "'self'"),
         "form-action 'self'",
         "upgrade-insecure-requests",
-        "script-src 'self' 'sha256-gOrW+3sWClyIzx3ezJ2N4ItBTT9at93iiMV1mQUZBpA=' https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://www.googletagservices.com https://partner.googleadservices.com",
+        "script-src 'self' https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://www.googletagservices.com https://partner.googleadservices.com",
         "style-src 'self' 'unsafe-inline'",
         "font-src 'self'",
         "connect-src 'self' https://api.frankfurter.dev https://nagerholidays.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net",
