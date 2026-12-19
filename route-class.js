@@ -320,7 +320,7 @@ if (isStaticToolRoute) {
       let visibleCount = 0;
       directory.querySelectorAll(".tool-category-group").forEach((category) => {
         let categoryVisible = false;
-        if (query) {
+        if (query && supportsContentVisibility) {
           category.style.contentVisibility = "visible";
           category.style.containIntrinsicSize = "none";
         } else {
@@ -331,7 +331,7 @@ if (isStaticToolRoute) {
           .querySelectorAll(".tool-subcategory-group")
           .forEach((subcategory) => {
             let subcategoryVisible = false;
-            if (query) {
+            if (query && supportsContentVisibility) {
               subcategory.style.contentVisibility = "visible";
               subcategory.style.containIntrinsicSize = "none";
             } else {
