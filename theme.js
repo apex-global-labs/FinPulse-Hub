@@ -1,6 +1,9 @@
 "use strict";
 (() => {
   const root = document.documentElement;
+  const routeParams = new URLSearchParams(window.location.search);
+  const isToolRouteEarly = routeParams.has("tool") || Boolean(root.dataset.toolId);
+  root.classList.add(isToolRouteEarly ? "tool-route" : "home-route");
   const storageKey = "finpulse-theme-v1";
   const readTheme = () => {
     try { return localStorage.getItem(storageKey) === "dark" ? "dark" : "light"; }
