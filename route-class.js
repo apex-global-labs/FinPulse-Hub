@@ -28,9 +28,26 @@ if (isStaticToolRoute && routeParams.has("tool")) {
 const year = document.getElementById("year");
 if (year) year.textContent = String(new Date().getFullYear());
 
-const declarations = [
-  ...document.querySelectorAll('script[type="application/finpulse-route"][src]'),
-];
+const routeManifest = document.getElementById("route-scripts");
+let routeScriptSources = [];
+try {
+  const parsedRouteScripts = JSON.parse(routeManifest?.textContent || "[]");
+  if (!Array.isArray(parsedRouteScripts) || parsedRouteScripts.some((src) => typeof src !== "string" || !/^[a-z0-9./_-]+(?:\?v=[a-f0-9]{12})?$/i.test(src))) {
+    throw new TypeError("Invalid route script manifest");
+  }
+  routeScriptSources = parsedRouteScripts;
+} catch (error) {
+  console.error("FinPulse route script manifest could not be read", error);
+}
+const declarations = routeScriptSources.map((src) => {
+  const declaration = document.createElement("script");
+  declaration.setAttribute("src", src);
+  return declaration;
+});
+const supportsContentVisibility =
+  typeof window.CSS !== "undefined" &&
+  typeof window.CSS.supports === "function" &&
+  window.CSS.supports("content-visibility", "auto");
 const loadedScripts = new Map();
 const pendingValues = new Map();
 const homeOnly = new Set([
@@ -96,7 +113,7 @@ function startToolHydration() {
     "home-calculator.js",
   ]);
   const toolRouteDeclarations = declarations.filter((declaration) => {
-    const file = declaration.getAttribute("src")?.split("/").pop();
+    const file = new URL(declaration.getAttribute("src"), document.baseURI).pathname.split("/").pop();
     return !toolRouteExcludedScripts.has(file);
   });
   hydrationPromise = Promise.all(toolRouteDeclarations.map(loadScript))
@@ -303,7 +320,7 @@ if (isStaticToolRoute) {
       let visibleCount = 0;
       directory.querySelectorAll(".tool-category-group").forEach((category) => {
         let categoryVisible = false;
-        if (query) {
+        if (query && supportsContentVisibility) {
           category.style.contentVisibility = "visible";
           category.style.containIntrinsicSize = "none";
         } else {
@@ -314,7 +331,7 @@ if (isStaticToolRoute) {
           .querySelectorAll(".tool-subcategory-group")
           .forEach((subcategory) => {
             let subcategoryVisible = false;
-            if (query) {
+            if (query && supportsContentVisibility) {
               subcategory.style.contentVisibility = "visible";
               subcategory.style.containIntrinsicSize = "none";
             } else {
@@ -399,7 +416,7 @@ if (isStaticToolRoute) {
   }
   declarations.forEach((declaration) => {
     const src = declaration.getAttribute("src");
-    const file = src.split("/").pop();
+    const file = new URL(src, document.baseURI).pathname.split("/").pop();
     if (file === "home-directory-search.js") return;
     if (!isToolRoute && !homeOnly.has(file)) return;
     if (isToolRoute && homeOnly.has(file) && file !== "global-context.js") return;
@@ -419,7 +436,7 @@ if (isStaticToolRoute) {
       ?.addEventListener("toggle", (event) => {
         if (!event.currentTarget.open) return;
         const declaration = declarations.find((script) =>
-          script.getAttribute("src")?.endsWith("global-context.js"),
+          new URL(script.getAttribute("src"), document.baseURI).pathname.endsWith("/global-context.js"),
         );
         if (declaration) {
           loadScript(declaration).catch((error) => console.error(error));
@@ -455,7 +472,7 @@ if (isStaticToolRoute) {
         if (remaining > 0) window.setTimeout(idleActivate, remaining);
         else activateHomeCalculator();
       };
-      if ("requestIdleCallback" in window) {
+      if (typeof window.requestIdleCallback === "function") {
         window.requestIdleCallback(idleActivate, { timeout: 8000 });
       } else {
         window.setTimeout(activateHomeCalculator, 8000);

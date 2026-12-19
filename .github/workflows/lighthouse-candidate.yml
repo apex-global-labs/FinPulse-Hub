@@ -27,6 +27,7 @@ jobs:
           node scripts/configure-site-origin.cjs _site
           node scripts/prerender-tool-pages.cjs
           node scripts/prerender-category-guides.cjs
+          node scripts/version-static-assets.cjs _site
       - name: Serve built candidate static site
         run: |
           cd _site
@@ -59,9 +60,11 @@ jobs:
             console.log(name.toUpperCase(), JSON.stringify({scores,CLS:cls,LCP_ms:a['largest-contentful-paint']?.numericValue,TBT_ms:a['total-blocking-time']?.numericValue}, null, 2));
             const performance = report.categories.performance?.score;
             const accessibility = report.categories.accessibility?.score;
+            const bestPractices = report.categories['best-practices']?.score;
             const seo = report.categories.seo?.score;
-            if (!Number.isFinite(performance) || performance < 0.94) throw new Error(name + ' Performance must be >= 94: ' + performance);
+            if (performance !== 1) throw new Error(name + ' Performance must be 100: ' + performance);
             if (accessibility !== 1) throw new Error(name + ' Accessibility must be 100: ' + accessibility);
+            if (bestPractices !== 1) throw new Error(name + ' Best Practices must be 100: ' + bestPractices);
             if (seo !== 1) throw new Error(name + ' SEO must be 100: ' + seo);
             if (!Number.isFinite(cls) || cls !== 0) throw new Error(name + ' CLS must be exactly 0.000: ' + cls);
           }

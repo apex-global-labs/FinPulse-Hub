@@ -33,6 +33,7 @@ jobs:
           node scripts/prerender-tool-pages.cjs
           node scripts/audit-seo-coverage.cjs
           node scripts/prerender-category-guides.cjs
+          node scripts/version-static-assets.cjs _site
       - name: Desktop and mobile browser tests
         run: npm run test:browser
       - name: Upload 220-tool functional audit registry

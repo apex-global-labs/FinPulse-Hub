@@ -37,7 +37,7 @@ test("homepage search filters after a delayed lazy bundle loads", async () => {
         searchResponse = response;
       }
     });
-    await page.route("**/home-directory-search.js", async route => {
+    await page.route("**/home-directory-search.js*", async route => {
       searchRequestUrl = route.request().url();
       await new Promise(resolve => setTimeout(resolve, 500));
       await route.continue();

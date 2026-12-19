@@ -24,7 +24,15 @@ async function serve(req, res) {
     if (pathname === "/" && new URL(req.url, "http://localhost").searchParams.has("audit-seo-coverage")) {
       let html = body.toString("utf8");
       html = html.replace('<script src="route-class.js" defer></script>', "");
-      html = html.replaceAll('type="application/finpulse-route"', "defer");
+      const manifest = html.match(/<script type="application\/json" id="route-scripts">([\s\S]*?)<\/script>/);
+      assert.ok(manifest, "HTML5 route script manifest is required for the SEO audit");
+      const sources = JSON.parse(manifest[1]);
+      assert.ok(Array.isArray(sources) && sources.length > 0, "Route script manifest must contain runtime bundles");
+      const deferredScripts = sources.map(src => {
+        assert.match(src, /^[a-z0-9./_-]+$/i, "Route script path must be a safe local filename");
+        return '<script src="' + src + '" defer></script>';
+      }).join("");
+      html = html.replace(manifest[0], deferredScripts);
       body = Buffer.from(html);
     }
     res.writeHead(200, { "content-type": MIME[path.extname(target)] || "application/octet-stream" });
