@@ -93,7 +93,7 @@ test("homepage exposes accessible independent global settings and loads the modu
  assert.doesNotMatch(html,/id="global-locale"/);
  assert.match(html,/id="global-currency"/);
  assert.match(html,/id="global-use-suggested"/);
- assert.ok(JSON.parse(html.match(/<script type="application\\/json" id="route-scripts">([\\s\\S]*?)<\\/script>/)[1]).indexOf("global-context.js")<JSON.parse(html.match(/<script type="application\\/json" id="route-scripts">([\\s\\S]*?)<\\/script>/)[1]).indexOf("app.js"));
+ assert.ok(JSON.parse(html.match(/<script type="application\/json" id="route-scripts">([\s\S]*?)<\/script>/)[1]).indexOf("global-context.js")<JSON.parse(html.match(/<script type="application\/json" id="route-scripts">([\s\S]*?)<\/script>/)[1]).indexOf("app.js"));
  assert.match(html,/Selecting a country automatically applies its mapped primary currency/);assert.match(html,/Tax-profile and US-specific retirement tools retain their required currencies/);
   assert.match(html,/class="category-icon"/);
   assert.match(html,/💰/);
