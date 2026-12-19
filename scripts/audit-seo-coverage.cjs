@@ -24,7 +24,7 @@ async function serve(req, res) {
     if (pathname === "/" && new URL(req.url, "http://localhost").searchParams.has("audit-seo-coverage")) {
       let html = body.toString("utf8");
       html = html.replace('<script src="route-class.js" defer></script>', "");
-      const manifest = html.match(/<script type="application\\/json" id="route-scripts">([\\s\\S]*?)<\\/script>/);
+      const manifest = html.match(/<script type="application\/json" id="route-scripts">([\s\S]*?)<\/script>/);
       assert.ok(manifest, "HTML5 route script manifest is required for the SEO audit");
       const sources = JSON.parse(manifest[1]);
       assert.ok(Array.isArray(sources) && sources.length > 0, "Route script manifest must contain runtime bundles");
