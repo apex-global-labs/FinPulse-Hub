@@ -27,6 +27,7 @@ jobs:
           node scripts/configure-site-origin.cjs _site
           node scripts/prerender-tool-pages.cjs
           node scripts/prerender-category-guides.cjs
+          node scripts/version-static-assets.cjs _site
       - name: Serve built candidate static site
         run: |
           cd _site
