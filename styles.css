@@ -193,3 +193,10 @@ main,#app,.tool-page-layout,.tool-primary-column,.tool-route main,.tool-route ma
 
 /* Skip off-screen tool-directory rendering until it approaches the viewport. */
 #tool-links > .tool-category-group{content-visibility:auto;contain-intrinsic-size:auto 1200px}
+
+/* SEO tool breadcrumbs: keep hierarchy legible and touch targets accessible. */
+.tool-breadcrumbs{display:block;margin:0 0 12px;color:var(--muted);font-size:12px;font-weight:600;}
+.tool-breadcrumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:0;padding:0;list-style:none;}
+.tool-breadcrumbs li{display:flex;align-items:center;min-height:24px;}
+.tool-breadcrumbs a{display:inline-flex;align-items:center;min-height:24px;padding:5px 3px;border-radius:4px;}
+.tool-breadcrumbs a:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px;}

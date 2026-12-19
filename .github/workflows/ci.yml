@@ -31,6 +31,7 @@ jobs:
           touch _site/.nojekyll
           node scripts/configure-site-origin.cjs _site
           node scripts/prerender-tool-pages.cjs
+          node scripts/audit-seo-coverage.cjs
           node scripts/prerender-category-guides.cjs
       - name: Desktop and mobile browser tests
         run: npm run test:browser
