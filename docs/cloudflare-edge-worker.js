@@ -7,11 +7,8 @@ export default {
   async fetch(request) {
     const url = new URL(request.url);
 
-    if (url.protocol !== "https:") {
+    if (url.protocol !== "https:" || url.hostname === "www.finpulsehub.net") {
       url.protocol = "https:";
-      return Response.redirect(url.toString(), 301);
-    }
-    if (url.hostname === "www.finpulsehub.net") {
       url.hostname = "finpulsehub.net";
       return Response.redirect(url.toString(), 301);
     }
