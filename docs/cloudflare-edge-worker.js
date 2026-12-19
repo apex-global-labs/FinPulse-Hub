@@ -16,7 +16,7 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
-    const isEmbedPage = url.searchParams.get("embed") === "1";
+    const isEmbedPage = url.pathname.startsWith("/tools/") && url.searchParams.get("embed") === "1";
     const isVersionedAsset = /\.(?:css|js)$/i.test(url.pathname) && url.searchParams.has("v");
     const isHtml = /\.html?$/i.test(url.pathname) || url.pathname.endsWith("/");
     const response = await fetch(request, {
