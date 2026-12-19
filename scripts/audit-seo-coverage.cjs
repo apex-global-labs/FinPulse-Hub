@@ -93,6 +93,10 @@ async function main() {
     console.log(JSON.stringify(report, null, 2));
     console.log("SEO_COVERAGE_AUDIT_JSON_END");
     console.log("SEO_COVERAGE_SUMMARY " + covered.length + "/" + mapping.tools.length + " covered; " + missing.length + " missing");
+    if (report.missingCount > 0 || report.coveredCount < 220) {
+      console.error("SEO_COVERAGE_HARD_FAIL: expected 220/220 tool-specific FAQ coverage; got " + report.coveredCount + "/220 covered and " + report.missingCount + " missing.");
+      process.exitCode = 1;
+    }
     if (runtimeErrors.length) process.exitCode = 1;
     await page.close();
   } finally {
