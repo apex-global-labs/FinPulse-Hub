@@ -19,8 +19,8 @@ textarea{font:12px ui-sans-serif,system-ui,sans-serif;color:var(--ink);backgroun
 .formula-panel ol{padding-left:22px;font-size:12px;line-height:1.8;color:var(--muted)}.formula-panel p{font-size:12px;line-height:1.7}
 .related-panel ul{display:flex;flex-wrap:wrap;gap:10px 24px;padding-left:18px}.related-panel a{color:var(--green);font-size:12px}
 .embed-panel textarea{font-family:ui-monospace,monospace;font-size:12px}
-.ad-slot{display:block;width:min(100% - 28px,1100px);height:90px;min-height:90px;margin:18px auto;background:transparent;border:1px dashed var(--line);border-radius:8px}.ad-slot-bottom{width:100%;margin:18px 0}
-.embed-mode header,.embed-mode .hero,.embed-mode .ad-slot,.embed-mode main>aside,.embed-mode .tool-directory,.embed-mode .about,.embed-mode footer{display:none!important}.embed-mode main{display:block;max-width:100%;margin:0;padding:12px}.embed-mode #app{min-height:0}.embed-mode .heading .bismillah{display:none}
+
+.embed-mode header,.embed-mode .hero,.embed-mode main>aside,.embed-mode .tool-directory,.embed-mode .about,.embed-mode footer{display:none!important}.embed-mode main{display:block;max-width:100%;margin:0;padding:12px}.embed-mode #app{min-height:0}.embed-mode .heading .bismillah{display:none}
 :root[data-theme="dark"] body,:root[data-theme="dark"] .tool-directory{background:var(--paper);color:var(--ink)}
 :root[data-theme="dark"] .hero{background:var(--hero-bg)}
 :root[data-theme="dark"] input,:root[data-theme="dark"] select,:root[data-theme="dark"] textarea{background:var(--field);color:var(--ink);border-color:var(--field-border)}
@@ -30,7 +30,7 @@ textarea{font:12px ui-sans-serif,system-ui,sans-serif;color:var(--ink);backgroun
 :root[data-theme="dark"] .cat{color:var(--muted)}:root[data-theme="dark"] .cat.active,:root[data-theme="dark"] .cat:hover{background:var(--surface-soft);color:var(--green)}
 :root[data-theme="dark"] .secondary{background:var(--surface-soft);color:var(--ink)}
 :root[data-theme="dark"] .about,:root[data-theme="dark"] header,:root[data-theme="dark"] footer{background:var(--surface);color:var(--ink)}
-@media(max-width:620px){.ad-slot{height:90px;min-height:90px;margin:12px auto}.theme-toggle{white-space:nowrap}}
+@media(max-width:620px){.theme-toggle{white-space:nowrap}}
 
 @media(max-width:620px){header nav{gap:10px;font-size:12px}header nav a[href="#about"]{display:none}}
 
