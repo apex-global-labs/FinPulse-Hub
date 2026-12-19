@@ -45,7 +45,7 @@ export default {
         "default-src 'self'",
         "base-uri 'self'",
         "object-src 'none'",
-        "frame-ancestors " + (isEmbedPage ? "*" : 'self'),
+        "frame-ancestors " + (isEmbedPage ? "*" : "'self'"),
         "form-action 'self'",
         "upgrade-insecure-requests",
         "script-src 'self' https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://www.googletagservices.com https://partner.googleadservices.com",
