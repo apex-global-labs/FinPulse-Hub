@@ -17,6 +17,8 @@
   // Loaded synchronously in <head>, before stylesheets can paint.
   applyTheme(readTheme());
   document.addEventListener("DOMContentLoaded", () => {
+    const year = document.getElementById("year");
+    if (year) year.textContent = String(new Date().getFullYear());
     if (document.body?.classList.contains("embed-mode")) {
       const existingButtons = [...document.querySelectorAll("#theme-toggle")];
       let button = existingButtons.shift();
