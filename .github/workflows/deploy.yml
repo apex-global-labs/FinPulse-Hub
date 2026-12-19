@@ -45,6 +45,7 @@ jobs:
         run: |
           node scripts/prerender-tool-pages.cjs
           node scripts/prerender-category-guides.cjs
+          node scripts/version-static-assets.cjs _site
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
