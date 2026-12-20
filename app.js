@@ -324,6 +324,7 @@ async function refreshCurrencyRate(force=false){
   currencyRateCache.set(key,entry);writeCurrencyRateCache(key,entry);applyCurrencyRateRecord(entry,"fresh","Frankfurter API");persistCurrencyPilotState();currencyPilotNote("FRESH · Frankfurter published reference rate loaded. Rate date "+(entry.date||"not supplied")+".");
  }catch(error){
   const message=timedOut||error.name==="AbortError"?"The Frankfurter request timed out after 10 seconds.":[400,404,422].includes(error.status)||/not found|unsupported|no published|invalid.*pair/i.test(error.message||"")?"No published Frankfurter rate is available for "+from+"/"+to+". This pair may be unsupported.":(error.message||"The reference-rate service is unavailable.");
+  if($("#f-from").value.trim().toUpperCase()!==from||$("#f-to").value.trim().toUpperCase()!==to||(pilot&&currencyPilotRateState?.requestId!==requestId))return;
   if(pilot){const next=pilot.applyAutoFailure(currencyPilotRateState,requestId,country,message);if(next!==currencyPilotRateState){currencyPilotRateState=next;persistCurrencyPilotState()}}
   const sessionFallback=currencyRateCache.get(key),fallback=(sessionFallback&&Date.now()-sessionFallback.savedAt<=CURRENCY_RATE_TTL?sessionFallback:null)||readCurrencyRateCache(key);
   if(fallback){currencyRateCache.set(key,fallback);applyCurrencyRateRecord(fallback,"stale-cache","Frankfurter cached fallback");currencyPilotNote("STALE / CACHED · Live rate unavailable. Last-known rate from "+(fallback.date||"an earlier fetch")+". "+message+" Verify it before use.");}
