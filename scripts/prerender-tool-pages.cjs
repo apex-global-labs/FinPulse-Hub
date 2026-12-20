@@ -11,8 +11,8 @@ function slug(id){if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id))throw Error("Unsafe 
 function categorySlug(name){return String(name).normalize("NFKD").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
 async function main(){
  const mapping=JSON.parse(await fs.readFile(path.join(ROOT,"tool-category-mapping.json"),"utf8")),tools=mapping.tools;
- assert.ok(Array.isArray(tools)&&tools.length===220,"Expected exactly 220 mapped tools");
- const ids=tools.map(t=>slug(t.id));assert.equal(new Set(ids).size,220,"Tool IDs must be unique");
+ assert.ok(Array.isArray(tools)&&tools.length===221,"Expected exactly 221 mapped tools");
+ const ids=tools.map(t=>slug(t.id));assert.equal(new Set(ids).size,221,"Tool IDs must be unique");
  await fs.mkdir(path.join(OUT,"tools"),{recursive:true});
  const server=http.createServer(handler);await new Promise(r=>server.listen(0,"127.0.0.1",r));
  const origin="http://127.0.0.1:"+server.address().port,browser=await chromium.launch({headless:true}),routes=[],titles=new Set(),descriptions=new Set();

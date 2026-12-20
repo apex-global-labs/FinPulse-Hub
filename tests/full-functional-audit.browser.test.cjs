@@ -9,7 +9,7 @@ const { join } = require("node:path");
 let server;
 let browser;
 
-test("all 220 registered tools execute with valid representative inputs in desktop and mobile Chromium", { timeout: 360000 }, async t => {
+test("all 221 registered tools execute with valid representative inputs in desktop and mobile Chromium", { timeout: 360000 }, async t => {
   server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
     const path = pathname.replace(/^\/+/, "") || "index.html";
@@ -52,9 +52,9 @@ test("all 220 registered tools execute with valid representative inputs in deskt
           name: a.querySelector(".tool-card strong")?.textContent.trim() || a.textContent.trim()
         }))
       );
-      assert.equal(tools.length, 220, "published registry link count");
-      assert.equal(new Set(tools.map(x => x.id)).size, 220, "tool IDs must be unique");
-      assert.equal(new Set(tools.map(x => x.name)).size, 220, "tool names must be unique");
+      assert.equal(tools.length, 221, "published registry link count");
+      assert.equal(new Set(tools.map(x => x.id)).size, 221, "tool IDs must be unique");
+      assert.equal(new Set(tools.map(x => x.name)).size, 221, "tool names must be unique");
 
       await page.goto(base + "?tool=" + encodeURIComponent(tools[0].id), { waitUntil: "domcontentloaded" });
       for (const tool of tools) {
@@ -185,8 +185,8 @@ test("all 220 registered tools execute with valid representative inputs in deskt
 
     const categories = {};
     for (const row of records) categories[row.category] = (categories[row.category] || 0) + 1;
-    assert.equal(records.length, 220, "desktop inventory must contain 220 tools");
-    assert.equal(mobileRecords.length, 220, "mobile inventory must contain 220 tools");
+    assert.equal(records.length, 221, "desktop inventory must contain 221 tools");
+    assert.equal(mobileRecords.length, 221, "mobile inventory must contain 221 tools");
     console.log("FUNCTIONAL_AUDIT_SUMMARY " + JSON.stringify({
       tools: records.length,
       viewports: ["desktop", "mobile"],
@@ -203,7 +203,7 @@ test("all 220 registered tools execute with valid representative inputs in deskt
   } finally {
     try {
       await mkdir("artifacts", { recursive: true });
-      await writeFile("artifacts/220-tool-functional-audit.json", JSON.stringify({
+      await writeFile("artifacts/221-tool-functional-audit.json", JSON.stringify({
         sourceCommit: process.env.GITHUB_SHA || "local",
         viewports: completed,
         desktopRegistry: records,
@@ -243,7 +243,7 @@ test("all 220 registered tools execute with valid representative inputs in deskt
       };
       const mobileById = new Map(mobileRecords.map(row => [row.id, row]));
       const lines = [
-        "# FinPulse Hub — 220-tool functional audit",
+        "# FinPulse Hub — 221-tool functional audit",
         "",
         "- Source commit: " + (process.env.GITHUB_SHA || "local"),
         "- Tools registered: " + records.length,
@@ -296,7 +296,7 @@ test("all 220 registered tools execute with valid representative inputs in deskt
         lines.push("| " + row.id + " | " + row.name.replace(/\|/g, "/") + " | " + row.category.replace(/\|/g, "/") + " | " + inputText + " | " + desktopStatus + " | " + mobileStatus + " | " + (coverage[row.category] || "No formula/logic suite mapped; render/handler smoke only") + " |");
       }
       lines.push("", "## Failures", "", failures.length ? failures.map(item => "- " + item.viewport + " — " + item.id + " (" + item.name + "): " + item.issues.join("; ")).join("\n") : "None", "", "## Browser runtime errors", "", runtimeErrors.length ? runtimeErrors.map(error => "- " + error).join("\n") : "None", "");
-      await writeFile("artifacts/220-tool-functional-audit.md", lines.join("\n"));
+      await writeFile("artifacts/221-tool-functional-audit.md", lines.join("\n"));
     } catch (error) {
       console.error("Could not persist functional audit Markdown: " + error.message);
     }

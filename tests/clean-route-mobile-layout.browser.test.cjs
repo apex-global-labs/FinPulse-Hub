@@ -84,7 +84,7 @@ test("clean tool routing, lazy hydration and mobile layout at 360–412px",async
    assert.equal(await searchInput.inputValue(),"Mortgage Calculator","Search CTA must submit the current query at "+width+"px");
    assert.equal(await page.locator("#tool-links li:not([hidden]) a").count(),1,"Search CTA must filter the directory at "+width+"px");
    await searchInput.fill("");
-   await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length===220);
+   await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length===221);
     const keyboardInput=page.locator("#search");
     await keyboardInput.focus();
     await page.setViewportSize({width,height:520});
@@ -112,7 +112,7 @@ test("clean tool routing, lazy hydration and mobile layout at 360–412px",async
     assert.ok(layout.cards[i].left>=-1&&layout.cards[i].right<=layout.viewport+1,"stat card outside viewport: "+JSON.stringify(layout.cards[i]));
     if(i)assert.ok(layout.cards[i].left>=layout.cards[i-1].right-1,"stat cards overlap: "+JSON.stringify(layout.cards));
    }
-   assert.ok(layout.copy.top>=Math.max(...layout.cards.map(card=>card.bottom))-1,"disclaimer overlaps the 220/Free/Private stat cards: "+JSON.stringify(layout));
+   assert.ok(layout.copy.top>=Math.max(...layout.cards.map(card=>card.bottom))-1,"disclaimer overlaps the 221/Free/Private stat cards: "+JSON.stringify(layout));
    assert.ok(layout.copy.left>=-1&&layout.copy.right<=layout.viewport+1,"disclaimer outside viewport: "+JSON.stringify(layout.copy));
    assert.ok(layout.footer.top>=layout.copy.bottom-1,"footer overlaps disclaimer: "+JSON.stringify(layout));
    const footerPosition=await page.locator("footer").evaluate(element=>getComputedStyle(element).position);
@@ -142,10 +142,10 @@ test("directory search supports live typing, Search button and clear on desktop 
    await page.goto(base+"/",{waitUntil:"domcontentloaded"});
    await page.locator('#tool-links[data-search-ready="true"]').waitFor({state:"attached",timeout:30000});
    const input=page.locator("#search"),button=page.locator(".tool-search-submit"),links=page.locator("#tool-links a");
-   assert.equal(await links.count(),220,"full directory should retain all tools in the DOM at "+viewport.width+"px");
+   assert.equal(await links.count(),221,"full directory should retain all tools in the DOM at "+viewport.width+"px");
    await input.fill("Mortgage Calculator");
    await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).waitFor({state:"visible"});
-   await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length<220);
+   await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length<221);
    assert.ok(await page.getByRole("link",{name:"Mortgage Calculator",exact:true}).count()===1,"live typing should filter the directory at "+viewport.width+"px");
    await page.evaluate(()=>{window.__directorySearchSubmitCount=0;document.querySelector("#tool-search-bar").addEventListener("submit",()=>window.__directorySearchSubmitCount++);});
    await button.click();
@@ -163,8 +163,8 @@ test("directory search supports live typing, Search button and clear on desktop 
    await page.locator("#tool-search-empty-state").waitFor({state:"visible"});
    assert.equal(await page.locator("#tool-links li:not([hidden]) a").count(),0,"unmatched English input should show no results at "+viewport.width+"px");
    await input.fill("");
-   await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length===220);
-   assert.equal(await links.count(),220,"clearing search should restore all 220 tools at "+viewport.width+"px");
+   await page.waitForFunction(()=>document.querySelectorAll("#tool-links li:not([hidden]) a").length===221);
+   assert.equal(await links.count(),221,"clearing search should restore all 221 tools at "+viewport.width+"px");
    assert.equal(await page.locator("#tool-search-empty-state").isHidden(),true,"clearing search should hide the no-results message at "+viewport.width+"px");
    {
     await input.fill("Mortgage Calculator");

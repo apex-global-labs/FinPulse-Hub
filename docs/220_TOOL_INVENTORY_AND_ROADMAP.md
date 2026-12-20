@@ -1,5 +1,7 @@
 # FinPulse Hub — 220-Tool Inventory & Batch Implementation Roadmap
 
+> **Unmerged candidate extension:** Batch B branch `feat/batch-b-10-tools-2026-12-21` adds a CAGR Calculator route, making the candidate directory 221 tools. The 220-tool production/release statements below remain historical and do not indicate that this extension is merged or deployed.
+
 - **Decision:** Approved target of 220 total tools on 2026-11-19
 - **Baseline:** Preserve all 45 existing financial calculators without renaming or removing their stable route IDs
 - **Expansion:** 175 new tools across four new top-level categories

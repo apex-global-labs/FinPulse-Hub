@@ -119,9 +119,9 @@ test("homepage search filters after a delayed lazy bundle loads", async () => {
           const style = getComputedStyle(item);
           const box = item.getBoundingClientRect();
           return style.display !== "none" && style.visibility !== "hidden" && box.width > 0 && box.height > 0;
-        }).length === 220
+        }).length === 221
     );
-    assert.equal(await page.locator("#tool-count").textContent(), "220");
+    assert.equal(await page.locator("#tool-count").textContent(), "221");
     assert.deepEqual(consoleErrors, [], "the page must not emit console errors");
     assert.deepEqual(pageErrors, [], "the page must not emit uncaught runtime errors");
   } finally {

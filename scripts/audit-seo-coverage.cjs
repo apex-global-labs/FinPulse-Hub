@@ -42,9 +42,9 @@ async function serve(req, res) {
 
 async function main() {
   const mapping = JSON.parse(await fs.readFile(path.join(ROOT, "tool-category-mapping.json"), "utf8"));
-  assert.equal(mapping.tools?.length, 220, "Expected exactly 220 mapped tools");
+  assert.equal(mapping.tools?.length, 221, "Expected exactly 221 mapped tools");
   const ids = mapping.tools.map(tool => tool.id);
-  assert.equal(new Set(ids).size, 220, "Mapped IDs must be unique");
+  assert.equal(new Set(ids).size, 221, "Mapped IDs must be unique");
 
   const server = http.createServer(serve);
   await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
@@ -68,10 +68,10 @@ async function main() {
     }
     const snapshot = await page.evaluate(() => window.__FINPULSE_SEO_AUDIT__?.());
     assert.ok(snapshot && Array.isArray(snapshot.tools), "app.js did not expose its runtime SEO audit snapshot");
-    assert.equal(snapshot.tools.length, 220, "Runtime D registry must contain exactly 220 tools");
+    assert.equal(snapshot.tools.length, 221, "Runtime D registry must contain exactly 221 tools");
 
     const runtimeById = new Map(snapshot.tools.map(tool => [tool.id, tool]));
-    assert.equal(runtimeById.size, 220, "Runtime tool IDs must be unique");
+    assert.equal(runtimeById.size, 221, "Runtime tool IDs must be unique");
     const missing = [], covered = [];
     for (const mapped of mapping.tools) {
       const runtime = runtimeById.get(mapped.id);
@@ -101,8 +101,8 @@ async function main() {
     console.log(JSON.stringify(report, null, 2));
     console.log("SEO_COVERAGE_AUDIT_JSON_END");
     console.log("SEO_COVERAGE_SUMMARY " + covered.length + "/" + mapping.tools.length + " covered; " + missing.length + " missing");
-    if (report.missingCount > 0 || report.coveredCount < 220) {
-      console.error("SEO_COVERAGE_HARD_FAIL: expected 220/220 tool-specific FAQ coverage; got " + report.coveredCount + "/220 covered and " + report.missingCount + " missing.");
+    if (report.missingCount > 0 || report.coveredCount < 221) {
+      console.error("SEO_COVERAGE_HARD_FAIL: expected 221/221 tool-specific FAQ coverage; got " + report.coveredCount + "/221 covered and " + report.missingCount + " missing.");
       process.exitCode = 1;
     }
     if (runtimeErrors.length) process.exitCode = 1;

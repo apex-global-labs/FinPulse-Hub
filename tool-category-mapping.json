@@ -6,9 +6,9 @@
     "description": "Canonical directory mapping derived from the 220 live tool definitions and their current IDs/names in source registries."
   },
   "validation": {
-    "expectedToolCount": 220,
-    "actualToolCount": 220,
-    "uniqueToolIdCount": 220,
+    "expectedToolCount": 221,
+    "actualToolCount": 221,
+    "uniqueToolIdCount": 221,
     "unassignedToolCount": 0
   },
   "categories": [
@@ -52,7 +52,8 @@
             "401k",
             "ira",
             "business-roi",
-            "rental-yield"
+            "rental-yield",
+            "cagr-calculator"
           ]
         },
         {
@@ -2048,6 +2049,13 @@
       "sourceFile": "health-wellness-tools.js",
       "category": "Health & Wellness",
       "subcategory": "User-Entered Logs & Time Summaries"
+    },
+    {
+      "id": "cagr-calculator",
+      "name": "CAGR Calculator",
+      "sourceFile": "app.js",
+      "category": "Finance & Money",
+      "subcategory": "Investment & Return Calculators"
     }
   ]
 }

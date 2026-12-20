@@ -5,10 +5,10 @@ const path = require("node:path");
 
 const mapping = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "tool-category-mapping.json"), "utf8"));
 
-test("canonical tool mapping contains exactly 220 unique live tools", () => {
-  assert.equal(mapping.validation.expectedToolCount, 220);
-  assert.equal(mapping.tools.length, 220);
-  assert.equal(new Set(mapping.tools.map((tool) => tool.id)).size, 220);
+test("canonical tool mapping contains exactly 221 unique live tools", () => {
+  assert.equal(mapping.validation.expectedToolCount, 221);
+  assert.equal(mapping.tools.length, 221);
+  assert.equal(new Set(mapping.tools.map((tool) => tool.id)).size, 221);
   assert.equal(mapping.validation.unassignedToolCount, 0);
   for (const tool of mapping.tools) {
     assert.ok(tool.id && tool.name && tool.category && tool.subcategory && tool.sourceFile);
@@ -26,8 +26,8 @@ test("category groups reference every tool exactly once and match canonical meta
       }))
     )
   );
-  assert.equal(grouped.length, 220);
-  assert.equal(new Set(grouped.map((tool) => tool.id)).size, 220);
+  assert.equal(grouped.length, 221);
+  assert.equal(new Set(grouped.map((tool) => tool.id)).size, 221);
 
   const canonicalById = new Map(mapping.tools.map((tool) => [tool.id, tool]));
   for (const item of grouped) {
