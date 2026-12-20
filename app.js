@@ -264,6 +264,7 @@ function render(d){
  const sharedParams=new URLSearchParams(location.search);d.f.forEach(f=>{const value=sharedParams.get("v_"+f[0]),el=$("#f-"+f[0]);if(value!==null&&el)el.value=value;});
  form.onsubmit=async e=>{e.preventDefault();if(d.id==="currency")await refreshCurrencyRate(true);else calculate(d)};
  if(d.id==="currency"){
+  $("#f-fee").min="0";$("#f-fee").max="100";$("#f-fee").setAttribute("aria-label","Provider fee percentage, from zero to one hundred");
   $("#currency-swap").onclick=()=>{const from=$("#f-from"),to=$("#f-to"),rate=$("#f-rate");const oldFrom=from.value,oldTo=to.value,n=Number(rate.value);from.value=oldTo;to.value=oldFrom;if(Number.isFinite(n)&&n>0)rate.value=String(1/n);currencyRateDate="";currencyRateSource="manual swapped rate";currencyRateTimestamp=0;currencyRateStatus="manual";const pilot=window.FinPulseCountryData;if(pilot){currencyPilotTargetState=pilot.applyManualOverride(currencyPilotTargetState||pilot.createFieldState("to",currencyPilotCountry()),to.value);if(Number.isFinite(Number(rate.value))&&Number(rate.value)>0)currencyPilotRateState=pilot.applyManualOverride(currencyPilotRateState||pilot.createFieldState("rate",currencyPilotCountry()),rate.value);persistCurrencyPilotState()}calculate(d);setCurrencyRateBadge("MANUAL SWAP · reciprocal rate entered; fetch a fresh published rate to refresh.");};
   $("#app").querySelectorAll("[data-currency-amount]").forEach(button=>button.onclick=()=>{const amount=$("#f-amount");amount.value=button.dataset.currencyAmount;calculate(d)});
   setCurrencyRateBadge("MANUAL RATE · enter a rate or request the latest published reference rate.");
@@ -298,14 +299,14 @@ function render(d){
 }
 async function refreshCurrencyRate(force=false){
  const pilot=window.FinPulseCountryData,country=currencyPilotCountry(),tool=D.find(x=>x.id==="currency"),button=$("#form button[type=submit]");
- if(pilot&&currencyPilotRateState?.mode==="manual"&&!force){currencyRateDate="";currencyRateSource="manual override";currencyRateTimestamp=0;currencyRateStatus="manual";calculate(tool);setCurrencyRateBadge("MANUAL RATE · edit or request a fresh published reference rate");currencyPilotNote("Manual exchange-rate override retained. Use Get latest rate & calculate to replace it.");return}
+ if(pilot&&currencyPilotRateState?.mode==="manual"&&!force&&$("#f-from").value.trim().toUpperCase()!==$("#f-to").value.trim().toUpperCase()){currencyRateDate="";currencyRateSource="manual override";currencyRateTimestamp=0;currencyRateStatus="manual";calculate(tool);setCurrencyRateBadge("MANUAL RATE · edit or request a fresh published reference rate");currencyPilotNote("Manual exchange-rate override retained. Use Get latest rate & calculate to replace it.");return}
  if(pilot&&force&&currencyPilotRateState?.mode==="manual")currencyPilotRateState=pilot.resetToAuto(currencyPilotRateState);
  if(pilot){currencyPilotRateState=pilot.beginAutoRequest(currencyPilotRateState||pilot.createFieldState("rate",country),country);persistCurrencyPilotState()}
  const requestId=currencyPilotRateState?.requestId,from=$("#f-from").value.trim().toUpperCase(),to=$("#f-to").value.trim().toUpperCase();
  if(!/^[A-Z]{3}$/.test(from)||!/^[A-Z]{3}$/.test(to)){showCurrencyError("Enter valid three-letter currency codes, such as USD and EUR.");return}
  if(from===to){
   const now=Date.now(),entry={rate:1,date:"",savedAt:now,source:"identity"};
-  if(pilot){const next=pilot.applyAutoResult(currencyPilotRateState,requestId,country,"1",new Date(now).toISOString());if(next===currencyPilotRateState)return;currencyPilotRateState=next}
+  if(pilot){if(currencyPilotRateState?.mode==="manual")currencyPilotRateState=pilot.resetToAuto(currencyPilotRateState);const next=pilot.applyAutoResult(currencyPilotRateState,requestId,country,"1",new Date(now).toISOString());if(next===currencyPilotRateState&&currencyPilotRateState?.value!=="1")return;currencyPilotRateState=next}
   currencyRateCache.set(currencyRateKey(from,to),entry);applyCurrencyRateRecord(entry,"identity","identity");persistCurrencyPilotState();currencyPilotNote("IDENTITY · same currency selected. Rate is 1; no published rate date exists.");return;
  }
  const key=currencyRateKey(from,to),session=currencyRateCache.get(key);
