@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install --no-package-lock
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
       - name: Lint and syntax check
         run: npm run check
       - name: Install Chromium for static prerender
