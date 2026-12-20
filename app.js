@@ -306,7 +306,7 @@ async function refreshCurrencyRate(force=false){
  if(!/^[A-Z]{3}$/.test(from)||!/^[A-Z]{3}$/.test(to)){showCurrencyError("Enter valid three-letter currency codes, such as USD and EUR.");return}
  if(from===to){
   const now=Date.now(),entry={rate:1,date:"",savedAt:now,source:"identity"};
-  if(pilot){if(currencyPilotRateState?.mode==="manual")currencyPilotRateState=pilot.resetToAuto(currencyPilotRateState);const next=pilot.applyAutoResult(currencyPilotRateState,requestId,country,"1",new Date(now).toISOString());if(next===currencyPilotRateState&&currencyPilotRateState?.value!=="1")return;currencyPilotRateState=next}
+  if(pilot){if(currencyPilotRateState?.mode==="manual")currencyPilotRateState=pilot.resetToAuto(currencyPilotRateState);const identityRequestId=currencyPilotRateState?.requestId;const next=pilot.applyAutoResult(currencyPilotRateState,identityRequestId,country,"1",new Date(now).toISOString());if(next===currencyPilotRateState&&currencyPilotRateState?.value!=="1")return;currencyPilotRateState=next}
   currencyRateCache.set(currencyRateKey(from,to),entry);applyCurrencyRateRecord(entry,"identity","identity");persistCurrencyPilotState();currencyPilotNote("IDENTITY · same currency selected. Rate is 1; no published rate date exists.");return;
  }
  const key=currencyRateKey(from,to),session=currencyRateCache.get(key);
