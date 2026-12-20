@@ -6,9 +6,9 @@
     "description": "Canonical directory mapping derived from the 220 live tool definitions and their current IDs/names in source registries."
   },
   "validation": {
-    "expectedToolCount": 221,
-    "actualToolCount": 221,
-    "uniqueToolIdCount": 221,
+    "expectedToolCount": 222,
+    "actualToolCount": 222,
+    "uniqueToolIdCount": 222,
     "unassignedToolCount": 0
   },
   "categories": [
@@ -77,7 +77,8 @@
             "cd",
             "apy",
             "emergency-fund",
-            "net-worth"
+            "net-worth",
+            "debt-payoff"
           ]
         },
         {
@@ -2056,6 +2057,13 @@
       "sourceFile": "app.js",
       "category": "Finance & Money",
       "subcategory": "Investment & Return Calculators"
+    },
+    {
+      "id": "debt-payoff",
+      "name": "Debt Payoff Snowball & Avalanche Calculator",
+      "sourceFile": "app.js",
+      "category": "Finance & Money",
+      "subcategory": "Savings & Personal Finance"
     }
   ]
 }

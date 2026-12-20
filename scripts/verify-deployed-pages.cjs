@@ -5,8 +5,8 @@ const assert = require("node:assert/strict");
 const base = new URL((process.argv[2] || "https://finpulsehub.net/").replace(/\/?$/, "/"));
 if (base.protocol !== "https:") base.protocol = "https:";
 const tools = JSON.parse(fs.readFileSync(path.join(process.cwd(), "tool-category-mapping.json"), "utf8")).tools;
-assert.equal(tools.length, 221, "Expected exactly 221 registered tools");
-assert.equal(new Set(tools.map(t => t.id)).size, 221, "Tool IDs must be unique");
+assert.equal(tools.length, 222, "Expected exactly 222 registered tools");
+assert.equal(new Set(tools.map(t => t.id)).size, 222, "Tool IDs must be unique");
 async function get(url, attempts = 5) {
   let last;
   for (let i = 0; i < attempts; i++) {
@@ -29,7 +29,7 @@ async function main() {
   assert.ok(robots.includes("Sitemap: " + new URL("sitemap.xml", base).href), "robots.txt sitemap declaration missing");
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   assert.equal(locs.length, new Set(locs).size, "Duplicate sitemap URLs");
-  assert.equal(locs.length, 242, "Sitemap must contain homepage, four information pages, 221 calculator pages, 10 category pages, the guide index and five guides");
+  assert.equal(locs.length, 243, "Sitemap must contain homepage, four information pages, 222 calculator pages, 10 category pages, the guide index and five guides");
   assert.ok(!locs.some(url => url.includes("?tool=")), "Sitemap must not contain legacy query-string calculator URLs");
   const routes = tools.map(t => new URL("tools/" + t.id + "/", base).href);
   const categorySlugs = ["finance-money","math-statistics","date-time","unit-data-conversion","developer-text-tools","education-study","home-construction","everyday-life","health-wellness","health-activity"];
@@ -82,8 +82,8 @@ async function main() {
   for (const slug of categorySlugs) assert.ok(homeHtml.includes("/categories/" + slug + "/"), "Homepage missing category link " + slug);
   for (const slug of guideSlugs) assert.ok(homeHtml.includes("/guides/" + slug + "/"), "Homepage missing guide link " + slug);
   const homeToolLinks = [...homeHtml.matchAll(/href="\/tools\/([^/]+)\//g)].map(m => m[1]);
-  assert.equal(homeToolLinks.length, 221, "Homepage must link directly to all 221 static calculator pages");
-  assert.equal(new Set(homeToolLinks).size, 221, "Homepage static calculator links must be unique");
+  assert.equal(homeToolLinks.length, 222, "Homepage must link directly to all 221 static calculator pages");
+  assert.equal(new Set(homeToolLinks).size, 222, "Homepage static calculator links must be unique");
   for (const tool of tools) assert.ok(homeToolLinks.includes(tool.id), "Homepage is missing static link for " + tool.id);
   console.log("LIVE_PAGES_VERIFICATION_PASS", JSON.stringify({ staticRoutes: routes.length, uniqueTitles: titles.size, uniqueDescriptions: descriptions.size, sitemapCalculatorRoutes: routes.length, sitemapInformationPages: infoPages.length, sitemapTotal: locs.length, internalLinks: links.size, legacyQueryRoutes: tools.length, robotsTxt: true }));
 }

@@ -42,9 +42,9 @@ async function serve(req, res) {
 
 async function main() {
   const mapping = JSON.parse(await fs.readFile(path.join(ROOT, "tool-category-mapping.json"), "utf8"));
-  assert.equal(mapping.tools?.length, 221, "Expected exactly 221 mapped tools");
+  assert.equal(mapping.tools?.length, 222, "Expected exactly 222 mapped tools");
   const ids = mapping.tools.map(tool => tool.id);
-  assert.equal(new Set(ids).size, 221, "Mapped IDs must be unique");
+  assert.equal(new Set(ids).size, 222, "Mapped IDs must be unique");
 
   const server = http.createServer(serve);
   await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
@@ -68,10 +68,10 @@ async function main() {
     }
     const snapshot = await page.evaluate(() => window.__FINPULSE_SEO_AUDIT__?.());
     assert.ok(snapshot && Array.isArray(snapshot.tools), "app.js did not expose its runtime SEO audit snapshot");
-    assert.equal(snapshot.tools.length, 221, "Runtime D registry must contain exactly 221 tools");
+    assert.equal(snapshot.tools.length, 222, "Runtime D registry must contain exactly 222 tools");
 
     const runtimeById = new Map(snapshot.tools.map(tool => [tool.id, tool]));
-    assert.equal(runtimeById.size, 221, "Runtime tool IDs must be unique");
+    assert.equal(runtimeById.size, 222, "Runtime tool IDs must be unique");
     const missing = [], covered = [];
     for (const mapped of mapping.tools) {
       const runtime = runtimeById.get(mapped.id);
