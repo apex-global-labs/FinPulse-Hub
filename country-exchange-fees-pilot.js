@@ -49,7 +49,7 @@ async function loadRate(submitAfter,force){
   const data=await response.json().catch(()=>null);
   if(version!==requestVersion||country()!==c||$("#f-from").value.trim().toUpperCase()!==from||$("#f-to").value.trim().toUpperCase()!==to)return;
   if(!response.ok||!data||data.base!==from||data.quote!==to||!Number.isFinite(Number(data.rate))||Number(data.rate)<=0)throw new Error(data?.message||"No published reference rate is available for this pair.");
-  const next=r.applyAutoResult(rateState,id,c,String(data.rate),data.date||"Date not supplied");if(next===rateState)return;rateState=next;applying=true;$("#f-rate").value=String(data.rate);applying=false;persist();note("Frankfurter reference rate loaded for "+from+" → "+to+" ("+(data.date||"date unavailable")+"). Manual rate edits are preserved.");
+  const next=r.applyAutoResult(rateState,id,c,String(data.rate),data.date||"Date not supplied");if(next===rateState)return;rateState=next;applying=true;$("#f-rate").value=String(data.rate);applying=false;persist();note("SOURCE BADGE · Frankfurter reference API · rate date "+(data.date||"date unavailable")+" · retrieved "+new Date().toISOString()+". Manual rate edits are preserved.");
  }catch(error){if(version===requestVersion){rateState=r.applyAutoFailure(rateState,id,c,error.message||"Reference rate unavailable");persist();note("Automatic rate unavailable. Enter a rate manually; your existing calculation inputs remain usable. "+(error.name==="AbortError"?"Request timed out.":error.message||""))}}
  finally{if(version===requestVersion){busy=false;controller=null;if(button)button.disabled=false;if(submitAfter)originalSubmit()}}
 }
