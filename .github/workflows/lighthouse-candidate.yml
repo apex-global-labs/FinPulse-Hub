@@ -37,22 +37,26 @@ jobs:
             sleep 1
           done
           curl --fail --silent http://127.0.0.1:4173/ > /dev/null
-      - name: Audit mobile homepage and final tool route
+      - name: Audit mobile homepage and all five target calculators
         run: |
           mkdir -p lighthouse-reports
           CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
           npx lighthouse "http://127.0.0.1:4173/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --save-assets --output-path=./lighthouse-reports/mobile-home.report.json
-          npx lighthouse "http://127.0.0.1:4173/tools/vat-gst/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=./lighthouse-reports/mobile-tool.report.json
-      - name: Audit desktop homepage and final tool route
+          for tool in currency exchange-fees transfer-compare mortgage payoff; do
+            npx lighthouse "http://127.0.0.1:4173/tools/$tool/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="./lighthouse-reports/mobile-$tool.report.json"
+          done
+      - name: Audit desktop homepage and all five target calculators
         run: |
           CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
           npx lighthouse "http://127.0.0.1:4173/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --preset=desktop --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=./lighthouse-reports/desktop-home.report.json
-          npx lighthouse "http://127.0.0.1:4173/?tool=vat-gst" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --preset=desktop --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=./lighthouse-reports/desktop-tool.report.json
+          for tool in currency exchange-fees transfer-compare mortgage payoff; do
+            npx lighthouse "http://127.0.0.1:4173/tools/$tool/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --preset=desktop --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="./lighthouse-reports/desktop-$tool.report.json"
+          done
       - name: Print scores and enforce CLS budget
         run: |
           node <<'NODE'
           const fs = require('node:fs');
-          for (const name of ['mobile-home','mobile-tool','desktop-home','desktop-tool']) {
+          for (const name of ['mobile-home','desktop-home', ...['currency','exchange-fees','transfer-compare','mortgage','payoff'].flatMap(tool => ['mobile-'+tool,'desktop-'+tool])]) {
             const report = JSON.parse(fs.readFileSync(`lighthouse-reports/${name}.report.json`, 'utf8'));
             const a = report.audits;
             const cls = a['cumulative-layout-shift']?.numericValue;
