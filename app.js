@@ -394,8 +394,8 @@ function seoMarkup(d){
  const sample={};fields.forEach(f=>{sample[f[0]]=f[2]});
  let sampleResult=null,sampleError=false;
  try{if(typeof d.run==="function"){const calculated=d.run(sample);sampleResult=calculated&&calculated.main!==undefined?String(calculated.main):null;}}catch(e){sampleError=true;}
- const formulaHtml=formulaMarkup(d);const seoAssumption=seoAssumptions[d.id]||null;
- const howTo=fields.length?fields.map((f,i)=>"<li><strong>"+escapeHtml(f[1])+"</strong>: enter the value that matches your situation"+(f[3]==="select"?"; choose the appropriate option from the list.":".")+"</li>").join(""):"<li>Enter the text, date, time or options requested by the tool, then review the result.</li>";
+ const formulaHtml=formulaMarkup(d);const registryAssumptions=Array.isArray(d.seoAssumptions)?d.seoAssumptions.join(" "):typeof d.seoAssumptions==="string"?d.seoAssumptions:null;const seoAssumption=registryAssumptions||seoAssumptions[d.id]||null;
+ const registeredHowTo=typeof d.howTo==="function"?d.howTo(sample):Array.isArray(d.howTo)?d.howTo:null;const howTo=registeredHowTo?.length?registeredHowTo.map(step=>"<li>"+escapeHtml(step)+"</li>").join(""):fields.length?fields.map((f,i)=>"<li><strong>"+escapeHtml(f[1])+"</strong>: enter the value that matches your situation"+(f[3]==="select"?"; choose the appropriate option from the list.":".")+"</li>").join(""):"<li>Enter the text, date, time or options requested by the tool, then review the result.</li>";
  const exampleInputs=fields.slice(0,6).map(f=>"<li><strong>"+escapeHtml(f[1])+"</strong>: "+escapeHtml(String(f[2]))+"</li>").join("");
  const registeredFaqs=faqRegistry[d.id]&&faqRegistry[d.id].length?faqRegistry[d.id]:null;const faqs=(faqRegistryPriorityIds.has(d.id)&&registeredFaqs?registeredFaqs:(d.seo?.faqs&&d.seo.faqs.length?d.seo.faqs:registeredFaqs))||(()=>{
   const inputLabels=fields.map(f=>f[1]),first=inputLabels[0]||"the first input",second=inputLabels[1]||"the next input",last=inputLabels[inputLabels.length-1]||"the available inputs";
