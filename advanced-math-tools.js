@@ -44,5 +44,19 @@ const guides={
 "confidence-interval":["CI = x̄ ± z*·s/√n",["Check the sample mean and standard deviation are finite and standard deviation is positive.","Require sample size n to be a whole number of at least 2.","Choose one of the supported 90%, 95% or 99% z critical values.","Calculate margin of error and subtract/add it to the mean; this is a z-based interval."]]
 };
 Object.entries(guides).forEach(([id,g])=>{const tool=registry.find(x=>x.id===id);if(tool){tool.formula=g[0];tool.steps=g[1]}});
+const batchIHowTo={
+"complex-number":["Choose the operation and enter the real and imaginary parts of both complex numbers.","For division, check that the second complex number is not zero; scaled division avoids unnecessarily large intermediate values.","Read the real and imaginary components separately and review the division residual or underflow status."],
+"sequence-calculator":["Choose arithmetic for a fixed difference or geometric for a fixed ratio.","Enter the first term, common difference or ratio, and a whole-number term index from 1 to 100,000.","Review the previous term, recurrence residual, underflow status and the plotted first terms when available."],
+"series-sum":["Choose arithmetic or geometric series and enter the first term, difference or ratio, and number of terms.","For a geometric series with ratio 1, the sum is n times the first term; ratios near 1 use a cancellation-aware evaluation.","Compare the direct sum with the iterative verification residual and review any range or underflow warning."],
+"permutation":["Enter whole-number values n and r with 0 ≤ r ≤ n ≤ 170.","Remember that changing the order creates a different permutation.","Read the exact BigInt integer result; it is not rounded to JavaScript floating-point precision."],
+"combination":["Enter whole-number values n and r with 0 ≤ r ≤ n ≤ 170.","Use combinations when order does not matter; C(n,r) equals C(n,n−r).","Read the exact BigInt integer result and the symmetry diagnostic."],
+"probability":["Enter both independent-event probabilities as decimals between 0 and 1.","Choose AND, OR or NEITHER; the calculator assumes independence and does not model dependent events.","Check the result bounds and complement identity diagnostic before interpreting the percentage."],
+"mean-median-mode":["Enter all five observations using the same unit and scale.","The mean uses scaled compensated summation; the median uses the ordered values; all tied highest-frequency modes are reported.","Review the observation count, minimum, maximum and mean summation residual."],
+"variance-standard-deviation":["Enter all five observations and select Population or Sample.","Population variance divides by n; sample variance divides by n−1 and requires at least two observations.","Review variance, standard deviation, the SD-squared residual and any underflow warning."],
+"z-score":["Enter the observed value, mean and a strictly positive standard deviation.","The calculator scales the subtraction and division to reduce avoidable overflow.","Interpret a positive score as above the mean and a negative score as below; review the reconstruction residual."],
+"correlation":["Enter five matched X/Y pairs, keeping each pair aligned and using consistent units.","Pearson correlation is undefined if either variable has no variation; the result is bounded between −1 and +1.","Review the range and symmetry diagnostics; correlation describes linear association and does not prove causation."]
+};
+Object.entries(batchIHowTo).forEach(([id,steps])=>{const tool=registry.find(x=>x.id===id);if(tool)tool.howTo=steps;});
+
 
 root.FinPulseAdvancedMathTools={registry};})(window);
