@@ -145,3 +145,164 @@
     transition: none !important;
   }
 }
+
+/* Interactive micro-states: animate only transform and opacity; no geometry changes. */
+:root #tool-search-bar,
+:root #search,
+:root .tool-search-submit,
+:root[data-theme="dark"] #tool-search-bar,
+:root[data-theme="dark"] #search,
+:root[data-theme="dark"] .tool-search-submit {
+  transition: box-shadow 180ms ease, border-color 180ms ease, transform 180ms ease, opacity 180ms ease;
+}
+
+:root #tool-search-bar:focus-within,
+:root[data-theme="dark"] #tool-search-bar:focus-within {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 3px var(--focus-ring), 0 0 0 1px var(--accent-border);
+}
+
+:root #search:focus-visible,
+:root[data-theme="dark"] #search:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+:root .tool-search-result {
+  animation: fp-search-result-in 220ms ease both;
+}
+
+@keyframes fp-search-result-in {
+  from { opacity:  0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+:root .btn,
+:root .primary,
+:root .secondary,
+:root .cta,
+:root .theme-toggle,
+:root[data-theme="dark"] .btn,
+:root[data-theme="dark"] .primary,
+:root[data-theme="dark"] .secondary,
+:root[data-theme="dark"] .cta,
+:root[data-theme="dark"] .theme-toggle {
+  transition: transform 160ms ease, opacity 160ms ease, box-shadow 160ms ease, outline-color 160ms ease;
+  transform: translateZ(0);
+}
+
+@media (hover: hover) {
+  :root .btn:hover,
+  :root .primary:hover,
+  :root .secondary:hover,
+  :root .cta:hover,
+  :root .theme-toggle:hover,
+  :root[data-theme="dark"] .btn:hover,
+  :root[data-theme="dark"] .primary:hover,
+  :root[data-theme="dark"] .secondary:hover,
+  :root[data-theme="dark"] .cta:hover,
+  :root[data-theme="dark"] .theme-toggle:hover {
+    transform: translateY(-1px) scale(1.01);
+    box-shadow: 0 3px 12px var(--accent-soft);
+  }
+}
+
+:root .btn:active,
+:root .primary:active,
+:root .secondary:active,
+:root .cta:active,
+:root .theme-toggle:active,
+:root[data-theme="dark"] .btn:active,
+:root[data-theme="dark"] .primary:active,
+:root[data-theme="dark"] .secondary:active,
+:root[data-theme="dark"] .cta:active,
+:root[data-theme="dark"] .theme-toggle:active {
+  transform: scale(.985);
+  opacity: .92;
+}
+
+:root .btn:focus-visible,
+:root .primary:focus-visible,
+:root .secondary:focus-visible,
+:root .cta:focus-visible,
+:root .theme-toggle:focus-visible,
+:root[data-theme="dark"] .btn:focus-visible,
+:root[data-theme="dark"] .primary:focus-visible,
+:root[data-theme="dark"] .secondary:focus-visible,
+:root[data-theme="dark"] .cta:focus-visible,
+:root[data-theme="dark"] .theme-toggle:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+:root .seo-card,
+:root .tool-card,
+:root .panel,
+:root .result,
+:root[data-theme="dark"] .seo-card,
+:root[data-theme="dark"] .tool-card,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .result {
+  transition: transform 180ms ease, opacity 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+@media (hover: hover) {
+  :root .seo-card:hover,
+  :root .tool-card:hover,
+  :root .panel:hover,
+  :root .result:hover,
+  :root[data-theme="dark"] .seo-card:hover,
+  :root[data-theme="dark"] .tool-card:hover,
+  :root[data-theme="dark"] .panel:hover,
+  :root[data-theme="dark"] .result:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent-border);
+    box-shadow: 0 4px 16px var(--accent-soft);
+  }
+}
+
+:root .seo-card:active,
+:root .tool-card:active,
+:root .panel:active,
+:root .result:active,
+:root[data-theme="dark"] .seo-card:active,
+:root[data-theme="dark"] .tool-card:active,
+:root[data-theme="dark"] .panel:active,
+:root[data-theme="dark"] .result:active {
+  transform: scale(.995);
+  border-color: var(--accent-border);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root #tool-search-bar,
+  :root #search,
+  :root .tool-search-submit,
+  :root .tool-search-result,
+  :root .btn,
+  :root .primary,
+  :root .secondary,
+  :root .cta,
+  :root .theme-toggle,
+  :root .seo-card,
+  :root .tool-card,
+  :root .panel,
+  :root .result,
+  :root[data-theme="dark"] #tool-search-bar,
+  :root[data-theme="dark"] #search,
+  :root[data-theme="dark"] .tool-search-submit,
+  :root[data-theme="dark"] .tool-search-result,
+  :root[data-theme="dark"] .btn,
+  :root[data-theme="dark"] .primary,
+  :root[data-theme="dark"] .secondary,
+  :root[data-theme="dark"] .cta,
+  :root[data-theme="dark"] .theme-toggle,
+  :root[data-theme="dark"] .seo-card,
+  :root[data-theme="dark"] .tool-card,
+  :root[data-theme="dark"] .panel,
+  :root[data-theme="dark"] .result {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
