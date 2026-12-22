@@ -1,90 +1,151 @@
-/* FinPulse Hub sitewide motion: progressive enhancement with a visible-content fallback. */
+/* FinPulse Hub sitewide motion: visible scroll reveals, dynamic card stagger and reduced-motion safety. */
 (()=>{"use strict";
  const root=document.documentElement;
  if(root.getAttribute("data-fp-animations")!=="on")return;
  const motionQuery=window.matchMedia?window.matchMedia("(prefers-reduced-motion: reduce)"):null;
  const reduce=()=>!!motionQuery&&motionQuery.matches;
  const activeCounts=new Map();
- let revealObserver=null,counterObserver=null,revealFallbackTimer=0;
+ const revealSelector=[
+  ".hero",
+  "#categories > *",
+  "#tool-directory > h2",
+  "#tool-directory-details > p",
+  "#tool-links .tool-card",
+  ".tool-category-group",
+  ".tool-subcategory-group",
+  ".tool-route #app > .heading",
+  ".tool-route #app > .calc-layout > *",
+  ".tool-route #app .result",
+  ".tool-route #app .chart",
+  ".tool-route #app .formula-panel",
+  ".tool-route #app .seo-panel",
+  ".seo-page > h1",
+  ".seo-page > .lead",
+  ".seo-page > section",
+  ".seo-page .seo-card",
+  ".guide-card",
+  ".practical-guide-card",
+  ".panel",
+  ".result",
+  ".formula-panel"
+ ].join(",");
+ let revealObserver=null,counterObserver=null,mutationObserver=null,initialized=false;
  const addAmbient=()=>{
-   if(reduce()||!document.body||document.querySelector(".fp-ambient"))return;
-   const layer=document.createElement("div");
-   layer.className="fp-ambient";
-   layer.setAttribute("aria-hidden","true");
-   document.body.prepend(layer);
+  if(reduce()||!document.body||document.querySelector(".fp-ambient"))return;
+  const layer=document.createElement("div");
+  layer.className="fp-ambient";
+  layer.setAttribute("aria-hidden","true");
+  document.body.prepend(layer);
  };
- const revealTargets=()=>[...document.querySelectorAll("#categories > *, #tool-links .tool-card, #tool-links .tool-category-group, .guide-card, .practical-guide-card, .seo-card, .seo-panel, .tool-category-group, .panel, .result, .formula-panel")];
- const showAllPending=()=>document.querySelectorAll(".fp-reveal-pending,.fp-reveal-ready").forEach(el=>el.classList.remove("fp-reveal-pending","fp-reveal-ready"));
+ const showAllPending=()=>{
+  document.querySelectorAll(".fp-reveal-pending,.fp-reveal-ready").forEach(el=>{
+   el.classList.remove("fp-reveal-pending","fp-reveal-ready");
+   el.style.removeProperty("--fp-reveal-delay");
+  });
+ };
+ const revealOne=el=>{
+  if(!(el instanceof Element)||!el.matches(revealSelector)||el.classList.contains("fp-reveal-pending")||el.classList.contains("fp-reveal-ready"))return;
+  if(reduce())return;
+  const parent=el.parentElement;
+  const siblings=parent?[...parent.children].filter(node=>node.matches(revealSelector)):[el];
+  const index=Math.max(0,siblings.indexOf(el));
+  el.style.setProperty("--fp-reveal-delay",Math.min(index,5)*70+"ms");
+  el.classList.add("fp-reveal-pending");
+  if(revealObserver)revealObserver.observe(el);
+  else{
+   el.classList.remove("fp-reveal-pending");
+   el.classList.add("fp-reveal-ready");
+  }
+ };
+ const scanRevealTargets=node=>{
+  if(!(node instanceof Element))return;
+  revealOne(node);
+  node.querySelectorAll(revealSelector).forEach(revealOne);
+ };
  const runCountUp=(el,target)=>{
-   if(el.dataset.fpCounted==="true")return;
-   el.dataset.fpCounted="true";
-   const duration=700,start=performance.now();
-   const decimals=(String(target).split(".")[1]||"").length;
-   const format=n=>n.toLocaleString(undefined,{minimumFractionDigits:decimals,maximumFractionDigits:decimals});
-   const finish=()=>{el.textContent=format(target);activeCounts.delete(el);};
+  if(el.dataset.fpCounted==="true")return;
+  el.dataset.fpCounted="true";
+  const duration=850,start=performance.now();
+  const decimals=(String(target).split(".")[1]||"").length;
+  const format=n=>n.toLocaleString(undefined,{minimumFractionDigits:decimals,maximumFractionDigits:decimals});
+  const finish=()=>{
+   el.textContent=format(target);
+   const active=activeCounts.get(el);
+   if(active)cancelAnimationFrame(active.frame);
+   activeCounts.delete(el);
+  };
+  if(reduce()){finish();return;}
+  const tick=now=>{
    if(reduce()){finish();return;}
-   const tick=now=>{
-     if(reduce()){finish();return;}
-     const p=Math.min(1,(now-start)/duration),eased=1-Math.pow(1-p,3);
-     el.textContent=format(target*eased);
-     if(p<1)activeCounts.set(el,{frame:requestAnimationFrame(tick),target,format});else finish();
-   };
-   el.textContent=format(0);
-   activeCounts.set(el,{frame:requestAnimationFrame(tick),target,format});
+   const p=Math.min(1,(now-start)/duration),eased=1-Math.pow(1-p,3);
+   el.textContent=format(target*eased);
+   if(p<1)activeCounts.set(el,{frame:requestAnimationFrame(tick),target,format});
+   else finish();
+  };
+  el.textContent=format(0);
+  activeCounts.set(el,{frame:requestAnimationFrame(tick),target,format});
  };
  const setupCounters=()=>{
-   const candidates=[...document.querySelectorAll("#about .about b, [data-count-target]")];
-   const entries=candidates.map(el=>{
-     const source=el.hasAttribute("data-count-target")?el.getAttribute("data-count-target"):el.textContent.trim();
-     if(!/^\d+(?:\.\d+)?$/.test(source||""))return null;
-     const target=Number(source);
-     return Number.isFinite(target)&&target>=0?{el,target}:null;
-   }).filter(Boolean);
-   if(!entries.length)return;
-   if(!("IntersectionObserver" in window)){entries.forEach(x=>{x.el.textContent=x.target.toLocaleString();});return;}
-   counterObserver=new IntersectionObserver(items=>{
-     for(const item of items)if(item.isIntersecting){
-       const found=entries.find(x=>x.el===item.target);
-       if(found){runCountUp(found.el,found.target);counterObserver.unobserve(item.target);}
-     }
-   },{threshold:.55});
-   entries.forEach(x=>counterObserver.observe(x.el));
- };
- const setupReveals=()=>{
-   const targets=revealTargets();
-   if(!targets.length||reduce()||!("IntersectionObserver" in window))return;
-   revealObserver=new IntersectionObserver(items=>{
-     for(const item of items){
-       if(item.isIntersecting){
-         item.target.classList.remove("fp-reveal-pending");
-         item.target.classList.add("fp-reveal-ready");
-         revealObserver.unobserve(item.target);
-       }else{
-         item.target.classList.add("fp-reveal-pending");
-       }
-     }
-   },{rootMargin:"18% 0px 18% 0px",threshold:0});
-   /* Let IntersectionObserver classify off-screen targets; avoid synchronous geometry reads. */
-   targets.forEach(el=>revealObserver.observe(el));
-   revealFallbackTimer=window.setTimeout(showAllPending,2200);
+  const candidates=[...document.querySelectorAll("#about .about b, #about b, [data-count-target]")];
+  const entries=candidates.map(el=>{
+   const source=el.hasAttribute("data-count-target")?el.getAttribute("data-count-target"):el.textContent.trim();
+   if(!/^\d+(?:\.\d+)?$/.test(source||""))return null;
+   const target=Number(source);
+   return Number.isFinite(target)&&target>=0?{el,target}:null;
+  }).filter(Boolean);
+  if(!entries.length)return;
+  if(!("IntersectionObserver" in window)){entries.forEach(x=>{x.el.textContent=x.target.toLocaleString();});return;}
+  counterObserver=new IntersectionObserver(items=>{
+   for(const item of items)if(item.isIntersecting){
+    const found=entries.find(x=>x.el===item.target);
+    if(found){runCountUp(found.el,found.target);counterObserver.unobserve(item.target);}
+   }
+  },{threshold:.35});
+  entries.forEach(x=>counterObserver.observe(x.el));
  };
  const init=()=>{
-   if(reduce())return;
-   addAmbient();
-   setupReveals();
-   setupCounters();
+  if(initialized||reduce()||!document.body)return;
+  initialized=true;
+  addAmbient();
+  if("IntersectionObserver" in window){
+   revealObserver=new IntersectionObserver(items=>{
+    for(const item of items){
+     if(!item.isIntersecting)continue;
+     item.target.classList.remove("fp-reveal-pending");
+     item.target.classList.add("fp-reveal-ready");
+     revealObserver.unobserve(item.target);
+    }
+   },{rootMargin:"0px 0px -8% 0px",threshold:.08});
+  }
+  scanRevealTargets(document.body);
+  if("MutationObserver" in window){
+   mutationObserver=new MutationObserver(records=>{
+    for(const record of records)for(const node of record.addedNodes)scanRevealTargets(node);
+   });
+   mutationObserver.observe(document.body,{childList:true,subtree:true});
+  }
+  setupCounters();
+ };
+ const stop=()=>{
+  initialized=false;
+  mutationObserver?.disconnect();mutationObserver=null;
+  revealObserver?.disconnect();revealObserver=null;
+  counterObserver?.disconnect();counterObserver=null;
+  showAllPending();
+  for(const [el,active] of activeCounts){
+   cancelAnimationFrame(active.frame);
+   el.textContent=active.format(active.target);
+  }
+  activeCounts.clear();
+  document.querySelector(".fp-ambient")?.remove();
+ };
+ const onMotionChange=event=>{
+  if(event.matches)stop();
+  else init();
  };
  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
  if(motionQuery){
-   const clear=event=>{
-     if(!event.matches)return;
-     if(revealFallbackTimer)clearTimeout(revealFallbackTimer);
-     revealObserver?.disconnect();counterObserver?.disconnect();
-     showAllPending();
-     for(const [el,active] of activeCounts){cancelAnimationFrame(active.frame);el.textContent=active.format(active.target);}
-     activeCounts.clear();
-     document.querySelector(".fp-ambient")?.remove();
-   };
-   motionQuery.addEventListener?motionQuery.addEventListener("change",clear):motionQuery.addListener(clear);
+  if(motionQuery.addEventListener)motionQuery.addEventListener("change",onMotionChange);
+  else motionQuery.addListener(onMotionChange);
  }
 })();
