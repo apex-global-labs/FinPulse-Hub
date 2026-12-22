@@ -52,7 +52,7 @@
 :root .result,
 :root .chart,
 :root .formula-panel {
-  background-color: var(--surface);
+  background-color: var(--paper);
 }
 
 :root .tool-subcategory-group,
