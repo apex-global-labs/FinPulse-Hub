@@ -17,13 +17,13 @@
    if(el.dataset.fpCounted==="true")return;
    el.dataset.fpCounted="true";
    const raw=el.textContent.trim(),duration=700,start=performance.now();
-   const format=n=>Math.round(n).toLocaleString();
+   const decimals=(String(target).split(".")[1]||"").length;\n   const format=n=>n.toLocaleString(undefined,{minimumFractionDigits:decimals,maximumFractionDigits:decimals});
    const tick=now=>{
      const p=Math.min(1,(now-start)/duration),eased=1-Math.pow(1-p,3);
      el.textContent=format(target*eased);
      if(p<1)requestAnimationFrame(tick);else el.textContent=format(target);
    };
-   el.textContent=raw.replace(/[0-9,]+/g,"0");
+   el.textContent=format(0);
    requestAnimationFrame(tick);
  };
  const setupCounters=()=>{
