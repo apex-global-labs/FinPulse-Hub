@@ -61,12 +61,10 @@
      }
    },{rootMargin:"18% 0px 18% 0px",threshold:0});
    const viewport=window.innerHeight||0;
-   targets.forEach(el=>{
-     if(el.getBoundingClientRect().top>viewport*.92){
-       el.classList.add("fp-reveal-pending");
-       revealObserver.observe(el);
-     }
-   });
+   /* Batch layout reads before class writes to avoid forced synchronous reflow. */
+   const belowFold=targets.filter(el=>el.getBoundingClientRect().top>viewport*.92);
+   belowFold.forEach(el=>el.classList.add("fp-reveal-pending"));
+   belowFold.forEach(el=>revealObserver.observe(el));
    revealFallbackTimer=window.setTimeout(showAllPending,2200);
  };
  const init=()=>{
