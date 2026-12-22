@@ -373,7 +373,7 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
 .tool-search-bar{
  position:sticky;
  top:64px;
- z-index:19;
+ z-index:30;
  display:grid;
  grid-template-columns:minmax(120px,180px) minmax(0,1fr) auto;
  align-items:center;
@@ -829,11 +829,16 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  .tool-route.tool-search-active #tool-links{grid-template-columns:minmax(0,1fr)}
 }
 
-/* No entrance animation or initial opacity gate: keep above-the-fold content visible immediately. */
-.home-route #tool-links .tool-card{transition:transform .16s ease,border-color .16s ease}
-@media(prefers-reduced-motion:no-preference){
- .home-route #tool-links .tool-card:hover{transform:translateY(-2px)}
-}
-@media(prefers-reduced-motion:reduce){
- .home-route #tool-links .tool-card{transition:none!important;transform:none!important}
+/* Homepage motion is handled by the shared sitewide animation layer. */
+
+/* Reserve the hydrated mobile global-settings trigger footprint to prevent header CLS. */
+@media(max-width:650px){
+ header>.global-context>summary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  box-sizing:border-box;
+  min-width:120px;
+  min-height:28px;
+ }
 }

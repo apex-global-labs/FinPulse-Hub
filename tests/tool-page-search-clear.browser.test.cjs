@@ -43,6 +43,13 @@ test("tool-page search and clear works on /tools/currency/ at 375px and 390px; q
       await page.locator('html[data-app-ready="true"]').waitFor({ timeout: 30000 });
       const result = page.locator('#tool-links a[href="/tools/exchange-fees/"]');
       await result.waitFor({ state: "visible" });
+      const searchHitTarget = await page.locator("#tool-search-bar .tool-search-submit").evaluate(button => {
+        const rect = button.getBoundingClientRect();
+        const hit = document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2);
+        return { tag: hit?.tagName, className: hit?.className };
+      });
+      assert.match(String(searchHitTarget.className), /tool-search-submit/,
+        "Search button must be the topmost hit target at " + width + "px; got " + JSON.stringify(searchHitTarget));
       await page.getByRole("button", { name: "Search", exact: true }).click();
       assert.equal(await result.count(), 1, "matching tool result should remain visible after Search at " + width + "px");
       assert.equal(new URL(page.url()).pathname, "/tools/exchange-fees/");
