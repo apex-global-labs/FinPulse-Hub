@@ -5,6 +5,12 @@ const { createServer } = require("node:http");
 const { readFile } = require("node:fs/promises");
 const { join, resolve } = require("node:path");
 const { chromium } = require("playwright");
+function attachPageDiagnostics(page, label) {
+  const emit = (kind, data) => console.log("[BROWSER-DIAGNOSTIC] " + JSON.stringify({ label, kind, url: page.url(), ...data }));
+  page.on("console", message => emit("console", { type: message.type(), text: message.text() }));
+  page.on("pageerror", error => emit("pageerror", { message: error.message, stack: error.stack || null }));
+  page.on("requestfailed", request => emit("requestfailed", { method: request.method(), requestUrl: request.url(), errorText: request.failure()?.errorText || null, resourceType: request.resourceType() }));
+}
 
 function serveSite() {
   const root = resolve(process.cwd(), "_site");
@@ -30,6 +36,7 @@ test("theme persists across home, category, tool, privacy and about routes", asy
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    attachPageDiagnostics(page, "theme-category-validation");
     await page.goto(base + "/");
     await page.locator("#theme-toggle").click();
     await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
@@ -75,6 +82,7 @@ test("category click survives static tool-page hydration and keeps Back/Forward 
       { width: 390, height: 844, isMobile: true, hasTouch: true }
     ]) {
       const page = await browser.newPage({ viewport, isMobile: viewport.isMobile, hasTouch: viewport.hasTouch, bypassCSP: true });
+    attachPageDiagnostics(page, "theme-category-validation");
       await page.goto(base + "/tools/age-calculator/", { waitUntil: "domcontentloaded" });
       await page.getByRole("heading", { name: "Age Calculator", exact: true }).waitFor();
       const chip = page.locator('#categories .cat[data-cat="Math & Statistics"]');
@@ -101,6 +109,7 @@ test("390px search keeps the input usable and Search CTA intrinsic-width", async
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    attachPageDiagnostics(page, "theme-category-validation");
     await page.goto(base + "/");
     const input = page.locator("#search");
     const sizes = await page.evaluate(() => {
@@ -121,8 +130,56 @@ test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
-    await page.goto(base + "/tools/mortgage/");
+    attachPageDiagnostics(page, "mortgage-ready-trace");
+    const trace = { frames: [], workers: [], errors: [], events: [] };
+    const emitTrace = (kind, data = {}) => {
+      const entry = { at: Date.now(), kind, pageUrl: page.url(), ...data };
+      trace.events.push(entry);
+      console.log("[MORTGAGE-READY-TRACE] " + JSON.stringify(entry));
+    };
+    page.on("frameattached", frame => { trace.frames.push({ event: "attached", url: frame.url() }); emitTrace("frameattached", { frameUrl: frame.url() }); });
+    page.on("framenavigated", frame => { trace.frames.push({ event: "navigated", url: frame.url() }); emitTrace("framenavigated", { frameUrl: frame.url() }); });
+    page.on("framedetached", frame => emitTrace("framedetached", { frameUrl: frame.url() }));
+    page.on("worker", worker => {
+      const item = { url: worker.url(), createdAt: Date.now() };
+      trace.workers.push(item);
+      emitTrace("worker", item);
+      worker.evaluate(() => ({ href: self.location.href, readyState: typeof document === "undefined" ? null : document.readyState }))
+        .then(state => emitTrace("worker-state", { workerUrl: worker.url(), state }))
+        .catch(error => { trace.errors.push({ source: "worker-evaluate", message: error.message, stack: error.stack || null }); emitTrace("worker-error", { workerUrl: worker.url(), message: error.message }); });
+    });
+    page.on("pageerror", error => { trace.errors.push({ source: "pageerror", message: error.message, stack: error.stack || null }); });
+    await page.addInitScript(() => {
+      window.__FINPULSE_RUNTIME_ERRORS__ = [];
+      window.addEventListener("error", event => window.__FINPULSE_RUNTIME_ERRORS__.push({
+        source: "window.error", message: event.message, filename: event.filename,
+        line: event.lineno, column: event.colno, stack: event.error?.stack || null
+      }));
+      window.addEventListener("unhandledrejection", event => window.__FINPULSE_RUNTIME_ERRORS__.push({
+        source: "unhandledrejection", reason: String(event.reason?.message || event.reason),
+        stack: event.reason?.stack || null
+      }));
+    });
+    page.on("crash", () => emitTrace("page-crash"));
+    await page.goto(base + "/tools/mortgage/", { waitUntil: "domcontentloaded" });
     await page.getByRole("heading", { name: "Mortgage Calculator", exact: true }).waitFor();
+    // Static tool pages hydrate on first interaction; focus starts the normal route loader.
+    await page.locator("#f-principal").focus();
+    try {
+      await page.locator('html[data-app-ready="true"]').waitFor({ timeout: 30000 });
+      emitTrace("app-ready-resolved", { readyState: await page.evaluate(() => document.readyState) });
+    } catch (error) {
+      const snapshot = await page.evaluate(() => ({
+        url: location.href, readyState: document.readyState,
+        appReady: document.documentElement.dataset.appReady || null,
+        appReadyTrace: window.__FINPULSE_APP_READY__ || null,
+        activePromises: window.__FINPULSE_APP_READY__ ? [{ label: window.__FINPULSE_APP_READY__.promise, status: window.__FINPULSE_APP_READY__.status }] : [],
+        errors: window.__FINPULSE_RUNTIME_ERRORS__ || [],
+        scripts: performance.getEntriesByType("resource").filter(entry => entry.initiatorType === "script").map(entry => ({ name: entry.name, duration: entry.duration, transferSize: entry.transferSize }))
+      })).catch(e => ({ snapshotError: e.message }));
+      emitTrace("app-ready-timeout", { message: error.message, snapshot, frames: trace.frames, workers: trace.workers, errors: trace.errors });
+      throw error;
+    }
     await page.locator("#f-principal").fill("100000");
     await page.locator("#f-down").fill("150000");
     await page.waitForFunction(() => document.querySelector("#app .result .sub")?.textContent.includes("Down payment cannot exceed"));
@@ -142,6 +199,7 @@ test("other calculator invalid or empty numeric input cannot retain stale values
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
+    attachPageDiagnostics(page, "theme-category-validation");
     await page.goto(base + "/tools/basic-arithmetic/");
     await page.getByRole("heading", { name: "Basic Arithmetic Calculator", exact: true }).waitFor();
     await page.locator("#f-a").fill("");
