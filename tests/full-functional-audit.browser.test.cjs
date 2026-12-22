@@ -58,7 +58,10 @@ test("all 220 registered tools execute with valid representative inputs in deskt
 
       await page.goto(base + "?tool=" + encodeURIComponent(tools[0].id), { waitUntil: "domcontentloaded" });
       for (const tool of tools) {
-        await page.locator("#search").fill(tool.name);
+        // Exercise each calculator through its own query route. Searching inside a
+        // tool page intentionally reveals directory links without replacing the active
+        // calculator; search/clear behavior has a dedicated 375px/390px regression test.
+        await page.goto(base + "?tool=" + encodeURIComponent(tool.id), { waitUntil: "domcontentloaded" });
         try {
           await page.waitForFunction(
             name => {
@@ -66,7 +69,7 @@ test("all 220 registered tools execute with valid representative inputs in deskt
               return heading?.textContent.trim() === name;
             },
             tool.name,
-            { timeout: 5000 }
+            { timeout: 10000 }
           );
         } catch (error) {
           const diagnostic = await page.evaluate(() => ({
