@@ -829,18 +829,11 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  .tool-route.tool-search-active #tool-links{grid-template-columns:minmax(0,1fr)}
 }
 
-/* Subtle homepage entrance and hover motion; reduced-motion users receive a static layout. */
+/* No entrance animation or initial opacity gate: keep above-the-fold content visible immediately. */
+.home-route #tool-links .tool-card{transition:transform .16s ease,border-color .16s ease}
 @media(prefers-reduced-motion:no-preference){
- .home-route .hero{animation:fp-home-enter .42s ease-out both}
- .home-route .tool-category-group{animation:fp-home-enter .38s ease-out both}
- .home-route #tool-links .tool-card{transition:opacity .18s ease,transform .18s ease,border-color .18s ease}
- .home-route #tool-links .tool-card:hover{opacity:.94;transform:translateY(-2px)}
-}
-@keyframes fp-home-enter{
- from{opacity:0;transform:translateY(7px)}
- to{opacity:1;transform:translateY(0)}
+ .home-route #tool-links .tool-card:hover{transform:translateY(-2px)}
 }
 @media(prefers-reduced-motion:reduce){
- .home-route .hero,.home-route .tool-category-group{animation:none!important;transform:none!important;opacity:1!important}
- .home-route #tool-links .tool-card{transition:none!important;transform:none!important;opacity:1!important}
+ .home-route #tool-links .tool-card{transition:none!important;transform:none!important}
 }
