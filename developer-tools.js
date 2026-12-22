@@ -96,13 +96,34 @@ const batchNTextFaqs={
 "reading-time-calculator":[["How is reading time calculated?","Word count is divided by the entered positive WPM to obtain exact minutes and seconds."],["Why do exact minutes differ from mm:ss?","Exact minutes retain fractions; mm:ss rounds total seconds to the nearest whole second."],["What happens with zero words?","Empty, whitespace-only or punctuation-only input returns zero minutes and 00:00."],["Is the estimate guaranteed?","No. It assumes constant WPM; reading speed varies by reader and text complexity."]]
 };
 function batchNTextRun(id,v){
- const s=String(v.text??v.left??"");if(s.length>50000)throw Error("Input exceeds the 50,000 character limit.");
- const tokenPattern=new RegExp("[\\\\p{L}\\\\p{N}]+(?:['’][\\\\p{L}\\\\p{N}]+)*","gu"),tokenList=s.match(tokenPattern)||[],gCount=graphemes(s),wsCount=graphemes(s.replace(new RegExp("\\\\S","gu"),""));
- if(id==="word-counter"){const unique=new Set(tokenList.map(x=>x.toLowerCase()));return result(tokenList.length,"WORD COUNT",[["Words",tokenList.length],["Unique words",unique.size],["Graphemes",gCount]],[{item:"Words",value:String(tokenList.length)},{item:"Unique words",value:String(unique.size)}],"Counts Unicode letter/number tokens and keeps internal apostrophes. Empty, whitespace-only and punctuation-only input returns zero.")}
- if(id==="character-counter"){const points=[...s].length,units=s.length,bytes=new TextEncoder().encode(s).length,without=gCount-wsCount;return result(gCount,"GRAPHEME COUNT",[["Graphemes (with spaces)",gCount],["Graphemes (without spaces)",without],["Whitespace graphemes",wsCount],["UTF-16 code units",units],["Unicode code points",points],["UTF-8 bytes",bytes]],[{item:"With spaces",value:String(gCount)},{item:"Without spaces",value:String(without)},{item:"Whitespace",value:String(wsCount)}],"With-spaces graphemes = without-spaces graphemes + whitespace graphemes. Intl.Segmenter is used when available; fallback counts code points.")}
- if(id==="sentence-counter"){let p=s.replace(new RegExp("(\\\\d)\\\\.(?=\\\\d)","gu"),"$1\u0001");for(const a of ["Mr.","Mrs.","Ms.","Dr.","Prof.","Sr.","Jr.","St.","vs.","etc.","e.g.","i.e."])p=p.split(a).join(a.replaceAll(".","\u0001"));const marks=p.match(new RegExp("[.!?。！？।]+(?=\\\\s|$)","gu"))||[],has=new RegExp("[\\\\p{L}\\\\p{N}]","u").test(p),n=has?(marks.length||1):0;return result(n,"SENTENCE COUNT",[["Sentences",n],["Words",tokenList.length],["Graphemes",gCount],["Terminal punctuation runs",marks.length]],[{item:"Heuristic sentence count",value:String(n)}],"Decimal points and common abbreviations are protected; punctuation runs including ellipses form one boundary. Language-specific abbreviations may need review.")}
- if(id==="paragraph-counter"){const normalized=s.replace(new RegExp("\\\\r\\\\n?","gu"),"\\n"),trimmed=normalized.trim(),blocks=trimmed?trimmed.split(new RegExp("\\\\n[ \\\\t]*\\\\n+","u")).filter(x=>x.trim()):[],lines=normalized===""?0:normalized.split("\\n").length;return result(blocks.length,"PARAGRAPH COUNT",[["Paragraphs",blocks.length],["Lines",lines],["Words",tokenList.length]],[{item:"Paragraph blocks",value:String(blocks.length)}],"CRLF/CR are normalized to LF. Blank-line-separated blocks count as paragraphs; a single newline stays inside one paragraph.")}
- if(id==="reading-time-calculator"){const wpm=Number(v.wpm);if(!Number.isFinite(wpm)||wpm<=0)throw Error("Reading speed must be finite and greater than zero words per minute.");const words=tokenList.length,exactMinutes=words/wpm,exactSeconds=exactMinutes*60,rounded=Math.round(exactSeconds),minutes=Math.floor(rounded/60),seconds=rounded%60,clock=String(minutes).padStart(2,"0")+":"+String(seconds).padStart(2,"0");return result(clock,"ESTIMATED READING TIME",[["Words",words],["Speed",wpm+" WPM"],["Exact minutes",exactMinutes.toFixed(4)],["Exact seconds",exactSeconds.toFixed(4)],["Rounded mm:ss",clock]],[{item:"Word count",value:String(words)},{item:"Exact minutes",value:exactMinutes.toFixed(4)},{item:"Rounded duration",value:clock}],"Exact minutes = words ÷ WPM; mm:ss rounds total seconds. Zero words returns 0.00 minutes and 00:00.")}
+ const raw=String(v.text??v.left??"");
+ const s=need(raw,50000);
+ const tokenList=s.match(/[\\p{L}\\p{N}]+(?:['’][\\p{L}\\p{N}]+)*/gu)||[];
+ const gCount=graphemes(s);
+ if(id==="word-counter"){
+  const unique=new Set(tokenList.map(x=>x.toLowerCase()));
+  return result(tokenList.length,"WORD COUNT",[["Words",tokenList.length],["Unique words",unique.size],["Graphemes",gCount]],[{item:"Words",value:String(tokenList.length)},{item:"Unique words",value:String(unique.size)}],"Counts Unicode letter/number tokens and keeps internal apostrophes. Empty or whitespace-only input is rejected.");
+ }
+ if(id==="character-counter"){
+  const wsCount=graphemes(s.replace(/\\S/gu,"")),without=gCount-wsCount,points=[...s].length,units=s.length,bytes=new TextEncoder().encode(s).length;
+  return result(gCount,"CHARACTER COUNT",[["Graphemes",gCount],["Graphemes (without spaces)",without],["Whitespace graphemes",wsCount],["UTF-16 code units",units],["Unicode code points",points],["UTF-8 bytes",bytes]],[{item:"Graphemes",value:String(gCount)},{item:"Without spaces",value:String(without)}],"Graphemes use Intl.Segmenter when available; UTF-8 bytes use TextEncoder.");
+ }
+ if(id==="sentence-counter"){
+  const normalized=s.replace(/(\\d)\\.(?=\\d)/gu,"$1\u0001");
+  const segments=normalized.split(/(?<=[.!?。！？।])\\s+/u).filter(x=>/[\\p{L}\\p{N}]/u.test(x));
+  const n=segments.length;
+  return result(n,"SENTENCE COUNT",[["Sentences",n],["Words",tokenList.length],["Graphemes",gCount]],[{item:"Detected sentences",value:String(n)}],"Counts non-empty segments ending at common sentence punctuation; abbreviations can affect heuristic counts.");
+ }
+ if(id==="paragraph-counter"){
+  const normalized=s.replace(/\\r\\n?/gu,"\\n"),trimmed=normalized.trim(),blocks=trimmed?trimmed.split(/\\n[ \\t]*\\n+/u).filter(x=>x.trim()):[];
+  return result(blocks.length,"PARAGRAPH COUNT",[["Paragraphs",blocks.length],["Lines",normalized.split("\\n").length],["Words",tokenList.length]],[{item:"Paragraphs",value:String(blocks.length)}],"A paragraph is a non-empty block separated by one or more blank lines; a single newline stays within a paragraph.");
+ }
+ if(id==="reading-time-calculator"){
+  const wpm=Number(v.wpm);
+  if(!Number.isFinite(wpm)||wpm<30||wpm>1500)throw Error("Reading speed must be between 30 and 1,500 words per minute.");
+  const words=tokenList.length,seconds=Math.ceil(words/wpm*60),minutes=Math.max(1,Math.ceil(words/wpm));
+  return result(words===0?"0 min":minutes+" min","READING TIME",[["Words",words],["Speed",wpm+" wpm"],["Seconds",seconds]],[{item:"Words",value:String(words)},{item:"Seconds",value:String(seconds)}],"Minutes are estimated from Unicode word count divided by the selected words-per-minute speed.");
+ }
  throw Error("Unsupported Batch N text tool.");
 }
 for(const id of Object.keys(batchNTextGuides)){const t=registry.find(x=>x.id===id);if(!t)throw Error("Missing text tool "+id);const g=batchNTextGuides[id];t.run=v=>batchNTextRun(id,v);t.formula=g.formula;t.steps=g.steps;t.howTo=g.howTo;t.seoAssumptions=g.seoAssumptions;t.seo={intro:t.desc+" "+g.seoAssumptions,faqs:batchNTextFaqs[id]};}
