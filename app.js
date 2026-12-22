@@ -459,10 +459,12 @@ function graph(s,unit,labels,type,fitSeries,geometry,calendar){let el=$("#graph"
 if(window.FinPulseGlobalContext){let lastPilotCountry=window.FinPulseGlobalContext.get().countryCode,lastPilotJurisdiction=window.FinPulseGlobalContext.get().financialJurisdiction||null;window.addEventListener("finpulse:global-context-change",event=>{const code=event.detail?.currencyCode;if(code)activeCurrency=code;const nextCountry=event.detail?.countryCode??null,nextJurisdiction=event.detail?.financialJurisdiction||null,countryChanged=nextCountry!==lastPilotCountry;if(countryChanged){lastPilotCountry=nextCountry;applyCurrencyPilotCountryChange(nextCountry);if(active==="income-tax")applyIncomeTaxCountryChange(nextCountry);if(active==="vat-gst")initVatGstCountryPilot(D.find(tool=>tool.id==="vat-gst"));if(active==="sales-tax")initSalesTaxCountryPilot(D.find(tool=>tool.id==="sales-tax"))}if(countryChanged||nextJurisdiction!==lastPilotJurisdiction){const previousHolidayState=holidayCalendarState;lastPilotCountry=nextCountry;lastPilotJurisdiction=nextJurisdiction;if(active==="vat-gst"&& !countryChanged)initVatGstCountryPilot(D.find(tool=>tool.id==="vat-gst"));if(active==="sales-tax"&&!countryChanged)initSalesTaxCountryPilot(D.find(tool=>tool.id==="sales-tax"));if(active==="business-days"||active==="working-days"){holidayCalendarController?.abort();holidayCalendarState=window.FinPulseHolidayCalendar?.restore(localStorage,nextCountry,nextJurisdiction);if(!previousHolidayState?.countryCode&&nextCountry&&previousHolidayState?.mode==="manual"){holidayCalendarState={...holidayCalendarState,manualAdded:window.FinPulseHolidayCalendar.visibleDates(previousHolidayState),mode:"manual",status:"manual"};window.FinPulseHolidayCalendar.persist(localStorage,holidayCalendarState)}const current=D.find(tool=>tool.id===active);if(current)loadHolidayCalendar(current,false)}}const d=D.find(tool=>tool.id===active);const currencyInput=$("#f-currency");if(currencyInput&&active==="electricity-bill-estimator"&&code)currencyInput.value=code;const note=$("#currency-context-note");if(note&&usesGlobalCurrency(d))note.textContent="Displayed currency: "+activeCurrency+". Amount inputs are interpreted in this currency; changing it does not convert existing numbers.";if(d&&usesGlobalCurrency(d))calculate(d)})}
 if(new URLSearchParams(location.search).get("embed")==="1")document.body.classList.add("embed-mode");
 window.addEventListener("popstate",()=>{const segments=location.pathname.split("/").filter(Boolean),id=segments[0]==="tools"&&segments.length===2?decodeURIComponent(segments[1]):null,tool=D.find(item=>item.id===id);if(!tool)return;pendingHistoryPush=false;category=tool.c;categories();render(tool)});const updateDirectory=()=>{const q=$("#search").value.trim();if(!q){list();return Promise.resolve();}return ensureDirectoryReady().then(()=>list())};$("#search").addEventListener("input",updateDirectory);$("#tool-search-bar").addEventListener("submit",event=>{event.preventDefault();updateDirectory()});$("#year").textContent=new Date().getFullYear();categories();updateDirectory().then(()=>{document.documentElement.dataset.appReady="true"});
-if(new URLSearchParams(location.search).has("audit-seo-coverage")){
- // Initialize the FAQ registry before exposing the audit hook; seoMarkup owns the canonical registry.
+// Expose the audit hook independently of query-string routing: static prerender/runtime
+// hydration may normalize the URL before app.js runs. Build the registry lazily so normal
+// page startup does not pay the audit-only SEO markup cost.
+window.__FINPULSE_SEO_AUDIT__=()=>{
  if(D.length)seoMarkup(D[0]);
- window.__FINPULSE_SEO_AUDIT__=()=>({
+ return {
   tools:D.map(tool=>{
    const inline=Array.isArray(tool.seo?.faqs)&&tool.seo.faqs.length?tool.seo.faqs:null;
    const registered=Array.isArray(seoMarkup.faqRegistry?.[tool.id])&&seoMarkup.faqRegistry[tool.id].length?seoMarkup.faqRegistry[tool.id]:null;
@@ -471,7 +473,7 @@ if(new URLSearchParams(location.search).has("audit-seo-coverage")){
    return {id:tool.id,name:tool.n,description:tool.desc,explanation:tool.seo?.intro||tool.desc,faqSource:registryPriority?"app-faq-registry":inline?"tool-seo":registered?"app-faq-registry":"none",faqCount:faqs?.length||0,faqs:faqs||[]};
   }),
   faqRegistry:seoMarkup.faqRegistry||{}
- });
-}
+ };
+};
 
 })();
