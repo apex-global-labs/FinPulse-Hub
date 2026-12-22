@@ -1,6 +1,9 @@
 const test=require("node:test");const assert=require("node:assert/strict");const {chromium}=require("playwright");const {createServer}=require("node:http");const {readFile}=require("node:fs/promises");const {join}=require("node:path");const axeSource=require("axe-core").source;
 let server,browser;
 async function runAxeAudit(page) {
+  // Audit settled theme colors, not the transient intermediate colors during theme transitions.
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
   await page.addScriptTag({ content: axeSource });
   const report = await page.evaluate(async () => {
     const result = await window.axe.run(document, {
