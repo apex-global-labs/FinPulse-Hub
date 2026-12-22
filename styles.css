@@ -200,3 +200,9 @@ main,#app,.tool-page-layout,.tool-primary-column,.tool-route main,.tool-route ma
 .tool-breadcrumbs li{display:flex;align-items:center;min-height:24px;}
 .tool-breadcrumbs a{display:inline-flex;align-items:center;min-height:24px;padding:5px 3px;border-radius:4px;}
 .tool-breadcrumbs a:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px;}
+
+/* Currency Converter quick actions and explicit rate-status metadata. */
+.currency-controls{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:10px 0}
+.currency-controls .btn{min-height:34px;padding:7px 11px;font-size:12px}
+.currency-quick-label{color:var(--muted);font-size:12px;font-weight:700;margin-inline:4px}
+.currency-rate-status{margin:7px 0 0;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted);font-size:11px;line-height:1.5;font-weight:700;overflow-wrap:anywhere}
