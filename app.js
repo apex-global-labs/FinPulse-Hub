@@ -113,6 +113,9 @@ function list(){
  let arr=D.filter(x=>(category==="All"||x.c===category)&&(x.n+" "+x.desc).toLowerCase().includes(q));
  arr.sort((x,y)=>Number(y.n.toLowerCase()===q)-Number(x.n.toLowerCase()===q));
  if(q){renderDirectory(q);directoryHasRendered=!!directoryMapping;}else clearDirectory();
+ // The homepage calculator is owned by home-calculator.js; do not render the hidden
+ // full calculator app on every directory-search keystroke.
+ if(!requestedTool)return;
  if(!arr.length){$("#app").innerHTML='<div class="panel">No calculators match your search.</div>';return;}
  if(!arr.some(x=>x.id===active))active=arr[0].id;
  render(D.find(x=>x.id===active));
