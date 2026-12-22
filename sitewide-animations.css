@@ -1,0 +1,147 @@
+/* FinPulse Hub shared theme transition layer.
+   Loaded after the existing theme and layout stylesheets. Keep motion limited
+   to paint properties so responsive layout and calculator geometry do not shift. */
+
+:root,
+:root[data-theme="dark"] {
+  --fp-theme-transition: background-color 220ms ease, border-color 220ms ease, color 220ms ease, box-shadow 220ms ease;
+}
+
+:root header,
+:root footer,
+:root .tool-category-group,
+:root .tool-subcategory-group,
+:root .seo-card,
+:root .seo-panel,
+:root .panel,
+:root .result,
+:root .chart,
+:root .formula-panel,
+:root[data-theme="dark"] header,
+:root[data-theme="dark"] footer,
+:root[data-theme="dark"] .tool-category-group,
+:root[data-theme="dark"] .tool-subcategory-group,
+:root[data-theme="dark"] .seo-card,
+:root[data-theme="dark"] .seo-panel,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .result,
+:root[data-theme="dark"] .chart,
+:root[data-theme="dark"] .formula-panel {
+  transition: var(--fp-theme-transition);
+}
+
+/* Explicitly consume the shared theme tokens on stable shared surfaces. */
+:root header,
+:root footer,
+:root .tool-category-group,
+:root .tool-subcategory-group,
+:root .seo-card,
+:root .seo-panel,
+:root .panel,
+:root .result,
+:root .chart,
+:root .formula-panel {
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+:root header,
+:root footer,
+:root .tool-category-group,
+:root .panel,
+:root .result,
+:root .chart,
+:root .formula-panel {
+  background-color: var(--surface);
+}
+
+:root .tool-subcategory-group,
+:root .seo-panel {
+  background-color: var(--surface-soft);
+}
+
+:root .seo-card {
+  background-color: var(--surface);
+  border-color: var(--accent-border);
+}
+
+:root .tool-category-group p,
+:root .tool-subcategory-group p,
+:root .seo-card p,
+:root .seo-panel p {
+  color: var(--muted);
+}
+
+:root[data-theme="dark"] header,
+:root[data-theme="dark"] footer,
+:root[data-theme="dark"] .tool-category-group,
+:root[data-theme="dark"] .tool-subcategory-group,
+:root[data-theme="dark"] .seo-card,
+:root[data-theme="dark"] .seo-panel,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .result,
+:root[data-theme="dark"] .chart,
+:root[data-theme="dark"] .formula-panel {
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+:root[data-theme="dark"] header,
+:root[data-theme="dark"] footer,
+:root[data-theme="dark"] .tool-category-group,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .result,
+:root[data-theme="dark"] .chart,
+:root[data-theme="dark"] .formula-panel,
+:root[data-theme="dark"] .seo-card {
+  background-color: var(--surface);
+}
+
+:root[data-theme="dark"] .tool-subcategory-group,
+:root[data-theme="dark"] .seo-panel {
+  background-color: var(--surface-soft);
+}
+
+:root[data-theme="dark"] .seo-card {
+  border-color: var(--accent-border);
+}
+
+:root[data-theme="dark"] .tool-category-group p,
+:root[data-theme="dark"] .tool-subcategory-group p,
+:root[data-theme="dark"] .seo-card p,
+:root[data-theme="dark"] .seo-panel p {
+  color: var(--muted);
+}
+
+:root .seo-card:focus-within,
+:root .seo-panel:focus-within,
+:root[data-theme="dark"] .seo-card:focus-within,
+:root[data-theme="dark"] .seo-panel:focus-within {
+  outline-color: var(--accent-border);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root header,
+  :root footer,
+  :root .tool-category-group,
+  :root .tool-subcategory-group,
+  :root .seo-card,
+  :root .seo-panel,
+  :root .panel,
+  :root .result,
+  :root .chart,
+  :root .formula-panel,
+  :root[data-theme="dark"] header,
+  :root[data-theme="dark"] footer,
+  :root[data-theme="dark"] .tool-category-group,
+  :root[data-theme="dark"] .tool-subcategory-group,
+  :root[data-theme="dark"] .seo-card,
+  :root[data-theme="dark"] .seo-panel,
+  :root[data-theme="dark"] .panel,
+  :root[data-theme="dark"] .result,
+  :root[data-theme="dark"] .chart,
+  :root[data-theme="dark"] .formula-panel {
+    transition: none !important;
+  }
+}
