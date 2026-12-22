@@ -200,3 +200,7 @@ main,#app,.tool-page-layout,.tool-primary-column,.tool-route main,.tool-route ma
 .tool-breadcrumbs li{display:flex;align-items:center;min-height:24px;}
 .tool-breadcrumbs a{display:inline-flex;align-items:center;min-height:24px;padding:5px 3px;border-radius:4px;}
 .tool-breadcrumbs a:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px;}
+
+
+/* High-contrast supporting copy on calculator routes with country/rate status and math outputs. */
+:where(html[data-tool-id="gcd"],html[data-tool-id="transfer-compare"],html[data-tool-id="tax-refund"],html[data-tool-id="exchange-fees"]) #app :where(.sub,.note,.preset-hint,.field label,.metric,.label){color:var(--ink)}
