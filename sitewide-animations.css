@@ -233,9 +233,9 @@
     transition: opacity 360ms ease, transform 360ms cubic-bezier(.2,.7,.2,1);
   }
   html[data-fp-animations="on"] body { isolation: isolate; }
-  .fp-ambient {
+  html[data-fp-animations="on"] body > .fp-ambient {
     position: fixed; inset: 0; z-index: 0; overflow: clip; contain: paint;
-    pointer-events: none; user-select: none;
+    pointer-events: none; user-select: none; z-index: 0;
   }
   body > :not(.fp-ambient) { position: relative; z-index: 1; }
   .fp-ambient::before, .fp-ambient::after {
