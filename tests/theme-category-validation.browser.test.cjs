@@ -123,6 +123,7 @@ test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
     await page.goto(base + "/tools/mortgage/");
     await page.getByRole("heading", { name: "Mortgage Calculator", exact: true }).waitFor();
+    await page.locator('html[data-app-ready="true"]').waitFor();
     await page.locator("#f-principal").fill("100000");
     await page.locator("#f-down").fill("150000");
     await page.waitForFunction(() => document.querySelector("#app .result .sub")?.textContent.includes("Down payment cannot exceed"));
