@@ -22,7 +22,7 @@ jobs:
       - name: Checkout production source
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          ref: main
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
@@ -37,44 +37,13 @@ jobs:
         run: |
           mkdir -p lighthouse-reports
           CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
-          npx lighthouse "$SITE_URL" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --save-assets --output-path=./lighthouse-reports/mobile.report.json
+          npx lighthouse "$SITE_URL" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=./lighthouse-reports/mobile.report.json
       - name: Run desktop Lighthouse audit
         env:
           SITE_URL: https://apex-global-labs.github.io/FinPulse-Hub/
         run: |
           CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
-          npx lighthouse "$SITE_URL" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --preset=desktop --only-categories=performance,accessibility,best-practices,seo --output=json --save-assets --output-path=./lighthouse-reports/desktop.report.json
-      - name: Capture mobile homepage V8 CPU profile
-        env:
-          SITE_URL: https://finpulsehub.net/
-        run: |
-          node <<'NODE'
-          const { chromium } = require('playwright');
-          const fs = require('node:fs');
-          (async () => {
-            const browser = await chromium.launch({ headless: true, args: ['--no-sandbox'] });
-            try {
-              const page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true });
-              const client = await page.context().newCDPSession(page);
-              await client.send('Profiler.enable');
-              await client.send('Profiler.start');
-              await page.goto(process.env.SITE_URL, { waitUntil: 'networkidle', timeout: 60000 });
-              await page.waitForTimeout(10000);
-              const { profile } = await client.send('Profiler.stop');
-              fs.writeFileSync('lighthouse-reports/mobile-home.cpu-profile.json', JSON.stringify({
-                url: page.url(), viewport: { width: 390, height: 844 }, profile
-              }, null, 2));
-              console.log('V8_CPU_PROFILE', JSON.stringify({
-                nodes: profile.nodes?.length || 0, samples: profile.samples?.length || 0,
-                timeDeltas: profile.timeDeltas?.length || 0,
-                topFunctions: (profile.nodes || []).filter(n => n.callFrame?.functionName).slice(0, 20).map(n => ({
-                  functionName: n.callFrame.functionName, url: n.callFrame.url,
-                  lineNumber: n.callFrame.lineNumber, hitCount: n.hitCount || 0
-                }))
-              }, null, 2));
-            } finally { await browser.close(); }
-          })().catch(error => { console.error(error); process.exit(1); });
-          NODE
+          npx lighthouse "$SITE_URL" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --preset=desktop --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=./lighthouse-reports/desktop.report.json
       - name: Print Lighthouse score summary
         run: |
           node <<'NODE'
@@ -97,6 +66,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: finpulse-lighthouse-reports
-          path: lighthouse-reports/*
+          path: lighthouse-reports/*.report.json
           if-no-files-found: error
           retention-days: 30
