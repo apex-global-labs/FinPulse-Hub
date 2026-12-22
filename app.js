@@ -96,6 +96,11 @@ function renderDirectory(query){
 function list(){
  const q=$("#search").value.trim().toLocaleLowerCase();
  if(requestedTool){
+  if(!document.documentElement.dataset.toolPageInitialized){
+   const selected=D.find(item=>item.id===active);
+   if(selected)render(selected);
+   document.documentElement.dataset.toolPageInitialized="true";
+  }
   const activeSearch=q.length>0;
   document.documentElement.classList.toggle("tool-search-active",activeSearch);
   const details=$("#tool-directory-details");if(details)details.open=activeSearch;
