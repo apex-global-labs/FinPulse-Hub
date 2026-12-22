@@ -16,7 +16,7 @@
  const runCountUp=(el,target)=>{
    if(el.dataset.fpCounted==="true")return;
    el.dataset.fpCounted="true";
-   const raw=el.textContent.trim(),duration=700,start=performance.now();
+   const duration=700,start=performance.now();
    const decimals=(String(target).split(".")[1]||"").length;\n   const format=n=>n.toLocaleString(undefined,{minimumFractionDigits:decimals,maximumFractionDigits:decimals});
    const tick=now=>{
      const p=Math.min(1,(now-start)/duration),eased=1-Math.pow(1-p,3);
