@@ -5,6 +5,12 @@ const { createServer } = require("node:http");
 const { readFile } = require("node:fs/promises");
 const { join, resolve } = require("node:path");
 const { chromium } = require("playwright");
+function attachPageDiagnostics(page, label) {
+  const emit = (kind, data) => console.log("[BROWSER-DIAGNOSTIC] " + JSON.stringify({ label, kind, url: page.url(), ...data }));
+  page.on("console", message => emit("console", { type: message.type(), text: message.text() }));
+  page.on("pageerror", error => emit("pageerror", { message: error.message, stack: error.stack || null }));
+  page.on("requestfailed", request => emit("requestfailed", { method: request.method(), requestUrl: request.url(), errorText: request.failure()?.errorText || null, resourceType: request.resourceType() }));
+}
 
 function serveSite() {
   const root = resolve(process.cwd(), "_site");
@@ -28,6 +34,7 @@ async function listen(server) {
 
 test("theme persists across home, category, tool, privacy and about routes", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
+  browser.on("page", page => attachPageDiagnostics(page, "theme-category-validation"));
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     await page.goto(base + "/");
@@ -69,6 +76,7 @@ test("theme persists across home, category, tool, privacy and about routes", asy
 
 test("category click survives static tool-page hydration and keeps Back/Forward state in sync", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
+  browser.on("page", page => attachPageDiagnostics(page, "theme-category-validation"));
   try {
     for (const viewport of [
       { width: 1440, height: 900, isMobile: false, hasTouch: false },
@@ -99,6 +107,7 @@ test("category click survives static tool-page hydration and keeps Back/Forward 
 
 test("390px search keeps the input usable and Search CTA intrinsic-width", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
+  browser.on("page", page => attachPageDiagnostics(page, "theme-category-validation"));
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
     await page.goto(base + "/");
@@ -119,6 +128,7 @@ test("390px search keeps the input usable and Search CTA intrinsic-width", async
 
 test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale formula explanation", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
+  browser.on("page", page => attachPageDiagnostics(page, "theme-category-validation"));
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
     await page.goto(base + "/tools/mortgage/");
@@ -141,6 +151,7 @@ test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale
 
 test("other calculator invalid or empty numeric input cannot retain stale values or NaN charts", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
+  browser.on("page", page => attachPageDiagnostics(page, "theme-category-validation"));
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
     await page.goto(base + "/tools/basic-arithmetic/");
