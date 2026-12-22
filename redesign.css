@@ -830,3 +830,15 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
 }
 
 /* Homepage motion is handled by the shared sitewide animation layer. */
+
+/* Reserve the hydrated mobile global-settings trigger footprint to prevent header CLS. */
+@media(max-width:650px){
+ header>.global-context>summary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  box-sizing:border-box;
+  min-width:120px;
+  min-height:28px;
+ }
+}
