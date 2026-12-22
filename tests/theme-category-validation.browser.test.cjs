@@ -163,6 +163,8 @@ test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale
     page.on("crash", () => emitTrace("page-crash"));
     await page.goto(base + "/tools/mortgage/", { waitUntil: "domcontentloaded" });
     await page.getByRole("heading", { name: "Mortgage Calculator", exact: true }).waitFor();
+    // Static tool pages hydrate on first interaction; focus starts the normal route loader.
+    await page.locator("#f-principal").focus();
     try {
       await page.locator('html[data-app-ready="true"]').waitFor({ timeout: 30000 });
       emitTrace("app-ready-resolved", { readyState: await page.evaluate(() => document.readyState) });
