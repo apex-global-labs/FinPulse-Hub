@@ -130,10 +130,43 @@ test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
-    attachPageDiagnostics(page, "theme-category-validation");
-    await page.goto(base + "/tools/mortgage/");
+    attachPageDiagnostics(page, "mortgage-ready-trace");
+    const trace = { frames: [], workers: [], errors: [], events: [] };
+    const emitTrace = (kind, data = {}) => {
+      const entry = { at: Date.now(), kind, pageUrl: page.url(), ...data };
+      trace.events.push(entry);
+      console.log("[MORTGAGE-READY-TRACE] " + JSON.stringify(entry));
+    };
+    page.on("frameattached", frame => { trace.frames.push({ event: "attached", url: frame.url() }); emitTrace("frameattached", { frameUrl: frame.url() }); });
+    page.on("framenavigated", frame => { trace.frames.push({ event: "navigated", url: frame.url() }); emitTrace("framenavigated", { frameUrl: frame.url() }); });
+    page.on("framedetached", frame => emitTrace("framedetached", { frameUrl: frame.url() }));
+    page.on("worker", worker => {
+      const item = { url: worker.url(), createdAt: Date.now() };
+      trace.workers.push(item);
+      emitTrace("worker", item);
+      worker.evaluate(() => ({ href: self.location.href, readyState: typeof document === "undefined" ? null : document.readyState }))
+        .then(state => emitTrace("worker-state", { workerUrl: worker.url(), state }))
+        .catch(error => { trace.errors.push({ source: "worker-evaluate", message: error.message, stack: error.stack || null }); emitTrace("worker-error", { workerUrl: worker.url(), message: error.message }); });
+    });
+    page.on("pageerror", error => { trace.errors.push({ source: "pageerror", message: error.message, stack: error.stack || null }); });
+    page.on("crash", () => emitTrace("page-crash"));
+    await page.goto(base + "/tools/mortgage/", { waitUntil: "domcontentloaded" });
     await page.getByRole("heading", { name: "Mortgage Calculator", exact: true }).waitFor();
-    await page.locator('html[data-app-ready="true"]').waitFor();
+    try {
+      await page.locator('html[data-app-ready="true"]').waitFor({ timeout: 30000 });
+      emitTrace("app-ready-resolved", { readyState: await page.evaluate(() => document.readyState) });
+    } catch (error) {
+      const snapshot = await page.evaluate(() => ({
+        url: location.href, readyState: document.readyState,
+        appReady: document.documentElement.dataset.appReady || null,
+        appReadyTrace: window.__FINPULSE_APP_READY__ || null,
+        activePromises: window.__FINPULSE_APP_READY__ ? [{ label: window.__FINPULSE_APP_READY__.promise, status: window.__FINPULSE_APP_READY__.status }] : [],
+        errors: window.__FINPULSE_RUNTIME_ERRORS__ || [],
+        scripts: performance.getEntriesByType("resource").filter(entry => entry.initiatorType === "script").map(entry => ({ name: entry.name, duration: entry.duration, transferSize: entry.transferSize }))
+      })).catch(e => ({ snapshotError: e.message }));
+      emitTrace("app-ready-timeout", { message: error.message, snapshot, frames: trace.frames, workers: trace.workers, errors: trace.errors });
+      throw error;
+    }
     await page.locator("#f-principal").fill("100000");
     await page.locator("#f-down").fill("150000");
     await page.waitForFunction(() => document.querySelector("#app .result .sub")?.textContent.includes("Down payment cannot exceed"));
