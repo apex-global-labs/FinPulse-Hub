@@ -829,11 +829,4 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
  .tool-route.tool-search-active #tool-links{grid-template-columns:minmax(0,1fr)}
 }
 
-/* No entrance animation or initial opacity gate: keep above-the-fold content visible immediately. */
-.home-route #tool-links .tool-card{transition:transform .16s ease,border-color .16s ease}
-@media(prefers-reduced-motion:no-preference){
- .home-route #tool-links .tool-card:hover{transform:translateY(-2px)}
-}
-@media(prefers-reduced-motion:reduce){
- .home-route #tool-links .tool-card{transition:none!important;transform:none!important}
-}
+/* Homepage motion is handled by the shared sitewide animation layer. */
