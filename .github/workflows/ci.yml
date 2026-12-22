@@ -37,6 +37,14 @@ jobs:
           node scripts/version-static-assets.cjs _site
       - name: Desktop and mobile browser tests
         run: npm run test:browser
+      - name: Upload axe diagnostic JSON artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: axe-diagnostics
+          path: artifacts/axe-*.json
+          if-no-files-found: warn
+          retention-days: 14
       - name: Upload 220-tool functional audit registry
         if: always()
         uses: actions/upload-artifact@v4
