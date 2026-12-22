@@ -2,7 +2,7 @@
 (()=>{"use strict";
  const root=document.documentElement;
  if(root.getAttribute("data-fp-animations")!=="on")return;
- const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const motionQuery=window.matchMedia?window.matchMedia("(prefers-reduced-motion: reduce)"):null;\n const reduce=()=>!!motionQuery&&motionQuery.matches;\n const activeCounts=new Map();\n let revealObserver=null,counterObserver=null;
  const addAmbient=()=>{
    if(document.querySelector(".fp-ambient"))return;
    const layer=document.createElement("div");
@@ -37,22 +37,22 @@
    }).filter(Boolean);
    if(!entries.length)return;
    if(!("IntersectionObserver" in window)){entries.forEach(x=>{x.el.textContent=Number(x.target).toLocaleString();});return;}
-   const observer=new IntersectionObserver((items)=>{
+   counterObserver=new IntersectionObserver((items)=>{
      for(const item of items)if(item.isIntersecting){
        const found=entries.find(x=>x.el===item.target);
-       if(found){runCountUp(found.el,found.target);observer.unobserve(item.target);}
+       if(found){runCountUp(found.el,found.target);counterObserver.unobserve(item.target);}
      }
    },{threshold:.55});
-   entries.forEach(x=>observer.observe(x.el));
+   entries.forEach(x=>counterObserver.observe(x.el));
  };
  const init=()=>{
-   if(reduce){document.querySelectorAll(".fp-reveal-pending,.fp-reveal-ready").forEach(el=>el.classList.remove("fp-reveal-pending","fp-reveal-ready"));return;}
+   if(reduce()){document.querySelectorAll(".fp-reveal-pending,.fp-reveal-ready").forEach(el=>el.classList.remove("fp-reveal-pending","fp-reveal-ready"));return;}
    addAmbient();
    const targets=revealTargets();
    if(!("IntersectionObserver" in window)){
      setupCounters();return;
    }
-   const revealObserver=new IntersectionObserver((items)=>{
+   revealObserver=new IntersectionObserver((items)=>{
      for(const item of items)if(item.isIntersecting){
        item.target.classList.remove("fp-reveal-pending");
        item.target.classList.add("fp-reveal-ready");
@@ -79,6 +79,6 @@
      });
      document.querySelector(".fp-ambient")?.remove();
    };
-   query.addEventListener?query.addEventListener("change",clear):query.addListener(clear);
+   motionQuery.addEventListener?motionQuery.addEventListener("change",clear):motionQuery.addListener(clear);
  }
 })();
