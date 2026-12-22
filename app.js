@@ -65,7 +65,8 @@ const D=[
 ...window.FinPulseHealthTools2.registry
 ];
 const staticPrerender=document.documentElement.dataset.staticPrerender==="true";
-const requestedTool=new URLSearchParams(location.search).get("tool")||document.documentElement.dataset.toolId||null;document.documentElement.classList.add(requestedTool?"tool-route":"home-route");let active=D.some(x=>x.id===requestedTool)?requestedTool:D[0].id,category="All",pendingHistoryPush=false,activeCurrency=window.FinPulseGlobalContext?.get().currencyCode||"USD",currencyRateDate="",currencyRateCache=new Map(),countryPresetNote="",activeChart=null,currencyPilotTargetState=null,currencyPilotRateState=null,currencyPilotRequestController=null,currencyPilotApplyingAutomatic=false,incomeTaxProfileState=null,vatGstRateState=null,vatGstScopeKey=null,salesTaxRateState=null,salesTaxScopeKey=null;
+const toolsById=new Map(D.map(tool=>[tool.id,tool]));
+const pathParts=location.pathname.split("/").filter(Boolean),pathToolId=pathParts[0]==="tools"&&pathParts.length===2?decodeURIComponent(pathParts[1]):null;const requestedTool=pathToolId||new URLSearchParams(location.search).get("tool")||document.documentElement.dataset.toolId||null;document.documentElement.classList.add(requestedTool?"tool-route":"home-route");let active=D.some(x=>x.id===requestedTool)?requestedTool:D[0].id,category="All",pendingHistoryPush=false,activeCurrency=window.FinPulseGlobalContext?.get().currencyCode||"USD",currencyRateDate="",currencyRateCache=new Map(),countryPresetNote="",activeChart=null,currencyPilotTargetState=null,currencyPilotRateState=null,currencyPilotRequestController=null,currencyPilotApplyingAutomatic=false,incomeTaxProfileState=null,vatGstRateState=null,vatGstScopeKey=null,salesTaxRateState=null,salesTaxScopeKey=null;
 let holidayCalendarState=null,holidayCalendarController=null,holidayCalendarCache=new Map();
 const GLOBAL_CURRENCY_TOOL_IDS=new Set(["mortgage","loan","emi","compound","tip","car","amortization","savings","freelance","margin","affordability","payoff","refinance","personal-loan","student-loan","simple-interest","retirement","inflation","cd","apy","tax","sales-tax","vat-gst","tax-refund","paycheck","payroll","overtime","discount","freelance-project","freelancer-net-income","markup","break-even","business-roi","cash-flow","rental-yield","emergency-fund","net-worth"]);
 const LIFESTYLE_CURRENCY_TOOL_IDS=new Set(["fuel-cost-calculator","electricity-bill-estimator","bill-split-calculator","unit-price-comparator","sales-commission-calculator"]);
@@ -84,7 +85,7 @@ function renderDirectory(query){
  const categoryIcons={"Finance & Money":"💰","Math & Statistics":"📊","Date & Time":"🗓️","Unit & Data Conversion":"📐","Developer & Text Tools":"💻","Education & Study":"🎓","Home & Construction":"🏠","Everyday Life":"✨","Health & Wellness":"🌿","Health & Activity":"🏃"};
  links.innerHTML=directoryMapping.categories.map(group=>{
   const subgroups=group.subcategories.map(sub=>{
-   const tools=sub.toolIds.map(id=>({id,tool:D.find(item=>item.id===id)})).filter(entry=>{
+   const tools=sub.toolIds.map(id=>({id,tool:toolsById.get(id)})).filter(entry=>{
     if(!entry.tool)return false;
     const haystack=[entry.tool.n,entry.tool.desc,entry.tool.c,group.name,sub.name].join(" ").toLocaleLowerCase();
     return !q||haystack.includes(q);
@@ -98,27 +99,28 @@ function renderDirectory(query){
 }
 function list(){
  const q=$("#search").value.trim().toLocaleLowerCase();
+ if(requestedTool&&!document.documentElement.dataset.toolPageInitialized){
+  const selected=toolsById.get(active);
+  if(selected)render(selected);
+  document.documentElement.dataset.toolPageInitialized="true";
+ }
+ const activeSearch=q.length>0;
  if(requestedTool){
-  if(!document.documentElement.dataset.toolPageInitialized){
-   const selected=D.find(item=>item.id===active);
-   if(selected)render(selected);
-   document.documentElement.dataset.toolPageInitialized="true";
-  }
-  const activeSearch=q.length>0;
   document.documentElement.classList.toggle("tool-search-active",activeSearch);
   const details=$("#tool-directory-details");if(details)details.open=activeSearch;
-  if(activeSearch){renderDirectory(q);directoryHasRendered=!!directoryMapping;}else clearDirectory();
-  return;
  }
+ if(activeSearch){renderDirectory(q);directoryHasRendered=!!directoryMapping;}
+ else clearDirectory();
+ // Searching on a tool page reveals matching links but never replaces the current calculator.
+ if(requestedTool&&activeSearch)return;
  let arr=D.filter(x=>(category==="All"||x.c===category)&&(x.n+" "+x.desc).toLowerCase().includes(q));
  arr.sort((x,y)=>Number(y.n.toLowerCase()===q)-Number(x.n.toLowerCase()===q));
- if(q){renderDirectory(q);directoryHasRendered=!!directoryMapping;}else clearDirectory();
  // The homepage calculator is owned by home-calculator.js; do not render the hidden
  // full calculator app on every directory-search keystroke.
  if(!requestedTool)return;
  if(!arr.length){$("#app").innerHTML='<div class="panel">No calculators match your search.</div>';return;}
  if(!arr.some(x=>x.id===active))active=arr[0].id;
- render(D.find(x=>x.id===active));
+ render(toolsById.get(active));
 }
 
 function fieldMarkup(f){
