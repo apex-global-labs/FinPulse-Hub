@@ -25,9 +25,8 @@ html[data-fp-animations="on"] body { isolation: isolate; }
   width: min(42vw, 520px);
   aspect-ratio: 1;
   border-radius: 50%;
-  filter: blur(54px);
+  filter: blur(26px);
   opacity: .72;
-  will-change: transform;
 }
 .fp-ambient::before {
   top: -18%;
