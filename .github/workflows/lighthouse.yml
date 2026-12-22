@@ -57,8 +57,8 @@ jobs:
               const page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true });
               const client = await page.context().newCDPSession(page);
               await client.send('Profiler.enable');
-              await page.goto(process.env.SITE_URL, { waitUntil: 'networkidle', timeout: 60000 });
               await client.send('Profiler.start');
+              await page.goto(process.env.SITE_URL, { waitUntil: 'networkidle', timeout: 60000 });
               await page.waitForTimeout(10000);
               const { profile } = await client.send('Profiler.stop');
               fs.writeFileSync('lighthouse-reports/mobile-home.cpu-profile.json', JSON.stringify({
