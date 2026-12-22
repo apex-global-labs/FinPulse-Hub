@@ -1,21 +1,20 @@
-/* FinPulse opt-in motion module: no layout animation and no invented counters. */
+/* FinPulse Hub sitewide motion: progressive enhancement with a visible-content fallback. */
 (()=>{"use strict";
  const root=document.documentElement;
  if(root.getAttribute("data-fp-animations")!=="on")return;
  const motionQuery=window.matchMedia?window.matchMedia("(prefers-reduced-motion: reduce)"):null;
  const reduce=()=>!!motionQuery&&motionQuery.matches;
  const activeCounts=new Map();
- let revealObserver=null,counterObserver=null;
+ let revealObserver=null,counterObserver=null,revealFallbackTimer=0;
  const addAmbient=()=>{
-   if(document.querySelector(".fp-ambient"))return;
+   if(reduce()||!document.body||document.querySelector(".fp-ambient"))return;
    const layer=document.createElement("div");
    layer.className="fp-ambient";
    layer.setAttribute("aria-hidden","true");
    document.body.prepend(layer);
  };
- const revealTargets=()=>[
-   ...document.querySelectorAll(".tool-category-group, .seo-card, .panel, .result, .formula-panel")
- ];
+ const revealTargets=()=>[...document.querySelectorAll("#categories > *, #tool-links .tool-card, #tool-links .tool-category-group, .guide-card, .practical-guide-card, .seo-card, .seo-panel, .tool-category-group, .panel, .result, .formula-panel")];
+ const showAllPending=()=>document.querySelectorAll(".fp-reveal-pending,.fp-reveal-ready").forEach(el=>el.classList.remove("fp-reveal-pending","fp-reveal-ready"));
  const runCountUp=(el,target)=>{
    if(el.dataset.fpCounted==="true")return;
    el.dataset.fpCounted="true";
@@ -28,8 +27,7 @@
      if(reduce()){finish();return;}
      const p=Math.min(1,(now-start)/duration),eased=1-Math.pow(1-p,3);
      el.textContent=format(target*eased);
-     if(p<1)activeCounts.set(el,{frame:requestAnimationFrame(tick),target,format});
-     else finish();
+     if(p<1)activeCounts.set(el,{frame:requestAnimationFrame(tick),target,format});else finish();
    };
    el.textContent=format(0);
    activeCounts.set(el,{frame:requestAnimationFrame(tick),target,format});
@@ -37,17 +35,13 @@
  const setupCounters=()=>{
    const candidates=[...document.querySelectorAll("#about .about b, [data-count-target]")];
    const entries=candidates.map(el=>{
-     const explicit=el.hasAttribute("data-count-target");
-     const source=explicit?el.getAttribute("data-count-target"):el.textContent.trim();
+     const source=el.hasAttribute("data-count-target")?el.getAttribute("data-count-target"):el.textContent.trim();
      if(!/^\d+(?:\.\d+)?$/.test(source||""))return null;
      const target=Number(source);
      return Number.isFinite(target)&&target>=0?{el,target}:null;
    }).filter(Boolean);
    if(!entries.length)return;
-   if(!("IntersectionObserver" in window)){
-     entries.forEach(x=>{x.el.textContent=x.target.toLocaleString();});
-     return;
-   }
+   if(!("IntersectionObserver" in window)){entries.forEach(x=>{x.el.textContent=x.target.toLocaleString();});return;}
    counterObserver=new IntersectionObserver(items=>{
      for(const item of items)if(item.isIntersecting){
        const found=entries.find(x=>x.el===item.target);
@@ -56,41 +50,39 @@
    },{threshold:.55});
    entries.forEach(x=>counterObserver.observe(x.el));
  };
- const init=()=>{
-   if(reduce())return;
-   addAmbient();
-   /* Homepage has no count-up content; skip reveal-target scans and forced layout reads. */
-   if(location.pathname==="/"||location.pathname==="/index.html")return;
-   if(!("IntersectionObserver" in window)){setupCounters();return;}
+ const setupReveals=()=>{
+   const targets=revealTargets();
+   if(!targets.length||reduce()||!("IntersectionObserver" in window))return;
    revealObserver=new IntersectionObserver(items=>{
      for(const item of items)if(item.isIntersecting){
        item.target.classList.remove("fp-reveal-pending");
        item.target.classList.add("fp-reveal-ready");
        revealObserver.unobserve(item.target);
      }
-   },{rootMargin:"0px 0px -6% 0px",threshold:.04});
-   revealTargets().forEach(el=>{
-     /* Keep the complete first viewport immediately visible for LCP. */
-     if(el.getBoundingClientRect().top>=window.innerHeight){
+   },{rootMargin:"18% 0px 18% 0px",threshold:0});
+   const viewport=window.innerHeight||0;
+   targets.forEach(el=>{
+     if(el.getBoundingClientRect().top>viewport*.92){
        el.classList.add("fp-reveal-pending");
        revealObserver.observe(el);
      }
    });
+   revealFallbackTimer=window.setTimeout(showAllPending,2200);
+ };
+ const init=()=>{
+   if(reduce())return;
+   addAmbient();
+   setupReveals();
    setupCounters();
  };
  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
  if(motionQuery){
    const clear=event=>{
      if(!event.matches)return;
+     if(revealFallbackTimer)clearTimeout(revealFallbackTimer);
      revealObserver?.disconnect();counterObserver?.disconnect();
-     document.querySelectorAll(".fp-reveal-pending,.fp-reveal-ready").forEach(el=>{
-       el.classList.remove("fp-reveal-pending","fp-reveal-ready");
-       el.style.removeProperty("opacity");el.style.removeProperty("transform");
-     });
-     for(const [el,active] of activeCounts){
-       cancelAnimationFrame(active.frame);
-       el.textContent=active.format(active.target);
-     }
+     showAllPending();
+     for(const [el,active] of activeCounts){cancelAnimationFrame(active.frame);el.textContent=active.format(active.target);}
      activeCounts.clear();
      document.querySelector(".fp-ambient")?.remove();
    };
