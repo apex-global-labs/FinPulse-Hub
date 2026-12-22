@@ -59,6 +59,8 @@
  const init=()=>{
    if(reduce())return;
    addAmbient();
+   /* Homepage has no count-up content; skip reveal-target scans and forced layout reads. */
+   if(location.pathname==="/"||location.pathname==="/index.html")return;
    if(!("IntersectionObserver" in window)){setupCounters();return;}
    revealObserver=new IntersectionObserver(items=>{
      for(const item of items)if(item.isIntersecting){
