@@ -75,8 +75,40 @@ function ensureToolSeo(d){if(d.seo||!["freelance-project","freelancer-net-income
 function categories(){const host=$("#categories"),cs=["All",...new Set(D.map(x=>x.c))],existing=[...host.querySelectorAll(".cat")],reusable=existing.length===cs.length&&existing.every((button,index)=>button.dataset.cat===cs[index]);if(!reusable)host.innerHTML=cs.map(c=>'<button type="button" class="cat '+(c===category?"active":"")+'" data-cat="'+c+'">'+c+" ("+(c==="All"?D.length:D.filter(x=>x.c===c).length)+")</button>").join("");host.querySelectorAll(".cat").forEach(button=>{button.classList.toggle("active",button.dataset.cat===category);button.setAttribute("aria-pressed",String(button.dataset.cat===category));button.onclick=()=>{category=button.dataset.cat;host.querySelectorAll(".cat").forEach(item=>{const selected=item===button;item.classList.toggle("active",selected);item.setAttribute("aria-pressed",String(selected))});pendingHistoryPush=true;directoryReady.then(()=>list())}});const count=$("#tool-count");if(count)count.textContent=String(D.length)}
 let directoryMapping=null,directoryReady=Promise.resolve(),directoryHasRendered=false;
 async function loadDirectoryMapping(){const response=await fetch("tool-category-mapping.json",{cache:"no-cache"});if(!response.ok)throw new Error("Unable to load canonical tool directory mapping");const mapping=await response.json();const ids=mapping.tools.map(tool=>tool.id);if(ids.length!==220||ids.length!==D.length||new Set(ids).size!==220||mapping.validation.actualToolCount!==220)throw new Error("Canonical tool directory mapping failed inventory validation");const liveIds=new Set(D.map(tool=>tool.id));if(ids.some(id=>!liveIds.has(id))||D.some(tool=>!ids.includes(tool.id)))throw new Error("Canonical tool directory contains an unknown tool ID");directoryMapping=mapping;}
-function renderDirectory(query){const links=$("#tool-links");if(!links||!directoryMapping)return;const q=query.trim().toLocaleLowerCase();links.innerHTML=directoryMapping.categories.map(group=>{const subgroups=group.subcategories.map(sub=>{const tools=sub.toolIds.map(id=>directoryMapping.tools.find(tool=>tool.id===id)).filter(tool=>tool&&(tool.name+" "+group.name+" "+sub.name).toLocaleLowerCase().includes(q));if(!tools.length)return "";return '<section class="tool-subcategory-group"><h4>'+escapeHtml(sub.name)+'</h4><ul>'+tools.map(tool=>'<li><a href="/tools/'+encodeURIComponent(tool.id)+'/">'+escapeHtml(tool.name)+'</a></li>').join("")+'</ul></section>';}).join("");const categoryIcons={"Finance & Money":"💰","Math & Statistics":"📊","Date & Time":"🗓️","Unit & Data Conversion":"📐","Developer & Text Tools":"💻","Education & Study":"🎓","Home & Construction":"🏠","Everyday Life":"✨","Health & Wellness":"🌿","Health & Activity":"🏃"};return subgroups?'<section class="tool-category-group"><h3><span class="category-icon" aria-hidden="true">'+(categoryIcons[group.name]||"▦")+'</span><span class="category-title">'+escapeHtml(group.name)+'</span></h3>'+subgroups+'</section>':"";}).join("");links.setAttribute("aria-busy","false");}
-function list(){let q=$("#search").value.toLowerCase(),arr=D.filter(x=>(category==="All"||x.c===category)&&(x.n+" "+x.desc).toLowerCase().includes(q));arr.sort((x,y)=>Number(y.n.toLowerCase()===q)-Number(x.n.toLowerCase()===q));if(q||directoryHasRendered){renderDirectory(q);directoryHasRendered=true}if(!requestedTool)return;if(!arr.length){$("#app").innerHTML='<div class="panel">No calculators match your search.</div>';return}if(!arr.some(x=>x.id===active))active=arr[0].id;render(D.find(x=>x.id===active))}
+function renderDirectory(query){
+ const links=$("#tool-links");if(!links||!directoryMapping)return;
+ const q=query.trim().toLocaleLowerCase();
+ const categoryIcons={"Finance & Money":"💰","Math & Statistics":"📊","Date & Time":"🗓️","Unit & Data Conversion":"📐","Developer & Text Tools":"💻","Education & Study":"🎓","Home & Construction":"🏠","Everyday Life":"✨","Health & Wellness":"🌿","Health & Activity":"🏃"};
+ links.innerHTML=directoryMapping.categories.map(group=>{
+  const subgroups=group.subcategories.map(sub=>{
+   const tools=sub.toolIds.map(id=>({id,tool:D.find(item=>item.id===id)})).filter(entry=>{
+    if(!entry.tool)return false;
+    const haystack=[entry.tool.n,entry.tool.desc,entry.tool.c,group.name,sub.name].join(" ").toLocaleLowerCase();
+    return !q||haystack.includes(q);
+   });
+   if(!tools.length)return "";
+   return '<section class="tool-subcategory-group"><h4>'+escapeHtml(sub.name)+'</h4><ul>'+tools.map(({id,tool})=>'<li class="tool-search-result"><a href="/tools/'+encodeURIComponent(id)+'/"><strong>'+escapeHtml(tool.n)+'</strong><span class="tool-search-description">'+escapeHtml(tool.desc)+'</span><span class="tool-search-category">'+escapeHtml(group.name)+' · '+escapeHtml(tool.c||sub.name)+'</span></a></li>').join("")+'</ul></section>';
+  }).join("");
+  return subgroups?'<section class="tool-category-group"><h3><span class="category-icon" aria-hidden="true">'+(categoryIcons[group.name]||"▦")+'</span><span class="category-title">'+escapeHtml(group.name)+'</span></h3>'+subgroups+'</section>':"";
+ }).join("");
+ links.setAttribute("aria-busy","false");
+}
+function list(){
+ const q=$("#search").value.trim().toLocaleLowerCase();
+ if(requestedTool){
+  const activeSearch=q.length>0;
+  document.documentElement.classList.toggle("tool-search-active",activeSearch);
+  const details=$("#tool-directory-details");if(details)details.open=activeSearch;
+  if(activeSearch||directoryHasRendered){renderDirectory(q);directoryHasRendered=true;}
+  return;
+ }
+ let arr=D.filter(x=>(category==="All"||x.c===category)&&(x.n+" "+x.desc).toLowerCase().includes(q));
+ arr.sort((x,y)=>Number(y.n.toLowerCase()===q)-Number(x.n.toLowerCase()===q));
+ if(q||directoryHasRendered){renderDirectory(q);directoryHasRendered=true;}
+ if(!arr.length){$("#app").innerHTML='<div class="panel">No calculators match your search.</div>';return;}
+ if(!arr.some(x=>x.id===active))active=arr[0].id;
+ render(D.find(x=>x.id===active));
+}
 
 function fieldMarkup(f){
  const id="f-"+f[0],type=f[3]||"number";
