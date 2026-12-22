@@ -34,9 +34,9 @@ async function listen(server) {
 
 test("theme persists across home, category, tool, privacy and about routes", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
-  browser.on("page", page => attachPageDiagnostics(page, "theme-category-validation"));
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    attachPageDiagnostics(page, "theme-category-validation");
     await page.goto(base + "/");
     await page.locator("#theme-toggle").click();
     await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
@@ -76,13 +76,13 @@ test("theme persists across home, category, tool, privacy and about routes", asy
 
 test("category click survives static tool-page hydration and keeps Back/Forward state in sync", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
-  browser.on("page", page => attachPageDiagnostics(page, "theme-category-validation"));
   try {
     for (const viewport of [
       { width: 1440, height: 900, isMobile: false, hasTouch: false },
       { width: 390, height: 844, isMobile: true, hasTouch: true }
     ]) {
       const page = await browser.newPage({ viewport, isMobile: viewport.isMobile, hasTouch: viewport.hasTouch, bypassCSP: true });
+    attachPageDiagnostics(page, "theme-category-validation");
       await page.goto(base + "/tools/age-calculator/", { waitUntil: "domcontentloaded" });
       await page.getByRole("heading", { name: "Age Calculator", exact: true }).waitFor();
       const chip = page.locator('#categories .cat[data-cat="Math & Statistics"]');
@@ -107,9 +107,9 @@ test("category click survives static tool-page hydration and keeps Back/Forward 
 
 test("390px search keeps the input usable and Search CTA intrinsic-width", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
-  browser.on("page", page => attachPageDiagnostics(page, "theme-category-validation"));
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    attachPageDiagnostics(page, "theme-category-validation");
     await page.goto(base + "/");
     const input = page.locator("#search");
     const sizes = await page.evaluate(() => {
@@ -128,9 +128,9 @@ test("390px search keeps the input usable and Search CTA intrinsic-width", async
 
 test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale formula explanation", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
-  browser.on("page", page => attachPageDiagnostics(page, "theme-category-validation"));
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
+    attachPageDiagnostics(page, "theme-category-validation");
     await page.goto(base + "/tools/mortgage/");
     await page.getByRole("heading", { name: "Mortgage Calculator", exact: true }).waitFor();
     await page.locator('html[data-app-ready="true"]').waitFor();
@@ -151,9 +151,9 @@ test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale
 
 test("other calculator invalid or empty numeric input cannot retain stale values or NaN charts", async () => {
   const server = serveSite(), base = await listen(server), browser = await chromium.launch({ headless: true });
-  browser.on("page", page => attachPageDiagnostics(page, "theme-category-validation"));
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, bypassCSP: true });
+    attachPageDiagnostics(page, "theme-category-validation");
     await page.goto(base + "/tools/basic-arithmetic/");
     await page.getByRole("heading", { name: "Basic Arithmetic Calculator", exact: true }).waitFor();
     await page.locator("#f-a").fill("");
