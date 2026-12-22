@@ -312,7 +312,7 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
 
 /* Accessible right-to-left website summary strip above the main navigation. */
  .site-marquee{height:30px;display:flex;align-items:center;overflow:hidden;background:var(--surface-soft);border-bottom:1px solid var(--line);color:var(--muted);font-size:12px;font-weight:650;letter-spacing:.15px}
-.site-marquee-track{display:flex;align-items:center;gap:64px;width:max-content;min-width:max-content;white-space:nowrap;animation:none}
+.site-marquee-track{display:flex;align-items:center;gap:64px;width:max-content;min-width:max-content;white-space:nowrap;animation:finpulse-marquee 28s linear infinite;will-change:transform}
 .site-marquee-track span{display:block;padding-inline:12px}
 @keyframes finpulse-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .site-marquee:hover .site-marquee-track{animation-play-state:paused}
