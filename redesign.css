@@ -373,7 +373,7 @@ footer{max-width:1180px;margin:auto;border-top:1px solid var(--line)}
 .tool-search-bar{
  position:sticky;
  top:64px;
- z-index:19;
+ z-index:30;
  display:grid;
  grid-template-columns:minmax(120px,180px) minmax(0,1fr) auto;
  align-items:center;
