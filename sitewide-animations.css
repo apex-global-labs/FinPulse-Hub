@@ -237,7 +237,6 @@
     contain: strict;
     pointer-events: none;
     user-select: none;
-    aria-hidden: true;
   }
   .fp-ambient::before,
   .fp-ambient::after {
