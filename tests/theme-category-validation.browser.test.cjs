@@ -149,6 +149,17 @@ test("invalid Mortgage inputs clear result, schedule, breakdown, chart and stale
         .catch(error => { trace.errors.push({ source: "worker-evaluate", message: error.message, stack: error.stack || null }); emitTrace("worker-error", { workerUrl: worker.url(), message: error.message }); });
     });
     page.on("pageerror", error => { trace.errors.push({ source: "pageerror", message: error.message, stack: error.stack || null }); });
+    await page.addInitScript(() => {
+      window.__FINPULSE_RUNTIME_ERRORS__ = [];
+      window.addEventListener("error", event => window.__FINPULSE_RUNTIME_ERRORS__.push({
+        source: "window.error", message: event.message, filename: event.filename,
+        line: event.lineno, column: event.colno, stack: event.error?.stack || null
+      }));
+      window.addEventListener("unhandledrejection", event => window.__FINPULSE_RUNTIME_ERRORS__.push({
+        source: "unhandledrejection", reason: String(event.reason?.message || event.reason),
+        stack: event.reason?.stack || null
+      }));
+    });
     page.on("crash", () => emitTrace("page-crash"));
     await page.goto(base + "/tools/mortgage/", { waitUntil: "domcontentloaded" });
     await page.getByRole("heading", { name: "Mortgage Calculator", exact: true }).waitFor();
