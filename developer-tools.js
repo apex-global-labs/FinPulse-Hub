@@ -98,25 +98,25 @@ const batchNTextFaqs={
 function batchNTextRun(id,v){
  const raw=String(v.text??v.left??"");
  const s=need(raw,50000);
- const tokenList=s.match(/[\\p{L}\\p{N}]+(?:['’][\\p{L}\\p{N}]+)*/gu)||[];
+ const tokenList=s.match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu)||[];
  const gCount=graphemes(s);
  if(id==="word-counter"){
   const unique=new Set(tokenList.map(x=>x.toLowerCase()));
   return result(tokenList.length,"WORD COUNT",[["Words",tokenList.length],["Unique words",unique.size],["Graphemes",gCount]],[{item:"Words",value:String(tokenList.length)},{item:"Unique words",value:String(unique.size)}],"Counts Unicode letter/number tokens and keeps internal apostrophes. Empty or whitespace-only input is rejected.");
  }
  if(id==="character-counter"){
-  const wsCount=graphemes(s.replace(/\\S/gu,"")),without=gCount-wsCount,points=[...s].length,units=s.length,bytes=new TextEncoder().encode(s).length;
+  const wsCount=graphemes(s.replace(/\S/gu,"")),without=gCount-wsCount,points=[...s].length,units=s.length,bytes=new TextEncoder().encode(s).length;
   return result(gCount,"CHARACTER COUNT",[["Graphemes",gCount],["Graphemes (without spaces)",without],["Whitespace graphemes",wsCount],["UTF-16 code units",units],["Unicode code points",points],["UTF-8 bytes",bytes]],[{item:"Graphemes",value:String(gCount)},{item:"Without spaces",value:String(without)}],"Graphemes use Intl.Segmenter when available; UTF-8 bytes use TextEncoder.");
  }
  if(id==="sentence-counter"){
-  const normalized=s.replace(/(\\d)\\.(?=\\d)/gu,"$1\u0001");
-  const segments=normalized.split(/(?<=[.!?。！？।])\\s+/u).filter(x=>/[\\p{L}\\p{N}]/u.test(x));
+  const normalized=s.replace(/(\d)\.(?=\d)/gu,"$1\u0001");
+  const segments=normalized.split(/(?<=[.!?。！？।])\s+/u).filter(x=>/[\p{L}\p{N}]/u.test(x));
   const n=segments.length;
   return result(n,"SENTENCE COUNT",[["Sentences",n],["Words",tokenList.length],["Graphemes",gCount]],[{item:"Detected sentences",value:String(n)}],"Counts non-empty segments ending at common sentence punctuation; abbreviations can affect heuristic counts.");
  }
  if(id==="paragraph-counter"){
-  const normalized=s.replace(/\\r\\n?/gu,"\\n"),trimmed=normalized.trim(),blocks=trimmed?trimmed.split(/\\n[ \\t]*\\n+/u).filter(x=>x.trim()):[];
-  return result(blocks.length,"PARAGRAPH COUNT",[["Paragraphs",blocks.length],["Lines",normalized.split("\\n").length],["Words",tokenList.length]],[{item:"Paragraphs",value:String(blocks.length)}],"A paragraph is a non-empty block separated by one or more blank lines; a single newline stays within a paragraph.");
+  const normalized=s.replace(/\r\n?/gu,"\n"),trimmed=normalized.trim(),blocks=trimmed?trimmed.split(/\n[ \t]*\n+/u).filter(x=>x.trim()):[];
+  return result(blocks.length,"PARAGRAPH COUNT",[["Paragraphs",blocks.length],["Lines",normalized.split("\n").length],["Words",tokenList.length]],[{item:"Paragraphs",value:String(blocks.length)}],"A paragraph is a non-empty block separated by one or more blank lines; a single newline stays within a paragraph.");
  }
  if(id==="reading-time-calculator"){
   const wpm=Number(v.wpm);
