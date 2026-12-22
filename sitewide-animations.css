@@ -234,10 +234,9 @@
   }
   html[data-fp-animations="on"] body { isolation: isolate; }
   html[data-fp-animations="on"] body > .fp-ambient {
-    position: fixed; inset: 0; z-index: 0; overflow: clip; contain: paint;
-    pointer-events: none; user-select: none; z-index: 0;
+    position: fixed; inset: 0; z-index: -1; overflow: clip; contain: paint;
+    pointer-events: none; user-select: none;
   }
-  body > :not(.fp-ambient) { position: relative; z-index: 1; }
   .fp-ambient::before, .fp-ambient::after {
     content: ""; position: absolute; width: min(42vw, 520px); aspect-ratio: 1;
     border-radius: 50%; filter: blur(26px); opacity: .48; pointer-events: none;
