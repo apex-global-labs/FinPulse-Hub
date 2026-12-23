@@ -15,26 +15,26 @@
   .fp-ambient::after {
     content: "";
     position: absolute;
-    width: min(58vw, 680px);
+    width: min(72vw, 820px);
     min-width: 280px;
     aspect-ratio: 1;
     border-radius: 50%;
-    filter: blur(42px);
-    opacity: .76;
+    filter: blur(34px);
+    opacity: .92;
     pointer-events: none;
     will-change: transform, opacity;
   }
   .fp-ambient::before {
     top: -22%;
     left: -16%;
-    background: radial-gradient(circle, color-mix(in srgb, var(--green, #168b77) 21%, transparent) 0%, transparent 70%);
-    animation: fp-ambient-drift-a 25s ease-in-out infinite alternate;
+    background: radial-gradient(circle, color-mix(in srgb, var(--green, #168b77) 40%, transparent) 0%, transparent 72%);
+    animation: fp-ambient-drift-a 18s ease-in-out infinite alternate;
   }
   .fp-ambient::after {
     right: -20%;
     top: 32%;
-    background: radial-gradient(circle, color-mix(in srgb, var(--accent-strong, #45d6b5) 18%, transparent) 0%, transparent 70%);
-    animation: fp-ambient-drift-b 31s ease-in-out infinite alternate;
+    background: radial-gradient(circle, color-mix(in srgb, var(--accent-strong, #45d6b5) 36%, transparent) 0%, transparent 72%);
+    animation: fp-ambient-drift-b 22s ease-in-out infinite alternate;
   }
   .fp-reveal-pending {
     opacity: 0;
@@ -51,15 +51,15 @@
       filter 620ms ease var(--fp-reveal-delay, 0ms);
   }
   @keyframes fp-ambient-drift-a {
-    from { transform: translate3d(0, 0, 0) scale(.96); opacity: .52; }
-    to { transform: translate3d(54px, 42px, 0) scale(1.12); opacity: .86; }
+    from { transform: translate3d(0, 0, 0) scale(.96); opacity: .72; }
+    to { transform: translate3d(112px, 86px, 0) scale(1.18); opacity: 1; }
   }
   @keyframes fp-ambient-drift-b {
-    from { transform: translate3d(0, 0, 0) scale(1.08); opacity: .44; }
-    to { transform: translate3d(-48px, -34px, 0) scale(.94); opacity: .78; }
+    from { transform: translate3d(0, 0, 0) scale(1.08); opacity: .64; }
+    to { transform: translate3d(-104px, -78px, 0) scale(.92); opacity: .96; }
   }
   @media (max-width: 600px) {
-    .fp-ambient::before, .fp-ambient::after { width: 78vw; min-width: 250px; filter: blur(34px); }
+    .fp-ambient::before, .fp-ambient::after { width: 92vw; min-width: 250px; filter: blur(30px); }
     .fp-reveal-pending { transform: translate3d(0, 18px, 0) scale(.99); }
   }
 }
