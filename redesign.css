@@ -842,3 +842,93 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
   min-height:28px;
  }
 }
+
+
+/* Global settings: keep the expanded panel readable and above the sticky search bar. */
+header{z-index:80;overflow:visible}
+header>.global-context{z-index:90}
+.global-context[open] .global-context-controls{
+  z-index:100;
+  width:min(380px,calc(100vw - 28px));
+  max-height:min(72vh,560px);
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  overflow-wrap:anywhere;
+  line-height:1.55;
+  gap:13px;
+  padding:18px;
+}
+.global-context-controls label{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:7px;
+  min-width:0;
+  line-height:1.4;
+}
+.global-context-controls select{
+  display:block;
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  min-height:42px;
+  margin:0;
+  line-height:1.35;
+}
+.global-context-hint,.global-context-note{
+  display:block;
+  min-width:0;
+  margin:0;
+  line-height:1.6;
+  overflow-wrap:anywhere;
+}
+@media(max-width:650px){
+  header>.global-context[open] .global-context-controls{
+    left:auto;
+    right:0;
+    width:min(380px,calc(100vw - 24px));
+    max-height:calc(100dvh - 104px);
+    padding:15px;
+  }
+}
+@media(max-width:380px){
+  header>.global-context[open] .global-context-controls{
+    right:-1px;
+    width:calc(100vw - 24px);
+  }
+}
+
+/* Richer, more defined depth for category, calculator and practical-guide cards. */
+#tool-links .tool-card,
+#tool-links .tool-card-skeleton{
+  box-shadow:
+    0 13px 26px rgba(4,18,12,.18),
+    0 4px 10px rgba(4,18,12,.13),
+    inset 0 1px 0 rgba(255,255,255,.28);
+}
+#tool-links .tool-card{
+  border-color:color-mix(in srgb,var(--line) 76%,var(--green) 24%);
+  transition:box-shadow .18s ease,border-color .18s ease,transform .18s ease;
+}
+#tool-links .tool-card:hover{
+  transform:translateY(-3px);
+  box-shadow:
+    0 18px 34px rgba(4,18,12,.24),
+    0 7px 14px rgba(4,18,12,.16),
+    inset 0 1px 0 rgba(255,255,255,.34);
+}
+:root[data-theme="dark"] #tool-links .tool-card,
+:root[data-theme="dark"] #tool-links .tool-card-skeleton{
+  box-shadow:
+    0 15px 30px rgba(0,0,0,.42),
+    0 5px 13px rgba(0,0,0,.3),
+    inset 0 1px 0 rgba(211,255,232,.1);
+}
+:root[data-theme="dark"] #tool-links .tool-card:hover{
+  box-shadow:
+    0 20px 38px rgba(0,0,0,.52),
+    0 8px 17px rgba(0,0,0,.36),
+    inset 0 1px 0 rgba(211,255,232,.14);
+}
+@media(prefers-reduced-motion:reduce){
+  #tool-links .tool-card{transition:none!important}
+}
