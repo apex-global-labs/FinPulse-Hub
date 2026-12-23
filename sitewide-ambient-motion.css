@@ -36,20 +36,6 @@
     background: radial-gradient(circle, color-mix(in srgb, var(--accent-strong, #45d6b5) 36%, transparent) 0%, transparent 72%);
     animation: fp-ambient-drift-b 22s ease-in-out infinite alternate;
   }
-  .fp-reveal-pending {
-    opacity: 0;
-    transform: translate3d(0, 22px, 0) scale(.985);
-    filter: blur(2px);
-  }
-  .fp-reveal-ready {
-    opacity: 1;
-    transform: translate3d(0, 0, 0) scale(1);
-    filter: blur(0);
-    transition:
-      opacity 620ms ease var(--fp-reveal-delay, 0ms),
-      transform 620ms cubic-bezier(.2,.7,.2,1) var(--fp-reveal-delay, 0ms),
-      filter 620ms ease var(--fp-reveal-delay, 0ms);
-  }
   @keyframes fp-ambient-drift-a {
     from { transform: translate3d(0, 0, 0) scale(.96); opacity: .72; }
     to { transform: translate3d(112px, 86px, 0) scale(1.18); opacity: 1; }
@@ -60,16 +46,8 @@
   }
   @media (max-width: 600px) {
     .fp-ambient::before, .fp-ambient::after { width: 92vw; min-width: 250px; filter: blur(30px); }
-    .fp-reveal-pending { transform: translate3d(0, 18px, 0) scale(.99); }
   }
 }
 @media (prefers-reduced-motion: reduce) {
   .fp-ambient { display: none !important; }
-  .fp-reveal-pending, .fp-reveal-ready {
-    opacity: 1 !important;
-    transform: none !important;
-    filter: none !important;
-    transition: none !important;
-    animation: none !important;
-  }
 }
