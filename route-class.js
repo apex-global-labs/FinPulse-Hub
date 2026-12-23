@@ -32,7 +32,7 @@ const routeManifest = document.getElementById("route-scripts");
 let routeScriptSources = [];
 try {
   const parsedRouteScripts = JSON.parse(routeManifest?.textContent || "[]");
-  if (!Array.isArray(parsedRouteScripts) || parsedRouteScripts.some((src) => typeof src !== "string" || !/^[a-z0-9./_-]+(?:\\?v=[a-f0-9]{12})?$/i.test(src))) {
+  if (!Array.isArray(parsedRouteScripts) || parsedRouteScripts.some((src) => typeof src !== "string" || !/^[a-z0-9./_-]+(?:\?v=[a-f0-9]{12})?$/i.test(src))) {
     throw new TypeError("Invalid route script manifest");
   }
   routeScriptSources = parsedRouteScripts;
