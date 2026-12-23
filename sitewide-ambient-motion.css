@@ -1,59 +1,53 @@
-/* Optional FinPulse ambient + scroll motion layer.
-   Enabled only on pages explicitly marked data-fp-animations="on". */
-:root {
-  --fp-orb-a: color-mix(in srgb, var(--green, #168b77) 12%, transparent);
-  --fp-orb-b: color-mix(in srgb, var(--accent-strong, #45d6b5) 10%, transparent);
-}
-:root[data-theme="dark"] {
-  --fp-orb-a: color-mix(in srgb, var(--green, #45d6b5) 16%, transparent);
-  --fp-orb-b: color-mix(in srgb, var(--accent-strong, #45d6b5) 12%, transparent);
-}
-html[data-fp-animations="on"] body { isolation: isolate; }
-.fp-ambient {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  overflow: clip;
-  contain: paint;
-  pointer-events: none;
-  user-select: none;
-}
-.fp-ambient::before,
-.fp-ambient::after {
-  content: "";
-  position: absolute;
-  width: min(42vw, 520px);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  filter: blur(26px);
-  opacity: .72;
-}
-.fp-ambient::before {
-  top: -18%;
-  left: -12%;
-  background: radial-gradient(circle, var(--fp-orb-a) 0%, transparent 70%);
-}
-.fp-ambient::after {
-  right: -14%;
-  top: 34%;
-  background: radial-gradient(circle, var(--fp-orb-b) 0%, transparent 70%);
-}
-.fp-reveal-pending {
-  opacity:  0;
-  transform: translateY(12px);
-}
-.fp-reveal-ready {
-  opacity: 1;
-  transform: translateY(0);
-  transition: opacity 420ms ease, transform 420ms cubic-bezier(.2,.7,.2,1);
+/* FinPulse Hub ambient-motion layer. Loaded after sitewide-animations.css on all public routes. */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-fp-animations="on"] body { isolation: isolate; }
+  html[data-fp-animations="on"] body > :not(.fp-ambient) { isolation: isolate; }
+  .fp-ambient {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    contain: paint;
+    pointer-events: none;
+    user-select: none;
+  }
+  .fp-ambient::before,
+  .fp-ambient::after {
+    content: "";
+    position: absolute;
+    width: min(72vw, 820px);
+    min-width: 280px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    filter: blur(34px);
+    opacity: .92;
+    pointer-events: none;
+    will-change: transform, opacity;
+  }
+  .fp-ambient::before {
+    top: -22%;
+    left: -16%;
+    background: radial-gradient(circle, color-mix(in srgb, var(--green, #168b77) 40%, transparent) 0%, transparent 72%);
+    animation: fp-ambient-drift-a 18s ease-in-out infinite alternate;
+  }
+  .fp-ambient::after {
+    right: -20%;
+    top: 32%;
+    background: radial-gradient(circle, color-mix(in srgb, var(--accent-strong, #45d6b5) 36%, transparent) 0%, transparent 72%);
+    animation: fp-ambient-drift-b 22s ease-in-out infinite alternate;
+  }
+  @keyframes fp-ambient-drift-a {
+    from { transform: translate3d(0, 0, 0) scale(.96); opacity: .72; }
+    to { transform: translate3d(112px, 86px, 0) scale(1.18); opacity: 1; }
+  }
+  @keyframes fp-ambient-drift-b {
+    from { transform: translate3d(0, 0, 0) scale(1.08); opacity: .64; }
+    to { transform: translate3d(-104px, -78px, 0) scale(.92); opacity: .96; }
+  }
+  @media (max-width: 600px) {
+    .fp-ambient::before, .fp-ambient::after { width: 92vw; min-width: 250px; filter: blur(30px); }
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .fp-ambient { display: none !important; }
-  .fp-reveal-pending,
-  .fp-reveal-ready {
-    opacity: 1 !important;
-    transform: none !important;
-    transition: none !important;
-    animation: none !important;
-  }
 }

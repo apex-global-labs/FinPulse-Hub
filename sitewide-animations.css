@@ -120,7 +120,7 @@
   :root[data-theme="dark"] .cta:hover,
   :root[data-theme="dark"] .theme-toggle:hover {
     transform: translateY(-1px) scale(1.01);
-    box-shadow: 0 3px 12px var(--accent-soft);
+    box-shadow: 0 6px 22px color-mix(in srgb, var(--accent-strong, #45d6b5) 42%, transparent), 0 0 0 1px color-mix(in srgb, var(--accent-strong, #45d6b5) 58%, transparent);
   }
 }
 
@@ -225,47 +225,32 @@
 
 
 
-/* Scroll reveal: progressive enhancement only; JS adds pending classes after load. */
+/* Visible sitewide motion: section entrance, scroll reveal, staggered cards and ambient background. */
 @media (prefers-reduced-motion: no-preference) {
-  .fp-reveal-pending { opacity: 0; transform: translate3d(0, 10px, 0); }
-  .fp-reveal-ready {
-    opacity: 1; transform: translate3d(0, 0, 0);
-    transition: opacity 360ms ease, transform 360ms cubic-bezier(.2,.7,.2,1);
-  }
   html[data-fp-animations="on"] body { isolation: isolate; }
-  html[data-fp-animations="on"] body > .fp-ambient {
-    position: fixed; inset: 0; z-index: -1; overflow: clip; contain: paint;
-    pointer-events: none; user-select: none;
+  html[data-fp-animations="on"] body > :not(.fp-ambient) { isolation: isolate; }
+  .fp-reveal-pending {
+    opacity:  0;
+    transform: translate3d(0, 22px, 0) scale(.985);
   }
-  .fp-ambient::before, .fp-ambient::after {
-    content: ""; position: absolute; width: min(42vw, 520px); aspect-ratio: 1;
-    border-radius: 50%; filter: blur(26px); opacity: .48; pointer-events: none;
-    will-change: transform, opacity; animation: fp-ambient-drift 28s ease-in-out infinite alternate;
+  .fp-reveal-ready {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+    transition:
+      opacity 620ms ease var(--fp-reveal-delay, 0ms),
+      transform 620ms cubic-bezier(.2,.7,.2,1) var(--fp-reveal-delay, 0ms),
   }
-  .fp-ambient::before {
-    top: -18%; left: -12%;
-    background: radial-gradient(circle, color-mix(in srgb, var(--green, #168b77) 13%, transparent) 0%, transparent 70%);
-  }
-  .fp-ambient::after {
-    right: -14%; top: 34%;
-    background: radial-gradient(circle, color-mix(in srgb, var(--accent-strong, #45d6b5) 11%, transparent) 0%, transparent 70%);
-    animation-delay: -14s;
-  }
-  @keyframes fp-ambient-drift {
-    from { transform: translate3d(0, 0, 0); opacity: .34; }
-    to { transform: translate3d(12px, 18px, 0); opacity: .52; }
-  }
-  @media (hover: hover) and (pointer: fine) {
-    :root .seo-card:hover, :root .tool-card:hover, :root .panel:hover, :root .result:hover,
-    :root[data-theme="dark"] .seo-card:hover, :root[data-theme="dark"] .tool-card:hover,
-    :root[data-theme="dark"] .panel:hover, :root[data-theme="dark"] .result:hover {
-      transform: translateY(-2px);
-    }
+  @media (max-width: 600px) {
+    .fp-reveal-pending { transform: translate3d(0, 18px, 0) scale(.99); }
   }
 }
 @media (prefers-reduced-motion: reduce) {
   .fp-reveal-pending, .fp-reveal-ready {
-    opacity: 1 !important; transform: none !important; transition: none !important; animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+    animation: none !important;
   }
   .fp-ambient { display: none !important; }
 }
