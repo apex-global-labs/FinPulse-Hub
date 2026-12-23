@@ -24,10 +24,7 @@
   ".seo-page > section",
   ".seo-page .seo-card",
   ".guide-card",
-  ".practical-guide-card",
-  ".panel",
-  ".result",
-  ".formula-panel"
+  ".practical-guide-card"
  ].join(",");
  let revealObserver=null,counterObserver=null,mutationObserver=null,initialized=false;
  const queuedRevealRoots=new Set();
