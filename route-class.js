@@ -29,21 +29,26 @@ const year = document.getElementById("year");
 if (year) year.textContent = String(new Date().getFullYear());
 
 const routeManifest = document.getElementById("route-scripts");
-let routeScriptSources = [];
-try {
-  const parsedRouteScripts = JSON.parse(routeManifest?.textContent || "[]");
-  if (!Array.isArray(parsedRouteScripts) || parsedRouteScripts.some((src) => typeof src !== "string" || !/^[a-z0-9./_-]+(?:\?v=[a-f0-9]{12})?$/i.test(src))) {
-    throw new TypeError("Invalid route script manifest");
+let declarations = null;
+function getRouteScriptDeclarations() {
+  if (declarations) return declarations;
+  let routeScriptSources = [];
+  try {
+    const parsedRouteScripts = JSON.parse(routeManifest?.textContent || "[]");
+    if (!Array.isArray(parsedRouteScripts) || parsedRouteScripts.some((src) => typeof src !== "string" || !/^[a-z0-9./_-]+(?:\\?v=[a-f0-9]{12})?$/i.test(src))) {
+      throw new TypeError("Invalid route script manifest");
+    }
+    routeScriptSources = parsedRouteScripts;
+  } catch (error) {
+    console.error("FinPulse route script manifest could not be read", error);
   }
-  routeScriptSources = parsedRouteScripts;
-} catch (error) {
-  console.error("FinPulse route script manifest could not be read", error);
+  declarations = routeScriptSources.map((src) => {
+    const declaration = document.createElement("script");
+    declaration.setAttribute("src", src);
+    return declaration;
+  });
+  return declarations;
 }
-const declarations = routeScriptSources.map((src) => {
-  const declaration = document.createElement("script");
-  declaration.setAttribute("src", src);
-  return declaration;
-});
 const supportsContentVisibility =
   typeof window.CSS !== "undefined" &&
   typeof window.CSS.supports === "function" &&
@@ -112,7 +117,7 @@ function startToolHydration() {
     "home-calculator-core.js",
     "home-calculator.js",
   ]);
-  const toolRouteDeclarations = declarations.filter((declaration) => {
+  const toolRouteDeclarations = getRouteScriptDeclarations().filter((declaration) => {
     const file = new URL(declaration.getAttribute("src"), document.baseURI).pathname.split("/").pop();
     return !toolRouteExcludedScripts.has(file);
   });
