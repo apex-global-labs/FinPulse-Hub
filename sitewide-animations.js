@@ -29,7 +29,7 @@
   ".result",
   ".formula-panel"
  ].join(",");
- let revealObserver=null,counterObserver=null,mutationObserver=null,initialized=false;
+ let revealObserver=null,counterObserver=null,mutationObserver=null,initialized=false;\n const queuedRevealRoots=new Set();\n let revealScanFrame=0;
  const addAmbient=()=>{
   if(reduce()||!document.body||document.querySelector(".fp-ambient"))return;
   const layer=document.createElement("div");
@@ -120,7 +120,7 @@
   scanRevealTargets(document.body);
   if("MutationObserver" in window){
    mutationObserver=new MutationObserver(records=>{
-    for(const record of records)for(const node of record.addedNodes)scanRevealTargets(node);
+    for(const record of records)for(const node of record.addedNodes)if(node instanceof Element)queuedRevealRoots.add(node);\n    if(!queuedRevealRoots.size||revealScanFrame)return;\n    revealScanFrame=requestAnimationFrame(()=>{\n     revealScanFrame=0;\n     const roots=[...queuedRevealRoots];\n     queuedRevealRoots.clear();\n     for(const node of roots)if(!roots.some(parent=>parent!==node&&parent.contains(node)))scanRevealTargets(node);\n    });
    });
    mutationObserver.observe(document.body,{childList:true,subtree:true});
   }
