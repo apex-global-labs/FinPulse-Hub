@@ -120,7 +120,7 @@
   :root[data-theme="dark"] .cta:hover,
   :root[data-theme="dark"] .theme-toggle:hover {
     transform: translateY(-1px) scale(1.01);
-    box-shadow: 0 3px 12px var(--accent-soft);
+    box-shadow: 0 6px 22px color-mix(in srgb, var(--accent-strong, #45d6b5) 42%, transparent), 0 0 0 1px color-mix(in srgb, var(--accent-strong, #45d6b5) 58%, transparent);
   }
 }
 
