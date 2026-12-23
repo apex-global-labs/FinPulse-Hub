@@ -45,12 +45,9 @@
    el.style.removeProperty("--fp-reveal-delay");
   });
  };
- const revealOne=el=>{
-  if(!(el instanceof Element)||!el.matches(revealSelector)||el.classList.contains("fp-reveal-pending")||el.classList.contains("fp-reveal-ready"))return;
+ const revealOne=(el,index=0)=>{
+  if(!(el instanceof Element)||el.classList.contains("fp-reveal-pending")||el.classList.contains("fp-reveal-ready"))return;
   if(reduce())return;
-  const parent=el.parentElement;
-  const siblings=parent?[...parent.children].filter(node=>node.matches(revealSelector)):[el];
-  const index=Math.max(0,siblings.indexOf(el));
   el.style.setProperty("--fp-reveal-delay",Math.min(index,5)*70+"ms");
   el.classList.add("fp-reveal-pending");
   if(revealObserver)revealObserver.observe(el);
@@ -61,8 +58,16 @@
  };
  const scanRevealTargets=node=>{
   if(!(node instanceof Element))return;
-  revealOne(node);
-  node.querySelectorAll(revealSelector).forEach(revealOne);
+  const targets=[];
+  if(node.matches(revealSelector))targets.push(node);
+  node.querySelectorAll(revealSelector).forEach(el=>targets.push(el));
+  const siblingIndexes=new Map();
+  for(const el of targets){
+   const parent=el.parentElement;
+   const index=siblingIndexes.get(parent)||0;
+   siblingIndexes.set(parent,index+1);
+   revealOne(el,index);
+  }
  };
  const runCountUp=(el,target)=>{
   if(el.dataset.fpCounted==="true")return;
