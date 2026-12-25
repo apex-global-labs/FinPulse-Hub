@@ -454,10 +454,13 @@ if (isStaticToolRoute) {
       });
     };
     const calculator = document.getElementById("home-calculator");
-    calculator?.addEventListener("pointerover", activateHomeCalculator, {
-      once: true,
-      passive: true,
-    });
+    const hasFinePointer = typeof window.matchMedia !== "function" || window.matchMedia("(pointer: fine)").matches;
+    if (hasFinePointer) {
+      calculator?.addEventListener("pointerover", activateHomeCalculator, {
+        once: true,
+        passive: true,
+      });
+    }
     calculator?.addEventListener("focusin", activateHomeCalculator, {
       once: true,
     });
