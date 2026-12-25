@@ -545,3 +545,11 @@ html.home-route{scrollbar-gutter:stable}
 @media(max-width:650px){
   .home-route #tool-search-bar{top:58px}
 }
+
+@media(max-width:650px){
+  .home-route #tool-search-bar{
+    position:sticky!important;
+    top:58px!important;
+    z-index:30;
+  }
+}
