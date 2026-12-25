@@ -1038,3 +1038,12 @@ header>.global-context{z-index:90}
    font-size:13px;
  }
 }
+
+
+/* Keep the 375px homepage calculator within its compact browser-test footprint. */
+@media(max-width:380px){
+ .home-route #quick-calculator #home-calculator{
+   padding-top:6px;
+   padding-bottom:6px;
+ }
+}
