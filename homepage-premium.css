@@ -442,3 +442,74 @@
     transition:none!important;
   }
 }
+
+
+/* Regression corrections: keep the premium surface while preserving measured layout contracts. */
+.home-route #quick-calculator{
+  box-sizing:border-box;
+  width:100%;
+  max-width:1000px;
+  padding-inline:16px;
+}
+@media(max-width:650px){
+  .home-route header{
+    box-sizing:border-box;
+    min-height:58px;
+    height:58px;
+    padding:0 10px;
+    gap:6px;
+    flex-wrap:nowrap;
+    align-items:center;
+  }
+  .home-route .brand{
+    flex:0 1 auto;
+    min-width:0;
+    gap:5px;
+    font-size:14px;
+    letter-spacing:-.35px;
+  }
+  .home-route .brand-mark{width:30px;height:30px;flex-basis:30px}
+  .home-route header nav{
+    flex:0 1 auto;
+    min-width:0;
+    flex-wrap:nowrap;
+    align-items:center;
+    gap:5px;
+  }
+  .home-route header nav a[href="#tool-directory"],
+  .home-route header nav a[href="/about.html"]{display:none}
+  .home-route header nav a[href="#tools"]{font-size:10px}
+  .home-route header nav .theme-toggle{
+    min-height:32px;
+    padding:5px 7px;
+    font-size:10px;
+  }
+  .home-route .global-context{flex:0 0 auto}
+  .home-route .global-context>summary{
+    padding:6px 8px;
+    font-size:10px;
+    white-space:nowrap;
+  }
+  .home-route .about{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    align-items:stretch;
+    gap:10px;
+    padding:18px 12px;
+  }
+  .home-route .about>div{
+    min-width:0;
+    padding:12px 9px;
+    overflow-wrap:anywhere;
+  }
+  .home-route .about>div>b{font-size:clamp(16px,5vw,20px)}
+  .home-route .about>div>span{font-size:11px}
+  .home-route .about>p{
+    grid-column:1/-1;
+    max-width:none;
+    margin:0;
+  }
+}
+@media(max-width:360px){
+  .home-route header nav a[href="#tools"]{display:none}
+}
