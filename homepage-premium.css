@@ -553,3 +553,14 @@ html.home-route{scrollbar-gutter:stable}
     z-index:30;
   }
 }
+
+/* Re-enable the approved premium homepage hero, hidden by the legacy directory layout layer. */
+.home-route .hero{
+  display:flex!important;
+  justify-content:space-between;
+  align-items:center;
+  gap:clamp(24px,4vw,56px);
+}
+@media(max-width:650px){
+  .home-route .hero{display:flex!important;flex-direction:column;align-items:flex-start}
+}
