@@ -513,3 +513,13 @@
 @media(max-width:360px){
   .home-route header nav a[href="#tools"]{display:none}
 }
+
+
+/* Final QA fixes: eliminate viewport-width layout shift and honor homepage spacing contracts. */
+html.home-route{scrollbar-gutter:stable}
+.home-route #tool-search-bar{margin-top:12px}
+.home-route #quick-calculator{margin-top:0}
+.home-route #home-calculator{margin-top:0}
+@media(max-width:650px){
+  .home-route #tool-search-bar{margin-top:0}
+}
