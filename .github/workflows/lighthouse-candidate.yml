@@ -67,7 +67,8 @@ jobs:
                 await page.locator('#tool-links[data-search-ready="true"]').waitFor({ state: 'attached', timeout: 30000 });
                 await page.waitForFunction(() => document.querySelectorAll('#tool-links .tool-category-group').length === 10, { timeout: 30000 });
                 await page.evaluate(() => document.fonts.ready);
-                for (let y = 0; y < await page.evaluate(() => document.documentElement.scrollHeight); y += Math.max(400, Math.floor(innerHeight * 0.8))) {
+                const scrollStep = Math.max(400, Math.floor((width === 1440 ? 1000 : 844) * 0.8));
+                for (let y = 0; y < await page.evaluate(() => document.documentElement.scrollHeight); y += scrollStep) {
                   await page.evaluate(nextY => window.scrollTo(0, nextY), y);
                   await page.waitForTimeout(120);
                 }
