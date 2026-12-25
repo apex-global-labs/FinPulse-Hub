@@ -523,3 +523,19 @@ html.home-route{scrollbar-gutter:stable}
 @media(max-width:650px){
   .home-route #tool-search-bar{margin-top:0}
 }
+
+
+/* Prevent the Global Settings disclosure from changing its flex footprint after hydration. */
+@media(max-width:650px){
+  .home-route .global-context{
+    box-sizing:border-box;
+    flex:0 0 120px;
+    width:120px;
+    min-width:120px;
+  }
+  .home-route .global-context>summary{
+    box-sizing:border-box;
+    width:100%;
+    white-space:nowrap;
+  }
+}
