@@ -541,3 +541,7 @@ html.home-route{scrollbar-gutter:stable}
 }
 
 .home-route #quick-calculator>summary{padding-block:6px}
+
+@media(max-width:650px){
+  .home-route #tool-search-bar{top:58px}
+}
