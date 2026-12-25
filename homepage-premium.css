@@ -539,3 +539,5 @@ html.home-route{scrollbar-gutter:stable}
     white-space:nowrap;
   }
 }
+
+.home-route #quick-calculator>summary{padding-block:6px}
