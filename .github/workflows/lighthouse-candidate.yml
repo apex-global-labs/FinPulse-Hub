@@ -49,6 +49,42 @@ jobs:
           CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
           npx lighthouse "http://127.0.0.1:4173/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --preset=desktop --only-categories=performance,accessibility,best-practices,seo --output=json --save-assets --output-path=./lighthouse-reports/desktop-home.report.json
           npx lighthouse "http://127.0.0.1:4173/?tool=vat-gst" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --preset=desktop --only-categories=performance,accessibility,best-practices,seo --output=json --save-assets --output-path=./lighthouse-reports/desktop-tool.report.json
+      - name: Capture homepage visual QA screenshots
+        run: |
+          mkdir -p lighthouse-reports/screenshots
+          node <<'NODE'
+          const { chromium } = require('playwright');
+          (async () => {
+            const browser = await chromium.launch({ headless: true, args: ['--no-sandbox'] });
+            try {
+              for (const width of [375, 390, 1440]) {
+                const page = await browser.newPage({
+                  viewport: { width, height: width === 1440 ? 1000 : 844 },
+                  deviceScaleFactor: 1,
+                  isMobile: width < 650
+                });
+                await page.goto('http://127.0.0.1:4173/', { waitUntil: 'networkidle', timeout: 60000 });
+                await page.locator('#tool-links[data-search-ready="true"]').waitFor({ state: 'attached', timeout: 30000 });
+                await page.evaluate(() => document.fonts.ready);
+                await page.waitForTimeout(500);
+                const metrics = await page.evaluate(() => ({
+                  viewport: { width: innerWidth, height: innerHeight },
+                  documentWidth: document.documentElement.scrollWidth,
+                  clientWidth: document.documentElement.clientWidth,
+                  header: document.querySelector('header').getBoundingClientRect().toJSON(),
+                  search: document.querySelector('#tool-search-bar').getBoundingClientRect().toJSON(),
+                  calculator: document.querySelector('#home-calculator').getBoundingClientRect().toJSON(),
+                  toolCount: document.querySelectorAll('#tool-links a').length
+                }));
+                if (metrics.documentWidth > metrics.clientWidth + 1) throw new Error('Horizontal overflow at ' + width + 'px: ' + JSON.stringify(metrics));
+                if (metrics.toolCount !== 220) throw new Error('Expected 220 tools at ' + width + 'px, got ' + metrics.toolCount);
+                await page.screenshot({ path: 'lighthouse-reports/screenshots/home-' + width + 'px.png', fullPage: true, animations: 'disabled' });
+                console.log('VISUAL_QA_SCREENSHOT', JSON.stringify({ width, ...metrics }));
+                await page.close();
+              }
+            } finally { await browser.close(); }
+          })().catch(error => { console.error(error); process.exit(1); });
+          NODE
       - name: Capture candidate mobile homepage V8 CPU profile
         run: |
           node <<'NODE'
