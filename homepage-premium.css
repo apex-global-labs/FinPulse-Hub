@@ -742,3 +742,20 @@ html.home-route{scrollbar-gutter:stable}
   .home-route .about{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
   .home-route .about>p{grid-column:1/-1;max-width:none;text-align:left}
 }
+
+
+/* The financial disclaimer must wrap within its grid cell at every desktop width. */
+.home-route .about>p{
+  display:block;
+  box-sizing:border-box;
+  width:100%;
+  max-width:340px;
+  min-width:0;
+  white-space:normal!important;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  line-height:1.55;
+}
+@media(min-width:1101px){
+  .home-route .about{grid-template-columns:repeat(3,minmax(0,165px)) minmax(0,340px)}
+}
