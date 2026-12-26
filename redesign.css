@@ -1051,3 +1051,23 @@ header>.global-context{z-index:90}
    padding-bottom:6px;
  }
 }
+
+
+/* Keep the homepage proof points and educational disclaimer on one desktop row. */
+@media(min-width:851px){
+ .home-route .about{
+  display:flex;
+  flex-wrap:nowrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:clamp(14px,1.8vw,28px);
+  padding-inline:clamp(20px,3vw,44px);
+ }
+ .home-route .about>div{flex:0 0 auto;}
+ .home-route .about>p{
+  flex:0 1 auto;
+  max-width:none;
+  margin:0;
+  white-space:nowrap;
+ }
+}
