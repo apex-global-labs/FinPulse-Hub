@@ -42,7 +42,18 @@ jobs:
         run: |
           mkdir -p lighthouse-reports
           CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
-          npx lighthouse "http://127.0.0.1:4173/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --save-assets --output-path=./lighthouse-reports/mobile-home.report.json
+          # Run five homepage measurements serially on this same hosted runner.
+          # Separate workflow reruns showed large host benchmark variance; a same-runner
+          # series makes the comparison more meaningful and records every attempt.
+          for run in 1 2 3 4 5; do
+            if [ "$run" -eq 1 ]; then
+              output="./lighthouse-reports/mobile-home.report.json"
+            else
+              output="./lighthouse-reports/mobile-home-run-$run.report.json"
+            fi
+            echo "MOBILE_HOMEPAGE_LIGHTHOUSE_RUN $run"
+            npx lighthouse "http://127.0.0.1:4173/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --save-assets --output-path="$output"
+          done
           npx lighthouse "http://127.0.0.1:4173/tools/vat-gst/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --save-assets --output-path=./lighthouse-reports/mobile-tool.report.json
       - name: Audit desktop homepage and final tool route
         run: |
@@ -122,11 +133,43 @@ jobs:
             } finally { await browser.close(); }
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
+      - name: Summarize five same-runner mobile homepage measurements
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const runs = [1,2,3,4,5].map(run => {
+            const name = run === 1 ? 'mobile-home' : 'mobile-home-run-' + run;
+            const report = JSON.parse(fs.readFileSync(`lighthouse-reports/${name}.report.json`, 'utf8'));
+            const audits = report.audits;
+            return {
+              run,
+              performance: Math.round((report.categories.performance?.score ?? 0) * 100),
+              fcp_ms: audits['first-contentful-paint']?.numericValue ?? null,
+              lcp_ms: audits['largest-contentful-paint']?.numericValue ?? null,
+              tbt_ms: audits['total-blocking-time']?.numericValue ?? null,
+              max_potential_fid_ms: audits['max-potential-fid']?.numericValue ?? null,
+              cls: audits['cumulative-layout-shift']?.numericValue ?? null,
+              benchmarkIndex: report.environment?.benchmarkIndex ?? null
+            };
+          });
+          const stats = key => {
+            const values = runs.map(run => run[key]).filter(Number.isFinite).sort((a,b)=>a-b);
+            if (!values.length) return null;
+            const middle = Math.floor(values.length / 2);
+            const median = values.length % 2 ? values[middle] : (values[middle-1] + values[middle]) / 2;
+            return { median, min: values[0], max: values[values.length-1] };
+          };
+          console.log('MOBILE_HOMEPAGE_FIVE_RUN_SUMMARY', JSON.stringify({
+            runs,
+            summary: Object.fromEntries(['performance','fcp_ms','lcp_ms','tbt_ms','max_potential_fid_ms','cls','benchmarkIndex'].map(key => [key,stats(key)]))
+          }, null, 2));
+          NODE
       - name: Print scores and enforce CLS budget
         run: |
           node <<'NODE'
           const fs = require('node:fs');
-          for (const name of ['mobile-home','mobile-tool','desktop-home','desktop-tool']) {
+          const names = ['mobile-home','mobile-home-run-2','mobile-home-run-3','mobile-home-run-4','mobile-home-run-5','mobile-tool','desktop-home','desktop-tool'];
+          for (const name of names) {
             const report = JSON.parse(fs.readFileSync(`lighthouse-reports/${name}.report.json`, 'utf8'));
             const a = report.audits;
             const cls = a['cumulative-layout-shift']?.numericValue;
