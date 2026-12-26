@@ -476,18 +476,8 @@ if (isStaticToolRoute) {
       once: true,
       passive: true,
     });
-    if (deferredHome.length) {
-      const deferStarted = performance.now();
-      const idleActivate = () => {
-        const remaining = 8000 - (performance.now() - deferStarted);
-        if (remaining > 0) window.setTimeout(idleActivate, remaining);
-        else activateHomeCalculator();
-      };
-      if (typeof window.requestIdleCallback === "function") {
-        window.requestIdleCallback(idleActivate, { timeout: 8000 });
-      } else {
-        window.setTimeout(activateHomeCalculator, 8000);
-      }
+    // Keep homepage calculator bundles dormant until visitor interaction.
+    // Pointer, touch and keyboard-focus handlers above activate them on demand.
     }
 
   }
