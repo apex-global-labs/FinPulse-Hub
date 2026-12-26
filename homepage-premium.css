@@ -759,3 +759,8 @@ html.home-route{scrollbar-gutter:stable}
 @media(min-width:1101px){
   .home-route .about{grid-template-columns:repeat(3,minmax(0,165px)) minmax(0,340px)}
 }
+
+
+@media(max-width:760px){
+  .home-route #tool-search-bar{margin:0 auto 12px}
+}
