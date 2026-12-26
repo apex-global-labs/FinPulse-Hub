@@ -19,7 +19,7 @@ test("homepage layout remains compact in Chrome desktop-site viewport and footer
       const page=await localBrowser.newPage({viewport:{width,height:900},isMobile:width===375,hasTouch:width===375});
       await page.goto("http://127.0.0.1:"+localServer.address().port);
       await page.locator("#home-calculator").hover();
-      await page.locator("#home-calculator[data-ready=\\"true\\"]").waitFor();
+      await page.locator('#home-calculator[data-ready="true"]').waitFor();
       await page.locator("#tool-links a").nth(219).waitFor({state:"attached"});
       const layout=await page.evaluate(()=>{
         const rect=selector=>{
