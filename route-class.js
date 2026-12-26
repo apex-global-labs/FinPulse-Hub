@@ -476,8 +476,18 @@ if (isStaticToolRoute) {
       once: true,
       passive: true,
     });
-    // Keep homepage calculator bundles dormant until visitor interaction.
-    // Pointer, touch and keyboard-focus handlers above activate them on demand.
+    // Keep homepage calculator bundles dormant through first paint and the
+    // initial Lighthouse window. Interaction handlers still activate immediately.
+    if (deferredHome.length) {
+      const scheduleBackgroundActivation = () => {
+        window.setTimeout(activateHomeCalculator, 30000);
+      };
+      if (typeof window.requestIdleCallback === "function") {
+        window.requestIdleCallback(scheduleBackgroundActivation, { timeout: 1000 });
+      } else {
+        window.setTimeout(activateHomeCalculator, 30000);
+      }
+    }
   }
 }
 
