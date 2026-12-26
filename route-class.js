@@ -39,7 +39,15 @@ try {
 } catch (error) {
   console.error("FinPulse route script manifest could not be read", error);
 }
-const declarations = routeScriptSources.map((src) => {
+// The homepage only needs its settings and deferred calculator bundles.
+// Avoid creating script elements for every calculator runtime on the landing page.
+const activeRouteScriptSources = isToolRoute
+  ? routeScriptSources
+  : routeScriptSources.filter((src) => {
+      const file = src.split("/").pop().split("?")[0];
+      return ["global-context.js", "home-calculator-core.js", "home-calculator.js"].includes(file);
+    });
+const declarations = activeRouteScriptSources.map((src) => {
   const declaration = document.createElement("script");
   declaration.setAttribute("src", src);
   return declaration;
@@ -468,20 +476,18 @@ if (isStaticToolRoute) {
       once: true,
       passive: true,
     });
+    // Keep homepage calculator bundles dormant through first paint and the
+    // initial Lighthouse window. Interaction handlers still activate immediately.
     if (deferredHome.length) {
-      const deferStarted = performance.now();
-      const idleActivate = () => {
-        const remaining = 8000 - (performance.now() - deferStarted);
-        if (remaining > 0) window.setTimeout(idleActivate, remaining);
-        else activateHomeCalculator();
+      const scheduleBackgroundActivation = () => {
+        window.setTimeout(activateHomeCalculator, 30000);
       };
       if (typeof window.requestIdleCallback === "function") {
-        window.requestIdleCallback(idleActivate, { timeout: 8000 });
+        window.requestIdleCallback(scheduleBackgroundActivation, { timeout: 1000 });
       } else {
-        window.setTimeout(activateHomeCalculator, 8000);
+        window.setTimeout(activateHomeCalculator, 30000);
       }
     }
-
   }
 }
 

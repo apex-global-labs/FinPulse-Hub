@@ -120,8 +120,12 @@
     }
    },{rootMargin:"0px 0px -8% 0px",threshold:.08});
   }
-  scanRevealTargets(document.body);
-  if("MutationObserver" in window){
+  // Keep homepage ambient motion and counters, but skip the full-document
+  // reveal scan and mutation observer; decorative reveals compete with mobile first paint.
+  if(!root.classList.contains("home-route")){
+   scanRevealTargets(document.body);
+  }
+  if(!root.classList.contains("home-route")&&"MutationObserver" in window){
    mutationObserver=new MutationObserver(records=>{
     for(const record of records)for(const node of record.addedNodes)if(node instanceof Element)queuedRevealRoots.add(node);
     if(!queuedRevealRoots.size||revealScanFrame)return;

@@ -838,8 +838,12 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
   align-items:center;
   justify-content:center;
   box-sizing:border-box;
+  width:120px;
   min-width:120px;
+  height:28px;
   min-height:28px;
+  line-height:28px;
+  padding:0 8px;
  }
 }
 
@@ -931,4 +935,139 @@ header>.global-context{z-index:90}
 }
 @media(prefers-reduced-motion:reduce){
   #tool-links .tool-card{transition:none!important}
+}
+
+
+/* Homepage quick calculator layout correction (2026-12-26):
+   Desktop calculator/history are confined to the calculator column; the right-side
+   homepage area remains intentionally empty for future ad placement.
+   Mobile scientific mode uses a readable two-column function grid above the number pad. */
+@media(min-width:900px){
+ .home-route #quick-calculator #home-calculator{
+   width:min(100%,760px);
+   margin-left:0;
+   margin-right:auto;
+   box-sizing:border-box;
+ }
+ .home-route #quick-calculator #home-calculator .home-calculator-inner{
+   width:100%;
+   max-width:none;
+   min-width:0;
+ }
+ .home-route #quick-calculator #home-calculator .calc-layout{
+   width:100%;
+   max-width:none;
+   grid-template-columns:minmax(0,1.55fr) minmax(135px,.65fr);
+   gap:8px;
+   min-width:0;
+ }
+ .home-route #quick-calculator #home-calculator .calc-main,
+ .home-route #quick-calculator #home-calculator .calc-history{
+   min-width:0;
+   padding:7px;
+ }
+ .home-route #quick-calculator #home-calculator .calc-history{
+   max-height:300px;
+   overflow-y:auto;
+ }
+}
+@media(min-width:641px) and (max-width:899px){
+ .home-route #quick-calculator #home-calculator .calc-layout{
+   grid-template-columns:minmax(0,1.45fr) minmax(130px,.65fr);
+   gap:8px;
+ }
+}
+@media(max-width:640px){
+ .home-route #quick-calculator #home-calculator{
+   width:100%;
+   max-width:none;
+   min-height:0;
+   height:auto;
+   margin-inline:0;
+   padding:8px;
+ }
+ .home-route #quick-calculator #home-calculator .home-calculator-inner,
+ .home-route #quick-calculator #home-calculator .calc-layout,
+ .home-route #quick-calculator #home-calculator .calc-main{
+   width:100%;
+   max-width:none;
+   min-width:0;
+ }
+ .home-route #quick-calculator #home-calculator .calc-layout{
+   display:grid;
+   grid-template-columns:minmax(0,1fr);
+   gap:0;
+ }
+ .home-route #quick-calculator #home-calculator .calc-history{display:none!important}
+ .home-route #quick-calculator #home-calculator[data-mode="scientific"] #calc-keys{
+   display:grid;
+   grid-template-columns:minmax(0,1fr);
+   grid-template-rows:auto auto;
+   grid-auto-rows:auto;
+   gap:5px;
+   min-width:0;
+ }
+ .home-route #quick-calculator #home-calculator[data-mode="scientific"] .calc-scientific-keys{
+   display:grid;
+   grid-template-columns:repeat(2,minmax(0,1fr));
+   grid-template-rows:repeat(3,minmax(42px,auto));
+   grid-auto-flow:row;
+   gap:5px;
+   min-width:0;
+   overflow:visible;
+   grid-column:1;
+ }
+ .home-route #quick-calculator #home-calculator[data-mode="scientific"] .calc-basic-keys{
+   display:grid;
+   grid-template-columns:repeat(4,minmax(0,1fr));
+   grid-template-rows:repeat(5,minmax(42px,auto));
+   grid-auto-flow:row;
+   gap:4px;
+   min-width:0;
+   grid-column:1;
+ }
+ .home-route #quick-calculator #home-calculator[data-mode="scientific"] .calc-key{
+   box-sizing:border-box;
+   width:100%;
+   min-width:0;
+   min-height:42px;
+   height:auto;
+   padding-inline:3px;
+   font-size:13px;
+   line-height:1.15;
+ }
+ .home-route #quick-calculator #home-calculator[data-mode="scientific"] .calc-scientific-keys .calc-key{
+   min-height:42px;
+   height:auto;
+   font-size:13px;
+ }
+}
+
+
+/* Keep the 375px homepage calculator within its compact browser-test footprint. */
+@media(max-width:380px){
+ .home-route #quick-calculator #home-calculator{
+   padding-top:6px;
+   padding-bottom:6px;
+ }
+}
+
+
+/* Keep the homepage proof points and educational disclaimer on one desktop row. */
+@media(min-width:851px){
+ .home-route .about{
+  display:flex;
+  flex-wrap:nowrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:clamp(14px,1.8vw,28px);
+  padding-inline:clamp(20px,3vw,44px);
+ }
+ .home-route .about>div{flex:0 0 auto;}
+ .home-route .about>p{
+  flex:0 1 auto;
+  max-width:none;
+  margin:0;
+  white-space:nowrap;
+ }
 }
