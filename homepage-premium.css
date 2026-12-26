@@ -631,6 +631,23 @@ html.home-route{scrollbar-gutter:stable}
     font-size:11px;
   }
 }
+/* Keep the shell within the real viewport on narrow phones. */
+@media (max-width:650px){
+  html.home-route #quick-calculator{
+    box-sizing:border-box;
+    width:calc(100% - 20px);
+    max-width:none;
+    margin:8px 10px 0;
+    padding-inline:0;
+  }
+  /* Avoid costly backdrop compositing on small mobile GPUs; retain surface colors. */
+  html.home-route #tool-search-bar,
+  html.home-route #home-calculator{
+    -webkit-backdrop-filter:none;
+    backdrop-filter:none;
+  }
+}
+
 @media (max-width:650px){
   .home-route footer{
     box-sizing:border-box;
