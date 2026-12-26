@@ -1151,7 +1151,7 @@ header>.global-context{z-index:90}
 /* Tighten the search-to-calculator fold and let the desktop calculator use the shared content rail. */
 @media (min-width: 900px) {
   html:not(.tool-route) body > #tool-search-bar { margin-bottom: 8px; }
-  html:not(.tool-route) body > #quick-calculator { max-width: 1480px; margin-top: 0; margin-bottom: 22px; }
+  html:not(.tool-route) body > #quick-calculator { max-width: 1002px; margin-top: 0; margin-bottom: 22px; }
   html:not(.tool-route) body > #quick-calculator > summary { padding: 7px 12px; line-height: 1.25; }
   html:not(.tool-route) body > #quick-calculator > #home-calculator { margin-top: 0; }
   html:not(.tool-route) body > #tools > aside:has(#categories:empty) { display: none; }
