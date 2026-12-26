@@ -478,8 +478,6 @@ if (isStaticToolRoute) {
     });
     // Keep homepage calculator bundles dormant until visitor interaction.
     // Pointer, touch and keyboard-focus handlers above activate them on demand.
-    }
-
   }
 }
 
