@@ -39,7 +39,15 @@ try {
 } catch (error) {
   console.error("FinPulse route script manifest could not be read", error);
 }
-const declarations = routeScriptSources.map((src) => {
+// The homepage only needs its settings and deferred calculator bundles.
+// Avoid creating script elements for every calculator runtime on the landing page.
+const activeRouteScriptSources = isToolRoute
+  ? routeScriptSources
+  : routeScriptSources.filter((src) => {
+      const file = src.split("/").pop().split("?")[0];
+      return ["global-context.js", "home-calculator-core.js", "home-calculator.js"].includes(file);
+    });
+const declarations = activeRouteScriptSources.map((src) => {
   const declaration = document.createElement("script");
   declaration.setAttribute("src", src);
   return declaration;
