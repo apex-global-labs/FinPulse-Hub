@@ -1071,3 +1071,77 @@ header>.global-context{z-index:90}
   white-space:nowrap;
  }
 }
+
+
+/* Homepage layout refinement: establish one aligned desktop content rail and correct section order. */
+@media (min-width: 900px) {
+  body.home-route {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+  }
+  body.home-route > .site-marquee { order: 0; width: 100%; }
+  body.home-route > header { order: 1; width: min(100% - 48px, 1480px); margin-inline: auto; }
+  body.home-route > #tool-search-bar { order: 2; width: min(100% - 48px, 1180px); margin: 16px auto 24px; }
+  body.home-route > .hero { order: 3; width: min(100% - 48px, 1480px); margin: 0 auto 26px; box-sizing: border-box; }
+  body.home-route > #quick-calculator { order: 4; width: min(100% - 48px, 1480px); margin: 0 auto 26px; box-sizing: border-box; }
+  body.home-route > #tools { order: 5; width: min(100% - 48px, 1480px); max-width: 1480px; margin: 0 auto 28px; box-sizing: border-box; }
+  body.home-route > #tool-directory { order: 6; width: min(100% - 48px, 1480px); max-width: 1480px; margin: 0 auto 28px; box-sizing: border-box; }
+  body.home-route > #about { order: 7; width: min(100% - 48px, 1480px); max-width: 1480px; margin: 0 auto 16px; box-sizing: border-box; }
+  body.home-route > footer { order: 8; width: min(100% - 48px, 1480px); max-width: 1480px; margin: 0 auto 20px; box-sizing: border-box; }
+  body.home-route > script { order: 99; }
+
+  body.home-route > .hero { min-height: 340px; padding: clamp(38px, 4vw, 68px) clamp(34px, 5vw, 76px); }
+  body.home-route > .hero > div:first-child { flex: 1 1 58%; min-width: 0; }
+  body.home-route > .hero .hero-art { flex: 0 1 360px; max-width: 36%; }
+  body.home-route > #quick-calculator > #home-calculator { width: 100%; max-width: none; box-sizing: border-box; }
+  body.home-route > #quick-calculator .home-calculator-inner { width: 100%; max-width: none; box-sizing: border-box; }
+  body.home-route > #quick-calculator .calc-layout { grid-template-columns: minmax(0, 1fr) minmax(260px, 0.34fr); gap: 22px; }
+  body.home-route > #quick-calculator .calc-main,
+  body.home-route > #quick-calculator .calc-history { min-width: 0; }
+
+  body.home-route > #tools { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  body.home-route > #tools > aside { width: 100%; max-width: none; min-width: 0; box-sizing: border-box; }
+  body.home-route > #tools #categories { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; width: 100%; min-width: 0; }
+  body.home-route > #tools #categories > * { min-width: 0; max-width: 100%; box-sizing: border-box; }
+  body.home-route > #tools #app { width: 100%; max-width: none; min-width: 0; box-sizing: border-box; }
+
+  body.home-route > #about {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(150px, max-content)) minmax(0, 1fr);
+    align-items: center;
+    justify-content: stretch;
+    gap: 14px 22px;
+    padding: 24px clamp(22px, 3vw, 40px);
+  }
+  body.home-route > #about > div { min-width: 0; max-width: 100%; }
+  body.home-route > #about > p { min-width: 0; max-width: none; margin: 0; line-height: 1.55; }
+  body.home-route > footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 24px; padding: 20px clamp(22px, 3vw, 40px); }
+  body.home-route > footer > * { min-width: 0; }
+}
+
+/* Editorial guide and category grids: guard against narrow cards and awkward word wrapping. */
+@media (min-width: 900px) {
+  body.home-route .practical-guides,
+  body.home-route .guide-grid,
+  body.home-route .homepage-guides,
+  body.home-route .guides-grid,
+  body.home-route [class*="guide-card-grid"] { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; width: min(100% - 48px, 1480px); max-width: 1480px; margin-inline: auto; }
+  body.home-route .practical-guides > *,
+  body.home-route .guide-grid > *,
+  body.home-route .homepage-guides > *,
+  body.home-route .guides-grid > *,
+  body.home-route [class*="guide-card-grid"] > * { min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; }
+}
+@media (min-width: 650px) and (max-width: 899px) {
+  body.home-route > .hero,
+  body.home-route > #quick-calculator,
+  body.home-route > #tools,
+  body.home-route > #tool-directory,
+  body.home-route > #about,
+  body.home-route > footer { width: calc(100% - 32px); max-width: 100%; box-sizing: border-box; margin-inline: auto; }
+  body.home-route #categories { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+}
