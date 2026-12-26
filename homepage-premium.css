@@ -681,3 +681,37 @@ html.home-route{scrollbar-gutter:stable}
   .home-route #categories .cat{min-height:72px}
   .home-route .about>div>span{font-size:10px}
 }
+
+
+/* Remove the legacy empty app sidebar from the static homepage layout. */
+.home-route main{
+  height:0;
+  min-height:0;
+  margin:0 auto;
+  padding:0;
+  overflow:hidden;
+}
+.home-route main>aside,
+.home-route main>#app{display:none!important}
+.home-route .about{
+  justify-content:center;
+  gap:12px;
+  padding-inline:max(24px,calc((100vw - 1280px)/2));
+}
+.home-route .about>div{flex:0 1 170px;min-width:145px}
+.home-route .about>p{
+  flex:0 1 360px;
+  width:100%;
+  min-width:0;
+  max-width:360px;
+  margin:0;
+  overflow-wrap:anywhere;
+}
+@media(max-width:1100px){
+  .home-route .about>p{flex:1 1 100%;max-width:720px}
+}
+@media(max-width:760px){
+  .home-route main{height:0;margin:0 auto;padding:0}
+  .home-route .about{padding-inline:14px}
+  .home-route .about>p{grid-column:1/-1;max-width:none}
+}
