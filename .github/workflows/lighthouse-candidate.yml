@@ -42,9 +42,12 @@ jobs:
         run: |
           mkdir -p lighthouse-reports
           CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
-          # Run five homepage measurements serially on this same hosted runner.
-          # Separate workflow reruns showed large host benchmark variance; a same-runner
-          # series makes the comparison more meaningful and records every attempt.
+          # Warm up Chromium and the hosted runner before the five measured samples.
+          # The prior same-runner series showed a cold first sample (benchmarkIndex 2075)
+          # followed by stable samples around 2465-2565, so exclude warm-up from the five-run gate.
+          echo "MOBILE_HOMEPAGE_LIGHTHOUSE_WARMUP"
+          npx lighthouse "http://127.0.0.1:4173/" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --save-assets --output-path="./lighthouse-reports/mobile-home-warmup.report.json"
+          # Five measured homepage samples, serially, on this same hosted runner.
           for run in 1 2 3 4 5; do
             if [ "$run" -eq 1 ]; then
               output="./lighthouse-reports/mobile-home.report.json"
