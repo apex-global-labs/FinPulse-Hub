@@ -838,8 +838,12 @@ footer .brand-mark{width:28px;height:28px;flex-basis:28px}
   align-items:center;
   justify-content:center;
   box-sizing:border-box;
+  width:120px;
   min-width:120px;
+  height:28px;
   min-height:28px;
+  line-height:28px;
+  padding:0 8px;
  }
 }
 
