@@ -1071,3 +1071,88 @@ header>.global-context{z-index:90}
   white-space:nowrap;
  }
 }
+
+
+/* Homepage layout refinement: target the homepage document root directly, excluding static tool routes. */
+@media (min-width: 900px) {
+  html:not(.tool-route) body {
+    display: flex; flex-direction: column; align-items: center; width: 100%; min-width: 0; overflow-x: clip;
+  }
+  html:not(.tool-route) body > .site-marquee { order: 0; width: 100%; }
+  html:not(.tool-route) body > header { order: 1; width: min(100% - 48px, 1480px); margin-inline: auto; }
+  html:not(.tool-route) body > #tool-search-bar { order: 2; width: min(100% - 48px, 1180px); margin: 16px auto 24px; }
+  html:not(.tool-route) body > .hero { order: 5; width: min(100% - 48px, 1480px); margin: 0 auto 26px; box-sizing: border-box; min-height: 340px; padding: clamp(38px, 4vw, 68px) clamp(34px, 5vw, 76px); }
+  html:not(.tool-route) body > .hero > div:first-child { flex: 1 1 58%; min-width: 0; }
+  html:not(.tool-route) body > .hero .hero-art { flex: 0 1 360px; max-width: 36%; }
+  html:not(.tool-route) body > #quick-calculator { order: 3; width: min(100% - 48px, 1480px); margin: 0 auto 26px; box-sizing: border-box; }
+  html:not(.tool-route) body > #quick-calculator > #home-calculator,
+  html:not(.tool-route) body > #quick-calculator .home-calculator-inner { width: 100%; max-width: none; box-sizing: border-box; }
+  html:not(.tool-route) body > #quick-calculator .calc-layout { grid-template-columns: minmax(0, 1fr) minmax(260px, 0.34fr); gap: 22px; }
+  html:not(.tool-route) body > #quick-calculator .calc-main,
+  html:not(.tool-route) body > #quick-calculator .calc-history { min-width: 0; }
+  html:not(.tool-route) body > #tools { order: 6; display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; width: min(100% - 48px, 1480px); max-width: 1480px; margin: 0 auto 28px; box-sizing: border-box; }
+  html:not(.tool-route) body > #tools > aside { width: 100%; max-width: none; min-width: 0; box-sizing: border-box; }
+  html:not(.tool-route) body > #tools #categories { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; width: 100%; min-width: 0; }
+  html:not(.tool-route) body > #tools #categories > * { min-width: 0; max-width: 100%; box-sizing: border-box; }
+  html:not(.tool-route) body > #tools #app { width: 100%; max-width: none; min-width: 0; box-sizing: border-box; }
+  html:not(.tool-route) body > #tool-directory { order: 4; width: min(100% - 48px, 1480px); max-width: 1480px; margin: 0 auto 28px; box-sizing: border-box; }
+  html:not(.tool-route) body > #about { order: 7; display: grid; grid-template-columns: repeat(3, minmax(150px, max-content)) minmax(0, 1fr); align-items: center; justify-content: stretch; gap: 14px 22px; width: min(100% - 48px, 1480px); max-width: 1480px; margin: 0 auto 16px; padding: 24px clamp(22px, 3vw, 40px); box-sizing: border-box; }
+  html:not(.tool-route) body > #about > div { min-width: 0; max-width: 100%; }
+  html:not(.tool-route) body > #about > p { min-width: 0; max-width: none; margin: 0; line-height: 1.55; }
+  html:not(.tool-route) body > footer { order: 8; display: flex; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 24px; width: min(100% - 48px, 1480px); max-width: 1480px; margin: 0 auto 20px; padding: 20px clamp(22px, 3vw, 40px); box-sizing: border-box; }
+  html:not(.tool-route) body > footer > * { min-width: 0; }
+  html:not(.tool-route) body > script { order: 99; }
+}
+
+/* Editorial guide grids: prevent narrow cards and awkward wrapping on wide screens. */
+@media (min-width: 900px) {
+  html:not(.tool-route) body .practical-guides,
+  html:not(.tool-route) body .guide-grid,
+  html:not(.tool-route) body .homepage-guides,
+  html:not(.tool-route) body .guides-grid,
+  html:not(.tool-route) body [class*="guide-card-grid"] { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; width: min(100% - 48px, 1480px); max-width: 1480px; margin-inline: auto; }
+  html:not(.tool-route) body .practical-guides > *,
+  html:not(.tool-route) body .guide-grid > *,
+  html:not(.tool-route) body .homepage-guides > *,
+  html:not(.tool-route) body .guides-grid > *,
+  html:not(.tool-route) body [class*="guide-card-grid"] > * { min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; }
+}
+@media (min-width: 650px) and (max-width: 899px) {
+  html:not(.tool-route) body > .hero,
+  html:not(.tool-route) body > #quick-calculator,
+  html:not(.tool-route) body > #tools,
+  html:not(.tool-route) body > #tool-directory,
+  html:not(.tool-route) body > #about,
+  html:not(.tool-route) body > footer { width: calc(100% - 32px); max-width: 100%; box-sizing: border-box; margin-inline: auto; }
+  html:not(.tool-route) body #categories { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+}
+
+
+/* Correct ordering for the prerendered category/guide directory appended after the main workspace. */
+@media (min-width: 900px) {
+  html:not(.tool-route) body > section#category-directory {
+    order: 7; width: min(100% - 48px, 1480px); max-width: 1480px; margin: 0 auto 28px; box-sizing: border-box;
+  }
+  html:not(.tool-route) body > #about { order: 8; }
+  html:not(.tool-route) body > footer { order: 9; }
+  html:not(.tool-route) body > section#category-directory .seo-grid {
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; width: 100%; max-width: none; margin: 18px 0 24px; box-sizing: border-box;
+  }
+  html:not(.tool-route) body > section#category-directory .seo-grid > .seo-card {
+    min-width: 0; max-width: 100%; box-sizing: border-box; overflow-wrap: anywhere;
+  }
+}
+@media (min-width: 650px) and (max-width: 899px) {
+  html:not(.tool-route) body > section#category-directory { width: calc(100% - 32px); max-width: 100%; margin-inline: auto; box-sizing: border-box; }
+  html:not(.tool-route) body > section#category-directory .seo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+}
+
+
+/* Tighten the search-to-calculator fold and let the desktop calculator use the shared content rail. */
+@media (min-width: 900px) {
+  html:not(.tool-route) body > #tool-search-bar { margin-bottom: 4px; }
+  html:not(.tool-route) body > #quick-calculator { max-width: 1002px; margin-top: 0; margin-bottom: 22px; }
+  html:not(.tool-route) body > #quick-calculator > summary { padding: 4px 12px; line-height: 1.25; }
+  html:not(.tool-route) body > #quick-calculator > #home-calculator { margin-top: 0; }
+  html:not(.tool-route) body > #tools > aside:has(#categories:empty) { display: none; }
+}
