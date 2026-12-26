@@ -1126,3 +1126,23 @@ header>.global-context{z-index:90}
   html:not(.tool-route) body > footer { width: calc(100% - 32px); max-width: 100%; box-sizing: border-box; margin-inline: auto; }
   html:not(.tool-route) body #categories { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 }
+
+
+/* Correct ordering for the prerendered category/guide directory appended after the main workspace. */
+@media (min-width: 900px) {
+  html:not(.tool-route) body > section#category-directory {
+    order: 7; width: min(100% - 48px, 1480px); max-width: 1480px; margin: 0 auto 28px; box-sizing: border-box;
+  }
+  html:not(.tool-route) body > #about { order: 8; }
+  html:not(.tool-route) body > footer { order: 9; }
+  html:not(.tool-route) body > section#category-directory .seo-grid {
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; width: 100%; max-width: none; margin: 18px 0 24px; box-sizing: border-box;
+  }
+  html:not(.tool-route) body > section#category-directory .seo-grid > .seo-card {
+    min-width: 0; max-width: 100%; box-sizing: border-box; overflow-wrap: anywhere;
+  }
+}
+@media (min-width: 650px) and (max-width: 899px) {
+  html:not(.tool-route) body > section#category-directory { width: calc(100% - 32px); max-width: 100%; margin-inline: auto; box-sizing: border-box; }
+  html:not(.tool-route) body > section#category-directory .seo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+}
