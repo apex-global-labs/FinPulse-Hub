@@ -157,7 +157,8 @@
   if(event.matches)stop();
   else init();
  };
- if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
+ const start=()=>{if(root.classList.contains("home-route")){window.setTimeout(init,2500);return;}init();};
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
  if(motionQuery){
   if(motionQuery.addEventListener)motionQuery.addEventListener("change",onMotionChange);
   else motionQuery.addListener(onMotionChange);
