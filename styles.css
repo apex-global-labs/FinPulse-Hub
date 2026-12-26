@@ -204,3 +204,26 @@ main,#app,.tool-page-layout,.tool-primary-column,.tool-route main,.tool-route ma
 
 /* High-contrast supporting copy on calculator routes with country/rate status and math outputs. */
 :where(html[data-tool-id="gcd"],html[data-tool-id="transfer-compare"],html[data-tool-id="tax-refund"],html[data-tool-id="exchange-fees"]) #app :where(.sub,.note,.preset-hint,.field label,.metric,.label){color:var(--ink)}
+
+/* Reserve the mobile homepage settings control in the first stylesheet to prevent CLS. */
+@media(max-width:650px){
+ .home-route header>.global-context{
+  box-sizing:border-box;
+  flex:0 0 120px;
+  width:120px;
+  min-width:120px;
+ }
+ .home-route header>.global-context>summary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  box-sizing:border-box;
+  width:120px;
+  min-width:120px;
+  height:28px;
+  min-height:28px;
+  line-height:28px;
+  padding:0 8px;
+  white-space:nowrap;
+ }
+}
