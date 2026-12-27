@@ -1068,7 +1068,7 @@ header>.global-context{z-index:90}
   flex:0 1 auto;
   max-width:none;
   margin:0;
-  white-space:nowrap;
+  min-width:0;
  }
 }
 
