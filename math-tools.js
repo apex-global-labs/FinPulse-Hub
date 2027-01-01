@@ -56,4 +56,41 @@ const guides={
 };
 Object.entries(guides).forEach(([id,g])=>{const tool=registry.find(x=>x.id===id);if(tool){tool.formula=g[0];tool.steps=g[1]}});
 
+const batchEIds=["basic-arithmetic","fraction","mixed-number","decimal-fraction","ratio","proportion","average","percentage-change","percent-error","rounding"];
+const batchEAssumptions={
+"basic-arithmetic":["Inputs are finite real numbers.","The operation is one of +, −, ×, ÷; division by zero is undefined."],
+"fraction":["Numerator and denominator are safe integers.","Denominator is non-zero; simplified output normalizes denominator positive."],
+"mixed-number":["Whole, numerator and denominator are safe integers.","Denominator is positive and numerator is a proper fraction (0 ≤ numerator < denominator).","A negative whole number signs the entire mixed value."],
+"decimal-fraction":["Decimal is finite; maximum denominator is a positive safe integer up to 1,000,000.","The bounded denominator search minimizes absolute approximation difference among tested denominators."],
+"ratio":["Terms are non-negative safe integers.","The ratio 0:0 is undefined; one zero term is allowed."],
+"proportion":["A and B are positive; C is non-negative.","Equation is A/B=C/X; the solved X must be finite."],
+"average":["At least one finite value is supplied.","Arithmetic mean weights each observation equally."],
+"percentage-change":["Original and new values are finite.","Change is relative to absolute original value; original zero is undefined."],
+"percent-error":["Actual and expected values are finite.","Absolute error is relative to absolute expected value; expected zero is undefined."],
+"rounding":["Decimal places are an integer from 0 through 12.","Up/down mean ceiling/floor direction; nearest uses half-up ties."]
+};
+const batchEExtraFaq={
+"basic-arithmetic":[["How is the result checked?","Inputs and output must be finite, and division by zero is rejected."]],
+"fraction":[["Why is the denominator positive?","The simplified fraction is normalized to a positive denominator."]],
+"mixed-number":[["How are negative mixed numbers interpreted?","The negative sign applies to the whole mixed quantity."]],
+"decimal-fraction":[["Is the approximation guaranteed exact?","No; exactness depends on whether the bounded search finds a matching fraction."]],
+"ratio":[["Can one term be zero?","Yes, provided both terms are not zero."]],
+"proportion":[["Which proportion is solved?","A/B = C/X, so X = (B × C) / A."]],
+"average":[["What does the mean represent?","The sum of the observations divided by their count."]],
+"percentage-change":[["How is decrease represented?","A negative percentage indicates a decrease."]],
+"percent-error":[["Is percent error signed?","No, the reported error is absolute."]],
+"rounding":[["What do upward and downward mean?","Upward uses ceiling and downward uses floor at the selected precision."]]
+};
+Object.entries(guides).forEach(([id,g])=>{if(!batchEIds.includes(id))return;const tool=registry.find(x=>x.id===id);if(!tool)return;tool.formula=g[0];tool.howTo=g[1].slice();tool.seoAssumptions=batchEAssumptions[id].slice();tool.faq=[...(tool.seo&&tool.seo.faqs||[]),...batchEExtraFaq[id]];tool.seo={...(tool.seo||{}),formula:tool.formula,seoAssumptions:tool.seoAssumptions,howTo:tool.howTo,faq:tool.faq};});
+const batchEBreakdowns={
+"basic-arithmetic":v=>M.arithmeticBreakdown(v.a,v.b,v.op),
+"fraction":v=>M.fractionBreakdown(v.numerator,v.denominator),
+"mixed-number":v=>M.mixedBreakdown(v.whole,v.numerator,v.denominator),
+"ratio":v=>M.ratioBreakdown(v.a,v.b),
+"proportion":v=>M.proportionBreakdown(v.a,v.b,v.c),
+"average":v=>M.averageBreakdown([v.a,v.b,v.c]),
+"percentage-change":v=>M.percentageChangeBreakdown(v.old,v.new),
+"percent-error":v=>M.percentErrorBreakdown(v.actual,v.expected)
+};
+registry.forEach(tool=>{if(!batchEIds.includes(tool.id))return;const originalRun=tool.run;tool.run=v=>{const out=originalRun(v);const b=batchEBreakdowns[tool.id]?batchEBreakdowns[tool.id](v):null;const extras=tool.id==="decimal-fraction"?(()=>{const x=M.decimalFraction(v.value,v.maxDen);return [["Approximation error",N(x.approximationError)],["Relative error",N(x.relativeError)],["Search iterations",String(x.iterations)],["Exact match",String(x.exact)]]})():tool.id==="rounding"?[["Scaled input",N(v.value*10**v.places)],["Precision factor",String(10**v.places)],["Rounding rule",v.mode]]:b?[["Formula",b.formula],["Input checks","validated"],["Steps",String(b.steps.length)]]:[];out.metrics=[...(out.metrics||[]),...extras];return out};});
 root.FinPulseMathTools={registry};})(window);
