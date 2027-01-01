@@ -25,7 +25,7 @@ if (isStaticToolRoute && routeParams.has("tool")) {
     `${pathname}${search ? `?${search}` : ""}`,
   );
 }
-if (!isStaticToolRoute && routeParams.has("tool")) {
+if (!isStaticToolRoute && routeParams.has("tool") && /(^|\\.)finpulsehub\\.net$/i.test(location.hostname)) {
   const requestedToolId = routeParams.get("tool");
   if (requestedToolId && /^[a-z0-9]+(?:-[a-z0-9]+)*$/i.test(requestedToolId)) {
     const searchParams = new URLSearchParams(location.search);
