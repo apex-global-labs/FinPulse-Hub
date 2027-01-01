@@ -25,6 +25,18 @@ if (isStaticToolRoute && routeParams.has("tool")) {
     `${pathname}${search ? `?${search}` : ""}`,
   );
 }
+if (!isStaticToolRoute && routeParams.has("tool")) {
+  const requestedToolId = routeParams.get("tool");
+  if (requestedToolId && /^[a-z0-9]+(?:-[a-z0-9]+)*$/i.test(requestedToolId)) {
+    const searchParams = new URLSearchParams(location.search);
+    searchParams.delete("tool");
+    const search = searchParams.toString();
+    const pathname = `/tools/${encodeURIComponent(requestedToolId)}/`;
+    history.replaceState(history.state, "", `${pathname}${search ? `?${search}` : ""}`);
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.href = new URL(pathname, location.origin).href;
+  }
+}
 const year = document.getElementById("year");
 if (year) year.textContent = String(new Date().getFullYear());
 
