@@ -26,5 +26,41 @@ function modulo(a,b){finite(a,"Dividend");finite(b,"Divisor");if(b===0)throw Err
 function pythagorean(a,b){nonnegative(a,"Side A");nonnegative(b,"Side B");if(a===0&&b===0)throw Error("At least one side must be positive");return Math.hypot(a,b)}
 function circle(r){nonnegative(r,"Radius");const out={diameter:2*r,circumference:2*Math.PI*r,area:Math.PI*r*r};Object.values(out).forEach(x=>finite(x,"Circle measurement"));return out}
 function triangleArea(base,height){nonnegative(base,"Base");nonnegative(height,"Height");return finite(base*height/2,"Triangle area")}
-return{arithmetic,fraction,mixed,decimalFraction,ratio,proportion,average,percentageChange,percentError,roundTo,significant,scientific,power,nthRoot,factorial,gcd,lcm,isPrime,primeFactors,modulo,pythagorean,circle,triangleArea};
+function precisionResidual(expected,actual){
+finite(expected,"Expected value");finite(actual,"Calculated value");
+const delta=actual-expected,overflow=!Number.isFinite(delta),absoluteResidual=overflow?null:Math.abs(delta),scale=Math.max(1,Math.abs(expected)),tolerance=Number.EPSILON*scale*8;
+return{absoluteResidual,relativeResidual:overflow?null:absoluteResidual/scale,tolerance,withinTolerance:!overflow&&absoluteResidual<=tolerance,overflow,note:"Residuals use IEEE-754 floating-point arithmetic; tolerance is a scale-aware diagnostic, not a proof of exactness."}
+}
+function rootResidual(value,root,index){
+finite(value,"Radicand");finite(root,"Root");integer(index,"Root index");
+if(index<1||index>99)throw Error("Root index must be from 1 to 99");
+if(value<0&&index%2===0)throw Error("Even root of a negative number is not real");
+const reconstructed=Math.pow(root,index);
+if(!Number.isFinite(reconstructed))return{reconstructed:null,absoluteResidual:null,relativeResidual:null,tolerance:null,withinTolerance:false,overflow:true,note:"Reconstruction overflowed; the root result itself remains subject to floating-point precision."};
+return{reconstructed,...precisionResidual(value,reconstructed),overflow:false,note:"Reconstruction residual measures floating-point round-trip error; it does not change the real-root domain guard."}
+}
+function powerDiagnostics(base,exponent,result){
+finite(base,"Base");finite(exponent,"Exponent");finite(result,"Power result");
+const underflow=base!==0&&result===0;
+return{underflow,overflow:false,note:underflow?"The finite result underflowed to zero at JavaScript Number precision.":"The result is finite; IEEE-754 rounding still applies. Overflow and non-finite results are rejected by power()."}
+}
+function complexityNotes(tool){
+const notes={
+"significant-figures":{complexity:"O(1)",note:"Uses native decimal precision formatting; binary floating-point representation can affect the final decimal digit.",guard:"1–15 integer significant figures; finite input."},
+"scientific-notation":{complexity:"O(1)",note:"Uses native exponential formatting; output is text and finite Number precision remains limited.",guard:"1–15 integer significant figures; finite input."},
+"exponent":{complexity:"Engine-dependent",note:"Uses native exponentiation; finite overflow is rejected and very small non-zero results may underflow to zero.",guard:"Finite base and exponent; result must remain finite."},
+"square-root":{complexity:"Engine-dependent O(1) primitive",note:"Uses native power evaluation; round-trip reconstruction can differ by floating-point residual.",guard:"Finite non-negative radicand."},
+"cube-root":{complexity:"Engine-dependent O(1) primitive",note:"Uses native power evaluation with sign restoration for negative values.",guard:"Finite radicand; negative values remain valid."},
+"nth-root":{complexity:"Engine-dependent O(1) primitive",note:"Uses native power evaluation; high root indices can be sensitive to floating-point rounding.",guard:"Index 1–99 integer; negative radicands require odd index."},
+"factorial":{complexity:"O(n) time, O(1) space",note:"Iterative multiplication; precision grows rapidly and the upper bound prevents non-finite factorial output.",guard:"Integer n from 0 through 170."},
+"gcd":{complexity:"O(log(min(|a|,|b|))) time, O(1) space",note:"Euclidean remainder algorithm; gcd(0,0) intentionally returns 0.",guard:"Both inputs must be safe integers."},
+"lcm":{complexity:"O(log(min(|a|,|b|))) time, O(1) space",note:"Computes division before multiplication and rejects results outside the safe-integer range; either zero input returns 0.",guard:"Both inputs must be safe integers; output must be safe integer."},
+"prime-checker":{complexity:"O(√n) time, O(1) space",note:"Odd-divisor trial division; at the 10^12 ceiling the worst-case scan is about 500,000 odd candidates.",guard:"Safe integer n; values above 10^12 are rejected."}
+};
+return notes[tool]||null;
+}
+const toolExportParity={"significant-figures":"significant","scientific-notation":"scientific","exponent":"power","square-root":"nthRoot","cube-root":"nthRoot","nth-root":"nthRoot","factorial":"factorial","gcd":"gcd","lcm":"lcm","prime-checker":"isPrime"};
+const api={arithmetic,fraction,mixed,decimalFraction,ratio,proportion,average,percentageChange,percentError,roundTo,significant,scientific,power,nthRoot,factorial,gcd,lcm,isPrime,primeFactors,modulo,pythagorean,circle,triangleArea,precisionResidual,rootResidual,powerDiagnostics,complexityNotes,toolExportParity};
+for(const [id,key] of Object.entries(toolExportParity)){if(typeof api[key]!=="function")throw Error("Missing math core export for "+id)}
+return api;
 });
