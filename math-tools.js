@@ -55,5 +55,43 @@ const guides={
 "triangle-area":["Area = (base × perpendicular height) / 2",["Require finite, non-negative base and perpendicular height.","Multiply the base by the perpendicular height.","Divide the product by two.","Reject an area outside the finite numeric range."]]
 };
 Object.entries(guides).forEach(([id,g])=>{const tool=registry.find(x=>x.id===id);if(tool){tool.formula=g[0];tool.steps=g[1]}});
+const batchGSeo={
+"prime-factorization":{
+formula:"n = p1^e1 × p2^e2 × ... × pk^ek",
+steps:["Require a safe integer n from 2 through 10^12.","Test candidate prime divisors, beginning with 2 and then odd candidates.","Count each divisor's exponent while dividing it out of the remaining value.","If the remaining value is greater than 1, record it as the final prime factor; verify the prime powers multiply to n."],
+assumptions:["Input is a safe integer in the inclusive range 2 to 10^12.","Each listed factor is prime and each exponent is a positive integer.","Trial division has a bounded worst-case candidate count proportional to the square root of n under the supported ceiling."],
+howTo:v=>["Enter the integer to factor: "+v.n+".","The calculator divides out each prime factor and counts its exponent.","Review the distinct prime factors and their powers.","Multiply the prime powers to verify that they reconstruct "+v.n+"."],
+faqs:[["What is prime factorization?","It expresses an integer greater than 1 as a product of prime numbers, with repeated factors grouped as powers."],["Why is there an exponent beside a prime?","The exponent counts how many times that prime divides the input."],["Can I enter 1, 0 or a decimal?","No. This calculator requires a safe whole number from 2 through 10^12."],["How can I check the answer?","Multiply every prime factor raised to its displayed exponent; the product should equal the original integer."]]
+},
+"modulo":{
+formula:"r = ((a mod |b|) + |b|) mod |b|, where b ≠ 0",
+steps:["Check that the dividend and divisor are finite numbers.","Reject a divisor equal to zero.","Calculate the remainder using the absolute divisor and normalize it to a non-negative value.","Interpret the result using the floor/Euclidean convention; truncated division can produce a different signed remainder."],
+assumptions:["Dividend and divisor must both be finite.","The divisor must not be zero.","The result is a non-negative Euclidean-style remainder; this differs from JavaScript percent remainder for some negative dividends."],
+howTo:v=>["Enter dividend "+v.a+" and divisor "+v.b+".","The divisor must be non-zero.","Read the normalized remainder in the range from zero inclusive to the absolute divisor exclusive.","For negative values, note the difference between floor-based modulo and truncated-division remainder."],
+faqs:[["What does modulo calculate?","It returns the remainder after division, normalized here to a non-negative value."],["Why is a zero divisor invalid?","A remainder after division by zero is undefined."],["Why can a negative dividend have a positive remainder?","This calculator uses a Euclidean-style non-negative remainder convention."],["Is modulo the same as JavaScript percent?","Not for every sign combination. JavaScript percent uses truncated division and a remainder signed like the dividend."]]
+},
+"pythagorean":{
+formula:"c = √(a² + b²)",
+steps:["Require finite, non-negative perpendicular legs and reject the case where both are zero.","Square each leg and add the squared values.","Calculate the hypotenuse with a numerically stable hypot operation.","Check that c is at least as long as either leg and inspect the squared-identity residual, allowing for floating-point rounding."],
+assumptions:["Both perpendicular legs must be finite and non-negative.","At least one leg must be positive; both zero is rejected.","The identity residual is a floating-point diagnostic and can be a tiny non-zero value because of rounding."],
+howTo:v=>["Enter perpendicular leg A: "+v.a+".","Enter perpendicular leg B: "+v.b+".","The calculator finds the hypotenuse opposite the right angle.","Review the hypotenuse and right-triangle geometry; both legs cannot be zero."],
+faqs:[["Which side is the hypotenuse?","It is opposite the right angle and is the longest side of a non-degenerate right triangle."],["Can one leg be zero?","Yes, provided the other leg is positive."],["Can both legs be zero?","No. That does not define a non-degenerate right triangle."],["Does the Pythagorean theorem apply to every triangle?","No. It applies to right triangles, where the two legs meet at a right angle."]]
+},
+"circle":{
+formula:"d = 2r; C = 2πr; A = πr²",
+steps:["Require a finite, non-negative radius.","Calculate diameter by doubling the radius.","Calculate circumference using two times pi times the radius.","Calculate area using pi times the radius squared; confirm all three measurements are finite."],
+assumptions:["Radius must be finite and non-negative.","Diameter, circumference and area must remain finite.","A radius of zero is valid as a degenerate zero-size circle and produces zero for all three measurements."],
+howTo:v=>["Enter the circle radius: "+v.radius+".","Diameter is twice the radius.","Circumference measures the distance around the circle.","Area measures the region inside the circle; a zero radius produces zero diameter, circumference and area."],
+faqs:[["What is the difference between circumference and area?","Circumference is the distance around a circle; area is the space enclosed by it."],["Can I enter a radius of zero?","Yes. It represents a degenerate zero-size circle and all three measurements are zero."],["Can I enter a diameter instead?","This tool accepts radius, so divide a known diameter by two before entering it."],["Which value of pi is used?","The calculations use the built-in JavaScript Math.PI constant."]]
+},
+"triangle-area":{
+formula:"A = (b × h) / 2, where h is perpendicular to b",
+steps:["Require finite, non-negative base and perpendicular height.","Multiply the selected base by its perpendicular height.","Divide the product by two to obtain the triangle area.","Use Heron's formula only when all three side lengths are known and satisfy the triangle inequalities."],
+assumptions:["Base and height must be finite and non-negative.","Height must be perpendicular to the selected base; a sloping side is not necessarily the height.","Heron's formula is a different method requiring all three side lengths and a valid triangle."],
+howTo:v=>["Enter the selected base: "+v.base+".","Enter the perpendicular height: "+v.height+".","Multiply the base and height, then divide by two.","Do not use a sloping side as the height; the height must meet the base at a right angle."],
+faqs:[["Must the height be perpendicular to the base?","Yes. Use the perpendicular distance from the opposite vertex to the selected base line."],["Can the base or height be zero?","Zero is accepted and produces zero area, representing a degenerate case."],["Can I use Heron's formula with these two inputs?","No. Heron's formula requires all three side lengths and the triangle inequalities."],["Can one triangle have different base-height pairs?","Yes. Different valid perpendicular base-height pairs for the same triangle produce the same area."]]
+}
+};
+for(const [id,meta] of Object.entries(batchGSeo)){const tool=registry.find(x=>x.id===id);if(!tool)throw Error("Missing registry entry: "+id);tool.formula=meta.formula;tool.steps=meta.steps;tool.seoAssumptions=meta.assumptions;tool.howTo=meta.howTo;tool.seo={...tool.seo,faqs:meta.faqs};}
 
 root.FinPulseMathTools={registry};})(window);
